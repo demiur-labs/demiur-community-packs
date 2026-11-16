@@ -1,0 +1,39 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Application
+description: Software you run, with who owns it, how much it matters and what it runs on.
+x-studio:
+  plural: Applications
+  icon: box
+  folder: inventory/applications
+  title: name
+  columns: [tier, owner]
+type: object
+required: [name, owner]
+properties:
+  name:
+    type: string
+    title: Name
+  summary:
+    type: string
+    title: What it does
+    x-studio:
+      long: true
+  tier:
+    type: string
+    title: Tier
+    description: How much it matters when it stops.
+    enum: [critical, standard, internal]
+  owner:
+    type: string
+    title: Owner
+    x-kind: team
+  runs_on:
+    type: array
+    title: Runs on
+    items:
+      type: string
+      x-kind: server
+  repository:
+    type: string
+    format: uri
+    title: Repository

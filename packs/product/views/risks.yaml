@@ -1,0 +1,5 @@
+title: Risks
+kind: risk
+view: { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner] }
+home: true
+rank: n

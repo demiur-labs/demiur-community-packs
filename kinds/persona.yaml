@@ -1,0 +1,37 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Persona
+description: Someone the product is made for, as the team pictures them. Its page tells their day; its fields what they want and what gets in their way.
+x-studio:
+  plural: Personas
+  icon: person
+  folder: product/personas
+  title: name
+  columns: [segment, job]
+  page: true
+  ready:
+    - filled: segment
+    - atLeast: { field: goals, count: 1 }
+    - pointedBy: { kind: story, field: persona }
+  views:
+    - { type: gallery, summary: job, card: [segment] }
+    - type: table
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+  segment:
+    type: string
+    title: Segment
+  job:
+    type: string
+    title: What they do
+  goals:
+    type: array
+    title: Goals
+    items: { type: string }
+  frustrations:
+    type: array
+    title: Frustrations
+    items: { type: string }

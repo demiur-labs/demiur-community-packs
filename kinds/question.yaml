@@ -1,0 +1,39 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Question
+description: Something the team does not know yet and needs to. Its page holds what is known; once answered, a decision may follow.
+x-studio:
+  plural: Questions
+  icon: document
+  folder: product/questions
+  title: title
+  columns: [status, owner, due]
+  page: true
+  ready:
+    - filled: owner
+    - filled: due
+  views:
+    - { type: board, group: status, card: [owner, due] }
+    - type: table
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    enum: [open, answered, dropped]
+  owner:
+    type: string
+    title: Owner
+    x-kind: team
+  due:
+    type: string
+    format: date
+    title: Due
+  answer:
+    type: string
+    title: Answer
+    x-studio:
+      long: true

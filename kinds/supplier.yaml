@@ -1,0 +1,39 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Supplier
+description: A company you buy from, with who to call and when the contract ends.
+x-studio:
+  plural: Suppliers
+  icon: tag
+  folder: suppliers
+  title: name
+  columns: [provides, contract_ends, owner]
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+  provides:
+    type: string
+    title: What they provide
+  website:
+    type: string
+    format: uri
+    title: Website
+  contact:
+    type: string
+    title: Contact
+    x-kind: person
+  owner:
+    type: string
+    title: Owner on our side
+    x-kind: team
+  contract_ends:
+    type: string
+    format: date
+    title: Contract ends
+  notes:
+    type: string
+    title: Notes
+    x-studio:
+      long: true

@@ -1,0 +1,54 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Story
+description: What one persona wants of a feature, and how the team knows it is done. Small enough to be done in days.
+x-studio:
+  plural: Stories
+  icon: document
+  folder: product/stories
+  title: title
+  rank: rank
+  columns: [feature, persona, status, points]
+  page: true
+  ready:
+    - filled: want
+    - atLeast: { field: acceptance, count: 1 }
+    - filled: points
+  views:
+    - { type: board, group: status, sum: points, card: [feature, points] }
+    - type: table
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  rank:
+    type: string
+    title: Place
+  feature:
+    type: string
+    title: Feature
+    x-kind: feature
+  persona:
+    type: string
+    title: As
+    x-kind: persona
+  want:
+    type: string
+    title: I want
+  so_that:
+    type: string
+    title: So that
+  acceptance:
+    type: array
+    title: Done when
+    items: { type: string }
+  points:
+    type: integer
+    title: Points
+    minimum: 0
+    maximum: 100
+  status:
+    type: string
+    title: Status
+    enum: [draft, ready, doing, done]

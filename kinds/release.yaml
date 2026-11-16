@@ -1,0 +1,39 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Release
+description: What the product holds at a date, and why. The releases are the lanes of a story map.
+x-studio:
+  plural: Releases
+  icon: tag
+  folder: product/releases
+  title: title
+  rank: rank
+  columns: [starts, ends, goal]
+  ready:
+    - filled: starts
+    - filled: goal
+    - pointedBy: { kind: feature, field: release }
+  views:
+    - type: table
+    - { type: timeline, start: starts, end: ends, card: [goal] }
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  rank:
+    type: string
+    title: Place
+  starts:
+    type: string
+    format: date
+    title: Starts
+  ends:
+    type: string
+    format: date
+    title: Ends
+  goal:
+    type: string
+    title: Goal
+    x-studio:
+      long: true

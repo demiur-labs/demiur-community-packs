@@ -1,0 +1,65 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Server
+description: A machine you run, physical or virtual, with who answers for it and where it is.
+x-studio:
+  plural: Servers
+  icon: server
+  folder: inventory/servers
+  title: name
+  columns: [environment, cores, memory_gb, owner]
+  views:
+    - type: table
+    - { type: board, group: environment, sum: cores, card: [owner, cores] }
+type: object
+required: [name, environment]
+properties:
+  name:
+    type: string
+    title: Name
+  hostname:
+    type: string
+    title: Host name
+  environment:
+    type: string
+    title: Environment
+    enum: [production, staging, development]
+  cores:
+    type: integer
+    title: Cores
+    minimum: 1
+  memory_gb:
+    type: number
+    title: Memory (GB)
+    minimum: 0
+  virtual:
+    type: boolean
+    title: Virtual machine
+  commissioned:
+    type: string
+    format: date
+    title: Commissioned
+  owner:
+    type: string
+    title: Owner
+    x-kind: team
+  location:
+    title: Location
+    $ref: ./location.yaml
+  disks:
+    type: array
+    title: Disks
+    items:
+      type: object
+      required: [mount]
+      properties:
+        mount:
+          type: string
+          title: Mounted at
+        size_gb:
+          type: number
+          title: Size (GB)
+  notes:
+    type: string
+    title: Notes
+    x-studio:
+      long: true

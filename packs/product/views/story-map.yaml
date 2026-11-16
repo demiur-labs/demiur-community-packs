@@ -1,0 +1,5 @@
+title: Story map
+kind: feature
+view: { type: map, columns: activity, lanes: [release, priority], card: [size, status] }
+home: true
+rank: g

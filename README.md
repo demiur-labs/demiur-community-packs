@@ -1,0 +1,116 @@
+# Demiur community packs
+
+The library of kinds and packs that Demiur Studio offers to a space.
+
+- A **kind** is a sort of record a team keeps as files: a risk, a decision, a component. It is one file of [`kinds/`](kinds/).
+- A **pack** is kinds a space takes together, with the views it saves of them and the files it starts with: a product, an
+  architecture. It is one folder of [`packs/`](packs/).
+
+Adding a kind or a pack to a space copies its files there, as one commit on a draft. From then on they are the space's own: they
+change there, and nothing here reaches them again. A pack is a starting point, not a subscription.
+
+Both packs here are drafts: no team other than their author has used one yet.
+
+| Pack                                  | What it gives a space                                                                                                                  |
+| ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| [`product`](packs/product/)           | A product kept as files: a vision, personas, a story map of activities and features, stories, releases, risks, decisions and questions |
+| [`architecture`](packs/architecture/) | The components of a system, what each uses and the APIs it offers, drawn as a graph on the space's home                                |
+
+## What the repository holds
+
+```text
+kinds/<id>.yaml      # a kind, which several packs may share
+packs/<id>/
+  pack.yaml          # its title, its description, and the kinds it adds, in the order the library shows them
+  views/*.yaml       # saved views, each copied to the space's .demiur/views/
+  files/**           # records it starts a space with, at the same paths in the space
+library.json         # generated from the files above: the one file the Studio reads of a library
+```
+
+A pack cannot hold a kind in its own folder, a plain page such as a charter, or an agent plugin: the Studio does not read them
+from a pack today.
+
+## What a kind file holds
+
+A kind is a [JSON Schema 2020-12](https://json-schema.org/draft/2020-12/schema) document, in the profile the Studio lays out:
+
+```yaml
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Server # what one record is called
+description: A machine we run.
+x-studio:
+  plural: Servers # what their group is called in the library of a space
+  icon: server # one of the Studio's icons
+  folder: inventory/servers # where its records are kept
+  title: name # the field that names a record
+  columns: [environment, owner]
+  views: # how its records may be drawn, beside its table
+    - { type: board, group: environment, card: [owner] }
+  # rank: place               # a field of one line of text that orders its records, as cards moved by hand
+  # page: true                # its records are pages of Markdown, their fields the page's properties
+type: object
+required: [name]
+properties:
+  name: { type: string, title: Name }
+  owner: { type: string, title: Owner, x-kind: team } # a relation to a record of another kind
+  location: { $ref: ./location.yaml } # another kind, nested
+```
+
+A field is text, a number, a yes or no, a date, a choice among a few, a relation to a record of another kind, a list of those, or
+a group of fields. A kind may relate to, or nest, another kind of this library, which then comes with it. Its views are a table, a
+board, a gallery, a matrix, a timeline, a tree, a map, a canvas or a graph, each named by the fields it is drawn by. A field may
+also link a file of the space, or a place in one such as an operation of an API, with `x-link`.
+
+A kind's id is its file's name, and is unique in the whole library. A pack that needs a kind another pack has names it in its
+`pack.yaml`; it never brings a second one under another name.
+
+## What a pack may never hold
+
+- **Someone else's text.** A pack carries structure: kinds, views and starter records its author wrote. It never carries the text
+  of a standard or of a law, nor a summary of one: a pack made for a standard gives the registers that standard asks for, empty.
+  Where an official source allows its text to be reused, that text is imported on a team's request, with its source, the date it
+  was read and its licence.
+- **Anything a forge or a machine runs.** A pack holds text files only, at paths the Studio writes: no workflow of a forge, no file
+  marked to be run, no link, nothing under a hidden folder, no `mcp.json`. What a pack calls a workflow is a procedure written as a
+  page, a status drawn as a board, and skills, never a file a forge runs.
+- **Anything real about a person or a system.** Example records are fictional, and say so. No personal data, no secret, even one
+  made up to look real, and hosts in `example.com`.
+- **A promise.** No word of a pack says "conformant", "certified" or "compliant". A pack says what is filled, what is linked and
+  what is missing.
+
+## Proposing a kind or a pack
+
+1. For a kind, add one file to `kinds/`, named after it in lowercase letters, digits and hyphens. Give it a `title`, a
+   `description` that says when to use it, and a title for each field.
+2. For a pack, add a folder to `packs/` with its `pack.yaml`, its views, and the records it starts a space with: each file under
+   `files/` is a record of one of the pack's kinds, and reads with no problem.
+3. Open a pull request, and leave `library.json` as it is: it is written by the check.
+4. The pull request is merged once the check passes and someone other than its author has read it. The maintainer reviews every
+   proposal, as [`CODEOWNERS`](CODEOWNERS) says, until a pack has a second keeper.
+
+## The check
+
+The check of this library is Demiur Studio's own: it reads each kind and each pack with the code the Studio reads a library with,
+says of each whether the Studio would offer it, and why not, and writes `library.json`. From a checkout of the Studio:
+
+```bash
+pnpm check:kind-library ../demiur-community-packs   # each kind and each pack: offered, or not and why
+pnpm kinds:write ../demiur-community-packs          # the same, then writes library.json
+```
+
+The Studio's repository is private, so this check cannot run here on a pull request yet, and nothing of the Studio is copied into
+this repository. Until it can, the maintainer runs it on the branch of each pull request, and adds `library.json` to it, before
+merging.
+
+The check is a courtesy to authors, not the gate. Whatever this repository holds, the Studio reads `library.json` as data, runs
+none of it, and offers only the kinds and the packs that pass its own reading.
+
+## Where it is read
+
+A deployment of the Studio names one library, and reads its `library.json`. None names this one while the repository is private.
+The Studio's own repository keeps a copy of this one, pinned at a commit, as the sample its demonstration and its tests read: a
+change here reaches them when that pin moves.
+
+## Licence
+
+Everything this repository holds is under the Apache License, Version 2.0: see [`LICENSE`](LICENSE).

@@ -1,0 +1,50 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Vision
+description: What a product is for, for whom, and what it is not. One per product, drawn as a canvas on its home.
+x-studio:
+  plural: Visions
+  icon: image
+  folder: product
+  title: name
+  page: true
+  ready:
+    - atLeast: { field: users, count: 1 }
+    - atLeast: { field: needs, count: 1 }
+    - atLeast: { field: value, count: 1 }
+  views:
+    - { type: canvas, areas: [users, needs, stakes, value, success, is, is_not], grid: 4 }
+    - type: table
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Product
+  users:
+    type: array
+    title: For whom
+    items: { type: string }
+  needs:
+    type: array
+    title: Their needs
+    items: { type: string }
+  stakes:
+    type: array
+    title: What is at stake
+    items: { type: string }
+  value:
+    type: array
+    title: What it brings them
+    items: { type: string }
+  success:
+    type: array
+    title: Success looks like
+    items: { type: string }
+  is:
+    type: array
+    title: It is
+    items: { type: string }
+  is_not:
+    type: array
+    title: It is not
+    items: { type: string }

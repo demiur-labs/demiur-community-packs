@@ -1,0 +1,26 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Activity
+description: A step of what people do with the product, from left to right. The activities are the backbone of a story map.
+x-studio:
+  plural: Activities
+  icon: diagram
+  folder: product/activities
+  title: title
+  rank: rank
+  columns: [description]
+  ready:
+    - pointedBy: { kind: feature, field: activity }
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  rank:
+    type: string
+    title: Place
+  description:
+    type: string
+    title: Description
+    x-studio:
+      long: true

@@ -1,0 +1,14 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Location
+description: Where something is. Nested in other kinds, and kept with their records.
+type: object
+properties:
+  site:
+    type: string
+    title: Site
+  room:
+    type: string
+    title: Room or rack
+  country:
+    type: string
+    title: Country

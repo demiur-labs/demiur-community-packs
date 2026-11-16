@@ -1,0 +1,50 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Component
+description: A part of the system, as an application, a service, a store or a system outside, with what it uses and the APIs it offers. Drawn as a graph.
+x-studio:
+  plural: Components
+  icon: server
+  folder: architecture
+  title: name
+  columns: [type, technology, team]
+  ready:
+    - filled: type
+    - filled: team
+  views:
+    - { type: graph, edges: [uses], links: [apis] }
+    - type: table
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+  type:
+    type: string
+    title: Type
+    enum: [system, container, component, external]
+  technology:
+    type: string
+    title: Technology
+  team:
+    type: string
+    title: Team
+    x-kind: team
+  uses:
+    type: array
+    title: Uses
+    items:
+      type: string
+      x-kind: component
+  apis:
+    type: array
+    title: APIs
+    description: The APIs it offers, or the operations of one, each a link to its description.
+    items:
+      type: string
+      x-link: api
+  description:
+    type: string
+    title: Description
+    x-studio:
+      long: true

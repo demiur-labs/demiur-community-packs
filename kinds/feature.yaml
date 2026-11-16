@@ -1,0 +1,59 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Feature
+description: Something the product does for its people, under an activity of the story map and in a release. Its page says what and why.
+x-studio:
+  plural: Features
+  icon: box
+  folder: product/features
+  title: title
+  rank: rank
+  columns: [activity, release, priority, status]
+  page: true
+  ready:
+    - filled: priority
+    - filled: size
+    - filled: release
+  views:
+    - { type: map, columns: activity, lanes: [release, priority], card: [size, status] }
+    - { type: board, group: status, card: [release, size] }
+    - type: table
+type: object
+required: [title, activity]
+properties:
+  title:
+    type: string
+    title: Title
+  rank:
+    type: string
+    title: Place
+  activity:
+    type: string
+    title: Activity
+    x-kind: activity
+  release:
+    type: string
+    title: Release
+    x-kind: release
+  priority:
+    type: string
+    title: Priority
+    enum: [must, should, could]
+  size:
+    type: string
+    title: Size
+    enum: [S, M, L, XL, XXL]
+  status:
+    type: string
+    title: Status
+    enum: [idea, planned, building, shipped, measured, retired]
+  owner:
+    type: string
+    title: Owner
+    x-kind: team
+  operations:
+    type: array
+    title: Operations
+    description: The operations of APIs it needs, each a link to its place in the API's description.
+    items:
+      type: string
+      x-link: api

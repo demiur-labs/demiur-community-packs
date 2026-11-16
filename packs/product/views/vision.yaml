@@ -1,0 +1,5 @@
+title: Vision
+kind: vision
+view: { type: canvas, areas: [users, needs, stakes, value, success, is, is_not], grid: 4 }
+home: true
+rank: c

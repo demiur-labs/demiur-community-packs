@@ -1,0 +1,47 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Decision
+description: Something decided, by whom and why, so that nobody decides it again without knowing.
+x-studio:
+  plural: Decisions
+  icon: document
+  folder: decisions
+  title: title
+  columns: [status, decided_on, owner]
+  views:
+    - type: table
+    - { type: timeline, start: decided_on, card: [status] }
+    - { type: board, group: status, card: [owner] }
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    enum: [proposed, accepted, rejected, replaced]
+  decided_on:
+    type: string
+    format: date
+    title: Decided on
+  owner:
+    type: string
+    title: Owner
+    x-kind: team
+  context:
+    type: string
+    title: Context
+    x-studio:
+      long: true
+  decision:
+    type: string
+    title: What was decided
+    x-studio:
+      long: true
+  replaces:
+    type: array
+    title: Replaces
+    items:
+      type: string
+      x-kind: decision

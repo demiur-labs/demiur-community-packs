@@ -1,0 +1,26 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Person
+description: Someone a record names, as a contact or an owner. Keep to what work needs, and nothing personal beyond it.
+x-studio:
+  plural: People
+  icon: person
+  folder: people
+  title: name
+  columns: [role, team, email]
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+  role:
+    type: string
+    title: Role
+  team:
+    type: string
+    title: Team
+    x-kind: team
+  email:
+    type: string
+    format: email
+    title: Email

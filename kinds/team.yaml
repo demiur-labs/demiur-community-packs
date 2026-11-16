@@ -1,0 +1,26 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Team
+description: A group of people who own things together. Use it wherever a record needs an owner.
+x-studio:
+  plural: Teams
+  icon: team
+  folder: teams
+  title: name
+  columns: [lead, email]
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+  lead:
+    type: string
+    title: Lead
+    description: Who to ask first.
+  email:
+    type: string
+    format: email
+    title: Email
+  channel:
+    type: string
+    title: Chat channel

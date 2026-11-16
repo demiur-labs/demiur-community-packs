@@ -1,0 +1,65 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Risk
+description: What could go wrong, how likely and how bad, and what the team does about it.
+x-studio:
+  plural: Risks
+  icon: events
+  folder: product/risks
+  title: title
+  rank: rank
+  columns: [likelihood, impact, roam, owner]
+  ready:
+    - filled: likelihood
+    - filled: impact
+    - filled: roam
+    - filled: owner
+  views:
+    - { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner] }
+    - { type: board, group: roam, card: [owner] }
+    - type: table
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  rank:
+    type: string
+    title: Place
+  likelihood:
+    type: integer
+    title: Likelihood
+    minimum: 1
+    maximum: 5
+  impact:
+    type: integer
+    title: Impact
+    minimum: 1
+    maximum: 5
+  roam:
+    type: string
+    title: ROAM
+    description: Resolved, owned, accepted or mitigated.
+    enum: [resolved, owned, accepted, mitigated]
+  owner:
+    type: string
+    title: Owner
+    x-kind: team
+  release:
+    type: string
+    title: Release
+    x-kind: release
+  due:
+    type: string
+    format: date
+    title: Due
+  description:
+    type: string
+    title: Description
+    x-studio:
+      long: true
+  response:
+    type: string
+    title: Response
+    x-studio:
+      long: true

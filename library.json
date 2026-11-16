@@ -1,0 +1,145 @@
+{
+  "kinds": [
+    {
+      "id": "activity",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Activity\ndescription: A step of what people do with the product, from left to right. The activities are the backbone of a story map.\nx-studio:\n  plural: Activities\n  icon: diagram\n  folder: product/activities\n  title: title\n  rank: rank\n  columns: [description]\n  ready:\n    - pointedBy: { kind: feature, field: activity }\ntype: object\nrequired: [title]\nproperties:\n  title:\n    type: string\n    title: Title\n  rank:\n    type: string\n    title: Place\n  description:\n    type: string\n    title: Description\n    x-studio:\n      long: true\n"
+    },
+    {
+      "id": "application",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Application\ndescription: Software you run, with who owns it, how much it matters and what it runs on.\nx-studio:\n  plural: Applications\n  icon: box\n  folder: inventory/applications\n  title: name\n  columns: [tier, owner]\ntype: object\nrequired: [name, owner]\nproperties:\n  name:\n    type: string\n    title: Name\n  summary:\n    type: string\n    title: What it does\n    x-studio:\n      long: true\n  tier:\n    type: string\n    title: Tier\n    description: How much it matters when it stops.\n    enum: [critical, standard, internal]\n  owner:\n    type: string\n    title: Owner\n    x-kind: team\n  runs_on:\n    type: array\n    title: Runs on\n    items:\n      type: string\n      x-kind: server\n  repository:\n    type: string\n    format: uri\n    title: Repository\n"
+    },
+    {
+      "id": "component",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Component\ndescription: A part of the system, as an application, a service, a store or a system outside, with what it uses and the APIs it offers. Drawn as a graph.\nx-studio:\n  plural: Components\n  icon: server\n  folder: architecture\n  title: name\n  columns: [type, technology, team]\n  ready:\n    - filled: type\n    - filled: team\n  views:\n    - { type: graph, edges: [uses], links: [apis] }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  type:\n    type: string\n    title: Type\n    enum: [system, container, component, external]\n  technology:\n    type: string\n    title: Technology\n  team:\n    type: string\n    title: Team\n    x-kind: team\n  uses:\n    type: array\n    title: Uses\n    items:\n      type: string\n      x-kind: component\n  apis:\n    type: array\n    title: APIs\n    description: The APIs it offers, or the operations of one, each a link to its description.\n    items:\n      type: string\n      x-link: api\n  description:\n    type: string\n    title: Description\n    x-studio:\n      long: true\n"
+    },
+    {
+      "id": "decision",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Decision\ndescription: Something decided, by whom and why, so that nobody decides it again without knowing.\nx-studio:\n  plural: Decisions\n  icon: document\n  folder: decisions\n  title: title\n  columns: [status, decided_on, owner]\n  views:\n    - type: table\n    - { type: timeline, start: decided_on, card: [status] }\n    - { type: board, group: status, card: [owner] }\ntype: object\nrequired: [title, status]\nproperties:\n  title:\n    type: string\n    title: Title\n  status:\n    type: string\n    title: Status\n    enum: [proposed, accepted, rejected, replaced]\n  decided_on:\n    type: string\n    format: date\n    title: Decided on\n  owner:\n    type: string\n    title: Owner\n    x-kind: team\n  context:\n    type: string\n    title: Context\n    x-studio:\n      long: true\n  decision:\n    type: string\n    title: What was decided\n    x-studio:\n      long: true\n  replaces:\n    type: array\n    title: Replaces\n    items:\n      type: string\n      x-kind: decision\n"
+    },
+    {
+      "id": "feature",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Feature\ndescription: Something the product does for its people, under an activity of the story map and in a release. Its page says what and why.\nx-studio:\n  plural: Features\n  icon: box\n  folder: product/features\n  title: title\n  rank: rank\n  columns: [activity, release, priority, status]\n  page: true\n  ready:\n    - filled: priority\n    - filled: size\n    - filled: release\n  views:\n    - { type: map, columns: activity, lanes: [release, priority], card: [size, status] }\n    - { type: board, group: status, card: [release, size] }\n    - type: table\ntype: object\nrequired: [title, activity]\nproperties:\n  title:\n    type: string\n    title: Title\n  rank:\n    type: string\n    title: Place\n  activity:\n    type: string\n    title: Activity\n    x-kind: activity\n  release:\n    type: string\n    title: Release\n    x-kind: release\n  priority:\n    type: string\n    title: Priority\n    enum: [must, should, could]\n  size:\n    type: string\n    title: Size\n    enum: [S, M, L, XL, XXL]\n  status:\n    type: string\n    title: Status\n    enum: [idea, planned, building, shipped, measured, retired]\n  owner:\n    type: string\n    title: Owner\n    x-kind: team\n  operations:\n    type: array\n    title: Operations\n    description: The operations of APIs it needs, each a link to its place in the API's description.\n    items:\n      type: string\n      x-link: api\n"
+    },
+    {
+      "id": "location",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Location\ndescription: Where something is. Nested in other kinds, and kept with their records.\ntype: object\nproperties:\n  site:\n    type: string\n    title: Site\n  room:\n    type: string\n    title: Room or rack\n  country:\n    type: string\n    title: Country\n"
+    },
+    {
+      "id": "person",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Person\ndescription: Someone a record names, as a contact or an owner. Keep to what work needs, and nothing personal beyond it.\nx-studio:\n  plural: People\n  icon: person\n  folder: people\n  title: name\n  columns: [role, team, email]\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  role:\n    type: string\n    title: Role\n  team:\n    type: string\n    title: Team\n    x-kind: team\n  email:\n    type: string\n    format: email\n    title: Email\n"
+    },
+    {
+      "id": "persona",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Persona\ndescription: Someone the product is made for, as the team pictures them. Its page tells their day; its fields what they want and what gets in their way.\nx-studio:\n  plural: Personas\n  icon: person\n  folder: product/personas\n  title: name\n  columns: [segment, job]\n  page: true\n  ready:\n    - filled: segment\n    - atLeast: { field: goals, count: 1 }\n    - pointedBy: { kind: story, field: persona }\n  views:\n    - { type: gallery, summary: job, card: [segment] }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  segment:\n    type: string\n    title: Segment\n  job:\n    type: string\n    title: What they do\n  goals:\n    type: array\n    title: Goals\n    items: { type: string }\n  frustrations:\n    type: array\n    title: Frustrations\n    items: { type: string }\n"
+    },
+    {
+      "id": "question",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Question\ndescription: Something the team does not know yet and needs to. Its page holds what is known; once answered, a decision may follow.\nx-studio:\n  plural: Questions\n  icon: document\n  folder: product/questions\n  title: title\n  columns: [status, owner, due]\n  page: true\n  ready:\n    - filled: owner\n    - filled: due\n  views:\n    - { type: board, group: status, card: [owner, due] }\n    - type: table\ntype: object\nrequired: [title]\nproperties:\n  title:\n    type: string\n    title: Title\n  status:\n    type: string\n    title: Status\n    enum: [open, answered, dropped]\n  owner:\n    type: string\n    title: Owner\n    x-kind: team\n  due:\n    type: string\n    format: date\n    title: Due\n  answer:\n    type: string\n    title: Answer\n    x-studio:\n      long: true\n"
+    },
+    {
+      "id": "release",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Release\ndescription: What the product holds at a date, and why. The releases are the lanes of a story map.\nx-studio:\n  plural: Releases\n  icon: tag\n  folder: product/releases\n  title: title\n  rank: rank\n  columns: [starts, ends, goal]\n  ready:\n    - filled: starts\n    - filled: goal\n    - pointedBy: { kind: feature, field: release }\n  views:\n    - type: table\n    - { type: timeline, start: starts, end: ends, card: [goal] }\ntype: object\nrequired: [title]\nproperties:\n  title:\n    type: string\n    title: Title\n  rank:\n    type: string\n    title: Place\n  starts:\n    type: string\n    format: date\n    title: Starts\n  ends:\n    type: string\n    format: date\n    title: Ends\n  goal:\n    type: string\n    title: Goal\n    x-studio:\n      long: true\n"
+    },
+    {
+      "id": "risk",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Risk\ndescription: What could go wrong, how likely and how bad, and what the team does about it.\nx-studio:\n  plural: Risks\n  icon: events\n  folder: product/risks\n  title: title\n  rank: rank\n  columns: [likelihood, impact, roam, owner]\n  ready:\n    - filled: likelihood\n    - filled: impact\n    - filled: roam\n    - filled: owner\n  views:\n    - { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner] }\n    - { type: board, group: roam, card: [owner] }\n    - type: table\ntype: object\nrequired: [title]\nproperties:\n  title:\n    type: string\n    title: Title\n  rank:\n    type: string\n    title: Place\n  likelihood:\n    type: integer\n    title: Likelihood\n    minimum: 1\n    maximum: 5\n  impact:\n    type: integer\n    title: Impact\n    minimum: 1\n    maximum: 5\n  roam:\n    type: string\n    title: ROAM\n    description: Resolved, owned, accepted or mitigated.\n    enum: [resolved, owned, accepted, mitigated]\n  owner:\n    type: string\n    title: Owner\n    x-kind: team\n  release:\n    type: string\n    title: Release\n    x-kind: release\n  due:\n    type: string\n    format: date\n    title: Due\n  description:\n    type: string\n    title: Description\n    x-studio:\n      long: true\n  response:\n    type: string\n    title: Response\n    x-studio:\n      long: true\n"
+    },
+    {
+      "id": "server",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Server\ndescription: A machine you run, physical or virtual, with who answers for it and where it is.\nx-studio:\n  plural: Servers\n  icon: server\n  folder: inventory/servers\n  title: name\n  columns: [environment, cores, memory_gb, owner]\n  views:\n    - type: table\n    - { type: board, group: environment, sum: cores, card: [owner, cores] }\ntype: object\nrequired: [name, environment]\nproperties:\n  name:\n    type: string\n    title: Name\n  hostname:\n    type: string\n    title: Host name\n  environment:\n    type: string\n    title: Environment\n    enum: [production, staging, development]\n  cores:\n    type: integer\n    title: Cores\n    minimum: 1\n  memory_gb:\n    type: number\n    title: Memory (GB)\n    minimum: 0\n  virtual:\n    type: boolean\n    title: Virtual machine\n  commissioned:\n    type: string\n    format: date\n    title: Commissioned\n  owner:\n    type: string\n    title: Owner\n    x-kind: team\n  location:\n    title: Location\n    $ref: ./location.yaml\n  disks:\n    type: array\n    title: Disks\n    items:\n      type: object\n      required: [mount]\n      properties:\n        mount:\n          type: string\n          title: Mounted at\n        size_gb:\n          type: number\n          title: Size (GB)\n  notes:\n    type: string\n    title: Notes\n    x-studio:\n      long: true\n"
+    },
+    {
+      "id": "story",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Story\ndescription: What one persona wants of a feature, and how the team knows it is done. Small enough to be done in days.\nx-studio:\n  plural: Stories\n  icon: document\n  folder: product/stories\n  title: title\n  rank: rank\n  columns: [feature, persona, status, points]\n  page: true\n  ready:\n    - filled: want\n    - atLeast: { field: acceptance, count: 1 }\n    - filled: points\n  views:\n    - { type: board, group: status, sum: points, card: [feature, points] }\n    - type: table\ntype: object\nrequired: [title]\nproperties:\n  title:\n    type: string\n    title: Title\n  rank:\n    type: string\n    title: Place\n  feature:\n    type: string\n    title: Feature\n    x-kind: feature\n  persona:\n    type: string\n    title: As\n    x-kind: persona\n  want:\n    type: string\n    title: I want\n  so_that:\n    type: string\n    title: So that\n  acceptance:\n    type: array\n    title: Done when\n    items: { type: string }\n  points:\n    type: integer\n    title: Points\n    minimum: 0\n    maximum: 100\n  status:\n    type: string\n    title: Status\n    enum: [draft, ready, doing, done]\n"
+    },
+    {
+      "id": "supplier",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Supplier\ndescription: A company you buy from, with who to call and when the contract ends.\nx-studio:\n  plural: Suppliers\n  icon: tag\n  folder: suppliers\n  title: name\n  columns: [provides, contract_ends, owner]\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  provides:\n    type: string\n    title: What they provide\n  website:\n    type: string\n    format: uri\n    title: Website\n  contact:\n    type: string\n    title: Contact\n    x-kind: person\n  owner:\n    type: string\n    title: Owner on our side\n    x-kind: team\n  contract_ends:\n    type: string\n    format: date\n    title: Contract ends\n  notes:\n    type: string\n    title: Notes\n    x-studio:\n      long: true\n"
+    },
+    {
+      "id": "team",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Team\ndescription: A group of people who own things together. Use it wherever a record needs an owner.\nx-studio:\n  plural: Teams\n  icon: team\n  folder: teams\n  title: name\n  columns: [lead, email]\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  lead:\n    type: string\n    title: Lead\n    description: Who to ask first.\n  email:\n    type: string\n    format: email\n    title: Email\n  channel:\n    type: string\n    title: Chat channel\n"
+    },
+    {
+      "id": "vision",
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Vision\ndescription: What a product is for, for whom, and what it is not. One per product, drawn as a canvas on its home.\nx-studio:\n  plural: Visions\n  icon: image\n  folder: product\n  title: name\n  page: true\n  ready:\n    - atLeast: { field: users, count: 1 }\n    - atLeast: { field: needs, count: 1 }\n    - atLeast: { field: value, count: 1 }\n  views:\n    - { type: canvas, areas: [users, needs, stakes, value, success, is, is_not], grid: 4 }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Product\n  users:\n    type: array\n    title: For whom\n    items: { type: string }\n  needs:\n    type: array\n    title: Their needs\n    items: { type: string }\n  stakes:\n    type: array\n    title: What is at stake\n    items: { type: string }\n  value:\n    type: array\n    title: What it brings them\n    items: { type: string }\n  success:\n    type: array\n    title: Success looks like\n    items: { type: string }\n  is:\n    type: array\n    title: It is\n    items: { type: string }\n  is_not:\n    type: array\n    title: It is not\n    items: { type: string }\n"
+    }
+  ],
+  "packs": [
+    {
+      "id": "architecture",
+      "title": "Architecture",
+      "description": "The parts of a system, what each uses and the APIs it offers, drawn as a graph on the space's home. Each component links the descriptions of APIs the space already holds.",
+      "kinds": [
+        "component"
+      ],
+      "views": [
+        {
+          "name": "architecture",
+          "text": "title: Architecture\nkind: component\nview: { type: graph, edges: [uses], links: [apis] }\nhome: true\nrank: w\n"
+        }
+      ],
+      "files": []
+    },
+    {
+      "id": "product",
+      "title": "Product",
+      "description": "A product kept as files: its vision, the people it is for, a story map of activities and features, stories, releases, risks, decisions and questions. It starts with an empty vision, three activities and two releases, for the team to rename.",
+      "kinds": [
+        "vision",
+        "persona",
+        "activity",
+        "feature",
+        "story",
+        "release",
+        "risk",
+        "decision",
+        "question"
+      ],
+      "views": [
+        {
+          "name": "open-questions",
+          "text": "title: Open questions\nkind: question\nview: { type: table }\nfilter: { status: [open] }\nhome: true\nrank: t\n"
+        },
+        {
+          "name": "risks",
+          "text": "title: Risks\nkind: risk\nview: { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner] }\nhome: true\nrank: n\n"
+        },
+        {
+          "name": "story-map",
+          "text": "title: Story map\nkind: feature\nview: { type: map, columns: activity, lanes: [release, priority], card: [size, status] }\nhome: true\nrank: g\n"
+        },
+        {
+          "name": "vision",
+          "text": "title: Vision\nkind: vision\nview: { type: canvas, areas: [users, needs, stakes, value, success, is, is_not], grid: 4 }\nhome: true\nrank: c\n"
+        }
+      ],
+      "files": [
+        {
+          "path": "product/activities/discover.yaml",
+          "text": "title: Find out about it\nrank: g\ndescription: How people hear of the product and decide to try it.\n"
+        },
+        {
+          "path": "product/activities/start.yaml",
+          "text": "title: Get started\nrank: n\ndescription: The first time someone uses it, until it is set up for them.\n"
+        },
+        {
+          "path": "product/activities/use.yaml",
+          "text": "title: Use it every day\nrank: t\ndescription: What they come back for.\n"
+        },
+        {
+          "path": "product/releases/first.yaml",
+          "text": "title: First release\nrank: g\ngoal: The least the product must do for its first people to use it.\n"
+        },
+        {
+          "path": "product/releases/next.yaml",
+          "text": "title: Next release\nrank: n\ngoal: What comes once the first release is in use.\n"
+        },
+        {
+          "path": "product/vision.md",
+          "text": "---\nkind: vision\nname: Our product\nusers: []\nneeds: []\nstakes: []\nvalue: []\nsuccess: []\nis: []\nis_not: []\n---\n\n# Our product\n\nRename the product above, then fill in each area of its vision with the team, a few words a note: for whom it is, their\nneeds, what is at stake, what it brings them, what success looks like, what it is and what it is not.\n"
+        }
+      ]
+    }
+  ]
+}

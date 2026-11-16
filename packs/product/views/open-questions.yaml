@@ -1,0 +1,6 @@
+title: Open questions
+kind: question
+view: { type: table }
+filter: { status: [open] }
+home: true
+rank: t
