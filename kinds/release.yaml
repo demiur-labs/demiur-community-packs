@@ -37,3 +37,10 @@ properties:
     title: Goal
     x-studio:
       long: true
+  risks:
+    type: array
+    title: Risks
+    description: The risks this release carries, each a risk of the space.
+    items:
+      type: string
+      x-kind: risk

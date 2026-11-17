@@ -4,7 +4,7 @@ description: What could go wrong, how likely and how bad, and what the team does
 x-studio:
   plural: Risks
   icon: events
-  folder: product/risks
+  folder: risks
   title: title
   rank: rank
   columns: [likelihood, impact, roam, owner]
@@ -45,10 +45,6 @@ properties:
     type: string
     title: Owner
     x-kind: team
-  release:
-    type: string
-    title: Release
-    x-kind: release
   due:
     type: string
     format: date
