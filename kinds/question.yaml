@@ -4,7 +4,7 @@ description: Something the team does not know yet and needs to. Its page holds w
 x-studio:
   plural: Questions
   icon: document
-  folder: product/questions
+  folder: questions
   title: title
   columns: [status, owner, due]
   page: true
