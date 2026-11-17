@@ -1,5 +1,5 @@
 title: Architecture
 description: >-
-  The parts of a system, what each uses and the APIs it offers, drawn as a graph on the space's home. Each component links the
-  descriptions of APIs the space already holds.
-kinds: [component]
+  The parts of a system, what each uses and the APIs it offers, drawn as a graph on the space's home, with the qualities the
+  system must keep and the decisions behind it. Each component links the descriptions of APIs the space already holds.
+kinds: [component, quality-scenario, decision]

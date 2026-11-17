@@ -1,0 +1,3 @@
+title: Quality scenarios
+kind: quality-scenario
+view: { type: board, group: quality, card: [measure] }

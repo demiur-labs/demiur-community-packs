@@ -14,21 +14,22 @@ Both packs here are drafts: no team other than their author has used one yet.
 | Pack                                  | What it gives a space                                                                                                                  |
 | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
 | [`product`](packs/product/)           | A product kept as files: a vision, personas, a story map of activities and features, stories, releases, risks, decisions and questions |
-| [`architecture`](packs/architecture/) | The components of a system, what each uses and the APIs it offers, drawn as a graph on the space's home                                |
+| [`architecture`](packs/architecture/) | The components of a system, drawn as a graph on the space's home, the qualities it must keep and the decisions behind it               |
 
 ## What the repository holds
 
 ```text
 kinds/<id>.yaml      # a kind, which several packs may share
 packs/<id>/
-  pack.yaml          # its title, its description, and the kinds it adds, in the order the library shows them
+  pack.yaml          # its title, its description, the kinds it adds, in the order the library shows them, and the packs it needs
+  README.md          # who it is for, what to do first, what it does not do: it stays here
+  kinds/*.yaml       # kinds of its own, which come with it alone
   views/*.yaml       # saved views, each copied to the space's .demiur/views/
-  files/**           # records it starts a space with, at the same paths in the space
+  files/**           # what it starts a space with, at the same paths in the space: records, and pages of Markdown
 library.json         # generated from the files above: the one file the Studio reads of a library
 ```
 
-A pack cannot hold a kind in its own folder, a plain page such as a charter, or an agent plugin: the Studio does not read them
-from a pack today.
+A pack cannot hold an agent plugin: the Studio does not read one from a pack today.
 
 ## What a kind file holds
 
@@ -61,8 +62,10 @@ a group of fields. A kind may relate to, or nest, another kind of this library, 
 board, a gallery, a matrix, a timeline, a tree, a map, a canvas or a graph, each named by the fields it is drawn by. A field may
 also link a file of the space, or a place in one such as an operation of an API, with `x-link`.
 
-A kind's id is its file's name, and is unique in the whole library. A pack that needs a kind another pack has names it in its
-`pack.yaml`; it never brings a second one under another name.
+A kind's id is its file's name, and is one kind in the whole library, whichever folder holds it: a pack whose kind takes an id
+the library has already is not offered, and neither is the other pack that holds it. A kind of `kinds/` may be added alone, and
+any pack may name it. A kind of a pack's own folder comes with that pack alone: a second pack that leans on it says so, with
+`needs: [that-pack]` in its `pack.yaml`, and adding it then adds both.
 
 ## What a pack may never hold
 
@@ -82,8 +85,9 @@ A kind's id is its file's name, and is unique in the whole library. A pack that 
 
 1. For a kind, add one file to `kinds/`, named after it in lowercase letters, digits and hyphens. Give it a `title`, a
    `description` that says when to use it, and a title for each field.
-2. For a pack, add a folder to `packs/` with its `pack.yaml`, its views, and the records it starts a space with: each file under
-   `files/` is a record of one of the pack's kinds, and reads with no problem.
+2. For a pack, add a folder to `packs/` with its `pack.yaml`, its `README.md`, the kinds that are its own, its views, and what it
+   starts a space with: each file under `files/` is a record of one of the pack's kinds, which reads with no problem, or a page
+   of Markdown. A pack names, or leans on, every kind it holds.
 3. Open a pull request, and leave `library.json` as it is: it is written by the check.
 4. The pull request is merged once the check passes and someone other than its author has read it. The maintainer reviews every
    proposal, as [`CODEOWNERS`](CODEOWNERS) says, until a pack has a second keeper.

@@ -9,10 +9,6 @@
       "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Application\ndescription: Software you run, with who owns it, how much it matters and what it runs on.\nx-studio:\n  plural: Applications\n  icon: box\n  folder: inventory/applications\n  title: name\n  columns: [tier, owner]\ntype: object\nrequired: [name, owner]\nproperties:\n  name:\n    type: string\n    title: Name\n  summary:\n    type: string\n    title: What it does\n    x-studio:\n      long: true\n  tier:\n    type: string\n    title: Tier\n    description: How much it matters when it stops.\n    enum: [critical, standard, internal]\n  owner:\n    type: string\n    title: Owner\n    x-kind: team\n  runs_on:\n    type: array\n    title: Runs on\n    items:\n      type: string\n      x-kind: server\n  repository:\n    type: string\n    format: uri\n    title: Repository\n"
     },
     {
-      "id": "component",
-      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Component\ndescription: A part of the system, as an application, a service, a store or a system outside, with what it uses and the APIs it offers. Drawn as a graph.\nx-studio:\n  plural: Components\n  icon: server\n  folder: architecture\n  title: name\n  columns: [type, technology, team]\n  ready:\n    - filled: type\n    - filled: team\n  views:\n    - { type: graph, edges: [uses], links: [apis] }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  type:\n    type: string\n    title: Type\n    enum: [system, container, component, external]\n  technology:\n    type: string\n    title: Technology\n  team:\n    type: string\n    title: Team\n    x-kind: team\n  uses:\n    type: array\n    title: Uses\n    items:\n      type: string\n      x-kind: component\n  apis:\n    type: array\n    title: APIs\n    description: The APIs it offers, or the operations of one, each a link to its description.\n    items:\n      type: string\n      x-link: api\n  description:\n    type: string\n    title: Description\n    x-studio:\n      long: true\n"
-    },
-    {
       "id": "decision",
       "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Decision\ndescription: Something decided, by whom and why, so that nobody decides it again without knowing.\nx-studio:\n  plural: Decisions\n  icon: document\n  folder: decisions\n  title: title\n  columns: [status, decided_on, owner]\n  views:\n    - type: table\n    - { type: timeline, start: decided_on, card: [status] }\n    - { type: board, group: status, card: [owner] }\ntype: object\nrequired: [title, status]\nproperties:\n  title:\n    type: string\n    title: Title\n  status:\n    type: string\n    title: Status\n    enum: [proposed, accepted, rejected, replaced]\n  decided_on:\n    type: string\n    format: date\n    title: Decided on\n  owner:\n    type: string\n    title: Owner\n    x-kind: team\n  context:\n    type: string\n    title: Context\n    x-studio:\n      long: true\n  decision:\n    type: string\n    title: What was decided\n    x-studio:\n      long: true\n  replaces:\n    type: array\n    title: Replaces\n    items:\n      type: string\n      x-kind: decision\n"
     },
@@ -69,17 +65,46 @@
     {
       "id": "architecture",
       "title": "Architecture",
-      "description": "The parts of a system, what each uses and the APIs it offers, drawn as a graph on the space's home. Each component links the descriptions of APIs the space already holds.",
+      "description": "The parts of a system, what each uses and the APIs it offers, drawn as a graph on the space's home, with the qualities the system must keep and the decisions behind it. Each component links the descriptions of APIs the space already holds.",
       "kinds": [
-        "component"
+        "component",
+        "quality-scenario",
+        "decision"
       ],
       "views": [
         {
           "name": "architecture",
           "text": "title: Architecture\nkind: component\nview: { type: graph, edges: [uses], links: [apis] }\nhome: true\nrank: w\n"
+        },
+        {
+          "name": "quality-scenarios",
+          "text": "title: Quality scenarios\nkind: quality-scenario\nview: { type: board, group: quality, card: [measure] }\n"
         }
       ],
-      "files": []
+      "files": [
+        {
+          "path": "architecture/constraints.md",
+          "text": "# Constraints\n\nWhat is settled before any choice is made here, and that a decision may not undo. A constraint that someone could lift is a\ndecision: record it as one.\n\n## What is imposed\n\n- _A technology, a supplier, a place where data must stay, and who imposed it._\n\n## How the team works\n\n- _The size of the team, what it knows, the time it has, who must agree to a change._\n\n## What the system must fit with\n\n- _What exists already and stays: a format, an account, a way to sign in._\n"
+        },
+        {
+          "path": "architecture/context-and-scope.md",
+          "text": "# Context and scope\n\nWhat the system is for, who and what it talks to, and where it stops. Fill this in before the first component: it says which\ncomponents are yours, and which are outside.\n\n## What it is for\n\n_One paragraph: the need it answers, and for whom._\n\n## Who uses it\n\n- _A sort of person, and what they come to do._\n\n## What it talks to\n\n- _A system outside yours, what you send it and what it sends you. Record each as a component of the type \"external\"._\n\n## What it leaves out\n\n- _Something a person could expect of it, and that another system or another team answers._\n"
+        },
+        {
+          "path": "architecture/how-a-decision-is-taken.md",
+          "text": "# How a decision is taken\n\nA decision that changes what a component is, what it uses, or a quality the system must keep, is written down before it is\nbuilt. It is one record of the kind Decision, proposed in a draft like any other change, so that who agreed, and when, is the\nhistory of its file.\n\n- [ ] Write the question, and why it comes up now.\n- [ ] Say who decides, and who must be heard first.\n- [ ] Write at least two options, each with what it costs and what it rules out.\n- [ ] Record the decision with the status \"proposed\", in a draft, and propose it.\n- [ ] Once it is agreed, set its status to \"accepted\" and its date.\n- [ ] Change the components and the quality scenarios it bears on, in the same draft where that is possible.\n- [ ] Where it replaces an earlier decision, say which: the earlier one stays, with the status \"replaced\".\n\nA decision nobody reads again is still worth its page: it keeps the same question from being decided twice without knowing.\n"
+        }
+      ],
+      "ownKinds": [
+        {
+          "id": "component",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Component\ndescription: A part of the system, as an application, a service, a store or a system outside, with what it uses and the APIs it offers. Drawn as a graph.\nx-studio:\n  plural: Components\n  icon: server\n  folder: architecture\n  title: name\n  columns: [type, technology, team]\n  ready:\n    - filled: type\n    - filled: team\n  views:\n    - { type: graph, edges: [uses], links: [apis] }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  type:\n    type: string\n    title: Type\n    enum: [system, container, component, external]\n  technology:\n    type: string\n    title: Technology\n  team:\n    type: string\n    title: Team\n    x-kind: team\n  uses:\n    type: array\n    title: Uses\n    items:\n      type: string\n      x-kind: component\n  apis:\n    type: array\n    title: APIs\n    description: The APIs it offers, or the operations of one, each a link to its description.\n    items:\n      type: string\n      x-link: api\n  description:\n    type: string\n    title: Description\n    x-studio:\n      long: true\n"
+        },
+        {
+          "id": "quality-scenario",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Quality scenario\ndescription: A quality the system must keep, said as one situation, with what happens, what the system must then do and how that is measured. Drawn as a board by quality.\nx-studio:\n  plural: Quality scenarios\n  icon: events\n  folder: architecture/quality-scenarios\n  title: name\n  columns: [quality, measure]\n  ready:\n    - filled: quality\n    - filled: happens\n    - filled: must\n    - filled: measure\n    - atLeast: { field: components, count: 1 }\n  views:\n    - { type: board, group: quality, card: [measure] }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  quality:\n    type: string\n    title: Quality\n    enum: [availability, performance, security, usability, maintainability, operability]\n  happens:\n    type: string\n    title: What happens\n    description: The situation, in one or two sentences, with who or what causes it and how often.\n    x-studio:\n      long: true\n  must:\n    type: string\n    title: What the system must do\n    x-studio:\n      long: true\n  measure:\n    type: string\n    title: How it is measured\n    description: A number and where it is read, so that anyone can say whether the system kept it.\n  components:\n    type: array\n    title: Components it bears on\n    items:\n      type: string\n      x-kind: component\n"
+        }
+      ]
     },
     {
       "id": "product",
