@@ -26,10 +26,14 @@ packs/<id>/
   kinds/*.yaml       # kinds of its own, which come with it alone
   views/*.yaml       # saved views, each copied to the space's .demiur/views/
   files/**           # what it starts a space with, at the same paths in the space: records, and pages of Markdown
+  plugins/<name>/    # one agent plugin at most: its plugin.json, files at its top, and its skills
 library.json         # generated from the files above: the one file the Studio reads of a library
 ```
 
-A pack cannot hold an agent plugin: the Studio does not read one from a pack today.
+A pack may bring one agent plugin, in `plugins/<name>/`, named as its `plugin.json` names it: its manifest, files at its top such as
+a README, and its skills. The Studio checks it as it checks any plugin, offers the pack only where it has no error, and lists each
+script, command and address its skills hold for a person to read before it comes to a space. It never holds an `mcp.json`, nor any
+other folder, where a client would keep hooks it runs by itself.
 
 ## What a kind file holds
 
