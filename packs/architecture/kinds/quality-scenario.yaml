@@ -1,0 +1,49 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Quality scenario
+description: A quality the system must keep, said as one situation, with what happens, what the system must then do and how that is measured. Drawn as a board by quality.
+x-studio:
+  plural: Quality scenarios
+  icon: events
+  folder: architecture/quality-scenarios
+  title: name
+  columns: [quality, measure]
+  ready:
+    - filled: quality
+    - filled: happens
+    - filled: must
+    - filled: measure
+    - atLeast: { field: components, count: 1 }
+  views:
+    - { type: board, group: quality, card: [measure] }
+    - type: table
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+  quality:
+    type: string
+    title: Quality
+    enum: [availability, performance, security, usability, maintainability, operability]
+  happens:
+    type: string
+    title: What happens
+    description: The situation, in one or two sentences, with who or what causes it and how often.
+    x-studio:
+      long: true
+  must:
+    type: string
+    title: What the system must do
+    x-studio:
+      long: true
+  measure:
+    type: string
+    title: How it is measured
+    description: A number and where it is read, so that anyone can say whether the system kept it.
+  components:
+    type: array
+    title: Components it bears on
+    items:
+      type: string
+      x-kind: component
