@@ -1,0 +1,6 @@
+title: Next reviews of agents
+kind: agent
+view: { type: timeline, start: next_review, card: [owner, risk_class] }
+filter: { status: [prototype, live, suspended] }
+home: true
+rank: n

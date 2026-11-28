@@ -1,0 +1,5 @@
+title: Agents by autonomy and risk
+kind: agent
+view: { type: matrix, x: autonomy, y: risk_class, levels: [10, 15], card: [owner] }
+home: true
+rank: g
