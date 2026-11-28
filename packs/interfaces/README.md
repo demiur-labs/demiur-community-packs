@@ -1,0 +1,50 @@
+# Interfaces
+
+A catalogue of what others rely on, kept as files beside the descriptions themselves: each API, each set of events and each data
+model with who owns it, who it is for, where it is in its life and what replaces it, those who use it, and the rules the team
+agreed not to hold it to for a time.
+
+## Who it is for
+
+A team that offers APIs, events or data models to others, the teams that use them, and whoever reviews a change to one and asks
+who it reaches.
+
+## What it adds
+
+- **Kinds of its own:** Interface, drawn as a board by status and as a graph with the descriptions it links; Consumer, drawn as
+  a board by interface; and Waiver, drawn on a timeline.
+- **A kind it shares:** the Team that owns an interface, and that is told before one changes.
+- **Views, each on the space's home:** the interfaces by status, who uses what, and the interfaces on their way out.
+- **Pages:** How an interface changes, a checklist to follow or to change, and What we ask of an interface, the team's own rules,
+  to fill in.
+- **An agent plugin, `interfaces`:** two skills a coding agent of the team may follow. Catalogue an interface drafts a record
+  from a description the space holds, and leaves its owner, its audience and its status to a person. Who a change reaches lists
+  the interfaces a change touches, the consumers that declared using them and the teams to tell, and changes nothing. The Studio
+  runs neither.
+
+## What to do first
+
+1. Record one interface for each description the space holds, with its owner, who it is for and its status.
+2. For the interface that matters most, record each consumer the team knows of, with what it uses and the team to tell.
+3. Fill in What we ask of an interface with the two or three rules the team already holds to.
+
+## What the Studio does with it
+
+A record links the description it speaks of, or a place in it such as an operation. The page of a description lists the records
+that point to it, and a proposal that changes a description lists them too, with the people who own them. So a change to an API
+says which interface it is and which consumers declared using it, before it is published.
+
+## Beside the Architecture pack
+
+A component says what a part of the system uses and the APIs it offers. An interface says who answers for what is offered, who
+uses it and how long it lasts. A space may hold both packs: they link the same descriptions, and neither names a kind of the
+other.
+
+## What it does not do
+
+- It reads no traffic and no running system: a consumer is what someone declared, and one that nobody declared is not listed.
+- It does not say whether a change breaks those who use an interface: the review of a proposal says what a change means, and a
+  person decides.
+- No check reads a waiver: it records what the team agreed and until when, and changes no finding.
+- It follows no published guide for interfaces, and uses none of their words: the rules are the team's to write.
+- It says what is filled, what is linked and what is missing, never that an interface is sound or a change safe.

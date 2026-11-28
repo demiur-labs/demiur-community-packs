@@ -1,0 +1,5 @@
+title: Interfaces by status
+kind: interface
+view: { type: board, group: status, card: [owner, audience] }
+home: true
+rank: g

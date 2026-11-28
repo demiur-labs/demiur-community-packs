@@ -1,0 +1,65 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Consumer
+description: >-
+  One use of an interface by an application, a team or a partner: what it uses of it, since when, and who to tell before the
+  interface changes. Declared by a person: nothing is read from a running system.
+x-studio:
+  plural: Consumers
+  icon: team
+  folder: interfaces/consumers
+  title: name
+  columns: [interface, team, status, since]
+  ready:
+    - filled: interface
+    - filled: team
+  views:
+    - { type: board, group: interface, card: [team, status] }
+    - { type: board, group: status, card: [interface, team] }
+    - type: table
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+    description: Who uses the interface, as a short name.
+  interface:
+    type: string
+    title: Interface
+    x-kind: interface
+  team:
+    type: string
+    title: Team
+    description: The team to tell before the interface changes.
+    x-kind: team
+  apis:
+    type: array
+    title: Of its APIs
+    description: What it uses of an API, as the whole description or each operation it calls.
+    items:
+      type: string
+      x-link: api
+  events:
+    type: array
+    title: Of its events
+    description: What it uses of the events, as the whole description or each channel it reads or writes.
+    items:
+      type: string
+      x-link: events
+  data_models:
+    type: array
+    title: Of its data models
+    description: What it uses of a data model, as the whole description or a place in it.
+    items:
+      type: string
+      x-link: data-model
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned before it starts, active while it uses the interface, moving on its way to another, stopped once it has left.
+    enum: [planned, active, moving, stopped]
+  since:
+    type: string
+    format: date
+    title: Since

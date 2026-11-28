@@ -1,0 +1,51 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Waiver
+description: >-
+  A rule the team agreed not to hold one interface to, for a time: which rule, why, and until when. Who asked and who agreed
+  are those of the proposal that added it. No check reads it: it says what was agreed.
+x-studio:
+  plural: Waivers
+  icon: document
+  folder: interfaces/waivers
+  title: title
+  columns: [interface, rule, expires_on]
+  ready:
+    - filled: interface
+    - filled: rule
+    - filled: reason
+    - filled: expires_on
+  views:
+    - { type: timeline, start: starts_on, end: expires_on, card: [interface, rule] }
+    - type: table
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  interface:
+    type: string
+    title: Interface
+    x-kind: interface
+  rule:
+    type: string
+    title: Rule
+    description: The rule, as the team's page names it or as the check that reports it does.
+  reason:
+    type: string
+    title: Reason
+    description: Why the interface is not held to it, and what ends the need.
+    x-studio:
+      long: true
+  owner:
+    type: string
+    title: Asked by
+    x-kind: team
+  starts_on:
+    type: string
+    format: date
+    title: Starts on
+  expires_on:
+    type: string
+    format: date
+    title: Expires on

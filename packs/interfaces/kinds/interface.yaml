@@ -1,0 +1,85 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Interface
+description: >-
+  Something others rely on, as an API, events or a data model, with who owns it, who it is for, where it is in its life and what
+  replaces it. It links the descriptions the space holds of it.
+x-studio:
+  plural: Interfaces
+  icon: server
+  folder: interfaces/catalogue
+  title: name
+  columns: [owner, audience, status, retires_on]
+  ready:
+    - filled: owner
+    - filled: audience
+    - filled: status
+  views:
+    - { type: board, group: status, card: [owner, audience] }
+    - { type: graph, edges: [replaced_by], links: [apis, events] }
+    - { type: timeline, start: deprecated_on, end: retires_on, card: [owner, replaced_by] }
+    - type: table
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+  summary:
+    type: string
+    title: What it is for
+    x-studio:
+      long: true
+  apis:
+    type: array
+    title: APIs
+    description: Where it is an API, the description of it that the space holds.
+    items:
+      type: string
+      x-link: api
+  events:
+    type: array
+    title: Events
+    description: Where it is events, the description of them that the space holds.
+    items:
+      type: string
+      x-link: events
+  data_models:
+    type: array
+    title: Data models
+    description: Where it is a data model, the description of it that the space holds.
+    items:
+      type: string
+      x-link: data-model
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it, and that agrees to a change to it.
+    x-kind: team
+  audience:
+    type: string
+    title: Audience
+    description: Internal for the organisation alone, partner for those it has an agreement with, public for anyone.
+    enum: [internal, partner, public]
+  status:
+    type: string
+    title: Status
+    description: >-
+      Design until others may rely on it, then published. Deprecated once it has a date to end, and retired once it has ended.
+    enum: [design, published, deprecated, retired]
+  deprecated_on:
+    type: string
+    format: date
+    title: Deprecated on
+  retires_on:
+    type: string
+    format: date
+    title: Retires on
+  replaced_by:
+    type: string
+    title: Replaced by
+    x-kind: interface
+  migration:
+    type: string
+    title: How to move
+    description: The page that says how to move to what replaces it.
+    x-link: document
