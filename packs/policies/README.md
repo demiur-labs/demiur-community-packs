@@ -1,0 +1,44 @@
+# Policies
+
+The rules people follow, kept as pages anyone may read and propose a change to: each policy with who answers for it, who must
+follow it, whether it is in force and when it is next reviewed, and the exceptions agreed to one, each until a date.
+
+## Who it is for
+
+Whoever writes the rules of an organisation, those who must follow them, and whoever approves a change to one. None of them
+needs to know what a pull request is.
+
+## What it adds
+
+- **Kinds of its own:** Policy, a page drawn as a board by status and on a timeline of reviews, and Exception, drawn on a
+  timeline.
+- **A kind it shares:** the Team that answers for a policy.
+- **Views, both on the space's home:** the policies by status, and the next reviews of those in force.
+- **A record to rename:** a first policy, with the five parts of a policy to fill in.
+- **A page:** How a policy changes, a checklist to follow or to change.
+- **An agent plugin, `policies`:** two skills a coding agent of the organisation may follow. Draft a policy writes one policy
+  with the status draft, in the person's own words, and asks for what is missing. What is due for review lists the reviews that
+  are late or near and the exceptions past their date, and changes nothing. The Studio runs neither.
+
+## What to do first
+
+1. Rename the first policy to a rule the organisation already follows, and write it in its five parts.
+2. Give it the team that answers for it, who must follow it, and the date of its next review: its page lists what it still
+   lacks to be ready.
+3. Read How a policy changes with whoever approves a change, and change it to how the organisation works.
+
+## Pages the space already holds
+
+A page becomes a policy once the properties at its top say `kind: policy`, wherever it is kept. It is then held to the kind: it
+needs a `title` among its properties, a status among the three, and its owner as a team of the space. Until it has them, the
+space's health page lists it with what it lacks, and the board shows it apart from the three statuses.
+
+## What it does not do
+
+- It holds no policy: the rules are the organisation's to write. It carries no text of a law or a standard, and says nothing of
+  what either asks.
+- It names no approver: whoever approves the proposal that changes a policy agrees to it, as the space's own rules of approval
+  say.
+- It tells nobody that a review is late: the timeline shows each date beside today's, and the skill lists those that have passed.
+- Nothing enforces an exception: it says what was agreed, for whom and until when.
+- It says what is filled, what is linked and what is missing, never that a policy is followed.

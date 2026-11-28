@@ -1,0 +1,51 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Exception
+description: >-
+  A policy set aside for someone, for a time: which policy, for whom, why, and until when. Who asked and who agreed are those of
+  the proposal that added it. Nothing enforces it: it says what was agreed.
+x-studio:
+  plural: Exceptions
+  icon: document
+  folder: policies/exceptions
+  title: title
+  columns: [policy, for_whom, expires_on]
+  ready:
+    - filled: policy
+    - filled: for_whom
+    - filled: reason
+    - filled: expires_on
+  views:
+    - { type: timeline, start: starts_on, end: expires_on, card: [policy, for_whom] }
+    - type: table
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  policy:
+    type: string
+    title: Policy
+    x-kind: policy
+  for_whom:
+    type: string
+    title: For whom
+    description: The person, the team or the case it is for.
+  reason:
+    type: string
+    title: Reason
+    description: Why the policy is set aside, and what ends the need.
+    x-studio:
+      long: true
+  owner:
+    type: string
+    title: Asked by
+    x-kind: team
+  starts_on:
+    type: string
+    format: date
+    title: Starts on
+  expires_on:
+    type: string
+    format: date
+    title: Expires on

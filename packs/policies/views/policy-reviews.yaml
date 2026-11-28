@@ -1,0 +1,6 @@
+title: Next reviews of policies
+kind: policy
+view: { type: timeline, start: next_review, card: [owner] }
+filter: { status: [in-force] }
+home: true
+rank: n
