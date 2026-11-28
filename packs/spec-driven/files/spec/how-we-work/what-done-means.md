@@ -2,6 +2,8 @@
 
 A requirement is done when each line below holds. The list is the team's: change it, and what is built from then on is held to
 it. A coding agent that builds a requirement reads this page first.
+[From a requirement to the published version](from-a-requirement-to-the-published-version.md) says at which step each line is
+met.
 
 - [ ] Each line under "Done when" has a file under "Proved by" that proves it.
 - [ ] The project's own checks pass on the change.

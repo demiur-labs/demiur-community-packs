@@ -1,7 +1,7 @@
 # Context and scope
 
 What the system is for, who and what it talks to, and where it stops. Fill this in before the first component: it says which
-components are yours, and which are outside.
+components are yours, and which are outside. [Constraints](constraints.md) says what is settled before any choice.
 
 ## What it is for
 
