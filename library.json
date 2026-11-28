@@ -83,7 +83,7 @@
         },
         {
           "name": "open-incidents",
-          "text": "title: Open incidents\nkind: incident\nview: { type: board, group: status, card: [agent, severity] }\nfilter: { status: [open, contained, corrected] }\nhome: true\nrank: t\n"
+          "text": "title: Open incidents\nkind: incident\nview: { type: board, group: status, card: [agent, severity] }\nfilter: { status: [open, contained, corrected] }\n"
         }
       ],
       "files": [
@@ -213,7 +213,7 @@
         },
         {
           "name": "interfaces-on-their-way-out",
-          "text": "title: Interfaces on their way out\nkind: interface\nview: { type: timeline, start: deprecated_on, end: retires_on, card: [owner, replaced_by] }\nfilter: { status: [deprecated] }\nhome: true\nrank: t\n"
+          "text": "title: Interfaces on their way out\nkind: interface\nview: { type: timeline, start: deprecated_on, end: retires_on, card: [owner, replaced_by] }\nfilter: { status: [deprecated] }\n"
         },
         {
           "name": "who-uses-what",
@@ -356,7 +356,7 @@
       "views": [
         {
           "name": "proposed-requirements",
-          "text": "title: Proposed requirements\nkind: requirement\nview: { type: table }\nfilter: { status: [proposed] }\nhome: true\nrank: t\n"
+          "text": "title: Proposed requirements\nkind: requirement\nview: { type: table }\nfilter: { status: [proposed] }\n"
         },
         {
           "name": "requirements-by-milestone",
