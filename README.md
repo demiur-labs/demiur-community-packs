@@ -9,12 +9,13 @@ The library of kinds and packs that Demiur Studio offers to a space.
 Adding a kind or a pack to a space copies its files there, as one commit on a draft. From then on they are the space's own: they
 change there, and nothing here reaches them again. A pack is a starting point, not a subscription.
 
-Both packs here are drafts: no team other than their author has used one yet.
+The packs here are drafts: no team other than their author has used one yet.
 
 | Pack                                  | What it gives a space                                                                                                                  |
 | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
 | [`product`](packs/product/)           | A product kept as files: a vision, personas, a story map of activities and features, stories, releases, risks, decisions and questions |
 | [`architecture`](packs/architecture/) | The components of a system, drawn as a graph on the space's home, the qualities it must keep and the decisions behind it               |
+| [`spec-driven`](packs/spec-driven/)   | What a product must do, for a person and a coding agent to read: requirements, what proves each, milestones, decisions and questions   |
 
 ## What the repository holds
 
