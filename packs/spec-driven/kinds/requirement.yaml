@@ -1,0 +1,77 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Requirement
+description: >-
+  Something the product must do, or a quality it must keep, said so that someone can check it, with what makes it done and the
+  files that prove it. Its page says why it is asked.
+x-studio:
+  plural: Requirements
+  icon: document
+  folder: spec/requirements
+  title: title
+  rank: rank
+  columns: [milestone, priority, status]
+  page: true
+  ready:
+    - filled: priority
+    - filled: milestone
+    - atLeast: { field: acceptance, count: 1 }
+  views:
+    - { type: map, columns: milestone, lanes: [priority], card: [status] }
+    - { type: board, group: status, card: [milestone, priority] }
+    - type: table
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+    description: What the product must do, in one sentence someone could check.
+  rank:
+    type: string
+    title: Place
+  type:
+    type: string
+    title: Type
+    description: Functional for something the product does, quality for how well it must do it.
+    enum: [functional, quality]
+  priority:
+    type: string
+    title: Priority
+    enum: [must, should, could]
+  status:
+    type: string
+    title: Status
+    description: Proposed until the team agrees to build it, then planned, doing, and done once what proves it is listed.
+    enum: [proposed, planned, doing, done, dropped]
+  milestone:
+    type: string
+    title: Milestone
+    x-kind: milestone
+  owner:
+    type: string
+    title: Owner
+    x-kind: team
+  acceptance:
+    type: array
+    title: Done when
+    description: Each a thing someone can check, by reading or by running a test.
+    items: { type: string }
+  evidence:
+    type: array
+    title: Proved by
+    description: The files that prove it, each the path of a test, a report or a page, from the root of the space.
+    items: { type: string }
+  questions:
+    type: array
+    title: Questions
+    description: What is not known yet about it, each a question of the space.
+    items:
+      type: string
+      x-kind: question
+  decisions:
+    type: array
+    title: Decisions
+    description: The decisions it rests on, each a decision of the space.
+    items:
+      type: string
+      x-kind: decision

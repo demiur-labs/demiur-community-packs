@@ -1,0 +1,43 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Milestone
+description: >-
+  A step of the work that runs from one end to the other, with what it brings and how the team knows it is reached. The
+  milestones are the columns of the map of requirements.
+x-studio:
+  plural: Milestones
+  icon: tag
+  folder: spec/milestones
+  title: title
+  rank: rank
+  columns: [status, outcome]
+  ready:
+    - filled: outcome
+    - atLeast: { field: reached_when, count: 1 }
+    - pointedBy: { kind: requirement, field: milestone }
+  views:
+    - type: table
+    - { type: board, group: status, card: [outcome] }
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  rank:
+    type: string
+    title: Place
+  status:
+    type: string
+    title: Status
+    enum: [planned, current, closed]
+  outcome:
+    type: string
+    title: Outcome
+    description: What someone can do once it is reached that they could not before.
+    x-studio:
+      long: true
+  reached_when:
+    type: array
+    title: Reached when
+    description: Each a thing someone can check, on the product as it runs.
+    items: { type: string }

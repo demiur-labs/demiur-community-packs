@@ -1,0 +1,5 @@
+title: Requirements by milestone
+kind: requirement
+view: { type: map, columns: milestone, lanes: [priority], card: [status] }
+home: true
+rank: g
