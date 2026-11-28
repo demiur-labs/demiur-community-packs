@@ -1,0 +1,59 @@
+name: Propose a pack
+description: Kinds a space takes together, with the views it saves and the files it starts with.
+title: 'pack: '
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        A pack is one folder of `packs/`. Say who it is for and what it gives a space before its files are written.
+  - type: input
+    id: title
+    attributes:
+      label: Its title
+      placeholder: Operations
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who it is for
+      description: The team, and what it keeps today, and where.
+    validations:
+      required: true
+  - type: textarea
+    id: kinds
+    attributes:
+      label: The kinds it adds
+      description: The kinds of `kinds/` it names, and the kinds of its own, each with what it is for.
+    validations:
+      required: true
+  - type: textarea
+    id: starts
+    attributes:
+      label: What it starts a space with
+      description: Its views, its records and its pages.
+  - type: textarea
+    id: skills
+    attributes:
+      label: Its skills, if any
+      description: What each would have an agent do, and each command it would run or address it would reach.
+  - type: textarea
+    id: not
+    attributes:
+      label: What it does not do
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: The rules of the library
+      options:
+        - label: It carries structure alone, and no text of a standard, a law or a framework.
+          required: true
+        - label: It holds nothing a forge or a machine runs.
+          required: true
+        - label: Its example records are fictional and say so, and its hosts are in example.com.
+          required: true
+        - label: No word of it says conformant, certified or compliant.
+          required: true

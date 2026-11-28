@@ -28,6 +28,8 @@ packs/<id>/
   files/**           # what it starts a space with, at the same paths in the space: records, and pages of Markdown
   plugins/<name>/    # one agent plugin at most: its plugin.json, files at its top, and its skills
 library.json         # generated from the files above: the one file the Studio reads of a library
+CONTRIBUTING.md      # how to propose a kind or a pack, and how it is read
+AGENTS.md            # the same, for a coding agent that works here
 ```
 
 A pack may bring one agent plugin, in `plugins/<name>/`, named as its `plugin.json` names it: its manifest, files at its top such as
@@ -87,6 +89,9 @@ any pack may name it. A kind of a pack's own folder comes with that pack alone: 
 
 ## Proposing a kind or a pack
 
+Anyone may propose one, by hand or through a coding agent. [`CONTRIBUTING.md`](CONTRIBUTING.md) says how, and
+[`AGENTS.md`](AGENTS.md) says it to an agent. In short:
+
 1. For a kind, add one file to `kinds/`, named after it in lowercase letters, digits and hyphens. Give it a `title`, a
    `description` that says when to use it, and a title for each field.
 2. For a pack, add a folder to `packs/` with its `pack.yaml`, its `README.md`, the kinds that are its own, its views, and what it
@@ -108,16 +113,21 @@ pnpm kinds:write ../demiur-community-packs          # the same, then writes libr
 
 The Studio's repository is private, so this check cannot run here on a pull request yet, and nothing of the Studio is copied into
 this repository. Until it can, the maintainer runs it on the branch of each pull request, and adds `library.json` to it, before
-merging.
+merging. From a fork, that needs "Allow edits by maintainers" left on.
 
 The check is a courtesy to authors, not the gate. Whatever this repository holds, the Studio reads `library.json` as data, runs
 none of it, and offers only the kinds and the packs that pass its own reading.
 
 ## Where it is read
 
-A deployment of the Studio names one library, and reads its `library.json`. None names this one while the repository is private.
+A deployment of the Studio names one library, and reads its `library.json`. None names this one yet.
 The Studio's own repository keeps a copy of this one, pinned at a commit, as the sample its demonstration and its tests read: a
 change here reaches them when that pin moves.
+
+## Conduct and security
+
+Everyone who takes part follows [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md). A security problem, such as a skill that would have an
+agent do more than it says, is reported in private, as [`SECURITY.md`](SECURITY.md) says, and never in an issue.
 
 ## Licence
 
