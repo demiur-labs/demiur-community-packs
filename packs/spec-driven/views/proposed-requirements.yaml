@@ -2,5 +2,3 @@ title: Proposed requirements
 kind: requirement
 view: { type: table }
 filter: { status: [proposed] }
-home: true
-rank: t

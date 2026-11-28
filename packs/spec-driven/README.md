@@ -13,7 +13,8 @@ for the work, whoever builds it, and whoever reviews it.
 
 - **Kinds of its own:** Requirement, a page drawn as a map by milestone and as a board by status, and Milestone.
 - **Kinds it shares:** Decision and Question, with the Team that owns a record.
-- **Views, each on the space's home:** the requirements by milestone, the requirements by status, and those still proposed.
+- **Views:** on the space's home, the requirements by milestone and the requirements by status; in the library alone, those
+  still proposed.
 - **Records to rename:** two milestones.
 - **Pages:** From a requirement to the published version, a checklist to follow or to change, and What done means, the team's
   own list.

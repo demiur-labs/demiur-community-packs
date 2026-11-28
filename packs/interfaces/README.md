@@ -14,7 +14,8 @@ who it reaches.
 - **Kinds of its own:** Interface, drawn as a board by status and as a graph with the descriptions it links; Consumer, drawn as
   a board by interface; and Waiver, drawn on a timeline.
 - **A kind it shares:** the Team that owns an interface, and that is told before one changes.
-- **Views, each on the space's home:** the interfaces by status, who uses what, and the interfaces on their way out.
+- **Views:** on the space's home, the interfaces by status and who uses what; in the library alone, the interfaces on their
+  way out.
 - **Pages:** How an interface changes, a checklist to follow or to change, and What we ask of an interface, the team's own rules,
   to fill in.
 - **An agent plugin, `interfaces`:** two skills a coding agent of the team may follow. Catalogue an interface drafts a record
