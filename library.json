@@ -203,6 +203,76 @@
           }
         ]
       }
+    },
+    {
+      "id": "spec-driven",
+      "title": "Spec-driven development",
+      "description": "What a product must do, kept as files a person and a coding agent both read: requirements, each with what makes it done and the files that prove it, the milestones they belong to, and the decisions and questions behind them. It starts with two milestones, for the team to rename.",
+      "kinds": [
+        "requirement",
+        "milestone",
+        "decision",
+        "question"
+      ],
+      "views": [
+        {
+          "name": "proposed-requirements",
+          "text": "title: Proposed requirements\nkind: requirement\nview: { type: table }\nfilter: { status: [proposed] }\nhome: true\nrank: t\n"
+        },
+        {
+          "name": "requirements-by-milestone",
+          "text": "title: Requirements by milestone\nkind: requirement\nview: { type: map, columns: milestone, lanes: [priority], card: [status] }\nhome: true\nrank: g\n"
+        },
+        {
+          "name": "requirements-by-status",
+          "text": "title: Requirements by status\nkind: requirement\nview: { type: board, group: status, card: [milestone, priority] }\nhome: true\nrank: n\n"
+        }
+      ],
+      "files": [
+        {
+          "path": "spec/how-we-work/from-a-requirement-to-the-published-version.md",
+          "text": "# From a requirement to the published version\n\nA requirement starts as something asked, and ends done, with the files that prove it, or dropped. Each step is a change to its\npage, saved in a draft and proposed like any other change, so that who asked, who agreed, and when, is the history of that page.\n\n- [ ] Write the requirement as one sentence someone could check, with the status \"proposed\". Its page says why it is asked, and\n      for whom.\n- [ ] Write what makes it done: at least one line under \"Done when\", each a thing someone can check by reading or by running a\n      test.\n- [ ] Give it a priority and a milestone. Once the team agrees to build it, set its status to \"planned\".\n- [ ] Record what is not known yet as a question, with an owner and a date, and name it on the requirement. Answer it before the\n      work starts.\n- [ ] Start the work in a change of its own: one requirement, one proposal. Set its status to \"doing\".\n- [ ] For each line under \"Done when\", write the test first and see it fail. Then build the least that makes it pass.\n- [ ] Record a choice that is hard to undo as a decision, with the status \"proposed\", and name it on the requirement. A person\n      accepts it, never whoever built it alone.\n- [ ] List under \"Proved by\" the files that prove each line: a test, a report, a page.\n- [ ] Set its status to \"done\" in the proposal that brings its proof, and in no other. Whoever reviews the proposal reads each\n      line under \"Done when\" against what proves it.\n- [ ] Where it is no longer wanted, set its status to \"dropped\" and say why on its page. Its file stays: it says what was asked.\n\nWhat makes a requirement ready to build is said by its kind, in the kind's own file. Change it there where the team's rule\ndiffers, and change this page with it. [What done means](what-done-means.md) is the team's own list too.\n"
+        },
+        {
+          "path": "spec/how-we-work/what-done-means.md",
+          "text": "# What done means\n\nA requirement is done when each line below holds. The list is the team's: change it, and what is built from then on is held to\nit. A coding agent that builds a requirement reads this page first.\n\n- [ ] Each line under \"Done when\" has a file under \"Proved by\" that proves it.\n- [ ] The project's own checks pass on the change.\n- [ ] Someone other than whoever built it has read the change.\n- [ ] The pages that describe what changed say what is true now.\n- [ ] Each choice that is hard to undo is recorded as a decision, and a person has accepted it.\n- [ ] What is left undone on purpose is written on the requirement's page.\n- [ ] _What else the team asks of a change before it is published._\n"
+        },
+        {
+          "path": "spec/milestones/first.yaml",
+          "text": "title: First milestone\nrank: g\nstatus: current\noutcome: The least that must work, from one end to the other, for someone to try it.\n"
+        },
+        {
+          "path": "spec/milestones/next.yaml",
+          "text": "title: Next milestone\nrank: n\nstatus: planned\noutcome: What comes once the first milestone is reached.\n"
+        }
+      ],
+      "ownKinds": [
+        {
+          "id": "milestone",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Milestone\ndescription: >-\n  A step of the work that runs from one end to the other, with what it brings and how the team knows it is reached. The\n  milestones are the columns of the map of requirements.\nx-studio:\n  plural: Milestones\n  icon: tag\n  folder: spec/milestones\n  title: title\n  rank: rank\n  columns: [status, outcome]\n  ready:\n    - filled: outcome\n    - atLeast: { field: reached_when, count: 1 }\n    - pointedBy: { kind: requirement, field: milestone }\n  views:\n    - type: table\n    - { type: board, group: status, card: [outcome] }\ntype: object\nrequired: [title]\nproperties:\n  title:\n    type: string\n    title: Title\n  rank:\n    type: string\n    title: Place\n  status:\n    type: string\n    title: Status\n    enum: [planned, current, closed]\n  outcome:\n    type: string\n    title: Outcome\n    description: What someone can do once it is reached that they could not before.\n    x-studio:\n      long: true\n  reached_when:\n    type: array\n    title: Reached when\n    description: Each a thing someone can check, on the product as it runs.\n    items: { type: string }\n"
+        },
+        {
+          "id": "requirement",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Requirement\ndescription: >-\n  Something the product must do, or a quality it must keep, said so that someone can check it, with what makes it done and the\n  files that prove it. Its page says why it is asked.\nx-studio:\n  plural: Requirements\n  icon: document\n  folder: spec/requirements\n  title: title\n  rank: rank\n  columns: [milestone, priority, status]\n  page: true\n  ready:\n    - filled: priority\n    - filled: milestone\n    - atLeast: { field: acceptance, count: 1 }\n  views:\n    - { type: map, columns: milestone, lanes: [priority], card: [status] }\n    - { type: board, group: status, card: [milestone, priority] }\n    - type: table\ntype: object\nrequired: [title]\nproperties:\n  title:\n    type: string\n    title: Title\n    description: What the product must do, in one sentence someone could check.\n  rank:\n    type: string\n    title: Place\n  type:\n    type: string\n    title: Type\n    description: Functional for something the product does, quality for how well it must do it.\n    enum: [functional, quality]\n  priority:\n    type: string\n    title: Priority\n    enum: [must, should, could]\n  status:\n    type: string\n    title: Status\n    description: Proposed until the team agrees to build it, then planned, doing, and done once what proves it is listed.\n    enum: [proposed, planned, doing, done, dropped]\n  milestone:\n    type: string\n    title: Milestone\n    x-kind: milestone\n  owner:\n    type: string\n    title: Owner\n    x-kind: team\n  acceptance:\n    type: array\n    title: Done when\n    description: Each a thing someone can check, by reading or by running a test.\n    items: { type: string }\n  evidence:\n    type: array\n    title: Proved by\n    description: The files that prove it, each the path of a test, a report or a page, from the root of the space.\n    items: { type: string }\n  questions:\n    type: array\n    title: Questions\n    description: What is not known yet about it, each a question of the space.\n    items:\n      type: string\n      x-kind: question\n  decisions:\n    type: array\n    title: Decisions\n    description: The decisions it rests on, each a decision of the space.\n    items:\n      type: string\n      x-kind: decision\n"
+        }
+      ],
+      "plugin": {
+        "name": "spec-driven",
+        "files": [
+          {
+            "path": "plugin.json",
+            "text": "{\n  \"$schema\": \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\",\n  \"name\": \"spec-driven\",\n  \"version\": \"0.1.0\",\n  \"description\": \"Skills for a space that keeps its requirements as files: implement a requirement, and say what is not proven.\",\n  \"license\": \"Apache-2.0\"\n}\n"
+          },
+          {
+            "path": "skills/implement-a-requirement/SKILL.md",
+            "text": "---\nname: implement-a-requirement\ndescription: Builds one requirement of the space from its page, what makes it done and the decisions it rests on, in a change of its own, and lists the files that prove it. Use when someone asks to implement, build or continue a requirement.\n---\n\n# Implement a requirement\n\nA requirement is one page in `spec/requirements/`, a record of the kind Requirement, which `.demiur/kinds/requirement.yaml`\ndescribes. Read that file first: its folder, its fields and their titles are what the space expects, and they win over this page.\n\nWork on one requirement at a time, and leave the project as its own checks found it, or better.\n\n## Before you build\n\n1. Take the requirement someone named. Where none is named, list those with the status `planned` in the milestone whose status is\n   `current`, `must` first, then by `rank`, and ask which one.\n2. Read its page, each line under `acceptance`, the questions and the decisions it names, and\n   `spec/how-we-work/what-done-means.md` where the space has it.\n3. Stop, and say what is missing, where any of these holds. A person completes the requirement first.\n   - Its status is `proposed` or `dropped`: nobody has agreed to build it.\n   - It has no line under `acceptance`, or a line nobody could check.\n   - A question it names has the status `open`.\n4. Run the project's own checks before you change anything. Where they fail, say so before going on.\n\n## What to do\n\n1. Work in a change of its own, on a branch named after the requirement's file.\n2. Set its `status` to `doing`.\n3. For each line under `acceptance`, write the test first, and see it fail for the reason the line gives. Where the project has\n   no tests, write how the line is checked by hand, as a page.\n4. Build the least that makes each test pass. Leave out what no line asks for.\n5. Where the work meets a choice that is hard to undo, or that the next person would ask about, record it as a decision in\n   `decisions/`, as `.demiur/kinds/decision.yaml` says, with the status `proposed`. Name it under `decisions` of the requirement,\n   by its path from the requirement's own folder.\n6. List under `evidence` each file that proves a line, by its path from the root of the space:\n\n   ```yaml\n   status: done\n   evidence:\n     - tests/renew-a-loan.test.ts\n     - docs/checks/renewing-by-hand.md\n   ```\n\n7. Set `status` to `done` only where each line under `acceptance` has a file under `evidence` that proves it, and the project's\n   own checks pass. Otherwise leave it `doing`.\n\n## What to say\n\n- What changed, in a few lines.\n- For each line under `acceptance`, the file that proves it, or that nothing does yet.\n- Each decision you recorded: it waits for a person to accept it.\n- What is not done, what you did not run, and what you could not tell.\n\n## What not to do\n\n- Do not publish or merge the change: a person reads it, with its status and its proof, and accepts it.\n- Do not change a line under `acceptance` to fit what was built. Where a line turns out wrong, say so, and let a person change it.\n- Do not accept a decision or answer a question on the team's behalf.\n- Do not build a second requirement in the same change.\n- Do not write that the work is complete, safe or free of faults. Say what is proved and what is missing.\n"
+          },
+          {
+            "path": "skills/what-is-not-proven/SKILL.md",
+            "text": "---\nname: what-is-not-proven\ndescription: Lists the requirements of a space that say done with nothing that proves them, those whose proof names a file that is not there, and those not ready to build, from the files the space holds. Use when someone asks what is proven, what is missing, or what a milestone still lacks.\n---\n\n# What is not proven\n\nEach requirement is one page in `spec/requirements/`, a record of the kind Requirement, which `.demiur/kinds/requirement.yaml`\ndescribes. Read that file first: its folder, its fields, their titles and what it says under `x-studio.ready` are what the space\nexpects, and they win over this page. This skill reads those files; it changes nothing.\n\n## Steps\n\n1. Read the requirements: the pages directly in the kind's folder, and any other page that says `kind: requirement`. The fields of\n   a page are the properties at its top.\n2. Where someone asks about one milestone, keep the requirements that name it under `milestone`.\n3. Hold each requirement to the four questions below.\n   - **Done, with nothing that proves it.** Its `status` is `done` and `evidence` is empty or left out.\n   - **Proof that is not there.** A path under `evidence` leads to no file of the space.\n   - **Not ready to build.** Its `status` is `planned` or `doing`, and it misses what its kind expects of a ready one: a field\n     with no value, or a list with too few items.\n   - **Waiting on someone.** Its `status` is `doing` or `done`, and it names a question whose status is `open`, or a decision\n     whose status is `proposed`. Each is written as a path from the requirement's own folder.\n\n## What to say\n\nOne short list a question, each item a requirement's title, its file, and what it misses, in the title its kind gives the\nfield: \"Done when\", not `acceptance`. Then what you could not tell: a page that does not read as its kind, or a path you could\nnot follow.\n\nA file that is there says nothing of what it proves. Say that you checked that each file exists, and that you did not read or run\nit, unless someone asked you to.\n\nSay what is listed, what is linked and what is missing. Never say that a requirement is met, or that a milestone is reached.\n"
+          }
+        ]
+      }
     }
   ]
 }
