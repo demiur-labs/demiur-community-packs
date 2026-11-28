@@ -170,6 +170,10 @@
           "text": "title: Use it every day\nrank: t\ndescription: What they come back for.\n"
         },
         {
+          "path": "product/how-we-work/from-an-idea-to-a-release.md",
+          "text": "# From an idea to a release\n\nA feature starts as an idea under an activity of the story map, and ends shipped, measured or retired. Each step is a change to\nits file, saved in a draft and proposed like any other change, so that who moved it, and when, is the history of that file.\n\n- [ ] Record the feature under the activity it serves, with the status \"idea\". Its page says what it does and why.\n- [ ] Say who it is for: write at least one story, each for one persona, with what they want and how the team knows it is done.\n- [ ] Give the feature a priority, a size and a release. Its status may then be \"planned\".\n- [ ] Record what could go wrong as risks, and list them on the release that carries them.\n- [ ] Record what the team does not know yet as questions, each with an owner and a date. Once one is answered, a decision may\n      follow: record it.\n- [ ] Before the release starts, read what is not ready: a story with no points, a release with no goal, a risk nobody owns.\n- [ ] Set the feature's status to \"building\" when work starts, and to \"shipped\" once people can use it.\n- [ ] Once it has been in use, write on its page what was measured, and set its status to \"measured\".\n- [ ] Where nobody needs it any more, set its status to \"retired\". Its file stays: it says what was tried.\n\nWhat makes a record ready is said by its kind, in the kind's own file. Change it there where the team's rule differs, and change\nthis page with it.\n"
+        },
+        {
           "path": "product/releases/first.yaml",
           "text": "title: First release\nrank: g\ngoal: The least the product must do for its first people to use it.\n"
         },
@@ -181,7 +185,24 @@
           "path": "product/vision.md",
           "text": "---\nkind: vision\nname: Our product\nusers: []\nneeds: []\nstakes: []\nvalue: []\nsuccess: []\nis: []\nis_not: []\n---\n\n# Our product\n\nRename the product above, then fill in each area of its vision with the team, a few words a note: for whom it is, their\nneeds, what is at stake, what it brings them, what success looks like, what it is and what it is not.\n"
         }
-      ]
+      ],
+      "plugin": {
+        "name": "product",
+        "files": [
+          {
+            "path": "plugin.json",
+            "text": "{\n  \"$schema\": \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\",\n  \"name\": \"product\",\n  \"version\": \"0.1.0\",\n  \"description\": \"Skills for a space that keeps its product as files: draft a story, and say what is not ready.\",\n  \"license\": \"Apache-2.0\"\n}\n"
+          },
+          {
+            "path": "skills/draft-a-story/SKILL.md",
+            "text": "---\nname: draft-a-story\ndescription: Drafts one story for a feature and a persona, as a page in the space's stories folder, with the status draft. Use when someone asks to write, add or split a story of a product.\n---\n\n# Draft a story\n\nA story is one page in `product/stories/`, a record of the kind Story, which `.demiur/kinds/story.yaml` describes. Read that file\nfirst: its folder, its fields and their titles are what the space expects, and they win over this page.\n\n## What to ask for\n\n- The feature it belongs to, as a page of `product/features/`.\n- The persona it is for, as a page of `product/personas/`.\n- What that persona wants, and why.\n- How the team knows it is done: at least one thing someone can check.\n\nAsk for what is missing. Do not invent a persona, a want or a way to check it. Where the feature or the persona has no page yet,\nsay so and stop: a person records it first.\n\n## What to write\n\nOne new file, named after what the persona wants in lowercase words joined by hyphens, as\n`product/stories/renew-a-loan-from-a-phone.md`:\n\n```markdown\n---\nkind: story\ntitle: Renew a loan from a phone\nfeature: ../features/renew-a-loan.md\npersona: ../personas/reader.md\nwant: to renew a book from my phone\nso_that: I pay no late fee when I cannot come by\nacceptance:\n  - A loan nobody has reserved is renewed once, and its new date is shown\nstatus: draft\n---\n\n# Renew a loan from a phone\n\nAs a reader, I want to renew a book from my phone, so that I pay no late fee when I cannot come by.\n```\n\n- `feature` and `persona` are the paths of their pages, from the story's own folder.\n- `status` is always `draft`: a person says a story is ready, never this skill.\n- `points` is left out: the team sizes a story, not whoever wrote it.\n- `rank` is left out: a person places the story among the others.\n- One story is for one persona. Where two personas want different things, write two stories.\n\n## What not to do\n\n- Do not change the feature, the persona or another story in the same change: say what the story bears on, and let a person\n  change them.\n- Do not write that a story is ready, small enough or well formed. Say what was asked, what was written, and what is missing.\n"
+          },
+          {
+            "path": "skills/what-is-not-ready/SKILL.md",
+            "text": "---\nname: what-is-not-ready\ndescription: Lists the records of a product that miss what their kind expects of a ready one, from the kinds the space declares and the files it holds. Use when someone asks what is missing, what is not ready, or what a release still lacks.\n---\n\n# What is not ready\n\nEach kind of a space may say what makes one of its records ready, under `x-studio.ready` in its file of `.demiur/kinds/`. This\nskill reads those files and the records; it changes nothing.\n\n## What a kind expects\n\nRead each kind file first: what it says wins over this page, and a kind that says no `ready` expects nothing.\n\n- `filled: <field>`: the record gives that field a value. Empty text, an empty list and an empty group are no value.\n- `atLeast: { field: <field>, count: <n> }`: that field is a list of at least so many items.\n- `pointedBy: { kind: <kind>, field: <field> }`: at least one record of that kind names this one in that field.\n\n## Steps\n\n1. List the kinds of `.demiur/kinds/` that say `ready`, each with the folder it keeps its records in.\n2. Read the records of each: the files directly in its folder, and any other file that says `kind:` with its id. The fields of a\n   page are the properties at its top.\n3. Hold each record to each expectation of its kind. For `pointedBy`, read the records of the other kind: each writes the path\n   of the record it names, from its own folder.\n4. Where someone asks about one release, keep the features that name it, the stories of those features, and the risks it lists.\n\n## What to say\n\nOne short list a kind. Each item is a record's title, its file, and what it misses, in the title its kind gives the field:\n\"Size\", not `size`. Then what you could not tell: a file that does not read as its kind, or a path that leads to no file.\n\nSay what is filled, what is linked and what is missing. Never say that a release may start, or that a product is on time.\n"
+          }
+        ]
+      }
     }
   ]
 }
