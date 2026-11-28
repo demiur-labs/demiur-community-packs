@@ -2,6 +2,7 @@
 
 The rules the team holds its interfaces to, beyond what each format's own standard asks. Few rules that everyone follows are worth
 more than many that nobody reads: give each a name, a sentence and its reason.
+[How an interface changes](how-an-interface-changes.md) says when an interface is held to them.
 
 ## Names
 

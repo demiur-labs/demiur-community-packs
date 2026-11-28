@@ -1,7 +1,8 @@
 # When an agent goes wrong
 
 An incident is an agent, or a use of AI, that did or nearly did something it should not have. One that was avoided is recorded
-too: it is what keeps the next one from happening. Each incident is one page of the kind Incident.
+too: it is what keeps the next one from happening. Each incident is one page of the kind Incident. The
+[Charter of use](charter-of-use.md) sends everyone here when something goes wrong.
 
 - [ ] **Detect.** Whoever sees something says so, without looking for someone to blame.
 - [ ] **Stop.** Stop the agent, or bring it down to the level where it only informs. Do not wait to understand first.

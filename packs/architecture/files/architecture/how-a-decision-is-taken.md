@@ -2,7 +2,7 @@
 
 A decision that changes what a component is, what it uses, or a quality the system must keep, is written down before it is
 built. It is one record of the kind Decision, proposed in a draft like any other change, so that who agreed, and when, is the
-history of its file.
+history of its file. [Context and scope](context-and-scope.md) says which components are the team's own.
 
 - [ ] Write the question, and why it comes up now.
 - [ ] Say who decides, and who must be heard first.

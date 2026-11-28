@@ -2,7 +2,8 @@
 
 Two scales say how an agent is held. Its level of autonomy says how far it acts alone. Its class of risk says what could go
 wrong. Each agent of the register has one of each, set by its owner. The tables below are the organisation's to fill in: until
-they are, nothing here says which level a class allows.
+they are, nothing here says which level a class allows. [The life of an agent](life-of-an-agent.md) says when each is set, and
+when it is looked at again.
 
 ## Levels of autonomy
 
