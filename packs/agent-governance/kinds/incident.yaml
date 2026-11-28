@@ -1,0 +1,87 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Incident
+description: >-
+  Something an agent did, or nearly did, that it should not have: what was stopped, who was told and what changed since. One
+  that was avoided is recorded too. Its page tells what happened, as facts.
+x-studio:
+  plural: Incidents
+  icon: events
+  folder: agent-governance/incidents
+  title: title
+  columns: [agent, severity, status, detected_on]
+  page: true
+  ready:
+    - filled: agent
+    - filled: severity
+    - filled: detected_on
+    - filled: owner
+  views:
+    - { type: board, group: status, card: [agent, severity] }
+    - { type: timeline, start: detected_on, end: closed_on, card: [agent, severity] }
+    - type: table
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  agent:
+    type: string
+    title: Agent
+    x-kind: agent
+  severity:
+    type: string
+    title: Severity
+    enum: [minor, significant, major, critical]
+  status:
+    type: string
+    title: Status
+    enum: [open, contained, corrected, closed]
+  detected_on:
+    type: string
+    format: date
+    title: Detected on
+  closed_on:
+    type: string
+    format: date
+    title: Closed on
+  owner:
+    type: string
+    title: Owner
+    description: Who follows it until it is closed.
+    x-kind: person
+  effect:
+    type: string
+    title: Effect
+    description: Whether it stayed inside the organisation, reached someone outside, or exposed data.
+    enum: [internal, external, data-exposed]
+  stopped:
+    type: string
+    title: Stopped by
+    description: Who stopped the agent, and when.
+  informed:
+    type: string
+    title: Who was told
+    description: Each person told, and when.
+  cause:
+    type: string
+    title: Cause
+    enum: [instructions, tool, data, missing-rule, model, misuse]
+  correction:
+    type: string
+    title: What changed
+    description: What was repaired, and the test added so that it is caught next time.
+    x-studio:
+      long: true
+  outcome:
+    type: string
+    title: What became of the agent
+    description: Its level of autonomy kept, its level lowered, or the agent retired.
+    enum: [kept, lowered, retired]
+  decisions:
+    type: array
+    title: Decisions
+    description: The decisions that followed, each a decision of the space.
+    items:
+      type: string
+      x-kind: decision

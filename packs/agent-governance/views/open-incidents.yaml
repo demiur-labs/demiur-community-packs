@@ -1,0 +1,6 @@
+title: Open incidents
+kind: incident
+view: { type: board, group: status, card: [agent, severity] }
+filter: { status: [open, contained, corrected] }
+home: true
+rank: t

@@ -1,0 +1,113 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Agent
+description: >-
+  An AI agent the organisation runs, or a use of AI that matters, as one line of its register: what it does, who answers for it,
+  what data and tools it has, how far it acts alone and when it is next reviewed. Its page says what it does, action by action.
+x-studio:
+  plural: Agents
+  icon: box
+  folder: agent-governance/agents
+  title: name
+  columns: [owner, risk_class, autonomy, status, next_review]
+  page: true
+  ready:
+    - filled: purpose
+    - filled: owner
+    - filled: risk_class
+    - filled: autonomy
+    - atLeast: { field: guardrails, count: 1 }
+    - filled: next_review
+  views:
+    - { type: matrix, x: autonomy, y: risk_class, levels: [10, 15], card: [owner] }
+    - { type: board, group: autonomy, card: [owner, risk_class] }
+    - { type: board, group: risk_class, card: [owner, autonomy] }
+    - { type: timeline, start: next_review, card: [owner, risk_class] }
+    - { type: board, group: status, sum: monthly_cost, card: [owner] }
+    - type: table
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+    description: A short name anyone in the organisation understands.
+  purpose:
+    type: string
+    title: Purpose
+    description: What it does, and for whom, in one sentence.
+  owner:
+    type: string
+    title: Owner
+    description: The person who answers for what it does.
+    x-kind: person
+  deputy:
+    type: string
+    title: Deputy
+    description: Who answers for it when the owner is away.
+    x-kind: person
+  users:
+    type: string
+    title: Used by
+  data:
+    type: array
+    title: Data
+    description: The categories of data it reads or writes.
+    items:
+      type: string
+      enum: [public, internal, confidential, personal, sensitive]
+  tools:
+    type: array
+    title: Tools
+    description: What it can read, write and send, one a line.
+    items: { type: string }
+  model:
+    type: string
+    title: Model and hosting
+    description: The model, who supplies it, and where it runs.
+  risk_class:
+    type: string
+    title: Class of risk
+    description: What could go wrong, told as the page of levels and classes says.
+    enum: [low, moderate, high, critical]
+  risk_reason:
+    type: string
+    title: Why this class
+  autonomy:
+    type: string
+    title: Level of autonomy
+    description: >-
+      The highest level among its actions. N0 informs, N1 prepares and a person acts, N2 acts once a person says yes, N3 acts
+      alone within set limits, N4 acts alone and is checked afterwards.
+    enum: ['N0', 'N1', 'N2', 'N3', 'N4']
+  guardrails:
+    type: array
+    title: Guardrails
+    description: The rules that apply to it whatever its model says, each a guardrail of the space.
+    items:
+      type: string
+      x-kind: guardrail
+  tests:
+    type: string
+    title: Tests
+    description: How many cases its set of tests holds, when it last ran, and what it found.
+  status:
+    type: string
+    title: Status
+    enum: [planned, prototype, live, suspended, retired]
+  live_since:
+    type: string
+    format: date
+    title: Live since
+  next_review:
+    type: string
+    format: date
+    title: Next review
+  monthly_cost:
+    type: number
+    title: Monthly cost
+    description: An estimate, in the organisation's currency.
+    minimum: 0
+  plugin:
+    type: string
+    title: Plugin
+    description: Where it is a plugin of this space, the folder that holds it.
