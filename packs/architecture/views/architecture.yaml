@@ -2,4 +2,4 @@ title: Architecture
 kind: component
 view: { type: graph, edges: [uses], links: [apis] }
 home: true
-rank: w
+rank: g

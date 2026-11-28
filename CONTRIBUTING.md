@@ -28,7 +28,9 @@ Add a folder to `packs/`, named after the pack:
   leans on.
 - `README.md`: who it is for, what to do first, and what it does not do. It stays here: it is not copied to a space.
 - `kinds/`: the kinds that are its own.
-- `views/`: the views it saves, each copied to the space's `.demiur/views/`.
+- `views/`: the views it saves, each copied to the space's `.demiur/views/`. A view that says `home: true` is drawn on the
+  space's home, which shows eight at most, by their `rank` and then their title. Give the pack's main view the rank `g`, and any
+  other a later one: where a space holds several packs, each then keeps its main view on the home.
 - `files/`: what it starts a space with, at the same paths in the space. Each file is a record of one of the pack's kinds, which
   reads with no problem, or a page of Markdown.
 - `plugins/<name>/`, one at most: an agent plugin, with its `plugin.json`, files at its top such as a README, and its skills.
