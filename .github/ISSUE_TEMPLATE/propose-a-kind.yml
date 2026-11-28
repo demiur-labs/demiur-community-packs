@@ -1,0 +1,53 @@
+name: Propose a kind
+description: A sort of record a team would keep as files, for the library to offer.
+title: 'kind: '
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        A kind is one file of `kinds/`, a JSON Schema in the profile the README lays out. Say what it is for before it is written.
+  - type: input
+    id: title
+    attributes:
+      label: What one record is called
+      placeholder: Server
+    validations:
+      required: true
+  - type: textarea
+    id: when
+    attributes:
+      label: When a team uses it
+      description: The situation, and who keeps the records.
+    validations:
+      required: true
+  - type: textarea
+    id: fields
+    attributes:
+      label: Its fields
+      description: Each field, what it holds, and the kinds it relates to.
+      placeholder: |
+        - name: text
+        - owner: a team
+        - environment: one of production, staging, development
+    validations:
+      required: true
+  - type: textarea
+    id: views
+    attributes:
+      label: How its records are drawn
+      description: A table, a board, a gallery, a matrix, a timeline, a tree, a map, a canvas or a graph, and by which fields.
+  - type: textarea
+    id: closest
+    attributes:
+      label: What the library holds already
+      description: The kinds closest to it, here or in a pack, and why they do not do.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: The rules of the library
+      options:
+        - label: It carries structure alone, and no text of a standard, a law or a framework.
+          required: true
+        - label: Its example records, if any, are fictional and say so.
+          required: true

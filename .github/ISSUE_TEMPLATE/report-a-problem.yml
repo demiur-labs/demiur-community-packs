@@ -1,0 +1,28 @@
+name: Report a problem
+description: A kind, a pack or a page that is wrong, or that the Studio does not offer or read as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        A security problem is not reported here: see SECURITY.md.
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The file, or the kind or the pack.
+      placeholder: packs/architecture/kinds/component.yaml
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How to see it
+      description: What you did, in which space or with which agent, if any.
