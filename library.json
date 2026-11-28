@@ -148,7 +148,7 @@
       "views": [
         {
           "name": "architecture",
-          "text": "title: Architecture\nkind: component\nview: { type: graph, edges: [uses], links: [apis] }\nhome: true\nrank: w\n"
+          "text": "title: Architecture\nkind: component\nview: { type: graph, edges: [uses], links: [apis] }\nhome: true\nrank: g\n"
         },
         {
           "name": "quality-scenarios",
