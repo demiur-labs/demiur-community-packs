@@ -1,0 +1,62 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Policy
+description: >-
+  A rule people follow, or how something is done here, as a page anyone may read: who answers for it, who must follow it,
+  whether it is in force and when it is next reviewed. Its page is the policy itself.
+x-studio:
+  plural: Policies
+  icon: document
+  folder: policies
+  title: title
+  columns: [owner, status, next_review]
+  page: true
+  ready:
+    - filled: owner
+    - filled: status
+    - filled: applies_to
+    - filled: next_review
+  views:
+    - { type: board, group: status, card: [owner, next_review] }
+    - { type: timeline, start: next_review, card: [owner] }
+    - type: table
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: Draft until it applies, in force while people must follow it, retired once they no longer do.
+    enum: [draft, in-force, retired]
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it, and that reviews it.
+    x-kind: team
+  applies_to:
+    type: string
+    title: Applies to
+    description: Who must follow it.
+  audience:
+    type: string
+    title: Audience
+    description: Internal for the organisation alone, public where customers or anyone may read it.
+    enum: [internal, public]
+  in_force_since:
+    type: string
+    format: date
+    title: In force since
+  reviewed_on:
+    type: string
+    format: date
+    title: Last reviewed on
+  next_review:
+    type: string
+    format: date
+    title: Next review
+  replaced_by:
+    type: string
+    title: Replaced by
+    x-kind: policy
