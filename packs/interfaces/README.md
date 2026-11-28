@@ -31,8 +31,8 @@ who it reaches.
 ## What the Studio does with it
 
 A record links the description it speaks of, or a place in it such as an operation. The page of a description lists the records
-that point to it, and a proposal that changes a description lists them too, with the people who own them. So a change to an API
-says which interface it is and which consumers declared using it, before it is published.
+that lead to it: the interface, and each consumer that declared using it. So before a change to an API is proposed, its page
+says who declared using it. The page of a proposal does not list them: the skill Who a change reaches does, for a coding agent.
 
 ## Beside the Architecture pack
 
