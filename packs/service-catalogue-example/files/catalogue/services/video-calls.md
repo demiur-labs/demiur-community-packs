@@ -12,8 +12,14 @@ how_to_ask: Not yet, until the service desk says it may be asked for
 
 Made up for the service-catalogue-example pack: no such organisation, system or team exists.
 
+## What it gives
+
 A room in each hotel set up for calls with the other hotels, and someone to call when it does not work.
 
 ## What it does not give
 
 Calls with guests.
+
+## What it asks of a holder
+
+The room, kept free for calls, and someone in the hotel who opens it.

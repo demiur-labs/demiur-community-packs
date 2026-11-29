@@ -25,7 +25,9 @@ win over this page. This skill reads; it changes nothing.
      `next_review`, under a level that is offered or closed.
    - A level that is withdrawn, or a service that is withdrawn, with an agreement still requested, active or ending.
    - An agreement whose `review_by` has passed, or that names neither a team nor an organisation.
-   - A service that is offered with no level, or a level that misses what its kind expects of a ready one.
+   - A service that is offered with no level.
+   - A service that is offered, or a level, that misses what its kind expects of a ready one: a field with no value, or a part of
+     a service's page, which `written` names, that holds nothing but its hint.
    - Across the catalogue, the levels of one tier whose availability, support hours, first response or restore time differ from
      one service to another. Give each value with its services.
 

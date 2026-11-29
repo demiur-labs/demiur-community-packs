@@ -7,13 +7,14 @@ description: Writes one service of the catalogue as a page of the kind Offering,
 
 A service is one page in the folder of the kind Offering, and each of its levels one record of the kind Service level. Both are
 described by files of `.demiur/kinds/`: `offering.yaml` and `service-level.yaml`. Read them first: their folders, their fields,
-their titles, the choices of a tier and what each says under `x-studio.ready` are what the space expects, and they win over this
-page. Read the page `what-each-tier-promises.md` too, where the space holds it: it says what each tier means here.
+their titles, the choices of a tier, the parts of a service's page under `x-studio.parts` and what each says under
+`x-studio.ready` are what the space expects, and they win over this page. Read the page `what-each-tier-promises.md` too, where
+the space holds it: it says what each tier means here.
 
 ## What to ask for
 
-- **The service:** its name, what it gives and what it does not, the team that owns it, who it is for, how someone asks for it,
-  and the applications that deliver it.
+- **The service:** its name, the team that owns it, who it is for, how someone asks for it, the applications that deliver it,
+  and what each part of its page holds: what it gives, what it does not give and what it asks of a team that holds it.
 - **Each level:** its tier, its availability, its support hours, its first response and restore times, its price and its period,
   and what it adds over the level below.
 
@@ -42,11 +43,17 @@ delivered_by:
 
 # Managed database
 
+## What it gives
+
 A database the data platform team runs for another team: set up, backed up each night, and kept up to date.
 
 ## What it does not give
 
 The data itself, and the queries that read it: those stay the holding team's.
+
+## What it asks of a holder
+
+A team to warn before an update.
 ```
 
 Then one record for each level, in the kind's folder, as `catalogue/levels/managed-database-premium.yaml`:
@@ -71,8 +78,9 @@ The example is made up: no such organisation or service exists.
   where their records are.
 - The status of the service and of each level is always `planned`: a person says when they are offered.
 - `next_review` is left out: a person sets it once the service is offered. Say that the service is not ready without it.
-- Write the page in the person's words or your own, short. Where what it does not give was not said, leave that heading with
-  nothing under it.
+- Write the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings, in the person's words or
+  your own, each short. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it,
+  and say that the service is not ready while a part its kind names under `written` is empty.
 
 ## What not to do
 
