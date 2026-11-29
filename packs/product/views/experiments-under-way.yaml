@@ -1,0 +1,6 @@
+title: Experiments under way
+kind: experiment
+view: { type: timeline, start: starts_on, end: ends_on, card: [owner, status] }
+filter: { status: [planned, running] }
+home: true
+rank: p

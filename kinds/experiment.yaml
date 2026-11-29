@@ -1,0 +1,77 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Experiment
+description: >-
+  A test of something the team believes about the people who use the product, settled before it runs: what is measured, the
+  result that would say the belief is wrong, and what the team does on each result. Its page holds the belief, why the team
+  holds it and what happened. Use it before building what the team is not sure is worth it.
+x-studio:
+  plural: Experiments
+  icon: record
+  folder: product/experiments
+  title: title
+  columns: [status, owner, ends_on, outcome]
+  page: true
+  ready:
+    - filled: owner
+    - filled: measure
+    - filled: wrong_if
+    - filled: ends_on
+  views:
+    - { type: board, group: status, card: [owner, outcome] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned until it starts, running while it collects its result, done once the result is read, stopped where it ends before
+      its day and the page says why.
+    enum: [planned, running, done, stopped]
+  owner:
+    type: string
+    title: Owner
+    description: The team that runs it and reads its result.
+    x-kind: team
+  measure:
+    type: string
+    title: Measure
+    description: What is counted, where, across how many people or how many days.
+  wrong_if:
+    type: string
+    title: Wrong if
+    description: >-
+      The result that would say the belief is wrong, written before it starts and not changed while it runs.
+  starts_on:
+    type: string
+    format: date
+    title: Starts on
+  ends_on:
+    type: string
+    format: date
+    title: Ends on
+    description: The day it stops collecting, set before it starts.
+  outcome:
+    type: string
+    title: Outcome
+    description: >-
+      Whether the result kept the belief, said it was wrong, or said neither. Empty until it is done.
+    enum: [kept, wrong, inconclusive]
+  features:
+    type: array
+    title: Features
+    description: The features it bears on, each a feature of the space.
+    items:
+      type: string
+      x-kind: feature
+  decisions:
+    type: array
+    title: Decisions
+    description: What the team decided from its result, each a decision of the space.
+    items:
+      type: string
+      x-kind: decision
