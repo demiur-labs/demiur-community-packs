@@ -1,0 +1,7 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+title: Refund retries
+status: open
+owner: ../teams/shop.yaml
+due_on: 2026-12-22
+details: >-
+  List each refund the payment provider has not confirmed after a day, and send it again.

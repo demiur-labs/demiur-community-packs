@@ -1,0 +1,8 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+name: Route planner
+summary: Plans each van's round from the orders of a slot, and sends it to the driver. Made up for the example.
+status: live
+tier: standard
+owner: ../../teams/delivery.yaml
+depends_on:
+  - order-service.yaml

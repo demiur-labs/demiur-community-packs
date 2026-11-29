@@ -1,0 +1,7 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+title: Retry card calls
+status: doing
+owner: ../teams/shop.yaml
+due_on: 2026-12-11
+details: >-
+  Ask the payment provider again, once, where it does not answer in time, before showing an error.

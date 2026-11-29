@@ -1,0 +1,8 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+title: Expiry alert
+status: done
+owner: ../teams/hosting.yaml
+due_on: 2026-10-23
+done_on: 2026-10-21
+details: >-
+  Warn the team thirty days before a certificate of the shop runs out.

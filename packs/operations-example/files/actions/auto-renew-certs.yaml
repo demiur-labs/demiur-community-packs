@@ -1,0 +1,8 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+title: Auto-renew certs
+status: done
+owner: ../teams/hosting.yaml
+due_on: 2026-10-30
+done_on: 2026-10-28
+details: >-
+  Renew the certificates of the shop by a tool, not by hand.

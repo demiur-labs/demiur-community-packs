@@ -1090,6 +1090,222 @@
       }
     },
     {
+      "id": "operations-example",
+      "title": "Operations, a made-up example",
+      "description": "A made-up online grocer drawn with the operations pack, for a demonstration or to see the pack filled before a team writes its own: six incidents, four post-mortems, four runbooks, four exercises, five changes, three continuity plans and the actions they give, with four teams, six applications and two suppliers. No such organisation, system or team exists. It needs the operations pack, and comes with it.",
+      "kinds": [
+        "incident",
+        "postmortem",
+        "runbook",
+        "exercise",
+        "change",
+        "continuity-plan",
+        "action"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "actions/auto-renew-certs.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\ntitle: Auto-renew certs\nstatus: done\nowner: ../teams/hosting.yaml\ndue_on: 2026-10-30\ndone_on: 2026-10-28\ndetails: >-\n  Renew the certificates of the shop by a tool, not by hand.\n"
+        },
+        {
+          "path": "actions/disk-space-alert.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\ntitle: Disk space alert\nstatus: doing\nowner: ../teams/hosting.yaml\ndue_on: 2026-12-04\ndetails: >-\n  Warn the team on call when a database disk is three quarters full. Done once the alert has fired in a test.\n"
+        },
+        {
+          "path": "actions/disks-grow-alone.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\ntitle: Disks grow alone\nstatus: open\nowner: ../teams/hosting.yaml\ndue_on: 2027-01-15\ndetails: >-\n  Let the database service grow its disks by itself, up to a limit the team sets.\n"
+        },
+        {
+          "path": "actions/expiry-alert.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\ntitle: Expiry alert\nstatus: done\nowner: ../teams/hosting.yaml\ndue_on: 2026-10-23\ndone_on: 2026-10-21\ndetails: >-\n  Warn the team thirty days before a certificate of the shop runs out.\n"
+        },
+        {
+          "path": "actions/fix-restore-step.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\ntitle: Fix restore step\nstatus: open\nowner: ../teams/hosting.yaml\ndue_on: 2026-12-12\ndetails: >-\n  Step 4 of Restore orders names a copy that no longer exists. Write where the copies are now.\n"
+        },
+        {
+          "path": "actions/paper-pick-lists.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\ntitle: Paper pick lists\nstatus: open\nowner: ../teams/picking.yaml\ndue_on: 2027-01-08\ndetails: >-\n  Print the pick lists of a slot when the picking app is down, from the order service.\n"
+        },
+        {
+          "path": "actions/payments-alert.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\ntitle: Payments alert\nstatus: open\nowner: ../teams/shop.yaml\ndue_on: 2026-12-18\ndetails: >-\n  Warn the team when more than 1 payment in 50 fails over ten minutes.\n"
+        },
+        {
+          "path": "actions/print-zone-maps.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\ntitle: Print zone maps\nstatus: open\nowner: ../teams/delivery.yaml\ndue_on: 2026-12-20\ndetails: >-\n  Keep a printed map of each delivery zone in each van, for a round planned by hand.\n"
+        },
+        {
+          "path": "actions/refund-retries.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\ntitle: Refund retries\nstatus: open\nowner: ../teams/shop.yaml\ndue_on: 2026-12-22\ndetails: >-\n  List each refund the payment provider has not confirmed after a day, and send it again.\n"
+        },
+        {
+          "path": "actions/retry-card-calls.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\ntitle: Retry card calls\nstatus: doing\nowner: ../teams/shop.yaml\ndue_on: 2026-12-11\ndetails: >-\n  Ask the payment provider again, once, where it does not answer in time, before showing an error.\n"
+        },
+        {
+          "path": "actions/route-steps.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\ntitle: Route steps\nstatus: doing\nowner: ../teams/delivery.yaml\ndue_on: 2027-01-08\ndetails: >-\n  Write the steps of Routes by hand, and try them with two drivers.\n"
+        },
+        {
+          "path": "changes/bigger-disks.md",
+          "text": "---\nkind: change\ntitle: Bigger disks\nstatus: done\nrisk: low\napplications:\n  - ../inventory/applications/orders-database.yaml\nowner: ../teams/hosting.yaml\nstarts_on: 2026-11-26\nwindow: 17:00-18:00 Paris\napproved_on: 2026-11-26\nrunbooks:\n  - ../runbooks/grow-a-disk.md\nincidents:\n  - ../incidents/orders-disk-full.md\n---\n\n# Bigger disks\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What changes, and why\n\n- The second disk of the orders database doubles too, as the first did during the incident Orders disk full.\n\n## Who it reaches\n\n- Nobody: the disk grows while the database runs.\n\n## Steps\n\n1. Follow Grow a disk for the second disk. Check: the console shows the new size.\n\n## How we know it worked\n\n- The database reports the new free space.\n\n## How we go back\n\n- It cannot be undone, and costs more each month. It is made anyway: a full disk stops every order.\n\n## What happened\n\n- Made on 26 November in twelve minutes, as written.\n"
+        },
+        {
+          "path": "changes/database-upgrade.md",
+          "text": "---\nkind: change\ntitle: Database upgrade\nstatus: approved\nrisk: high\napplications:\n  - ../inventory/applications/orders-database.yaml\n  - ../inventory/applications/order-service.yaml\nowner: ../teams/hosting.yaml\nstarts_on: 2026-12-06\nwindow: 02:00-05:00 Paris\napproved_by: ../teams/shop.yaml\napproved_on: 2026-11-24\nrunbooks:\n  - ../runbooks/restore-orders.md\n---\n\n# Database upgrade\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What changes, and why\n\n- The orders database moves to the next major version. The cloud host stops supporting the current one in March.\n\n## Who it reaches\n\n- Nobody can order during the window. The shop shows its page for a pause. The support team is told on 2 December.\n\n## Steps\n\n1. Take a copy of the database. Check: the console shows it as ready.\n2. Start the upgrade in the console. Check: the console shows the new version.\n3. Place a test order. Check: it is saved, and the picking app shows it.\n\n## How we know it worked\n\n- Orders are saved, and the database's chart of errors stays flat for an hour.\n\n## How we go back\n\n- Where the test order fails, or the upgrade is not done by 04:30: follow Restore orders from the copy of step 1.\n\n## What happened\n\n- To be written once it is made.\n"
+        },
+        {
+          "path": "changes/new-payment-page.md",
+          "text": "---\nkind: change\ntitle: New payment page\nstatus: planned\nrisk: medium\napplications:\n  - ../inventory/applications/payment-page.yaml\n  - ../inventory/applications/shop-website.yaml\nowner: ../teams/shop.yaml\nstarts_on: 2026-12-09\nwindow: 21:00-23:00 Paris\n---\n\n# New payment page\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What changes, and why\n\n- The shop sends people to the payment provider's new page, which keeps a card for the next order where the person asks.\n\n## Who it reaches\n\n- People who pay during the window. The support team is told the day before.\n\n## Steps\n\n1. Turn on the new page for 1 person in 10. Check: their payments go through.\n2. Turn it on for everyone. Check: payments go through as before.\n\n## How we know it worked\n\n- As many payments go through in the hour after as in the same hour a week before.\n\n## How we go back\n\n- Where more than 1 payment in 20 fails: turn the old page back on, in the shop's settings.\n\n## What happened\n\n- To be written once it is made.\n"
+        },
+        {
+          "path": "changes/picking-app-2-3.md",
+          "text": "---\nkind: change\ntitle: Picking app 2.3\nstatus: approved\nrisk: low\napplications:\n  - ../inventory/applications/picking-app.yaml\nowner: ../teams/picking.yaml\nstarts_on: 2027-01-07\nwindow: 05:00-06:00 Paris\napproved_on: 2026-11-28\n---\n\n# Picking app 2.3\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What changes, and why\n\n- The handhelds get version 2.3 of the picking app, which shows the next crate without asking the order service each time.\n\n## Who it reaches\n\n- The pickers, told at the start of their shift. Nobody outside.\n\n## Steps\n\n1. Send version 2.3 to the handhelds of the dry store. Check: each shows 2.3.\n2. Send it to those of the cold room. Check: each shows 2.3.\n\n## How we know it worked\n\n- The next crate shows within a second, in both rooms.\n\n## How we go back\n\n- Where a handheld cannot pick: send it version 2.2 again, from the same screen.\n\n## What happened\n\n- To be written once it is made.\n"
+        },
+        {
+          "path": "changes/route-planner-v4.md",
+          "text": "---\nkind: change\ntitle: Route planner v4\nstatus: planned\nrisk: medium\napplications:\n  - ../inventory/applications/route-planner.yaml\nowner: ../teams/delivery.yaml\nstarts_on: 2026-12-14\nends_on: 2026-12-18\nwindow: 14:00-16:00 Paris\nrunbooks:\n  - ../runbooks/routes-by-hand.md\n---\n\n# Route planner v4\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What changes, and why\n\n- The route planner moves to its version 4, one zone each day. It plans rounds with the traffic of the hour.\n\n## Who it reaches\n\n- The drivers of the zone of the day, told at the morning meeting.\n\n## Steps\n\n1. Turn on version 4 for the zone of the day, before the afternoon slots. Check: its rounds reach the drivers.\n2. Compare each round with what version 3 would have sent. Check: no round is longer by more than a tenth.\n\n## How we know it worked\n\n- Each van of the zone leaves on time, and is back within its slot.\n\n## How we go back\n\n- Where a round fails to reach a driver: turn version 3 back on for that zone, and plan the slot with Routes by hand.\n\n## What happened\n\n- To be written once it is made.\n"
+        },
+        {
+          "path": "continuity/no-card-payments.md",
+          "text": "---\nkind: continuity-plan\ntitle: No card payments\nstatus: in-force\nif_we_lose: The payment provider, for more than an hour.\napplications:\n  - ../inventory/applications/payment-page.yaml\nsuppliers:\n  - ../suppliers/payment-provider.yaml\nowner: ../teams/shop.yaml\ndecided_by: The head of the shop; the shop's lead engineer stands in.\nlongest_wait: Two hours on a weekday evening\nrunbooks:\n  - ../runbooks/pause-payments.md\ntried_on: 2026-06-10\nnext_try: 2026-12-15\n---\n\n# No card payments\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we lose\n\n- Card payments. Orders can still be taken, to pay on delivery. Without the plan, an evening's orders are lost.\n\n## How we know\n\n- More than 1 payment in 5 fails, or the payment provider's status page says it is down.\n\n## Who decides, and who is told\n\n- The head of the shop decides. The support team and the drivers are told by the shop's lead engineer.\n\n## What we do meanwhile\n\n- Pause payments: people pay the driver by card on a terminal. This holds for two days, as long as the terminals are charged.\n\n## How we get back\n\n- Undo Pause payments once the provider has worked for an hour. About five minutes.\n\n## What must be ready before\n\n- A card terminal in each van, charged each night.\n"
+        },
+        {
+          "path": "continuity/no-cloud-host.md",
+          "text": "---\nkind: continuity-plan\ntitle: No cloud host\nstatus: in-force\nif_we_lose: The region of the cloud host that the shop, the orders and the picking app run in.\napplications:\n  - ../inventory/applications/shop-website.yaml\n  - ../inventory/applications/order-service.yaml\n  - ../inventory/applications/orders-database.yaml\n  - ../inventory/applications/picking-app.yaml\nsuppliers:\n  - ../suppliers/cloud-host.yaml\nowner: ../teams/hosting.yaml\ndecided_by: The head of operations; the head of engineering stands in.\nlongest_wait: One day\ndata_loss: The last fifteen minutes of orders\nrunbooks:\n  - ../runbooks/restore-orders.md\nnext_try: 2027-01-20\n---\n\n# No cloud host\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we lose\n\n- The shop, the orders and the picking app. No order is taken or picked. A day costs about a day's sales, and the trust of\n  those with a slot that day.\n\n## How we know\n\n- Every alert of the hosting team fires at once, and the cloud host's status page names the region.\n\n## Who decides, and who is told\n\n- The head of operations decides, or the head of engineering. The support team tells people with a slot, from the list kept on\n  paper. Each team lead is called by phone.\n\n## What we do meanwhile\n\n- The warehouse picks the orders already printed. Delivery delivers them. No new order is taken.\n\n## How we get back\n\n- Restore orders in another region, from the copy kept there: about four hours. Then the shop and the picking app, about two.\n\n## What must be ready before\n\n- A copy of the orders database in a second region, every fifteen minutes. The list of the day's slots, printed each morning.\n"
+        },
+        {
+          "path": "continuity/no-route-planner.md",
+          "text": "---\nkind: continuity-plan\ntitle: No route planner\nstatus: draft\nif_we_lose: The route planner, for a morning or more.\napplications:\n  - ../inventory/applications/route-planner.yaml\nowner: ../teams/delivery.yaml\ndecided_by: The delivery lead; the head of operations stands in.\nlongest_wait: One slot\nrunbooks:\n  - ../runbooks/routes-by-hand.md\ntried_on: 2026-10-21\nnext_try: 2027-02-09\n---\n\n# No route planner\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we lose\n\n- The rounds of the vans. Without the plan, the first van of a slot leaves an hour late.\n\n## How we know\n\n- No round reaches a driver thirty minutes before a slot.\n\n## Who decides, and who is told\n\n- The delivery lead decides. The picking team and the drivers are told at once, by phone.\n\n## What we do meanwhile\n\n- Routes by hand, for as many slots as it takes. Each slot takes two people.\n\n## How we get back\n\n- Once the planner works again, it plans the next slot. Nothing to bring back.\n\n## What must be ready before\n\n- The printed zone maps in each van. The steps of Routes by hand, tried. Neither is ready yet.\n"
+        },
+        {
+          "path": "exercises/host-tabletop.md",
+          "text": "---\nkind: exercise\ntitle: Host tabletop\nstatus: planned\ntype: tabletop\nheld_on: 2027-01-20\nowner: ../teams/hosting.yaml\nrunbooks:\n  - ../runbooks/restore-orders.md\nplans:\n  - ../continuity/no-cloud-host.md\n---\n\n# Host tabletop\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we try\n\n- No cloud host, around a table: the cloud host loses the region the shop runs in, for two days.\n\n## Who takes part\n\n- The head of operations decides. Hosting follows the runbooks. The shop, picking and delivery teams each send one person.\n\n## What happened\n\n- To be written on the day.\n\n## What the runbooks missed\n\n- To be written on the day.\n\n## Actions\n\n- To be written on the day.\n"
+        },
+        {
+          "path": "exercises/orders-restore.md",
+          "text": "---\nkind: exercise\ntitle: Orders restore\nstatus: held\ntype: restore\nheld_on: 2026-09-15\nowner: ../teams/hosting.yaml\nrunbooks:\n  - ../runbooks/restore-orders.md\noutcome: worked-with-gaps\nactions:\n  - ../actions/fix-restore-step.yaml\n---\n\n# Orders restore\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we try\n\n- Restore orders, on a copy of the orders database, as if the data since 09:00 were wrong.\n\n## Who takes part\n\n- Two engineers of hosting follow the runbook. One of the shop team watches and notes.\n\n## What happened\n\n- Steps 1 to 3 went as written, in 25 minutes.\n- At step 4, the copy the runbook names was gone; an engineer found the newer one by asking a colleague.\n\n## What the runbooks missed\n\n- Where the copies are now. It became the action Fix restore step.\n\n## Actions\n\n- Fix restore step, named above.\n"
+        },
+        {
+          "path": "exercises/payments-down.md",
+          "text": "---\nkind: exercise\ntitle: Payments down\nstatus: held\ntype: tabletop\nheld_on: 2026-06-10\nowner: ../teams/shop.yaml\nrunbooks:\n  - ../runbooks/pause-payments.md\nplans:\n  - ../continuity/no-card-payments.md\noutcome: worked\n---\n\n# Payments down\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we try\n\n- Pause payments and No card payments, around a table: the payment provider is down on a Friday evening, for three hours.\n\n## Who takes part\n\n- The shop's lead engineer follows the runbook. The head of the shop decides. One of the support team plays the people who call.\n\n## What happened\n\n- Each step went as written. The head of the shop decided within ten minutes to follow the plan.\n\n## What the runbooks missed\n\n- Nothing.\n\n## Actions\n\n- None.\n"
+        },
+        {
+          "path": "exercises/planner-down.md",
+          "text": "---\nkind: exercise\ntitle: Planner down\nstatus: held\ntype: tabletop\nheld_on: 2026-10-21\nowner: ../teams/delivery.yaml\nrunbooks:\n  - ../runbooks/routes-by-hand.md\nplans:\n  - ../continuity/no-route-planner.md\noutcome: failed\nactions:\n  - ../actions/print-zone-maps.yaml\n  - ../actions/route-steps.yaml\n  - ../actions/paper-pick-lists.yaml\n---\n\n# Planner down\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we try\n\n- Routes by hand and No route planner, around a table: the route planner stops at 06:00 on a Saturday.\n\n## Who takes part\n\n- The delivery lead and two drivers follow the runbook. One of the picking team plays the pickers.\n\n## What happened\n\n- The runbook had no steps yet: the team wrote them as it went.\n- Nobody had a map of the zones on paper. The first van would have left fifty minutes late.\n\n## What the runbooks missed\n\n- Its steps, the zone maps, and the pick lists the warehouse needs without the picking app.\n\n## Actions\n\n- Print zone maps, Route steps and Paper pick lists, named above.\n"
+        },
+        {
+          "path": "incidents/checkout-errors.md",
+          "text": "---\nkind: incident\ntitle: Checkout errors\nstatus: resolved\nseverity: major\nstarted_on: 2026-11-12\nresolved_on: 2026-11-13\nowner: ../teams/shop.yaml\napplications:\n  - ../inventory/applications/payment-page.yaml\n  - ../inventory/applications/shop-website.yaml\nreached: external\n---\n\n# Checkout errors\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we see\n\n- About 1 payment in 6 ends on an error page, on the evening of 12 November, at the busiest slot of the week.\n- The payment provider answers late, and the shop gives up after five seconds.\n\n## What we did, with times\n\n- 18:40, the shop team sees the errors on its chart and opens the incident. The shop's lead engineer leads.\n- 18:55, the payment provider says its service is slow in one region.\n- 19:10, the shop waits ten seconds instead of five. Errors fall to 1 payment in 40.\n- 13 November, 09:30, the provider says the region is back. Errors are back to their usual level. Resolved.\n\n## Who was told\n\n- 18:50, the support team, with a line to give people who call.\n- 19:15, people with a failed payment, by email, that no money was taken.\n"
+        },
+        {
+          "path": "incidents/orders-disk-full.md",
+          "text": "---\nkind: incident\ntitle: Orders disk full\nstatus: mitigated\nseverity: critical\nstarted_on: 2026-11-26\nowner: ../teams/hosting.yaml\napplications:\n  - ../inventory/applications/orders-database.yaml\n  - ../inventory/applications/order-service.yaml\nreached: external\n---\n\n# Orders disk full\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we see\n\n- The disk of the orders database is full at 07:12. No new order can be saved, and the shop says so to each person who pays.\n\n## What we did, with times\n\n- 07:15, the order service's alert fires. The hosting team opens the incident; its on-call engineer leads.\n- 07:31, the team follows Grow a disk, step by step.\n- 07:48, the disk is twice as large. Orders are saved again. Mitigated.\n- The old logs that filled the disk are still there: what wrote them is not repaired yet.\n\n## Who was told\n\n- 07:20, the support team and the shop team.\n- 08:10, the 214 people whose order failed, by email, with a link to order again.\n"
+        },
+        {
+          "path": "incidents/picking-app-slow.md",
+          "text": "---\nkind: incident\ntitle: Picking app slow\nstatus: open\nseverity: minor\nstarted_on: 2026-11-28\nowner: ../teams/picking.yaml\napplications:\n  - ../inventory/applications/picking-app.yaml\nreached: internal\n---\n\n# Picking app slow\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we see\n\n- The picking app takes three seconds to show the next crate, on the handhelds of the cold room alone.\n\n## What we did, with times\n\n- 28 November, 14:10, the picking team opens the incident.\n- 14:30, two handhelds are swapped with two from the dry store. They are slow in the cold room too.\n\n## Who was told\n\n- 28 November, 14:15, the pickers of the cold room, in person.\n"
+        },
+        {
+          "path": "incidents/refunds-delayed.md",
+          "text": "---\nkind: incident\ntitle: Refunds delayed\nstatus: mitigated\nseverity: significant\nstarted_on: 2026-11-20\ndetected_on: 2026-11-23\nowner: ../teams/shop.yaml\napplications:\n  - ../inventory/applications/payment-page.yaml\nreached: external\n---\n\n# Refunds delayed\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we see\n\n- Refunds asked for from 20 November reach nobody. The support team hears it from people on 23 November.\n\n## What we did, with times\n\n- 23 November, 10:05, the support team tells the shop team, which opens the incident.\n- 11:40, the payment provider refuses each refund since a change to its address for refunds, on 20 November.\n- 14:20, the shop sends refunds to the new address. The 63 refunds waiting are sent again by hand. Mitigated.\n\n## Who was told\n\n- 23 November, 15:00, each of the 63 people, by email, with the day the money comes back.\n"
+        },
+        {
+          "path": "incidents/routes-sent-late.md",
+          "text": "---\nkind: incident\ntitle: Routes sent late\nstatus: open\nseverity: significant\nstarted_on: 2026-11-27\nowner: ../teams/delivery.yaml\napplications:\n  - ../inventory/applications/route-planner.yaml\nreached: internal\n---\n\n# Routes sent late\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we see\n\n- The rounds of the morning slots reach the drivers' phones twenty minutes late, three days out of the last four.\n- No order has been delivered late so far: the drivers wait at the warehouse.\n\n## What we did, with times\n\n- 27 November, 06:50, the delivery team opens the incident. Its lead leads.\n- 06:55, the team sends the first rounds by hand, from the planner's screen.\n\n## Who was told\n\n- 27 November, 07:00, the picking team, so that crates wait for the vans.\n"
+        },
+        {
+          "path": "incidents/shop-offline.md",
+          "text": "---\nkind: incident\ntitle: Shop offline\nstatus: closed\nseverity: critical\nstarted_on: 2026-10-02\nresolved_on: 2026-10-02\nowner: ../teams/hosting.yaml\napplications:\n  - ../inventory/applications/shop-website.yaml\nreached: external\n---\n\n# Shop offline\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we see\n\n- From 06:00 on 2 October, browsers refuse the shop: its certificate ran out at midnight.\n\n## What we did, with times\n\n- 06:20, the first person writes to the support team. The hosting team opens the incident.\n- 06:45, the team renews the certificate by hand.\n- 07:05, the shop opens again in every browser. Resolved.\n- 15 October, the post-mortem is published. Closed.\n\n## Who was told\n\n- 06:30, the support team. 07:10, everyone with an order that morning, by email.\n"
+        },
+        {
+          "path": "inventory/applications/order-service.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\nname: Order service\nsummary: Takes each order, holds it until it is picked, and tells the person where it is. Made up for the example.\nstatus: live\ntier: critical\nowner: ../../teams/shop.yaml\ndepends_on:\n  - orders-database.yaml\n"
+        },
+        {
+          "path": "inventory/applications/orders-database.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\nname: Orders database\nsummary: Holds the orders and the delivery slots, on the cloud host's database service. Made up for the example.\nstatus: live\ntier: critical\nowner: ../../teams/hosting.yaml\nsupplier: ../../suppliers/cloud-host.yaml\n"
+        },
+        {
+          "path": "inventory/applications/payment-page.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\nname: Payment page\nsummary: The payment provider's page, where a person types their card number, and the refunds. Made up for the example.\nstatus: live\ntier: critical\nowner: ../../teams/shop.yaml\nsupplier: ../../suppliers/payment-provider.yaml\n"
+        },
+        {
+          "path": "inventory/applications/picking-app.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\nname: Picking app\nsummary: Tells each picker in the warehouse what to put in which crate. Made up for the example.\nstatus: live\ntier: standard\nowner: ../../teams/picking.yaml\ndepends_on:\n  - order-service.yaml\n"
+        },
+        {
+          "path": "inventory/applications/route-planner.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\nname: Route planner\nsummary: Plans each van's round from the orders of a slot, and sends it to the driver. Made up for the example.\nstatus: live\ntier: standard\nowner: ../../teams/delivery.yaml\ndepends_on:\n  - order-service.yaml\n"
+        },
+        {
+          "path": "inventory/applications/shop-website.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\nname: Shop website\nsummary: The pages where a person fills a basket, pays and picks a delivery slot. Made up for the example.\nstatus: live\ntier: critical\nowner: ../../teams/shop.yaml\ndepends_on:\n  - order-service.yaml\n  - payment-page.yaml\n"
+        },
+        {
+          "path": "postmortems/checkout-errors.md",
+          "text": "---\nkind: postmortem\ntitle: Checkout errors\nstatus: in-review\nincidents:\n  - ../incidents/checkout-errors.md\nowner: ../teams/shop.yaml\nheld_on: 2026-11-19\ndue_on: 2026-11-26\nactions:\n  - ../actions/retry-card-calls.yaml\n  - ../actions/payments-alert.yaml\nrunbooks:\n  - ../runbooks/pause-payments.md\n---\n\n# Checkout errors\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## Summary\n\n- For fifteen hours, about 1 payment in 6 failed, as the payment provider answered late and the shop gave up too soon. The shop\n  now waits longer, and will ask a second time before it shows an error.\n\n## Impact\n\n- 1,180 payments failed, on the busiest evening of the week. No money was taken for a failed payment.\n\n## Timeline\n\n- From the incident's page: 18:40 seen, 18:55 the provider says why, 19:10 errors fall, 09:30 the next day back to usual.\n\n## How we found out\n\n- The shop's chart of errors, forty minutes after the first failures. No alert fired.\n\n## What made it possible\n\n- The shop gave up after five seconds, a number set years ago and never read again.\n- Nothing warns the team when payments fail; a person has to look at the chart.\n\n## What helped, what got in the way\n\n- Helped: the provider's status page said which region was slow.\n- Got in the way: Pause payments was not needed, but nobody knew at first whether to follow it.\n\n## Actions\n\n- Retry card calls, and Payments alert, named above.\n\n## What we still do not know\n\n- Why only one region of the provider was slow. The shop team asks the provider.\n"
+        },
+        {
+          "path": "postmortems/orders-disk-full.md",
+          "text": "---\nkind: postmortem\ntitle: Orders disk full\nstatus: draft\nincidents:\n  - ../incidents/orders-disk-full.md\nowner: ../teams/hosting.yaml\nheld_on: 2026-11-28\ndue_on: 2026-12-10\nactions:\n  - ../actions/disk-space-alert.yaml\n  - ../actions/disks-grow-alone.yaml\nrunbooks:\n  - ../runbooks/grow-a-disk.md\n---\n\n# Orders disk full\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## Summary\n\n- For thirty-six minutes, no order could be saved, as the disk of the orders database was full. The team grew the disk, and will\n  warn itself before the next one fills.\n\n## Impact\n\n- 214 orders failed, on a weekday morning. Each person was told by email.\n\n## Timeline\n\n- From the incident's page: 07:12 full, 07:15 alert, 07:31 Grow a disk started, 07:48 orders saved again.\n\n## How we found out\n\n- The order service's alert, three minutes after the disk was full.\n\n## What made it possible\n\n- A log of each query was turned on for a test in October, and left on.\n- Nothing warns the team before a disk is full.\n\n## What helped, what got in the way\n\n- Helped: Grow a disk was tried in September, and its steps were right.\n- Got in the way: the step that checks the new size waits ten minutes, which the runbook does not say.\n\n## Actions\n\n- Disk space alert, and Disks grow alone, named above.\n\n## What we still do not know\n\n- Who turned on the log of each query, and why it stayed on. The hosting team looks into it.\n"
+        },
+        {
+          "path": "postmortems/refunds-delayed.md",
+          "text": "---\nkind: postmortem\ntitle: Refunds delayed\nstatus: draft\nincidents:\n  - ../incidents/refunds-delayed.md\nowner: ../teams/shop.yaml\ndue_on: 2026-12-17\nactions:\n  - ../actions/refund-retries.yaml\n---\n\n# Refunds delayed\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## Summary\n\n- For three days, no refund reached anyone, as the payment provider moved its address for refunds. To be written once those who\n  took part have met.\n\n## Impact\n\n- 63 refunds waited up to six days. To be checked with the support team.\n\n## Timeline\n\n- From the incident's page. To be completed.\n\n## How we found out\n\n- From people who called the support team, three days after it started.\n\n## What made it possible\n\n- To be written once those who took part have met.\n\n## What helped, what got in the way\n\n- To be written once those who took part have met.\n\n## Actions\n\n- Refund retries, named above. Others may follow the meeting.\n\n## What we still do not know\n\n- Whether the payment provider said that its address would change, and to whom.\n"
+        },
+        {
+          "path": "postmortems/shop-offline.md",
+          "text": "---\nkind: postmortem\ntitle: Shop offline\nstatus: published\nincidents:\n  - ../incidents/shop-offline.md\nowner: ../teams/hosting.yaml\nheld_on: 2026-10-08\ndue_on: 2026-10-16\npublished_on: 2026-10-15\nactions:\n  - ../actions/expiry-alert.yaml\n  - ../actions/auto-renew-certs.yaml\n---\n\n# Shop offline\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## Summary\n\n- For an hour, no browser would open the shop, as its certificate ran out. Certificates are now renewed by a tool, and the team\n  is warned thirty days before one runs out.\n\n## Impact\n\n- Nobody could order between 06:00 and 07:05, the first hour of the morning slots.\n\n## Timeline\n\n- From the incident's page: midnight the certificate runs out, 06:20 first message, 06:45 renewed, 07:05 open again.\n\n## How we found out\n\n- From a person who wrote to the support team, twenty minutes after the shop opened its slots.\n\n## What made it possible\n\n- The certificate was renewed by hand once a year, from a reminder in a calendar that had been deleted.\n\n## What helped, what got in the way\n\n- Helped: the steps to renew it were written in the hosting team's notes.\n- Got in the way: nobody on call that morning had the access to renew it.\n\n## Actions\n\n- Expiry alert, and Auto-renew certs, named above. Both are done.\n\n## What we still do not know\n\n- Nothing left open.\n"
+        },
+        {
+          "path": "runbooks/grow-a-disk.md",
+          "text": "---\nkind: runbook\ntitle: Grow a disk\nstatus: in-use\napplications:\n  - ../inventory/applications/orders-database.yaml\nowner: ../teams/hosting.yaml\nused_when: A disk of the orders database is more than nine tenths full.\ntried_on: 2026-11-26\nnext_try: 2027-02-26\n---\n\n# Grow a disk\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## When to use it\n\n- A disk of the orders database is more than nine tenths full, or full.\n\n## Before you start\n\n- Access to the cloud host's console. Tell the shop team in its channel.\n\n## Steps\n\n1. Double the disk's size in the console. Check: the console shows the new size.\n2. Wait for the database to see it, up to ten minutes. Check: the database reports the new free space.\n\n## How to know it worked\n\n- New orders are saved, and the disk is less than half full.\n\n## How to undo it\n\n- It cannot be undone: a disk does not shrink. It costs more each month until the team moves the data.\n\n## When to stop\n\n- The console refuses the new size. Call the cloud host's support, then the head of hosting.\n"
+        },
+        {
+          "path": "runbooks/pause-payments.md",
+          "text": "---\nkind: runbook\ntitle: Pause payments\nstatus: in-use\napplications:\n  - ../inventory/applications/payment-page.yaml\n  - ../inventory/applications/shop-website.yaml\nowner: ../teams/shop.yaml\nused_when: More than 1 payment in 5 fails for ten minutes, or the payment provider says it is down.\ntried_on: 2026-06-10\nnext_try: 2026-12-08\n---\n\n# Pause payments\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## When to use it\n\n- More than 1 payment in 5 fails for ten minutes, or the payment provider says it is down. Not for a slow provider alone.\n\n## Before you start\n\n- Access to the shop's settings. Tell the support team.\n\n## Steps\n\n1. Turn on \"Pay on delivery\" in the shop's settings. Check: the payment page offers it.\n2. Turn off card payments. Check: the payment page no longer offers them.\n\n## How to know it worked\n\n- Orders are saved as \"to pay on delivery\", and the drivers' app shows them.\n\n## How to undo it\n\n- Turn card payments on, then \"Pay on delivery\" off, in that order.\n\n## When to stop\n\n- Orders are not saved at all: that is another incident. Call the shop's lead engineer.\n"
+        },
+        {
+          "path": "runbooks/restore-orders.md",
+          "text": "---\nkind: runbook\ntitle: Restore orders\nstatus: in-use\napplications:\n  - ../inventory/applications/orders-database.yaml\nowner: ../teams/hosting.yaml\nused_when: The orders database is lost, or holds wrong data since a known time.\ntwo_people: true\ntried_on: 2026-09-15\nnext_try: 2026-12-15\n---\n\n# Restore orders\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## When to use it\n\n- The orders database is lost, or holds wrong data since a known time. Not for one wrong order: change that one by hand.\n\n## Before you start\n\n- Access to the cloud host's console, from the hosting team's vault. Tell the shop team, which stops new orders.\n\n## Steps\n\n1. Stop the order service. Check: the shop shows its page for a pause.\n2. Restore the copy from just before the known time, beside the database. Check: the console shows the copy as ready.\n3. Point the order service at the restored copy. Check: the last order in it is the one expected.\n4. Start the order service. Check: a test order is saved.\n\n## How to know it worked\n\n- New orders are saved, and the orders of the day are there up to the known time.\n\n## How to undo it\n\n- Point the order service back at the old database, which is kept for a week.\n\n## When to stop\n\n- No copy is older than the known time, or a step takes twice as long as written. Call the head of hosting.\n"
+        },
+        {
+          "path": "runbooks/routes-by-hand.md",
+          "text": "---\nkind: runbook\ntitle: Routes by hand\nstatus: draft\napplications:\n  - ../inventory/applications/route-planner.yaml\nowner: ../teams/delivery.yaml\nused_when: The route planner sends no round thirty minutes before a slot.\ntwo_people: true\nnext_try: 2027-01-12\n---\n\n# Routes by hand\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## When to use it\n\n- The route planner sends no round thirty minutes before a slot. Not for one wrong round.\n\n## Before you start\n\n- The list of the slot's orders, from the order service. The printed zone maps. Tell the picking team.\n\n## Steps\n\n1. Sort the slot's orders by zone. Check: each order has one zone.\n2. Give each van one or two zones, never more than 18 stops. Check: no order is left.\n3. Send each driver their list. Check: each driver answers.\n\n## How to know it worked\n\n- Each van leaves within fifteen minutes of its time.\n\n## How to undo it\n\n- Nothing to undo. Once the planner works again, it plans the next slot.\n\n## When to stop\n\n- More than six vans for one slot: call the head of delivery, who may move orders to the next slot.\n"
+        },
+        {
+          "path": "suppliers/cloud-host.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\nname: Cloud host\nprovides: The machines and the database service that the shop, the orders and the picking app run on.\nwebsite: https://cloud.example.com\nowner: ../teams/hosting.yaml\ncontract_ends: 2028-03-31\n"
+        },
+        {
+          "path": "suppliers/payment-provider.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\nname: Payment provider\nprovides: Card payments and refunds, on its own page.\nwebsite: https://payments.example.com\nowner: ../teams/shop.yaml\ncontract_ends: 2027-09-30\n"
+        },
+        {
+          "path": "teams/delivery.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\nname: Delivery\nemail: delivery@example.com\nchannel: \"#delivery\"\n"
+        },
+        {
+          "path": "teams/hosting.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\nname: Hosting\nemail: hosting@example.com\nchannel: \"#hosting\"\n"
+        },
+        {
+          "path": "teams/picking.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\nname: Picking\nemail: picking@example.com\nchannel: \"#picking\"\n"
+        },
+        {
+          "path": "teams/shop.yaml",
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\nname: Shop\nemail: shop@example.com\nchannel: \"#shop\"\n"
+        }
+      ],
+      "needs": [
+        "operations"
+      ]
+    },
+    {
       "id": "policies",
       "title": "Policies",
       "description": "The rules people follow, kept as pages anyone may read and propose a change to: each policy with who answers for it, who must follow it, whether it is in force and when it is next reviewed, and the exceptions agreed to one, each until a date. It starts with one policy to rename and a page on how a policy changes.",

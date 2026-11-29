@@ -1,0 +1,7 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+name: Orders database
+summary: Holds the orders and the delivery slots, on the cloud host's database service. Made up for the example.
+status: live
+tier: critical
+owner: ../../teams/hosting.yaml
+supplier: ../../suppliers/cloud-host.yaml

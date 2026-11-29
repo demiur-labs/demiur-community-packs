@@ -1,0 +1,8 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+name: Picking app
+summary: Tells each picker in the warehouse what to put in which crate. Made up for the example.
+status: live
+tier: standard
+owner: ../../teams/picking.yaml
+depends_on:
+  - order-service.yaml
