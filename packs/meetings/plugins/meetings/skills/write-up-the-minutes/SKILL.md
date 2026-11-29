@@ -34,6 +34,7 @@ status: held
 group: ../teams/steering-group.yaml
 held_on: 2027-03-04
 quorum: reached
+previous: steering-group-2027-02-04.md
 decisions:
   - ../decisions/move-the-launch-to-may.yaml
 actions:
@@ -71,7 +72,8 @@ The example is made up: no such organisation, group or meeting exists.
   changed them. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.
 - `status` is `held` only where the person says the group met, with the day; else it is `planned`. Never write `approved`: the
   group approves its own minutes.
-- `group`, `previous`, `decisions` and `actions` are the paths of their records, from the page's own folder.
+- `group`, `previous`, `decisions` and `actions` are the paths of their records, from the page's own folder. Leave `previous`
+  out where the space holds no meeting of the group before this one.
 - Write who took part by their role in the group, unless the person says the group's rules ask for names.
 
 For each decision, one new record in the folder of the kind Decision, named after it, with the status `proposed`: a person sets
