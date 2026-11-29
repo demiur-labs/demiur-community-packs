@@ -10,8 +10,8 @@ A team that builds or integrates a system, and whoever reviews what a change to 
 
 ## What it adds
 
-- **Kinds of its own:** Component, drawn as a graph and as a board by status; Environment, drawn as a table in the order a
-  change goes through them; and Quality scenario, drawn as a board by quality.
+- **Kinds of its own:** Component, drawn as a graph and as a board by status; Environment, drawn as cards and as a board by
+  how often it is updated, in the order a change goes through them; and Quality scenario, drawn as a board by quality.
 - **Kinds it shares:** Design document, a page drawn as a board by status, and Decision, with the Team that owns each record.
   A design document added by its name starts as a draft; a decision, as proposed.
 - **Views:** on the space's home, the graph of components, and the design documents still to decide on, on a timeline of the
@@ -65,14 +65,14 @@ A design document is worth its parts: the same seven headings in every one, so t
 looking for them. The kind lists them, and a record added by its name starts with them below its properties, each with a line in
 italics that says what it holds, for a person to replace. Changing the parts of the kind changes the design documents added after,
 never one already written. A design document is ready only once The problem, Options and What we would do are written, as well as
-its reviewers and its day to decide by. A part that holds nothing but its hint is not written.
+its owner, its reviewers and its day to decide by. A part that holds nothing but its hint is not written.
 
 ## What it does not do
 
 - It draws what the records say: it reads no code and no running system. A component's status, and what runs in an
   environment, is what a person set.
 - Who produces and uses what, and through which interface, is not this pack's: the interfaces pack holds it.
-- It follows no published framework or template, and uses none of their words.
+- It follows no published framework or template, and copies none of their text.
 - It says what is filled, what is linked and what is missing, never that an architecture is good.
 - Its skills accept nothing on the team's behalf: a decision stays proposed until a person accepts it, and a design document
   stays a draft until the team puts it in review.

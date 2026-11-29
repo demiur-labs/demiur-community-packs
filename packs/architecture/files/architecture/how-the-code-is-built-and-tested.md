@@ -29,4 +29,4 @@ Change these to what the team does.
 
 ## What is not settled yet
 
-Record each as a question, with an owner and a date. Once it is answered, record what was decided.
+Write each here, with the team that settles it and by when. Once it is settled, record what was decided as a decision.

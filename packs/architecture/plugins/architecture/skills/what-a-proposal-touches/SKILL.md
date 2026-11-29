@@ -5,8 +5,9 @@ description: Lists the components, APIs, quality scenarios and decisions a propo
 
 # What a proposal touches
 
-A proposal changes files. The records of the space say what those files are part of: a component lists what it uses and the APIs it
-offers, a quality scenario the components it bears on, and a decision what it replaces. This skill reads them; it changes nothing.
+A proposal changes files. The records of the space say what those files are part of: a component lists what it uses and the APIs
+it offers, a quality scenario the components it bears on, and a decision what it replaces. This skill reads them; it changes
+nothing.
 
 ## Steps
 
@@ -23,7 +24,8 @@ offers, a quality scenario the components it bears on, and a decision what it re
 
 ## What to say
 
-Four short lists, each item a record's title and its file: the components touched, the APIs touched, the quality scenarios that bear
-on them, and the decisions. Then what you could not tell: a changed file no record names, or a link to a file that does not exist.
+Four short lists, each item a record's title and its file: the components touched, the APIs touched, the quality scenarios that
+bear on them, and the decisions. Then what you could not tell: a changed file no record names, or a link to a file that does not
+exist.
 
 Say what is linked and what is missing. Never say that a change is safe.
