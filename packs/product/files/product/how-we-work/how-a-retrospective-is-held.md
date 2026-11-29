@@ -1,10 +1,9 @@
 # How a retrospective is held
 
-A retrospective is the team looking back together on a stretch of its work, such as an iteration or a release, to change how
-it works. Each is
-one page of the kind Retrospective, in `product/retrospectives/`. Every retrospective has the same five parts, those of
-[the first retrospective](../retrospectives/a-first-retrospective.md). [From an idea to a release](from-an-idea-to-a-release.md)
-says when one comes.
+A retrospective is the team looking back together on a stretch of its work, such as an iteration or a release, to change how it
+works. Each is one page of the kind Retrospective, in `product/retrospectives/`. Every retrospective has the same five parts,
+those of [the first retrospective](../retrospectives/a-first-retrospective.md).
+[From an idea to a release](from-an-idea-to-a-release.md) says when one comes.
 
 ## What it keeps to
 
