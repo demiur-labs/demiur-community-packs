@@ -54,6 +54,13 @@ properties:
     items:
       type: string
       x-kind: runbook
+  plans:
+    type: array
+    title: Continuity plans
+    description: The continuity plans it tries, each a continuity plan of the space, with their runbooks above.
+    items:
+      type: string
+      x-kind: continuity-plan
   outcome:
     type: string
     title: Outcome

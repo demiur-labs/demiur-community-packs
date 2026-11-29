@@ -1,8 +1,9 @@
 # Operations
 
 How a team keeps what the organisation runs going, kept as pages anyone may read: each incident with how badly it hurt and the
-team that leads it, the post-mortem that follows with the actions it gives, the runbooks that say how each operation is done, and
-the exercises that try them before they are needed, and the changes made by hand, each with its way back.
+team that leads it, the post-mortem that follows with the actions it gives, the runbooks that say how each operation is done, the
+exercises that try them before they are needed, the changes made by hand, each with its way back, and the plans that keep the
+organisation going if it loses something it cannot do without.
 
 ## Who it is for
 
@@ -15,26 +16,28 @@ as every other of its kind, so that a reader who did not write it finds what the
 - **Kinds it shares, made for it:** Incident, a page drawn as a board by status and on a timeline from the day it started to the
   day it was resolved; Action, drawn as a board by status and on a timeline of the days each is due.
 - **Kinds of its own:** Post-mortem, a page drawn as a board by status; Runbook, a page drawn as a board by status; Exercise, a
-  page drawn on a timeline and as a board by outcome; Change, a page drawn as a board by status. Each added by its name starts
-  at the first of its statuses: an incident as open, a post-mortem and a runbook as a draft, an exercise and a change as
-  planned, an action as open. Its other fields start empty: a
-  new incident is in the column with no severity until someone gives it one, and a new action in the column with no team.
+  page drawn on a timeline and as a board by outcome; Change, a page drawn as a board by status; Continuity plan, a page drawn as
+  a board by status. Each added by its name starts at the first of its statuses: an incident as open, a post-mortem, a runbook and
+  a continuity plan as a draft, an exercise and a change as planned, an action as open. Its other fields start empty: a new
+  incident is in the column with no severity until someone gives it one, and a new action in the column with no team.
 - **Kinds it shares:** the Application an incident stops or a runbook acts on, with the kinds an application names: the Server
   it runs on, with its Location, and the Supplier it is bought from, with the Person to call there; and the Team that owns each
   record. A space that has the inventory has them already.
 - **Views:** on the space's home, the incidents not closed, by severity; the post-mortems to publish, on a timeline of the days
-  each is due; the runbooks to try, on a timeline of their next try; the changes ahead, on a timeline of their days; and the
-  actions to do, by team.
-- **Records to rename:** a first runbook, a first post-mortem, a first exercise and a first change, each with the parts every
-  page of its kind has, to fill in.
-- **Pages:** How an incident is run, How a post-mortem is held, What a runbook holds and How a change is made, each a checklist
-  to follow or to change, with a table to fill in.
-- **An agent plugin, `operations`:** three skills a coding agent of the organisation may follow. Write a post-mortem drafts the
+  each is due; the runbooks to try, on a timeline of their next try; the changes ahead, on a timeline of their days; the
+  continuity plans to try, on a timeline of their next try; and the actions to do, by team.
+- **Records to rename:** a first runbook, post-mortem, exercise, change and continuity plan, each with the parts every page of its
+  kind has, to fill in.
+- **Pages:** How an incident is run, How a post-mortem is held, What a runbook holds, How a change is made and How continuity is
+  planned, each a checklist to follow or to change, with a table to fill in.
+- **An agent plugin, `operations`:** four skills a coding agent of the organisation may follow. Write a post-mortem drafts the
   post-mortem of one incident, with the status draft and its eight parts, from the incident's page and what a person says, and
   proposes each thing to do as an action. Plan a change writes one change with the status planned and its six parts, asks again
-  where it has no way back, and leaves its risk to a person. What is not followed up lists an incident with no post-mortem, a
-  post-mortem that is late or has no action, an action past its day, a runbook never tried or due for a try, a change whose
-  window has passed with no word of how it went, and changes nothing. The Studio runs none of them.
+  where it has no way back, and leaves its risk to a person. Draft a continuity plan writes one plan with the status draft and its
+  six parts, names the runbooks that get things back, and leaves how long the organisation can wait and how much data it may lose
+  to a person. What is not followed up lists an incident with no post-mortem, a post-mortem that is late or has no action, an
+  action past its day, a runbook or a continuity plan never tried or due for a try, a change whose window has passed with no word
+  of how it went, and changes nothing. The Studio runs none of them.
 
 ## What to do first
 
@@ -46,10 +49,10 @@ as every other of its kind, so that a reader who did not write it finds what the
 
 ## The parts of a page
 
-A post-mortem, a runbook, an exercise or a change is worth its parts: the same headings in every page of its kind. A record
-added by its name starts with an empty page, as the Studio writes it today: the parts do not come with it. They are in the first
-page of each kind, in the pages of `operations/`, and in the skills Write a post-mortem and Plan a change. Copy them from there. A
-page that lacks a part is not told apart from one that has it: what makes a record ready reads its properties alone.
+A post-mortem, a runbook, an exercise, a change or a continuity plan is worth its parts: the same headings in every page of its
+kind. A record added by its name starts with an empty page, as the Studio writes it today: the parts do not come with it. They are
+in the first page of each kind, in the pages of `operations/`, and in the skills that write them. Copy them from there. A page
+that lacks a part is not told apart from one that has it: what makes a record ready reads its properties alone.
 
 ## Beside other packs
 
