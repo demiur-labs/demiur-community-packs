@@ -20,7 +20,8 @@ space a team keeps: its records would sit among the team's own.
   how the team knows it is reached.
 - **Fourteen requirements** under them, by priority: three done, each with the files that prove it, two doing, four planned,
   four proposed and one dropped. Each says what makes it done, and its page why it is asked.
-- **Three decisions,** two accepted and one proposed, and **three questions,** two of them open, that requirements name.
+- **Three decisions,** two accepted and one proposed, and **three questions,** two of them open. Two requirements each name one;
+  the third, whether cards are sold outside the country, is named by none yet.
 - **A team,** Gift cards, that owns them.
 
 Each record says that it is made up: a YAML record on its first line, a page under its title. The files a requirement lists
