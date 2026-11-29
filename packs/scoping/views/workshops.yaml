@@ -2,4 +2,4 @@ title: Workshops
 kind: workshop
 view: { type: board, group: status, card: [goal, invited, leaves] }
 home: true
-rank: g
+rank: f

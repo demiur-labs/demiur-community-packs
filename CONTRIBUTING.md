@@ -31,7 +31,8 @@ Add a folder to `packs/`, named after the pack:
 - `views/`: the views it saves, each copied to the space's `.demiur/views/`. A view that says `home: true` is on the space's
   home, which names every such view, by their `rank` and then their title, and draws one at a time: the first, until another is
   chosen. Give the pack's main view the rank `g`, and any other a later one: where a space holds several packs, the main view of
-  each is then named before the others.
+  each is then named before the others. A pack that needs others may give its main view the rank `f`, so that a space that holds
+  it opens on that view rather than on one of the packs it needs.
 - `files/`: what it starts a space with, at the same paths in the space. Each file is a record of one of the pack's kinds, which
   reads with no problem, or a page of Markdown.
 - `plugins/<name>/`, one at most: an agent plugin, with its `plugin.json`, files at its top such as a README, and its skills.
