@@ -15,7 +15,8 @@ A team that decides what a product does next, and whoever needs to read why: the
   name starts as an idea, a story as a draft, an experiment and a retrospective as planned, and a question and an action as
   open, unless another status is chosen with the name.
 - **Views, each on the space's home:** the vision as a canvas, the story map of features by activity and release, the releases
-  on a roadmap, the matrix of risks, the experiments planned or running on a timeline, and the questions still open.
+  on a roadmap with their features under them and the iterations behind, the matrix of risks, the experiments planned or running
+  on a timeline, and the questions still open.
 - **Records to rename:** an empty vision, three activities, two releases, a first experiment with the six parts every
   experiment has, and a first retrospective with the five parts every retrospective has.
 - **Pages:** From an idea to a release, How an experiment is run and How a retrospective is held, each a checklist to follow or
@@ -42,9 +43,12 @@ pack writes follow, with no feature, until a team renames them:
 
 ![The story map, features by activity and release](../../previews/product/story-map.png)
 
-The releases on a roadmap. A release with no day to start is listed under it:
+The releases on a roadmap, each with the features it carries in a row under it, and the iterations behind them as bands. A
+feature has no day of its own: it spans its release. After Edit in this view, a feature dragged under another release changes
+its release, and nothing else. A release with no day to start is listed below the timeline, and so is a feature that names no
+release on it:
 
-![The roadmap, the releases on a timeline](../../previews/product/roadmap.png)
+![The roadmap, the releases on a timeline with their features and iterations](../../previews/product/roadmap.png)
 
 The risks, by impact across and likelihood up:
 

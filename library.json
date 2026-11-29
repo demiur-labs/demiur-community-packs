@@ -1790,7 +1790,7 @@
         },
         {
           "name": "roadmap",
-          "text": "title: Roadmap\nkind: release\nview: { type: timeline, start: starts, end: ends, card: [horizon, win] }\nhome: true\nrank: k\n"
+          "text": "title: Roadmap\nkind: release\nview:\n  type: timeline\n  start: starts\n  end: ends\n  card: [horizon, win]\n  under: { kind: feature, field: release }\n  bands: { kind: iteration, start: starts, end: ends }\nhome: true\nrank: k\n"
         },
         {
           "name": "story-map",
