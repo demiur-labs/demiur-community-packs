@@ -1,0 +1,6 @@
+title: The catalogue
+kind: service-level
+view: { type: map, columns: service, lanes: [tier], card: [availability, support_hours, price] }
+filter: { status: [offered, closed] }
+home: true
+rank: g

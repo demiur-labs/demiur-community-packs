@@ -1,0 +1,68 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Offering
+description: >-
+  A service the organisation offers its people, its customers or its partners, as a page anyone who reads the space may read: who
+  answers for it, who it is for, how to ask for it, where it is in its life, the applications that deliver it and when it is next
+  reviewed. Its page says what it gives and what it does not, in the team's own words. Its levels are records of their own.
+x-studio:
+  plural: Offerings
+  icon: gear
+  folder: catalogue/services
+  title: title
+  rank: rank
+  columns: [status, owner, audience, next_review]
+  page: true
+  ready:
+    - filled: owner
+    - filled: audience
+    - filled: how_to_ask
+    - filled: next_review
+  views:
+    - { type: timeline, start: next_review, end: withdraws_on, card: [owner, status] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  rank:
+    type: string
+    title: Place
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned until it may be asked for, offered while it may, withdrawing once it has a day to end, withdrawn once it has ended.
+    enum: [planned, offered, withdrawing, withdrawn]
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it, and that agrees to a change to its levels.
+    x-kind: team
+  audience:
+    type: string
+    title: For
+    description: The organisation's own people, its customers, or the partners it has an agreement with.
+    enum: [internal, customers, partners]
+  how_to_ask:
+    type: string
+    title: How to ask for it
+    description: Where and how someone asks for it, or reports that it fails, as a form, an address or a channel.
+  delivered_by:
+    type: array
+    title: Delivered by
+    description: The applications it rests on. Where one of them stops, it stops or does less.
+    items:
+      type: string
+      x-kind: application
+  next_review:
+    type: string
+    format: date
+    title: Next review
+    description: The day it is read again with those who hold its levels. Set the next one once it has passed.
+  withdraws_on:
+    type: string
+    format: date
+    title: Withdraws on
+    description: The day it ends, once that is decided.

@@ -1,0 +1,5 @@
+title: Services by status
+kind: offering
+view: { type: board, group: status, card: [owner, audience] }
+home: true
+rank: n

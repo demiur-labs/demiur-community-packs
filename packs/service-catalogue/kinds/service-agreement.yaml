@@ -1,0 +1,67 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Service agreement
+description: >-
+  Who holds a level of an offering, a team of the organisation or an organisation outside it, since when, and the day to read it
+  again. Who agreed to it is whoever approved the proposal that added it. Nothing measures it: it says what was agreed.
+x-studio:
+  plural: Service agreements
+  icon: document
+  folder: catalogue/agreements
+  title: title
+  columns: [level, holder_team, holder, status, review_by]
+  ready:
+    - filled: starts_on
+    - filled: review_by
+  views:
+    - { type: board, group: status, card: [level, review_by] }
+    - type: table
+type: object
+required: [title, level, status]
+properties:
+  title:
+    type: string
+    title: Title
+    description: Who holds what, as "Shop team, managed database premium".
+  level:
+    type: string
+    title: Level
+    x-kind: service-level
+  holder_team:
+    type: string
+    title: Held by (team)
+    description: The team that holds it, where it is one of the organisation's own.
+    x-kind: team
+  holder:
+    type: string
+    title: Held by (outside)
+    description: The organisation that holds it, by its name, where it is outside. Never a private person.
+  status:
+    type: string
+    title: Status
+    description: >-
+      Requested until it is agreed, active while it binds, ending once it has a day to end, ended once it binds no longer.
+    enum: [requested, active, ending, ended]
+  starts_on:
+    type: string
+    format: date
+    title: Starts on
+  review_by:
+    type: string
+    format: date
+    title: Review by
+    description: The day to read it again with its holder, and ask whether the level is still the right one.
+  ends_on:
+    type: string
+    format: date
+    title: Ends on
+  beyond_the_level:
+    type: string
+    title: Beyond the level
+    description: What was agreed that the level does not say, in a few lines. Empty where the level says it all.
+    x-studio:
+      long: true
+  agreed_in:
+    type: string
+    title: Agreed in
+    description: The page that records what was agreed, where the space holds one.
+    x-link: document
