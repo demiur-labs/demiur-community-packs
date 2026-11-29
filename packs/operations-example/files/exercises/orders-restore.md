@@ -26,8 +26,10 @@ Made up for the operations-example pack: no such organisation, system or team ex
 
 ## What happened
 
-- Steps 1 to 3 went as written, in 25 minutes.
-- At step 4, the copy the runbook names was gone; an engineer found the newer one by asking a colleague.
+- Step 1 went as written.
+- At step 2, the runbook did not say where the copies are, and the one the team knew was gone; an engineer found the newer one
+  by asking a colleague.
+- Steps 3 and 4 went as written, in 25 minutes in all.
 
 ## What the runbooks missed
 

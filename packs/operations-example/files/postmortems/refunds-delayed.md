@@ -33,11 +33,7 @@ Made up for the operations-example pack: no such organisation, system or team ex
 
 ## What made it possible
 
-- To be written once those who took part have met.
-
 ## What helped, what got in the way
-
-- To be written once those who took part have met.
 
 ## Actions
 

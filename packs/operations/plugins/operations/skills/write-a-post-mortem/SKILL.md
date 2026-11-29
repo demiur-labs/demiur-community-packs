@@ -76,7 +76,8 @@ The example is made up: no such organisation, system or incident exists.
 - `status` is always `draft`: those who took part say when it is in review and when it is published.
 - `incidents`, `owner` and `actions` are the paths of their records, from the post-mortem's own folder. Read the space's kinds for
   where their records are.
-- `held_on` and `due_on` are left out unless the person gives them. Say that the post-mortem is not ready without them.
+- `held_on` and `due_on` are left out unless the person gives them. Say that the post-mortem is not ready without `held_on`,
+  and that without `due_on` it is under "Not dated" in Post-mortems to publish, where nothing says it is late.
 - Write each part in the person's words or your own, short, as facts. Keep what is known apart from what is guessed, and say
   which is which.
 

@@ -4,4 +4,5 @@ status: open
 owner: ../teams/hosting.yaml
 due_on: 2026-12-12
 details: >-
-  Step 4 of Restore orders names a copy that no longer exists. Write where the copies are now.
+  Step 2 of Restore orders says to restore a copy, not where the copies are, and the one the team knew is gone. Write where
+  the copies are now.

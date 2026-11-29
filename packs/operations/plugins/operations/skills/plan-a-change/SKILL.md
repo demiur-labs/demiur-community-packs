@@ -13,7 +13,8 @@ its table of what each risk means are what the space expects, and they win over 
 
 - What changes, on which applications of the space, and why now.
 - The team that makes it, as a record of the space's teams.
-- The day it starts, the hours it is made in with their time zone, and the latest time it is done or taken back.
+- The day it starts, and the day it ends where it runs over more than one, the hours it is made in with their time zone, and
+  the latest time it is done or taken back.
 - The steps, each with how to check it worked.
 - How it goes back: what makes the team take that way, and its steps. Or that it cannot be undone, and why it is made anyway.
 - Who it may reach.
@@ -75,7 +76,9 @@ The example is made up: no such organisation, system or team exists.
 - Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these six, unless the space
   changed them. Write no part's hint into the page. Leave "What happened" with nothing under it.
 - `status` is always `planned`: a person approves it, makes it, and says how it went.
-- `risk` and `approved_by` are left out: a person chooses the risk, and the table says who approves.
+- `ends_on` is left out where the change starts and ends the same day.
+- `risk` and `approved_by` are left out: a person chooses the risk, and the table says who approves. Say that the change is not
+  ready until its risk is chosen.
 - `applications`, `owner` and `runbooks` are the paths of their records, from the page's own folder. Read the space's kinds for
   where they are. Where one has no record, leave it out and say so.
 
