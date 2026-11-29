@@ -35,20 +35,23 @@ Work on one requirement at a time, and leave the project as its own checks found
 6. List under `evidence` each file that proves a line, by its path from the root of the space:
 
    ```yaml
-   status: done
+   status: doing
    evidence:
      - tests/renew-a-loan.test.ts
      - docs/checks/renewing-by-hand.md
    ```
 
-7. Set `status` to `done` only where each line under `acceptance` has a file under `evidence` that proves it, and the project's
-   own checks pass. Otherwise leave it `doing`.
+7. Leave `status` at `doing`. A person sets it to `done` once what `spec/how-we-work/what-done-means.md` asks holds: among
+   others, someone other than whoever built it has read the change, and each decision it names is accepted. Neither can hold
+   while this skill works.
 
 ## What to say
 
 - What changed, in a few lines.
 - For each line under `acceptance`, the file that proves it, or that nothing does yet.
 - Each decision you recorded: it waits for a person to accept it.
+- Whether each line under `acceptance` has a file that proves it and the project's own checks pass: where both hold, the
+  requirement is ready for a person to read, and to set to `done`.
 - What is not done, what you did not run, and what you could not tell.
 
 ## What not to do

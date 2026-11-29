@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "spec-driven",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Skills for a space that keeps its requirements as files: implement a requirement, and say what is not proven.",
   "license": "Apache-2.0"
 }

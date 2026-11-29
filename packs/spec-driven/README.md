@@ -20,8 +20,9 @@ for the work, whoever builds it, and whoever reviews it.
 - **Pages:** From a requirement to the published version, a checklist to follow or to change, and What done means, the team's
   own list.
 - **An agent plugin, `spec-driven`:** two skills a coding agent of the team may follow. Implement a requirement builds one
-  requirement in a change of its own, test first, and lists the files that prove it. What is not proven lists the requirements
-  that say done with nothing that proves them, and changes nothing. The Studio runs neither.
+  requirement in a change of its own, test first, lists the files that prove it, and leaves it doing for a person to set done.
+  What is not proven lists the requirements that say done with nothing that proves them, and changes nothing. The Studio runs
+  neither.
 
 ## What it looks like
 
@@ -29,7 +30,8 @@ Drawn by the Studio with the records of [its made-up example](../spec-driven-exa
 organisation runs. Adding that example to a space adds this pack with it, for a demonstration.
 
 The space's home, with the requirements by milestone across and by priority down. The example's three milestones come first;
-the two this pack writes follow, with no requirement, until a team renames them:
+the two this pack writes follow, with no requirement, until a team renames them. A last column, No value, holds the requirements
+that name no milestone:
 
 ![The space's home, with the requirements by milestone](../../previews/spec-driven/home.png)
 
