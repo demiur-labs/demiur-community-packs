@@ -1122,6 +1122,162 @@
       }
     },
     {
+      "id": "meetings-example",
+      "title": "Meetings, a made-up example",
+      "description": "A made-up energy cooperative drawn with the meetings pack, for a demonstration or to see the pack filled before a group writes its own minutes: eleven meetings of its board, its finance committee and its solar roof group, approved, held, planned and one cancelled, with the decisions they took and the actions they asked of three teams. No such organisation, group or person exists. It needs the meetings pack, and comes with it.",
+      "kinds": [
+        "meeting",
+        "decision",
+        "action"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "actions/ask-two-banks.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Ask two banks\nstatus: done\nowner: ../teams/treasury.yaml\ndue_on: 2026-10-31\ndone_on: 2026-10-28\ndetails: >-\n  Ask two banks what they would lend for the second roof, over twelve years.\n"
+        },
+        {
+          "path": "actions/loan-offers.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Loan offers\nstatus: open\nowner: ../teams/treasury.yaml\ndue_on: 2026-12-04\ndetails: >-\n  Put the two banks' offers side by side for the board, with what each costs in all.\n"
+        },
+        {
+          "path": "actions/members-letter.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Members letter\nstatus: done\nowner: ../teams/volunteers.yaml\ndue_on: 2026-10-30\ndone_on: 2026-10-27\ndetails: >-\n  Tell members that the fee stays at 20, and how the second roof is paid for.\n"
+        },
+        {
+          "path": "actions/reserve-account.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Reserve account\nstatus: done\nowner: ../teams/treasury.yaml\ndue_on: 2026-11-15\ndone_on: 2026-11-12\ndetails: >-\n  Open the separate account for the reserve, and move two months of costs into it.\n"
+        },
+        {
+          "path": "actions/roof-survey.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Roof survey\nstatus: doing\nowner: ../teams/works.yaml\ndue_on: 2026-12-01\ndetails: >-\n  Have the school roof surveyed: can it carry the panels for twenty-five years?\n"
+        },
+        {
+          "path": "actions/school-contract.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: School contract\nstatus: doing\nowner: ../teams/works.yaml\ndue_on: 2026-12-18\ndetails: >-\n  Agree with the town the rent of the school roof, and for how long.\n"
+        },
+        {
+          "path": "actions/shares-campaign.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Shares campaign\nstatus: open\nowner: ../teams/volunteers.yaml\ndue_on: 2027-01-31\ndetails: >-\n  Ask members and neighbours of the school to buy shares for the second roof.\n"
+        },
+        {
+          "path": "actions/supplier-terms.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Supplier terms\nstatus: open\nowner: ../teams/treasury.yaml\ndue_on: 2027-01-15\ndetails: >-\n  List each supplier and when it was paid this year, and write to those paid late.\n"
+        },
+        {
+          "path": "actions/three-quotes.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Three quotes\nstatus: open\nowner: ../teams/works.yaml\ndue_on: 2026-12-12\ndetails: >-\n  Ask three installers for a quote for the school roof.\n"
+        },
+        {
+          "path": "actions/two-audit-firms.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Two audit firms\nstatus: doing\nowner: ../teams/treasury.yaml\ndue_on: 2026-12-04\ndetails: >-\n  Ask three firms for an offer, and propose two to the board.\n"
+        },
+        {
+          "path": "decisions/buy-panels-now.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Buy panels now\nstatus: proposed\nowner: ../teams/solar-roof-group.yaml\ncontext: >-\n  Panel prices are expected to rise in the spring.\ndecision: >-\n  The group asks the board to order the panels in December, before the loan is signed.\n"
+        },
+        {
+          "path": "decisions/cash-reserve.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Cash reserve\nstatus: accepted\ndecided_on: 2026-10-06\nowner: ../teams/finance-committee.yaml\ncontext: >-\n  The cooperative held less than a month of its costs in cash in August.\ndecision: >-\n  The cooperative keeps three months of its costs on a separate account, and does not spend it without a vote of the board.\n"
+        },
+        {
+          "path": "decisions/fee-stays-at-20.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Fee stays at 20\nstatus: accepted\ndecided_on: 2026-09-15\nowner: ../teams/board.yaml\ncontext: >-\n  Some members asked to raise the yearly fee to pay for the second roof.\ndecision: >-\n  The yearly fee stays at 20. The second roof is paid by members' shares and a loan.\n"
+        },
+        {
+          "path": "decisions/loan-for-roof-two.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Loan for roof 2\nstatus: proposed\nowner: ../teams/board.yaml\ncontext: >-\n  Members' shares pay for half of the second roof.\ndecision: >-\n  The cooperative borrows the other half, over twelve years, from the bank with the lower rate.\n"
+        },
+        {
+          "path": "decisions/new-auditor.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: New auditor\nstatus: accepted\ndecided_on: 2026-10-13\nowner: ../teams/board.yaml\ncontext: >-\n  The auditor of the last six years retires at the end of the year.\ndecision: >-\n  The board asks the finance committee to propose two firms, and chooses at its December meeting.\n"
+        },
+        {
+          "path": "decisions/pay-in-30-days.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Pay in 30 days\nstatus: proposed\nowner: ../teams/finance-committee.yaml\ncontext: >-\n  Two small suppliers waited more than sixty days for their invoices in October.\ndecision: >-\n  The cooperative pays every invoice within thirty days of receiving it.\n"
+        },
+        {
+          "path": "decisions/school-first.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: School first\nstatus: accepted\ndecided_on: 2026-10-20\nowner: ../teams/solar-roof-group.yaml\ncontext: >-\n  Two roofs were offered: the primary school and the bus depot.\ndecision: >-\n  The group proposes the school roof first: it is larger, and the town repairs it this winter.\n"
+        },
+        {
+          "path": "decisions/second-roof.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Second roof\nstatus: accepted\ndecided_on: 2026-09-15\nowner: ../teams/board.yaml\ncontext: >-\n  The first roof, on the sports hall, has produced what was planned for a year.\ndecision: >-\n  The cooperative looks for a second roof in the town, for about twice the panels of the first.\n"
+        },
+        {
+          "path": "meetings/board-2026-09-15.md",
+          "text": "---\nkind: meeting\ntitle: Board, 15 Sep\nstatus: approved\ngroup: ../teams/board.yaml\nheld_on: 2026-09-15\nquorum: reached\napproved_on: 2026-10-13\ndecisions:\n  - ../decisions/second-roof.yaml\n  - ../decisions/fee-stays-at-20.yaml\nactions:\n  - ../actions/ask-two-banks.yaml\n  - ../actions/members-letter.yaml\nnext_on: 2026-10-13\n---\n\n# Board, 15 Sep\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- Seven of the nine members: the chair, the treasurer, the secretary and four others. The quorum, five, was reached.\n\n## What became of the last actions\n\n- None: the first meeting after the summer.\n\n## Agenda\n\n1. The first roof after a year.\n2. A second roof.\n3. The yearly fee.\n\n## What was decided\n\n- Second roof, by agreement.\n- Fee stays at 20, by a vote: six for, one against.\n\n## What was asked of whom\n\n- Ask two banks, of Treasury, by 31 October.\n- Members letter, of Volunteers, by 30 October.\n\n## Next meeting\n\n- 13 October. On its agenda: the auditor.\n"
+        },
+        {
+          "path": "meetings/board-2026-10-13.md",
+          "text": "---\nkind: meeting\ntitle: Board, 13 Oct\nstatus: approved\ngroup: ../teams/board.yaml\nheld_on: 2026-10-13\nquorum: reached\napproved_on: 2026-11-10\ndecisions:\n  - ../decisions/new-auditor.yaml\nactions:\n  - ../actions/two-audit-firms.yaml\nprevious: board-2026-09-15.md\nnext_on: 2026-11-10\n---\n\n# Board, 13 Oct\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- Eight of the nine members. The quorum was reached.\n\n## What became of the last actions\n\n- Ask two banks: open, due on 31 October.\n- Members letter: open, due on 30 October.\n\n## Agenda\n\n1. The minutes of 15 September.\n2. The auditor.\n3. The cash reserve the finance committee decided.\n\n## What was decided\n\n- The minutes of 15 September, approved.\n- New auditor, by agreement.\n\n## What was asked of whom\n\n- Two audit firms, of Treasury, by 4 December.\n\n## Next meeting\n\n- 10 November. On its agenda: the loan for the second roof.\n"
+        },
+        {
+          "path": "meetings/board-2026-11-10.md",
+          "text": "---\nkind: meeting\ntitle: Board, 10 Nov\nstatus: held\ngroup: ../teams/board.yaml\nheld_on: 2026-11-10\nquorum: reached\ndecisions:\n  - ../decisions/loan-for-roof-two.yaml\nactions:\n  - ../actions/loan-offers.yaml\n  - ../actions/shares-campaign.yaml\nprevious: board-2026-10-13.md\nnext_on: 2026-12-08\n---\n\n# Board, 10 Nov\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- Six of the nine members. The quorum was reached.\n\n## What became of the last actions\n\n- Ask two banks: done.\n- Members letter: done.\n- Two audit firms: doing.\n\n## Agenda\n\n1. The minutes of 13 October.\n2. The loan for the second roof.\n3. What the solar roof group proposes.\n\n## What was decided\n\n- The minutes of 13 October, approved.\n- Loan for roof 2, by a vote: five for, one abstaining. Proposed until these minutes are approved.\n\n## What was asked of whom\n\n- Loan offers, of Treasury, by 4 December.\n- Shares campaign, of Volunteers, by 31 January.\n\n## Next meeting\n\n- 8 December. On its agenda: the auditor, and ordering the panels.\n"
+        },
+        {
+          "path": "meetings/board-2026-12-08.md",
+          "text": "---\nkind: meeting\ntitle: Board, 8 Dec\nstatus: planned\ngroup: ../teams/board.yaml\nheld_on: 2026-12-08\nprevious: board-2026-11-10.md\n---\n\n# Board, 8 Dec\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- To be written on the day.\n\n## What became of the last actions\n\n- Two audit firms: doing.\n- Loan offers: open.\n- Shares campaign: open.\n\n## Agenda\n\n1. The minutes of 10 November.\n2. The auditor, from the two firms proposed.\n3. Buy panels now, as the solar roof group asks.\n\n## What was decided\n\n- To be written on the day.\n\n## What was asked of whom\n\n- To be written on the day.\n\n## Next meeting\n\n- To be set on the day.\n"
+        },
+        {
+          "path": "meetings/finance-2026-10-06.md",
+          "text": "---\nkind: meeting\ntitle: Finance, 6 Oct\nstatus: approved\ngroup: ../teams/finance-committee.yaml\nheld_on: 2026-10-06\nquorum: reached\napproved_on: 2026-11-24\ndecisions:\n  - ../decisions/cash-reserve.yaml\nactions:\n  - ../actions/reserve-account.yaml\nnext_on: 2026-11-03\n---\n\n# Finance, 6 Oct\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- The four members: the treasurer, two members of the board and one member of the cooperative. The quorum, three, was reached.\n\n## What became of the last actions\n\n- None: the committee's first meeting of the year.\n\n## Agenda\n\n1. The cash at the end of August.\n2. A reserve.\n\n## What was decided\n\n- Cash reserve, by agreement.\n\n## What was asked of whom\n\n- Reserve account, of Treasury, by 15 November.\n\n## Next meeting\n\n- 3 November.\n"
+        },
+        {
+          "path": "meetings/finance-2026-11-03.md",
+          "text": "---\nkind: meeting\ntitle: Finance, 3 Nov\nstatus: held\ngroup: ../teams/finance-committee.yaml\nheld_on: 2026-11-03\nquorum: not-reached\nprevious: finance-2026-10-06.md\nnext_on: 2026-11-24\n---\n\n# Finance, 3 Nov\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- Two of the four members. The quorum, three, was not reached: the committee met, and decided nothing.\n\n## What became of the last actions\n\n- Reserve account: doing.\n\n## Agenda\n\n1. The minutes of 6 October.\n2. How fast suppliers are paid.\n\n## What was decided\n\n- Nothing: the quorum was not reached. Both items go to the next meeting.\n\n## What was asked of whom\n\n- Nothing.\n\n## Next meeting\n\n- 24 November, set so that the quorum is reached.\n"
+        },
+        {
+          "path": "meetings/finance-2026-11-24.md",
+          "text": "---\nkind: meeting\ntitle: Finance, 24 Nov\nstatus: held\ngroup: ../teams/finance-committee.yaml\nheld_on: 2026-11-24\nquorum: reached\ndecisions:\n  - ../decisions/pay-in-30-days.yaml\nactions:\n  - ../actions/supplier-terms.yaml\nprevious: finance-2026-11-03.md\nnext_on: 2026-12-15\n---\n\n# Finance, 24 Nov\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- The four members. The quorum was reached.\n\n## What became of the last actions\n\n- Reserve account: done.\n\n## Agenda\n\n1. The minutes of 6 October.\n2. How fast suppliers are paid.\n\n## What was decided\n\n- The minutes of 6 October, approved.\n- Pay in 30 days, by agreement. Proposed until these minutes are approved.\n\n## What was asked of whom\n\n- Supplier terms, of Treasury, by 15 January.\n\n## Next meeting\n\n- 15 December.\n"
+        },
+        {
+          "path": "meetings/finance-2026-12-15.md",
+          "text": "---\nkind: meeting\ntitle: Finance, 15 Dec\nstatus: planned\ngroup: ../teams/finance-committee.yaml\nheld_on: 2026-12-15\nprevious: finance-2026-11-24.md\n---\n\n# Finance, 15 Dec\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- To be written on the day.\n\n## What became of the last actions\n\n- Supplier terms: open.\n\n## Agenda\n\n1. The minutes of 3 and 24 November.\n2. The budget of next year.\n\n## What was decided\n\n- To be written on the day.\n\n## What was asked of whom\n\n- To be written on the day.\n\n## Next meeting\n\n- To be set on the day.\n"
+        },
+        {
+          "path": "meetings/solar-2026-10-20.md",
+          "text": "---\nkind: meeting\ntitle: Solar, 20 Oct\nstatus: approved\ngroup: ../teams/solar-roof-group.yaml\nheld_on: 2026-10-20\nquorum: reached\napproved_on: 2026-11-17\ndecisions:\n  - ../decisions/school-first.yaml\nactions:\n  - ../actions/school-contract.yaml\n  - ../actions/roof-survey.yaml\nnext_on: 2026-11-03\n---\n\n# Solar, 20 Oct\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- Four of the five members: two of the board, the lead of Works and one member who volunteered. The quorum, three, was reached.\n\n## What became of the last actions\n\n- None: the group's first meeting.\n\n## Agenda\n\n1. The two roofs offered.\n2. What to ask the town.\n\n## What was decided\n\n- School first, by agreement.\n\n## What was asked of whom\n\n- School contract, of Works, by 18 December.\n- Roof survey, of Works, by 1 December.\n\n## Next meeting\n\n- 3 November.\n"
+        },
+        {
+          "path": "meetings/solar-2026-11-03.md",
+          "text": "---\nkind: meeting\ntitle: Solar, 3 Nov\nstatus: cancelled\ngroup: ../teams/solar-roof-group.yaml\nheld_on: 2026-11-03\nprevious: solar-2026-10-20.md\nnext_on: 2026-11-17\n---\n\n# Solar, 3 Nov\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- Nobody: the meeting was cancelled the week before, as the roof survey had not started.\n\n## What became of the last actions\n\n- Not read.\n\n## Agenda\n\n- Its items went to 17 November.\n\n## What was decided\n\n- Nothing.\n\n## What was asked of whom\n\n- Nothing.\n\n## Next meeting\n\n- 17 November.\n"
+        },
+        {
+          "path": "meetings/solar-2026-11-17.md",
+          "text": "---\nkind: meeting\ntitle: Solar, 17 Nov\nstatus: held\ngroup: ../teams/solar-roof-group.yaml\nheld_on: 2026-11-17\nquorum: reached\ndecisions:\n  - ../decisions/buy-panels-now.yaml\nactions:\n  - ../actions/three-quotes.yaml\nprevious: solar-2026-11-03.md\nnext_on: 2026-12-15\n---\n\n# Solar, 17 Nov\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- The five members. The quorum was reached.\n\n## What became of the last actions\n\n- School contract: doing.\n- Roof survey: doing.\n\n## Agenda\n\n1. The minutes of 20 October.\n2. The price of panels.\n\n## What was decided\n\n- The minutes of 20 October, approved.\n- Buy panels now, by agreement, to propose to the board.\n\n## What was asked of whom\n\n- Three quotes, of Works, by 12 December.\n\n## Next meeting\n\n- 15 December.\n"
+        },
+        {
+          "path": "teams/board.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\nname: Board\nemail: board@example.com\n"
+        },
+        {
+          "path": "teams/finance-committee.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\nname: Finance committee\nemail: finance-committee@example.com\n"
+        },
+        {
+          "path": "teams/solar-roof-group.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\nname: Solar roof group\nemail: solar-roof-group@example.com\n"
+        },
+        {
+          "path": "teams/treasury.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\nname: Treasury\nemail: treasury@example.com\n"
+        },
+        {
+          "path": "teams/volunteers.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\nname: Volunteers\nemail: volunteers@example.com\n"
+        },
+        {
+          "path": "teams/works.yaml",
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\nname: Works\nemail: works@example.com\n"
+        }
+      ],
+      "needs": [
+        "meetings"
+      ]
+    },
+    {
       "id": "operations",
       "title": "Operations",
       "description": "How a team keeps what the organisation runs going, kept as pages anyone may read: each incident with how badly it hurt and the team that leads it, the post-mortem that follows with the actions it gives, the runbooks that say how each operation is done, the exercises that try them before they are needed, the changes made by hand, each with its way back, and the plans that keep the organisation going if it loses something it cannot do without. It starts with a first runbook, post-mortem, exercise, change and continuity plan, each with its parts to fill in, and five pages on how the team works.",

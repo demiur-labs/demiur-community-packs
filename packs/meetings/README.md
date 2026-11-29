@@ -26,6 +26,24 @@ without reading every meeting.
   that names decisions, a decision of approved minutes still proposed, an action past its day and a next meeting that did not
   come, and changes nothing. The Studio runs neither.
 
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../meetings-example/), an energy cooperative that no organisation
+runs. Adding that example to a space adds this pack with it, for a demonstration.
+
+The space's home, with the meetings by date:
+
+![The space's home, with the meetings by date](../../previews/meetings/home.png)
+
+The meetings by date, on a timeline, with the group and the status of each. The first meeting, with no day, is listed under it:
+
+![The meetings by date, on a timeline](../../previews/meetings/meetings-by-date.png)
+
+The minutes still to approve, by group. The board keeps a column for each team of the space, in the order of their names, with
+or without minutes to approve:
+
+![The minutes to approve, as a board by group](../../previews/meetings/minutes-to-approve.png)
+
 ## What to do first
 
 1. Record each group that decides as a team of the space, and fill in the table of How a meeting is minuted: what each decides,

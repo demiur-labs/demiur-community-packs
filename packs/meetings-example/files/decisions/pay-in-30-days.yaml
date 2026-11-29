@@ -1,0 +1,8 @@
+# Made up for the meetings-example pack: no such organisation, group or person exists.
+title: Pay in 30 days
+status: proposed
+owner: ../teams/finance-committee.yaml
+context: >-
+  Two small suppliers waited more than sixty days for their invoices in October.
+decision: >-
+  The cooperative pays every invoice within thirty days of receiving it.

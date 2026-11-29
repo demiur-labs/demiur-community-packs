@@ -1,0 +1,7 @@
+# Made up for the meetings-example pack: no such organisation, group or person exists.
+title: Supplier terms
+status: open
+owner: ../teams/treasury.yaml
+due_on: 2027-01-15
+details: >-
+  List each supplier and when it was paid this year, and write to those paid late.

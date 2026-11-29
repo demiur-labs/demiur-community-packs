@@ -1,0 +1,8 @@
+# Made up for the meetings-example pack: no such organisation, group or person exists.
+title: Loan for roof 2
+status: proposed
+owner: ../teams/board.yaml
+context: >-
+  Members' shares pay for half of the second roof.
+decision: >-
+  The cooperative borrows the other half, over twelve years, from the bank with the lower rate.
