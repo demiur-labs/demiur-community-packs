@@ -12,7 +12,7 @@ informed: The head of support, the same morning
 cause: missing-rule
 correction: >-
   A reply now waits for a person's yes, whatever the agent asks, and its tests hold a case where the yes never comes.
-outcome: lowered
+outcome: kept
 decisions:
   - ../../decisions/yes-before-reply.yaml
 ---

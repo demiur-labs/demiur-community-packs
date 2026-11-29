@@ -46,5 +46,7 @@ Low, moderate, high and critical. Write here how the organisation tells one from
 - _How a level is raised: one at a time, after what was seen, and who agrees._
 - _When a level is lowered at once._
 
-The home of the space draws the agents by level and by class, and shades the cells where both are high. Where the shading
-starts is a number of the kind's own file: change it there to match the table above.
+The home of the space draws the agents by level across and by class up. It shades a cell by its place across times its place
+up: from 10, and darker from 15, such as N4 with a moderate class, or N2 with a critical one. Where the shading starts is set by
+the saved view Agents by autonomy and risk, `.demiur/views/agents-by-autonomy-and-risk.yaml`: change its `levels` there to
+match the tables above.

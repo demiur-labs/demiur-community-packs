@@ -58,6 +58,12 @@ Demiur's own referential for the governance of AI, which is written in French an
 structure, in English. It carries none of the referential's text: the tables that say what each class asks arrive empty, for
 the organisation to fill in.
 
+## Beside other packs
+
+- **Operations:** an agent incident is this pack's own, with the agent it names. Where an agent also stopped a system the
+  organisation runs, the operations pack records an incident too: link each page from the other, as neither kind names the
+  other.
+
 ## What it does not do
 
 - It reads no agent, no log and no running system: a line of the register is what a person wrote there, and a status is what
