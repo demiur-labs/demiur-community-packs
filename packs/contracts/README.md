@@ -11,7 +11,7 @@ organisation is bound by: a manager, an accountant, an auditor, a buyer. None of
 ## What it adds
 
 - **A kind of its own:** Contract, a page drawn as a board by status and on a timeline of terms, from the day each starts to
-  the day it ends.
+  the day it ends. A contract added by its name starts as a draft, unless another status is chosen with the name.
 - **Kinds it shares:** the Supplier the organisation buys from, with the Person to call there, and the Team that answers for a
   contract.
 - **Views:** on the space's home, the contracts by status, and the dates to decide by of those in force, on a timeline; in the
@@ -26,8 +26,8 @@ organisation is bound by: a manager, an accountant, an auditor, a buyer. None of
 ## What to do first
 
 1. Rename the first contract to one the organisation already has, the one whose end is nearest, and write its four parts.
-2. Give it who it is with, the team that answers for it, its status and the date to decide by: its page lists what it still
-   lacks to be ready.
+2. Give it who it is with, the team that answers for it and the date to decide by: its page lists what it still lacks to be
+   ready. Set its status to where the contract is today.
 3. Read How a contract is followed with whoever may sign for the organisation, and change it to how the organisation works.
 
 ## Suppliers the space already holds
@@ -41,6 +41,8 @@ contract holds the dates: leave that field empty, or take it out of the space's 
   their own words.
 - It is no place for a contract with an employee or with a private person: the history of a space keeps what was once written
   there.
+- It writes no page for a new contract: one added by its name starts empty, and the four parts of the first contract are
+  there to copy.
 - It works out no date. The date to decide by is the one a person recorded, and is theirs to set again once it has passed.
 - It tells nobody that a date is near: the timeline shows each date beside today's, and the skill lists those that have passed.
 - It adds the amounts as numbers: it knows no currency and no tax, and a contract with no amount adds nothing.
