@@ -1,0 +1,5 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+title: Restaurants data
+level: ../levels/database-standard.yaml
+holder_team: ../../teams/restaurants.yaml
+status: requested

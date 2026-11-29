@@ -59,14 +59,15 @@ not for a space a team keeps.
 `previews/<id>/` holds screenshots of a pack's views, drawn by the Studio with the records of its example, and the pack's README
 shows them. Nothing of `previews/` comes to a space, and the Studio neither reads it nor keeps a copy of it.
 
-| Pack                                  | Its example                                           | Its previews                                       |
-| ------------------------------------- | ----------------------------------------------------- | -------------------------------------------------- |
-| [`architecture`](packs/architecture/) | [`architecture-example`](packs/architecture-example/) | [`previews/architecture/`](previews/architecture/) |
-| [`product`](packs/product/)           | [`product-example`](packs/product-example/)           | [`previews/product/`](previews/product/)           |
-| [`spec-driven`](packs/spec-driven/)   | [`spec-driven-example`](packs/spec-driven-example/)   | [`previews/spec-driven/`](previews/spec-driven/)   |
-| [`scoping`](packs/scoping/)           | [`scoping-example`](packs/scoping-example/)           | [`previews/scoping/`](previews/scoping/)           |
-| [`inventory`](packs/inventory/)       | [`inventory-example`](packs/inventory-example/)       | [`previews/inventory/`](previews/inventory/)       |
-| [`interfaces`](packs/interfaces/)     | [`interfaces-example`](packs/interfaces-example/)     | [`previews/interfaces/`](previews/interfaces/)     |
+| Pack                                            | Its example                                                     | Its previews                                                 |
+| ----------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------ |
+| [`architecture`](packs/architecture/)           | [`architecture-example`](packs/architecture-example/)           | [`previews/architecture/`](previews/architecture/)           |
+| [`product`](packs/product/)                     | [`product-example`](packs/product-example/)                     | [`previews/product/`](previews/product/)                     |
+| [`spec-driven`](packs/spec-driven/)             | [`spec-driven-example`](packs/spec-driven-example/)             | [`previews/spec-driven/`](previews/spec-driven/)             |
+| [`scoping`](packs/scoping/)                     | [`scoping-example`](packs/scoping-example/)                     | [`previews/scoping/`](previews/scoping/)                     |
+| [`inventory`](packs/inventory/)                 | [`inventory-example`](packs/inventory-example/)                 | [`previews/inventory/`](previews/inventory/)                 |
+| [`interfaces`](packs/interfaces/)               | [`interfaces-example`](packs/interfaces-example/)               | [`previews/interfaces/`](previews/interfaces/)               |
+| [`service-catalogue`](packs/service-catalogue/) | [`service-catalogue-example`](packs/service-catalogue-example/) | [`previews/service-catalogue/`](previews/service-catalogue/) |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 

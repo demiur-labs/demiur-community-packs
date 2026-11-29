@@ -1,0 +1,13 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+name: File backups, basic
+rank: d1
+service: ../services/file-backups.md
+tier: basic
+status: closed
+availability: 99.0
+support_hours: business-hours
+first_response_hours: 8
+restore_hours: 48
+price: 20
+price_period: month
+includes: A copy each night of one shared folder. Made up for the example.

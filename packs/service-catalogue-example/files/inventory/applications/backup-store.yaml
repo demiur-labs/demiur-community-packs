@@ -1,0 +1,7 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+name: Backup store
+summary: The disks that keep each night's copy of the shared files. Made up for the example.
+status: retiring
+tier: standard
+owner: ../../teams/infrastructure.yaml
+retires_on: 2027-03-31

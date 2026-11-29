@@ -1,0 +1,13 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+name: Web hosting, premium
+rank: a3
+service: ../services/web-hosting.md
+tier: premium
+status: planned
+availability: 99.95
+support_hours: at-any-hour
+first_response_hours: 1
+restore_hours: 4
+price: 300
+price_period: month
+includes: A person to call at any hour. Made up for the example.

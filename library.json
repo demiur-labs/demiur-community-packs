@@ -1698,6 +1698,134 @@
       }
     },
     {
+      "id": "service-catalogue-example",
+      "title": "Service catalogue, a made-up example",
+      "description": "A made-up group of hotels drawn with the service-catalogue pack, for a demonstration or to see the pack filled before a team writes its own: five shared services in each status, seven levels across three tiers, seven agreements, the three applications that deliver the services and six teams. No such organisation, system or team exists. It needs the service-catalogue pack, and comes with it.",
+      "kinds": [
+        "offering",
+        "service-level",
+        "service-agreement"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "catalogue/agreements/finance-backups.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\ntitle: Finance backups\nlevel: ../levels/file-backups-basic.yaml\nholder_team: ../../teams/finance-office.yaml\nstatus: ending\nstarts_on: 2022-05-02\nreview_by: 2027-01-11\nends_on: 2027-03-31\n"
+        },
+        {
+          "path": "catalogue/agreements/franchise-data.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\ntitle: Franchise data\nlevel: ../levels/database-standard.yaml\nholder: A franchised hotel, made up for the example\nstatus: requested\nbeyond_the_level: The hotel would pay each quarter, not each month. Made up for the example.\n"
+        },
+        {
+          "path": "catalogue/agreements/reservations-calls.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\ntitle: Reservations calls\nlevel: ../levels/video-calls-standard.yaml\nholder_team: ../../teams/reservations.yaml\nstatus: requested\n"
+        },
+        {
+          "path": "catalogue/agreements/reservations-data.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\ntitle: Reservations data\nlevel: ../levels/database-premium.yaml\nholder_team: ../../teams/reservations.yaml\nstatus: active\nstarts_on: 2024-11-04\nreview_by: 2026-12-14\n"
+        },
+        {
+          "path": "catalogue/agreements/reservations-site.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\ntitle: Reservations site\nlevel: ../levels/web-hosting-standard.yaml\nholder_team: ../../teams/reservations.yaml\nstatus: active\nstarts_on: 2025-04-01\nreview_by: 2027-02-15\n"
+        },
+        {
+          "path": "catalogue/agreements/restaurants-data.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\ntitle: Restaurants data\nlevel: ../levels/database-standard.yaml\nholder_team: ../../teams/restaurants.yaml\nstatus: requested\n"
+        },
+        {
+          "path": "catalogue/agreements/restaurants-site.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\ntitle: Restaurants site\nlevel: ../levels/web-hosting-basic.yaml\nholder_team: ../../teams/restaurants.yaml\nstatus: ended\nstarts_on: 2023-06-05\nends_on: 2026-08-31\n"
+        },
+        {
+          "path": "catalogue/levels/database-premium.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Database, premium\nrank: b3\nservice: ../services/database.md\ntier: premium\nstatus: offered\navailability: 99.95\nsupport_hours: at-any-hour\nfirst_response_hours: 1\nrestore_hours: 4\nprice: 600\nprice_period: month\nincludes: A copy in a second site, and a person to call at any hour. Made up for the example.\n"
+        },
+        {
+          "path": "catalogue/levels/database-standard.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Database, standard\nrank: b2\nservice: ../services/database.md\ntier: standard\nstatus: offered\navailability: 99.9\nsupport_hours: extended-hours\nfirst_response_hours: 4\nrestore_hours: 8\nprice: 200\nprice_period: month\nincludes: A copy each night, kept for thirty days. Made up for the example.\n"
+        },
+        {
+          "path": "catalogue/levels/file-backups-basic.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: File backups, basic\nrank: d1\nservice: ../services/file-backups.md\ntier: basic\nstatus: closed\navailability: 99.0\nsupport_hours: business-hours\nfirst_response_hours: 8\nrestore_hours: 48\nprice: 20\nprice_period: month\nincludes: A copy each night of one shared folder. Made up for the example.\n"
+        },
+        {
+          "path": "catalogue/levels/video-calls-standard.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Video calls, standard\nrank: e2\nservice: ../services/video-calls.md\ntier: standard\nstatus: planned\navailability: 99.5\nsupport_hours: business-hours\nfirst_response_hours: 4\nrestore_hours: 8\nprice: 30\nprice_period: month\nincludes: One room set up in each hotel. Made up for the example.\n"
+        },
+        {
+          "path": "catalogue/levels/web-hosting-basic.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Web hosting, basic\nrank: a1\nservice: ../services/web-hosting.md\ntier: basic\nstatus: offered\navailability: 99.5\nsupport_hours: business-hours\nfirst_response_hours: 8\nrestore_hours: 24\nprice: 40\nprice_period: month\nincludes: One site, and a copy of it each night. Made up for the example.\n"
+        },
+        {
+          "path": "catalogue/levels/web-hosting-premium.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Web hosting, premium\nrank: a3\nservice: ../services/web-hosting.md\ntier: premium\nstatus: planned\navailability: 99.95\nsupport_hours: at-any-hour\nfirst_response_hours: 1\nrestore_hours: 4\nprice: 300\nprice_period: month\nincludes: A person to call at any hour. Made up for the example.\n"
+        },
+        {
+          "path": "catalogue/levels/web-hosting-standard.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Web hosting, standard\nrank: a2\nservice: ../services/web-hosting.md\ntier: standard\nstatus: offered\navailability: 99.9\nsupport_hours: extended-hours\nfirst_response_hours: 4\nrestore_hours: 8\nprice: 120\nprice_period: month\nincludes: A second server, and someone who answers in the evening. Made up for the example.\n"
+        },
+        {
+          "path": "catalogue/services/database.md",
+          "text": "---\nkind: offering\ntitle: Database\nrank: b\nstatus: offered\nowner: ../../teams/data-team.yaml\naudience: internal\nhow_to_ask: \"The data team's channel, #data-team\"\ndelivered_by:\n  - ../../inventory/applications/database-cluster.yaml\nnext_review: 2027-02-17\n---\n\n# Database\n\nMade up for the service-catalogue-example pack: no such organisation, system or team exists.\n\nA database the data team runs for another team: set up, copied each night, and kept up to date.\n\n## What it does not give\n\nThe data itself, and the queries that read it: those stay the holding team's.\n"
+        },
+        {
+          "path": "catalogue/services/fax-line.md",
+          "text": "---\nkind: offering\ntitle: Fax line\nrank: f\nstatus: withdrawn\nowner: ../../teams/service-desk.yaml\naudience: internal\nhow_to_ask: It may no longer be asked for\nwithdraws_on: 2026-06-30\n---\n\n# Fax line\n\nMade up for the service-catalogue-example pack: no such organisation, system or team exists.\n\nA fax number for each hotel, which ended on 30 June 2026 once no supplier sent a fax any more.\n\n## What it does not give\n\nNothing now: it has ended.\n"
+        },
+        {
+          "path": "catalogue/services/file-backups.md",
+          "text": "---\nkind: offering\ntitle: File backups\nrank: d\nstatus: withdrawing\nowner: ../../teams/infrastructure.yaml\naudience: internal\nhow_to_ask: The infrastructure team's request form\ndelivered_by:\n  - ../../inventory/applications/backup-store.yaml\nnext_review: 2027-01-13\nwithdraws_on: 2027-03-31\n---\n\n# File backups\n\nMade up for the service-catalogue-example pack: no such organisation, system or team exists.\n\nA copy each night of a team's shared folder, kept for thirty days. It ends on 31 March 2027, with the disks that hold it: each\nteam's files move to the group's shared drive, which keeps its own copies.\n\n## What it does not give\n\nA copy of a person's own computer.\n"
+        },
+        {
+          "path": "catalogue/services/video-calls.md",
+          "text": "---\nkind: offering\ntitle: Video calls\nrank: e\nstatus: planned\nowner: ../../teams/service-desk.yaml\naudience: internal\nhow_to_ask: Not yet, until the service desk says it may be asked for\n---\n\n# Video calls\n\nMade up for the service-catalogue-example pack: no such organisation, system or team exists.\n\nA room in each hotel set up for calls with the other hotels, and someone to call when it does not work.\n\n## What it does not give\n\nCalls with guests.\n"
+        },
+        {
+          "path": "catalogue/services/web-hosting.md",
+          "text": "---\nkind: offering\ntitle: Web hosting\nrank: a\nstatus: offered\nowner: ../../teams/infrastructure.yaml\naudience: partners\nhow_to_ask: The infrastructure team's request form\ndelivered_by:\n  - ../../inventory/applications/web-servers.yaml\nnext_review: 2027-01-20\n---\n\n# Web hosting\n\nMade up for the service-catalogue-example pack: no such organisation, system or team exists.\n\nA hotel's site, served from the group's web servers: set up, kept up to date, with its certificate renewed.\n\n## What it does not give\n\nThe pages themselves, and the photos on them: those stay the hotel's.\n"
+        },
+        {
+          "path": "inventory/applications/backup-store.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Backup store\nsummary: The disks that keep each night's copy of the shared files. Made up for the example.\nstatus: retiring\ntier: standard\nowner: ../../teams/infrastructure.yaml\nretires_on: 2027-03-31\n"
+        },
+        {
+          "path": "inventory/applications/database-cluster.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Database cluster\nsummary: Three database machines that answer as one. Made up for the example.\nstatus: live\ntier: critical\nowner: ../../teams/data-team.yaml\n"
+        },
+        {
+          "path": "inventory/applications/web-servers.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Web servers\nsummary: The machines that serve the hotels' sites. Made up for the example.\nstatus: live\ntier: critical\nowner: ../../teams/infrastructure.yaml\n"
+        },
+        {
+          "path": "teams/data-team.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Data team\nemail: data-team@example.com\nchannel: \"#data-team\"\n"
+        },
+        {
+          "path": "teams/finance-office.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Finance office\nemail: finance-office@example.com\nchannel: \"#finance-office\"\n"
+        },
+        {
+          "path": "teams/infrastructure.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Infrastructure\nemail: infrastructure@example.com\nchannel: \"#infrastructure\"\n"
+        },
+        {
+          "path": "teams/reservations.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Reservations\nemail: reservations@example.com\nchannel: \"#reservations\"\n"
+        },
+        {
+          "path": "teams/restaurants.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Restaurants\nemail: restaurants@example.com\nchannel: \"#restaurants\"\n"
+        },
+        {
+          "path": "teams/service-desk.yaml",
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\nname: Service desk\nemail: service-desk@example.com\nchannel: \"#service-desk\"\n"
+        }
+      ],
+      "needs": [
+        "service-catalogue"
+      ]
+    },
+    {
       "id": "spec-driven",
       "title": "Spec-driven development",
       "description": "What a product must do, kept as files a person and a coding agent both read: requirements, each with what makes it done and the files that prove it, the milestones they belong to, and the decisions and questions behind them. It starts with two milestones, for the team to rename.",

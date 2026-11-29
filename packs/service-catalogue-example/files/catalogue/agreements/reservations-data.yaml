@@ -1,0 +1,7 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+title: Reservations data
+level: ../levels/database-premium.yaml
+holder_team: ../../teams/reservations.yaml
+status: active
+starts_on: 2024-11-04
+review_by: 2026-12-14
