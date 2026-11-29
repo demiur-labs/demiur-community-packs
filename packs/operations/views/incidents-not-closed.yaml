@@ -1,0 +1,6 @@
+title: Incidents not closed, by severity
+kind: incident
+view: { type: board, group: severity, card: [status, owner] }
+filter: { status: [open, mitigated, resolved] }
+home: true
+rank: g

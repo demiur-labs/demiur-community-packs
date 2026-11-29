@@ -1,0 +1,70 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Incident
+description: >-
+  Something that went wrong with what the organisation runs, or nearly did: what stopped or did less, how badly, since when, and
+  which team leads the response until it is closed. One that was avoided is recorded too. Its page holds what was seen and what
+  was done, with the time of each, as facts.
+x-studio:
+  plural: Incidents
+  icon: events
+  folder: incidents
+  title: title
+  columns: [severity, status, started_on, owner]
+  page: true
+  ready:
+    - filled: severity
+    - filled: started_on
+    - filled: owner
+  views:
+    - { type: board, group: status, card: [severity, owner] }
+    - { type: timeline, start: started_on, end: resolved_on, card: [severity, owner] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Open while it goes on, mitigated once its effect is stopped or worked around, resolved once what made it happen is repaired,
+      closed once what follows from it is recorded.
+    enum: [open, mitigated, resolved, closed]
+  severity:
+    type: string
+    title: Severity
+    description: How much it hurt, or could have, as the space's own page on incidents says each level means.
+    enum: [minor, significant, major, critical]
+  started_on:
+    type: string
+    format: date
+    title: Started on
+    description: The day it started, where it is known; else the day someone saw it.
+  detected_on:
+    type: string
+    format: date
+    title: Seen on
+    description: The day someone saw it, where that is later than the day it started.
+  resolved_on:
+    type: string
+    format: date
+    title: Resolved on
+  owner:
+    type: string
+    title: Owner
+    description: The team that leads the response, and follows the incident until it is closed.
+    x-kind: team
+  applications:
+    type: array
+    title: Applications
+    description: What stopped or did less, each an application of the space.
+    items:
+      type: string
+      x-kind: application
+  reached:
+    type: string
+    title: Reached
+    description: Whether it stayed inside the organisation, reached customers or others outside, or exposed data.
+    enum: [internal, external, data-exposed]

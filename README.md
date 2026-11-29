@@ -14,7 +14,7 @@ The packs here are drafts: no team other than their author has used one yet.
 | Pack                                            | What it gives a space                                                                                                                  |
 | ----------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
 | [`product`](packs/product/)                     | A product kept as files: a vision, personas, a story map of activities and features, stories, releases, risks, decisions and questions |
-| [`architecture`](packs/architecture/)           | The components of a system, drawn as a graph on the space's home, the qualities it must keep and the decisions behind it               |
+| [`architecture`](packs/architecture/)           | The components of a system, drawn as a graph on the space's home, the qualities it must keep, and the designs and decisions behind it  |
 | [`spec-driven`](packs/spec-driven/)             | What a product must do, for a person and a coding agent to read: requirements, what proves each, milestones, decisions and questions   |
 | [`agent-governance`](packs/agent-governance/)   | The register of the AI agents an organisation runs: who answers for each, how far it acts alone, its guardrails, incidents and reviews |
 | [`interfaces`](packs/interfaces/)               | The APIs, events and data models a space describes: who owns each, who uses it, where it is in its life and what replaces it           |
@@ -22,6 +22,7 @@ The packs here are drafts: no team other than their author has used one yet.
 | [`contracts`](packs/contracts/)                 | What the organisation signed, as pages: with whom, who answers for each, what it amounts to in a year and the date to decide by        |
 | [`inventory`](packs/inventory/)                 | What the organisation runs and uses: its applications, what each depends on, its servers, domains and certificates, and who owns each  |
 | [`service-catalogue`](packs/service-catalogue/) | The services the organisation offers its people: who answers for each, its levels as tiers or plans, and who holds which level         |
+| [`operations`](packs/operations/)               | Incidents, the post-mortems that follow and their actions, runbooks and the exercises that try them, each page with its parts          |
 
 ## What the repository holds
 
