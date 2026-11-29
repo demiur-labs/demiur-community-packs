@@ -59,11 +59,15 @@ A record links the description it speaks of, or a place in it such as an operati
 that lead to it: the interface, and each consumer that declared using it. So before a change to an API is proposed, its page
 says who declared using it. The page of a proposal does not list them: the skill Who a change reaches does, for a coding agent.
 
-## Beside the Architecture pack
+## Beside other packs
 
-A component says what a part of the system uses and the APIs it offers. An interface says who answers for what is offered, who
-uses it and how long it lasts. A space may hold both packs: they link the same descriptions, and neither names a kind of the
-other.
+- **Architecture:** a component says what a part of the system uses and the APIs it offers. An interface says who answers for
+  what is offered, who uses it and how long it lasts. A space may hold both packs: they link the same descriptions, and neither
+  names a kind of the other.
+- **Policies:** an exception there sets aside a policy, for a time, as a waiver here sets aside a rule an interface is held to.
+  The two kinds have the same shape and stay apart: each names a kind of its own pack, and each pack comes alone.
+- **Inventory:** a consumer names who uses an interface in its own words, not as an application of the inventory, so that the
+  pack needs no other.
 
 ## What it does not do
 

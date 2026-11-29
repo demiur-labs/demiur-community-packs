@@ -96,7 +96,7 @@ its page is written while it runs.
 - **Inventory:** an incident and a runbook name the applications of the space, which the inventory keeps. With it, its skill What
   stopping it reaches lists the applications that depend on the one an incident stopped, and the teams to tell.
 - **Governance of AI agents:** an incident that an agent caused is an agent incident there, with the agent it names. Where it
-  also stopped a system, record it here too, and link each page from the other.
+  also stopped a system, record it here too, and link each page from the other in its text.
 - **Contracts:** where an incident came from a supplier, its page may link the contract that covers what was bought.
 
 ## What it does not do
