@@ -1679,6 +1679,85 @@
       }
     },
     {
+      "id": "policies-example",
+      "title": "Policies, a made-up example",
+      "description": "A made-up furniture workshop that sells online drawn with the policies pack, for a demonstration or to see the pack filled before a team writes its own: eight policies, in force, draft and retired, public and internal, each with its five parts, and four exceptions agreed to them, with the four teams that answer for them. No such organisation, team or person exists. It needs the policies pack, and comes with it.",
+      "kinds": [
+        "policy",
+        "exception"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "policies/delivery-times.md",
+          "text": "---\nkind: policy\ntitle: Delivery times\nstatus: in-force\nowner: ../teams/sales.yaml\napplies_to: Every customer who bought online, and the workshop that makes and sends the pieces\naudience: public\nin_force_since: 2025-01-06\nreviewed_on: 2025-12-15\nnext_review: 2026-12-15\n---\n\n# Delivery times\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\n## Why it exists\n\n- A customer plans around the day their furniture arrives. A day we cannot keep costs us more than a later day said plainly.\n\n## Who it applies to\n\n- Every order placed on the website, and the workshop and sales teams.\n\n## The rule\n\n- The website shows, for each piece, how many weeks it takes to make and send.\n- Sales tells the customer the day of delivery once the piece is made, at least five working days before.\n- Where a piece will be late, sales says so the day the workshop knows, with a new day.\n\n## When it cannot be followed\n\n- Where the carrier cannot keep its day, sales offers the customer the next free day, or their money back.\n\n## Who to ask\n\n- Sales, at sales@example.com.\n"
+        },
+        {
+          "path": "policies/exceptions/fair-cash.yaml",
+          "text": "# Made up for the policies-example pack: no such organisation, team or person exists.\ntitle: Fair cash\npolicy: ../expenses.md\nfor_whom: The sales team at the December trade fair\nreason: >-\n  The fair takes cash only. Expenses over 200 are agreed after, within a week.\nowner: ../../teams/sales.yaml\nstarts_on: 2026-12-01\nexpires_on: 2026-12-12\n"
+        },
+        {
+          "path": "policies/exceptions/label-printer-login.yaml",
+          "text": "# Made up for the policies-example pack: no such organisation, team or person exists.\ntitle: Shared login\npolicy: ../password-manager.md\nfor_whom: The workshop's label printer\nreason: >-\n  The label printer takes one password, shared by the workshop. It is replaced in January.\nowner: ../../teams/workshop.yaml\nstarts_on: 2026-10-01\nexpires_on: 2027-01-31\n"
+        },
+        {
+          "path": "policies/exceptions/sale-returns.yaml",
+          "text": "# Made up for the policies-example pack: no such organisation, team or person exists.\ntitle: Sale returns\npolicy: ../returns.md\nfor_whom: Orders of the November sale\nreason: >-\n  Many of these are gifts. They may be returned within 60 days of delivery, not 30.\nowner: ../../teams/sales.yaml\nstarts_on: 2026-11-20\nexpires_on: 2027-01-31\n"
+        },
+        {
+          "path": "policies/exceptions/two-apprentices.yaml",
+          "text": "# Made up for the policies-example pack: no such organisation, team or person exists.\ntitle: Two apprentices\npolicy: ../workshop-safety.md\nfor_whom: The two apprentices who started in September\nreason: >-\n  Their training at the large saw was on 30 September. They worked beside a trained colleague until then.\nowner: ../../teams/workshop.yaml\nstarts_on: 2026-09-01\nexpires_on: 2026-09-30\n"
+        },
+        {
+          "path": "policies/expenses.md",
+          "text": "---\nkind: policy\ntitle: Expenses\nstatus: in-force\nowner: ../teams/bookkeeping.yaml\napplies_to: Everyone who spends the workshop's money for their work\naudience: internal\nin_force_since: 2026-01-05\nreviewed_on: 2026-06-08\nnext_review: 2026-12-10\n---\n\n# Expenses\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\n## Why it exists\n\n- Money spent for the workshop should come back to whoever spent it, quickly, and be easy to find again at the year's end.\n\n## Who it applies to\n\n- Everyone who works for the workshop, and bookkeeping, who pays them back.\n\n## The rule\n\n- Each expense is entered in the expenses app within a month, with a photo of the receipt.\n- An expense over 200 is agreed by one's team lead before it is made.\n- Bookkeeping pays back on the 15th of each month what was entered before the 1st.\n\n## When it cannot be followed\n\n- A receipt that is lost: the person writes what it was for, and their team lead signs it.\n- Any other case: ask bookkeeping for an exception.\n\n## Who to ask\n\n- Bookkeeping, at bookkeeping@example.com.\n"
+        },
+        {
+          "path": "policies/offcuts-to-staff.md",
+          "text": "---\nkind: policy\ntitle: Offcuts to staff\nstatus: draft\nowner: ../teams/workshop.yaml\napplies_to: Everyone who works for the workshop\naudience: internal\n---\n\n# Offcuts to staff\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\n## Why it exists\n\n- Good offcuts of wood are thrown away each week. People of the workshop asked to take some home.\n\n## Who it applies to\n\n- Everyone who works for the workshop.\n\n## The rule\n\n- Offcuts in the green bin may be taken home, free, on Fridays.\n- Nothing else leaves the workshop without the workshop lead saying yes.\n\n## When it cannot be followed\n\n- To be written.\n\n## Who to ask\n\n- The workshop lead, at workshop@example.com.\n"
+        },
+        {
+          "path": "policies/paper-expenses.md",
+          "text": "---\nkind: policy\ntitle: Paper expenses\nstatus: retired\nowner: ../teams/bookkeeping.yaml\napplies_to: Everyone who spent the workshop's money for their work\naudience: internal\nin_force_since: 2021-02-01\nreviewed_on: 2025-06-02\nreplaced_by: expenses.md\n---\n\n# Paper expenses\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\n## Why it exists\n\n- Money spent for the workshop came back to whoever spent it, on a paper form.\n\n## Who it applies to\n\n- Everyone who worked for the workshop.\n\n## The rule\n\n- Each expense was written on the paper form, with the receipt stapled to it, and handed to bookkeeping each month.\n\n## When it cannot be followed\n\n- A lost receipt was written on the form, and signed by the team lead.\n\n## Who to ask\n\n- Bookkeeping. Retired on 5 January 2026: Expenses replaces it.\n"
+        },
+        {
+          "path": "policies/password-manager.md",
+          "text": "---\nkind: policy\ntitle: Password manager\nstatus: in-force\nowner: ../teams/admin.yaml\napplies_to: Everyone with an account of the workshop\naudience: internal\nin_force_since: 2025-05-12\nreviewed_on: 2025-11-17\nnext_review: 2026-11-20\n---\n\n# Password manager\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\n## Why it exists\n\n- A password written on paper or shared by message is a password someone else may read.\n\n## Who it applies to\n\n- Everyone with an account of the workshop, on the website, the accounts or the email.\n\n## The rule\n\n- Every password of the workshop is kept in the password manager admin gives, and nowhere else.\n- A password is shared through the password manager, never by email or chat.\n- Whoever leaves the workshop loses access on their last day.\n\n## When it cannot be followed\n\n- A machine that takes only one shared password: admin records it as an exception, until the machine is replaced.\n\n## Who to ask\n\n- Admin, at admin@example.com.\n"
+        },
+        {
+          "path": "policies/remote-work.md",
+          "text": "---\nkind: policy\ntitle: Remote work\nstatus: draft\nowner: ../teams/admin.yaml\napplies_to: The admin and sales teams\naudience: internal\n---\n\n# Remote work\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\n## Why it exists\n\n- People of admin and sales asked to work from home some days. Nothing says how today.\n\n## Who it applies to\n\n- The admin and sales teams. Not the workshop, whose work is at the bench.\n\n## The rule\n\n- Up to two days a week from home, agreed with one's team lead.\n- The days of the weekly meeting and of deliveries are in the workshop.\n\n## When it cannot be followed\n\n- To be written.\n\n## Who to ask\n\n- Admin, at admin@example.com.\n"
+        },
+        {
+          "path": "policies/returns.md",
+          "text": "---\nkind: policy\ntitle: Returns\nstatus: in-force\nowner: ../teams/sales.yaml\napplies_to: Every customer who bought online, and the sales team that answers them\naudience: public\nin_force_since: 2024-04-01\nreviewed_on: 2026-02-03\nnext_review: 2027-02-01\n---\n\n# Returns\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\n## Why it exists\n\n- A customer who changes their mind should know, before they buy, what it costs them to send a piece of furniture back.\n\n## Who it applies to\n\n- Every order placed on the website. Not pieces made to measure: those are agreed one by one.\n\n## The rule\n\n- A customer may return a piece within 30 days of its delivery, unused and in its packaging.\n- The workshop collects it; the customer pays the collection, as the website shows before they buy.\n- The money comes back within 14 days of the piece reaching the workshop.\n\n## When it cannot be followed\n\n- Where a piece arrives damaged, the customer writes to sales within 7 days, with a photo, and pays nothing.\n- Any other case: sales asks for an exception.\n\n## Who to ask\n\n- Sales, at sales@example.com.\n"
+        },
+        {
+          "path": "policies/workshop-safety.md",
+          "text": "---\nkind: policy\ntitle: Workshop safety\nstatus: in-force\nowner: ../teams/workshop.yaml\napplies_to: Everyone who enters the workshop, staff and visitors\naudience: internal\nin_force_since: 2023-09-04\nreviewed_on: 2026-01-19\nnext_review: 2027-01-20\n---\n\n# Workshop safety\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\n## Why it exists\n\n- The saws, the presses and the finishes can hurt. Nobody should learn that by an accident.\n\n## Who it applies to\n\n- Everyone who enters the workshop, staff and visitors. Not the office or the showroom.\n\n## The rule\n\n- Nobody uses a machine before the workshop lead has shown them how, and written it in the training list.\n- Goggles and ear protection at every machine, at all times.\n- A visitor stays with a member of the workshop, behind the yellow line.\n\n## When it cannot be followed\n\n- Someone who is not yet trained works beside someone who is, and does not start a machine. The workshop lead records it as an\n  exception, until their training.\n\n## Who to ask\n\n- The workshop lead, at workshop@example.com.\n"
+        },
+        {
+          "path": "teams/admin.yaml",
+          "text": "# Made up for the policies-example pack: no such organisation, team or person exists.\nname: Admin\nemail: admin@example.com\n"
+        },
+        {
+          "path": "teams/bookkeeping.yaml",
+          "text": "# Made up for the policies-example pack: no such organisation, team or person exists.\nname: Bookkeeping\nemail: bookkeeping@example.com\n"
+        },
+        {
+          "path": "teams/sales.yaml",
+          "text": "# Made up for the policies-example pack: no such organisation, team or person exists.\nname: Sales\nemail: sales@example.com\n"
+        },
+        {
+          "path": "teams/workshop.yaml",
+          "text": "# Made up for the policies-example pack: no such organisation, team or person exists.\nname: Workshop\nemail: workshop@example.com\n"
+        }
+      ],
+      "needs": [
+        "policies"
+      ]
+    },
+    {
       "id": "product",
       "title": "Product",
       "description": "A product kept as files: its vision, the people it is for, a story map of activities and features, stories, releases on a roadmap, iterations, the experiments that test what the team believes, the retrospectives that look back on its work, risks, decisions and questions. It starts with an empty vision, three activities, two releases, a first experiment and a first retrospective, for the team to rename.",
