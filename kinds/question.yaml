@@ -1,6 +1,7 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Question
-description: Something the team does not know yet and needs to. Its page holds what is known; once answered, a decision may follow.
+description: >-
+  Something the team does not know yet and needs to. Its page holds what is known; once answered, a decision may follow.
 x-studio:
   plural: Questions
   icon: document
