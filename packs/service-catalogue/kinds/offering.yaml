@@ -3,7 +3,8 @@ title: Offering
 description: >-
   A service the organisation offers its people, its customers or its partners, as a page anyone who reads the space may read: who
   answers for it, who it is for, how to ask for it, where it is in its life, the applications that deliver it and when it is next
-  reviewed. Its page says what it gives and what it does not, in the team's own words. Its levels are records of their own.
+  reviewed. Its page says what it gives, what it does not and what it asks of a team that holds it, in the team's own words. Its
+  levels are records of their own.
 x-studio:
   plural: Offerings
   icon: gear
@@ -12,11 +13,20 @@ x-studio:
   rank: rank
   columns: [status, owner, audience, next_review]
   page: true
+  parts:
+    - title: What it gives
+      hint: What a team that holds it gets, in a sentence or two.
+    - title: What it does not give
+      hint: What stays the holding team's, or is another service's, so that nobody counts on it.
+    - title: What it asks of a holder
+      hint: What a team does, gives or keeps to for it to work, such as an access, a notice before a change, or someone to reach.
   ready:
     - filled: owner
     - filled: audience
     - filled: how_to_ask
     - filled: next_review
+    - written: What it gives
+    - written: What it does not give
   views:
     - { type: timeline, start: next_review, end: withdraws_on, card: [owner, status] }
     - type: table

@@ -11,8 +11,8 @@ teams that hold its levels; and whoever asks what was promised to whom: a manage
 
 ## What it adds
 
-- **Kinds of its own:** Offering, one service as a page, drawn on a timeline of its reviews; Service level, one level of one
-  service, drawn as a board by service; Service agreement, who holds a level, drawn as a board by status.
+- **Kinds of its own:** Offering, one service as a page of three parts, drawn on a timeline of its reviews; Service level, one
+  level of one service, drawn as a board by service; Service agreement, who holds a level, drawn as a board by status.
 - **Kinds it shares:** the Team that owns a service or holds a level, and the Application that delivers a service, which brings
   the Server it runs on and its Supplier, with the Person to call there and the Location of a server.
 - **Views:** on the space's home, the catalogue, a map of the levels with the services across and the tiers down, and the services
@@ -61,6 +61,14 @@ A service's page lists its levels, and a level's page the agreements that hold i
 already chosen. A service or a level added by its name starts as planned, and an agreement as requested, unless another status is
 chosen with the name. A level's tier starts empty: it is a person's to choose.
 
+## The parts of a service
+
+A service's page is worth its parts: the same three headings in every one, What it gives, What it does not give and What it asks
+of a holder. The kind lists them, and a service added by its name starts with them below its properties, each with a line in
+italics that says what it holds, for a person to replace. Changing the parts of the kind changes the services added after, never
+one already written. A service is ready only once What it gives and What it does not give are written, as well as its owner, who
+it is for, how to ask for it and its next review. A part that holds nothing but its hint is not written.
+
 ## Tiers or plans
 
 A level belongs to one service, and states its own targets and its own price. Its tier lines it up with the levels of the other
@@ -96,6 +104,8 @@ private person.
 
 - It measures nothing: a target is what was promised, and nothing says whether it was met.
 - It bills nothing: a price is a number as it was written, in no currency and for its own period, and no view adds prices up.
+- It fills in no part of a service: one added by its name starts with its three parts, holding nothing but a line in italics that
+  says what each is for.
 - It takes no request: How to ask for it says where a request goes.
 - It tells nobody that a day is near: a timeline shows each day beside today's, and the skill lists those that have passed.
 - It follows no published framework for keeping services, and uses none of their words.
