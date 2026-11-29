@@ -441,6 +441,89 @@
       }
     },
     {
+      "id": "contracts-example",
+      "title": "Contracts, a made-up example",
+      "description": "A made-up bakery drawn with the contracts pack, for a demonstration or to see the pack filled before a team writes its own: nine contracts in each status, each a page with its four parts, the four suppliers they buy from and four teams. It holds no signed copy. No such organisation, system or team exists. It needs the contracts pack, and comes with it.",
+      "kinds": [
+        "contract",
+        "supplier"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "contracts/cafe-partnership.md",
+          "text": "---\nkind: contract\ntitle: Café partnership\ntype: partnership\nstatus: draft\ncounterparty: A café\nowner: ../teams/shops.yaml\n---\n\n# Café partnership\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it covers\n\n- A café that would sell the bakery's pastries, and the bakery the café's coffee in two shops.\n\n## What it asks of us\n\n- _Still being written with the café._\n\n## How it ends\n\n- _Still being written with the café._\n\n## Who to ask\n\n- The shops' lead here.\n"
+        },
+        {
+          "path": "contracts/flour-supply.md",
+          "text": "---\nkind: contract\ntitle: Flour supply\ntype: purchase\nstatus: in-force\ncounterparty: Flour mill\nsupplier: ../suppliers/flour-mill.yaml\nowner: ../teams/kitchen.yaml\nsigned_on: 2024-11-20\nstarts_on: 2025-01-01\nends_on: 2026-12-31\nrenewal: by-agreement\nnotice: None, as it ends unless both sides sign again\ndecide_by: 2026-12-10\nyearly_amount: 48000\nkept_at: The office's cupboard of signed contracts\n---\n\n# Flour supply\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it covers\n\n- The flour for every loaf, delivered to the kitchen each Monday, at a price fixed for the two years.\n\n## What it asks of us\n\n- An order by each Thursday for the next week, and payment within thirty days of each delivery.\n\n## How it ends\n\n- It ends on 31 December 2026 unless both sides sign a new one. The kitchen decides by 10 December whether to ask for one.\n\n## Who to ask\n\n- The kitchen's lead here, and the mill's sales desk.\n"
+        },
+        {
+          "path": "contracts/old-van-lease.md",
+          "text": "---\nkind: contract\ntitle: Old van lease\ntype: lease\nstatus: ended\ncounterparty: Van hire firm\nsupplier: ../suppliers/van-hire.yaml\nowner: ../teams/deliveries.yaml\nsigned_on: 2021-06-01\nstarts_on: 2021-07-01\nends_on: 2024-06-30\nrenewal: none\nyearly_amount: 12000\nkept_at: The office's cupboard of signed contracts\n---\n\n# Old van lease\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it covers\n\n- Two older vans, which went back to the firm when the van lease that replaced this one began.\n\n## What it asks of us\n\n- Nothing now: it ended on 30 June 2024.\n\n## How it ends\n\n- It ended on 30 June 2024.\n\n## Who to ask\n\n- The deliveries team here.\n"
+        },
+        {
+          "path": "contracts/recipe-secrecy.md",
+          "text": "---\nkind: contract\ntitle: Recipe secrecy\ntype: confidentiality\nstatus: draft\ncounterparty: A design agency\nowner: ../teams/office.yaml\n---\n\n# Recipe secrecy\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it covers\n\n- What a design agency would learn of the bakery's recipes while it draws the new packaging, kept between the two.\n\n## What it asks of us\n\n- To mark what is secret before the agency sees it.\n\n## How it ends\n\n- _To be agreed: how long after the work the secret is kept._\n\n## Who to ask\n\n- The office here.\n"
+        },
+        {
+          "path": "contracts/shop-insurance.md",
+          "text": "---\nkind: contract\ntitle: Shop insurance\ntype: insurance\nstatus: in-force\ncounterparty: Insurer\nsupplier: ../suppliers/insurer.yaml\nowner: ../teams/office.yaml\nsigned_on: 2026-01-12\nstarts_on: 2026-02-01\nends_on: 2027-01-31\nrenewal: automatic\nnotice: One month before the end, in writing\ndecide_by: 2026-12-31\nyearly_amount: 6200\nkept_at: The office's cupboard of signed contracts\n---\n\n# Shop insurance\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it covers\n\n- The four shops and the kitchen, their ovens and what is in them, against fire, water and theft.\n\n## What it asks of us\n\n- One payment a year, and a word to the insurer within a week of any damage.\n\n## How it ends\n\n- It goes on for another year by itself, unless the office says no by 31 December.\n\n## Who to ask\n\n- The office here, and the insurer's agent for the shops.\n"
+        },
+        {
+          "path": "contracts/shop-lease.md",
+          "text": "---\nkind: contract\ntitle: Shop lease\ntype: lease\nstatus: in-force\ncounterparty: The east shop's landlord\nowner: ../teams/shops.yaml\nsigned_on: 2022-03-01\nstarts_on: 2022-04-01\nends_on: 2028-03-31\nrenewal: by-agreement\nnotice: Six months before the end, by registered letter\ndecide_by: 2027-05-07\nyearly_amount: 36000\nkept_at: The office's cupboard of signed contracts\n---\n\n# Shop lease\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it covers\n\n- The east shop: its counter, its back room and its cellar.\n\n## What it asks of us\n\n- Rent each quarter, and the shop kept as it was let, but for wear.\n\n## How it ends\n\n- It ends on 31 March 2028. The shops team reads it again with the landlord by 7 May 2027, to know whether to ask for a new\n  one before the notice runs.\n\n## Who to ask\n\n- The shops' lead here, and the landlord's agent.\n"
+        },
+        {
+          "path": "contracts/supermarket-sale.md",
+          "text": "---\nkind: contract\ntitle: Supermarket sale\ntype: sale\nstatus: ending\ncounterparty: A supermarket\nowner: ../teams/kitchen.yaml\nsigned_on: 2025-03-14\nstarts_on: 2025-04-01\nends_on: 2027-03-31\nrenewal: automatic\nnotice: Three months before the end, in writing\nyearly_amount: 22000\nkept_at: The office's cupboard of signed contracts\n---\n\n# Supermarket sale\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it covers\n\n- Forty loaves a day for a supermarket near the kitchen, delivered before seven.\n\n## What it asks of us\n\n- Each day's loaves on time, and a credit for those that arrive late.\n\n## How it ends\n\n- The supermarket gave notice in October 2026: it ends on 31 March 2027.\n\n## Who to ask\n\n- The kitchen's lead here, and the supermarket's buyer for bread.\n"
+        },
+        {
+          "path": "contracts/till-software.md",
+          "text": "---\nkind: contract\ntitle: Till software\ntype: purchase\nstatus: ending\ncounterparty: Till maker\nsupplier: ../suppliers/till-maker.yaml\nowner: ../teams/shops.yaml\nsigned_on: 2023-02-10\nstarts_on: 2023-03-01\nends_on: 2027-02-28\nrenewal: automatic\nnotice: Two months before the end, by email\ndecide_by: 2026-11-30\nyearly_amount: 3600\nkept_at: The office's cupboard of signed contracts\n---\n\n# Till software\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it covers\n\n- The software of the four shops' tills, and its updates.\n\n## What it asks of us\n\n- A payment each year, in March.\n\n## How it ends\n\n- The shops team gave notice in November 2026: it ends on 28 February 2027, once the new tills are in.\n\n## Who to ask\n\n- The shops' lead here, and the till maker's support desk.\n"
+        },
+        {
+          "path": "contracts/van-lease.md",
+          "text": "---\nkind: contract\ntitle: Van lease\ntype: lease\nstatus: in-force\ncounterparty: Van hire firm\nsupplier: ../suppliers/van-hire.yaml\nowner: ../teams/deliveries.yaml\nsigned_on: 2024-06-03\nstarts_on: 2024-07-01\nends_on: 2027-06-30\nrenewal: automatic\nnotice: Three months before the end, in writing\ndecide_by: 2027-03-31\nyearly_amount: 14400\nreplaces: old-van-lease.md\nkept_at: The office's cupboard of signed contracts\n---\n\n# Van lease\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it covers\n\n- Two delivery vans, serviced by the firm each spring, with a third van lent while one is in the garage.\n\n## What it asks of us\n\n- A payment each month, and no more than 30,000 kilometres a year for each van.\n\n## How it ends\n\n- It goes on by itself for a year at a time, unless the deliveries team says no by 31 March 2027.\n\n## Who to ask\n\n- The deliveries team here, and the firm's desk for leases.\n"
+        },
+        {
+          "path": "suppliers/flour-mill.yaml",
+          "text": "# Made up for the contracts-example pack: no such organisation, system or team exists.\nname: Flour mill\nprovides: The flour for every loaf, delivered each week.\nowner: ../teams/kitchen.yaml\nnotes: Made up for the example.\n"
+        },
+        {
+          "path": "suppliers/insurer.yaml",
+          "text": "# Made up for the contracts-example pack: no such organisation, system or team exists.\nname: Insurer\nprovides: The insurance of the four shops and the kitchen.\nowner: ../teams/office.yaml\nnotes: Made up for the example.\n"
+        },
+        {
+          "path": "suppliers/till-maker.yaml",
+          "text": "# Made up for the contracts-example pack: no such organisation, system or team exists.\nname: Till maker\nprovides: The software of the shops' tills.\nowner: ../teams/shops.yaml\nnotes: Made up for the example.\n"
+        },
+        {
+          "path": "suppliers/van-hire.yaml",
+          "text": "# Made up for the contracts-example pack: no such organisation, system or team exists.\nname: Van hire firm\nprovides: The two delivery vans, with their servicing.\nowner: ../teams/deliveries.yaml\nnotes: Made up for the example.\n"
+        },
+        {
+          "path": "teams/deliveries.yaml",
+          "text": "# Made up for the contracts-example pack: no such organisation, system or team exists.\nname: Deliveries\nemail: deliveries@example.com\nchannel: \"#deliveries\"\n"
+        },
+        {
+          "path": "teams/kitchen.yaml",
+          "text": "# Made up for the contracts-example pack: no such organisation, system or team exists.\nname: Kitchen\nemail: kitchen@example.com\nchannel: \"#kitchen\"\n"
+        },
+        {
+          "path": "teams/office.yaml",
+          "text": "# Made up for the contracts-example pack: no such organisation, system or team exists.\nname: Office\nemail: office@example.com\nchannel: \"#office\"\n"
+        },
+        {
+          "path": "teams/shops.yaml",
+          "text": "# Made up for the contracts-example pack: no such organisation, system or team exists.\nname: Shops\nemail: shops@example.com\nchannel: \"#shops\"\n"
+        }
+      ],
+      "needs": [
+        "contracts"
+      ]
+    },
+    {
       "id": "interfaces",
       "title": "Interfaces",
       "description": "A catalogue of the interfaces a space describes, its APIs, its events and its data models: who owns each, who it is for, where it is in its life and what replaces it, with those who use it and what they use of it, and the rules the team agreed not to hold one to for a time. Each record links the descriptions the space already holds.",
