@@ -1,0 +1,6 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Courier app
+interface: ../catalogue/booking-api-v2.yaml
+team: ../../teams/parcels.yaml
+status: active
+since: 2026-08-03

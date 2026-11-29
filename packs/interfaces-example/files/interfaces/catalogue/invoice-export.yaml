@@ -1,0 +1,6 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Invoice export
+summary: The month's invoices of a partner, as one file its accounts can read. Made up for the example.
+owner: ../../teams/billing.yaml
+audience: partner
+status: design

@@ -1,0 +1,5 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Customer emails
+interface: ../catalogue/parcel-events.yaml
+team: ../../teams/tracking.yaml
+status: planned

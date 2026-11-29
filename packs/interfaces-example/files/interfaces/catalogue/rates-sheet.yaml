@@ -1,0 +1,9 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Rates sheet
+summary: The prices, sent to partners as a spreadsheet each quarter. The Rates API replaced it. Made up for the example.
+owner: ../../teams/billing.yaml
+audience: partner
+status: retired
+deprecated_on: 2025-10-01
+retires_on: 2026-03-31
+replaced_by: rates-api.yaml

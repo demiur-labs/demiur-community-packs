@@ -1,0 +1,6 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Garden shop
+interface: ../catalogue/booking-api-v1.yaml
+team: ../../teams/partner-desk.yaml
+status: moving
+since: 2023-05-02

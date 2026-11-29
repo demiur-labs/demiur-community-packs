@@ -1,0 +1,6 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Tracking API
+summary: Says where a parcel is, from its number, to anyone who holds it. Made up for the example.
+owner: ../../teams/tracking.yaml
+audience: public
+status: published

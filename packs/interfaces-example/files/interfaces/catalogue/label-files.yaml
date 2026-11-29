@@ -1,0 +1,11 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Label files
+summary: >-
+  A folder where a depot's printers fetch each label as a file. Booking API v2 returns the label instead. Made up for the
+  example.
+owner: ../../teams/parcels.yaml
+audience: internal
+status: deprecated
+deprecated_on: 2026-11-02
+retires_on: 2027-02-26
+replaced_by: booking-api-v2.yaml

@@ -1,0 +1,10 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+title: v1 keeps no examples
+interface: ../catalogue/booking-api-v1.yaml
+rule: Every operation has an example
+reason: >-
+  Booking API v1 retires at the end of March, and its partners are moving to v2. Examples are written for v2 alone. The waiver
+  ends with v1. Made up for the example.
+owner: ../../teams/parcels.yaml
+starts_on: 2026-10-01
+expires_on: 2027-03-31
