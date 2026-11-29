@@ -12,6 +12,7 @@ first: its folder, its fields and their titles are what the space expects, and t
 
 - The rule, in the person's own words, and what goes wrong without it.
 - Who must follow it.
+- Whether anyone may read it, such as customers, or the organisation's people alone.
 - The team that answers for it, as a record of the space's teams.
 
 Ask for what is missing. Do not invent a rule, a number, a delay or an owner, and do not take one from a law, a standard or
@@ -60,6 +61,8 @@ The example is made up: no such organisation or policy exists.
 
 - `owner` is the path of the team's record, from the policy's own folder. Read the space's kind Team for where its records are.
 - `status` is always `draft`: a person says when a policy is in force.
+- `audience` is `public` where anyone may read it, `internal` where the organisation's people alone do. Leave it out where the
+  person did not say.
 - `in_force_since`, `reviewed_on` and `next_review` are left out. Say that the policy is not ready without a date of review.
 - Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings, each short, in the person's
   words. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.

@@ -44,11 +44,20 @@ The next reviews of the policies in force, on a timeline. One is past:
    lacks to be ready.
 3. Read How a policy changes with whoever approves a change, and change it to how the organisation works.
 
+## The parts of a policy
+
+A policy is worth its parts: the same five headings in every one, from why it exists to who to ask. The kind lists them, and a
+policy added by its name starts with them below its properties, each with a line in italics that says what it holds, for a
+person to replace. Changing the parts of the kind changes the policies added after, never one already written. A policy is ready
+only once Why it exists and The rule are written, as well as its owner, who it applies to and its next review. A part that holds
+nothing but its hint is not written.
+
 ## Pages the space already holds
 
 A page becomes a policy once the properties at its top say `kind: policy`, wherever it is kept. It is then held to the kind: it
-needs a `title` among its properties, a status among the three, and its owner as a team of the space. Until it has them, the
-space's health page lists it with what it lacks, and the board shows it apart from the three statuses.
+needs a `title` among its properties and a status among the three. Until it has them, the space's health page lists it with
+what it lacks, and the board shows it apart from the three statuses. Its owner, who it applies to, its next review and two of
+its parts are what makes it ready: the page of the policy lists those it still lacks, and the health page does not.
 
 ## What it does not do
 

@@ -1,8 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Exception
 description: >-
-  A policy set aside for someone, for a time: which policy, for whom, why, and until when. Who asked and who agreed are those of
-  the proposal that added it. Nothing enforces it: it says what was agreed.
+  A policy set aside for someone, for a time: which policy, for whom, why, who asked, and until when. Who agreed is the one who
+  accepted the proposal that added it. Nothing enforces it: it says what was agreed.
 x-studio:
   plural: Exceptions
   icon: document
