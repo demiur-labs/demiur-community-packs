@@ -569,6 +569,132 @@
       }
     },
     {
+      "id": "inventory-example",
+      "title": "Inventory, a made-up example",
+      "description": "A made-up maker of bicycles drawn with the inventory pack, for a demonstration or to see the pack filled before a team writes its own: nine applications in each status, what each depends on, four servers, one domain, four certificates, five suppliers and four teams. No such organisation, system or team exists. It needs the inventory pack, and comes with it.",
+      "kinds": [
+        "application",
+        "server",
+        "domain",
+        "certificate",
+        "supplier"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "inventory/applications/accounting.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Accounting\nsummary: >-\n  The ledgers, the invoices and what the card processor pays out. Its vendor stops it at the end of 2027, and Finance is\n  choosing the one that follows. Made up for the example.\nstatus: retiring\ntier: standard\nowner: ../../teams/finance.yaml\nsupplier: ../../suppliers/accounts-vendor.yaml\ndepends_on:\n  - card-payments.yaml\nretires_on: 2027-12-31\n"
+        },
+        {
+          "path": "inventory/applications/card-payments.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Card payments\nsummary: Takes a card payment for an order, bought as a service. Made up for the example.\nstatus: live\ntier: critical\nowner: ../../teams/finance.yaml\nsupplier: ../../suppliers/card-processor.yaml\n"
+        },
+        {
+          "path": "inventory/applications/delivery-tracker.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Delivery tracker\nsummary: Tells a customer where their bicycle is, from the warehouse to their door. Made up for the example.\nstatus: planned\ntier: standard\nowner: ../../teams/warehouse.yaml\ndepends_on:\n  - stock.yaml\n  - email.yaml\nruns_on:\n  - ../servers/web-01.yaml\n"
+        },
+        {
+          "path": "inventory/applications/email.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Email\nsummary: Mail and calendars for every person, bought as a service. Made up for the example.\nstatus: live\ntier: standard\nowner: ../../teams/it-desk.yaml\nsupplier: ../../suppliers/mail-provider.yaml\n"
+        },
+        {
+          "path": "inventory/applications/old-intranet.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Old intranet\nsummary: The pages each team kept on a machine in the office. The team wiki replaces it. Made up for the example.\nstatus: retiring\ntier: internal\nowner: ../../teams/it-desk.yaml\nruns_on:\n  - ../servers/intranet-01.yaml\nretires_on: 2027-03-31\n"
+        },
+        {
+          "path": "inventory/applications/old-web-shop.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Old web shop\nsummary: The shop before the present one. It stopped once every order had moved. Made up for the example.\nstatus: retired\ntier: standard\nowner: ../../teams/online.yaml\nretires_on: 2026-06-30\n"
+        },
+        {
+          "path": "inventory/applications/stock.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Stock\nsummary: What the warehouse holds, part by part, and what is reserved for an order. Made up for the example.\nstatus: live\ntier: critical\nowner: ../../teams/warehouse.yaml\nruns_on:\n  - ../servers/db-01.yaml\n"
+        },
+        {
+          "path": "inventory/applications/team-wiki.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Team wiki\nsummary: The pages each team keeps, once the old intranet has stopped. Made up for the example.\nstatus: planned\ntier: internal\nowner: ../../teams/it-desk.yaml\ndepends_on:\n  - email.yaml\nruns_on:\n  - ../servers/web-01.yaml\n"
+        },
+        {
+          "path": "inventory/applications/web-shop.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Web shop\nsummary: The pages where a person chooses a bicycle and pays for it. Made up for the example.\nstatus: live\ntier: critical\nowner: ../../teams/online.yaml\ndepends_on:\n  - stock.yaml\n  - card-payments.yaml\nruns_on:\n  - ../servers/web-01.yaml\n"
+        },
+        {
+          "path": "inventory/certificates/intranet.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Intranet\nhosts:\n  - intranet.example.com\ndomain: ../domains/example-com.yaml\nissuer: A made-up authority\nrenewal: by-hand\nexpires_on: 2026-12-18\nowner: ../../teams/it-desk.yaml\napplications:\n  - ../applications/old-intranet.yaml\n"
+        },
+        {
+          "path": "inventory/certificates/shop-and-site.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Shop and site\nhosts:\n  - www.example.com\n  - shop.example.com\ndomain: ../domains/example-com.yaml\nissuer: A made-up authority\nrenewal: automatic\nrenewed_by: The hosting company's tool\nowner: ../../teams/online.yaml\napplications:\n  - ../applications/web-shop.yaml\n"
+        },
+        {
+          "path": "inventory/certificates/stock-api.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Stock API\nhosts:\n  - stock.example.com\ndomain: ../domains/example-com.yaml\nissuer: A made-up authority\nrenewal: by-hand\nexpires_on: 2027-04-16\nowner: ../../teams/warehouse.yaml\napplications:\n  - ../applications/stock.yaml\n"
+        },
+        {
+          "path": "inventory/certificates/warehouse-vpn.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Warehouse VPN\nhosts:\n  - vpn.example.com\ndomain: ../domains/example-com.yaml\nissuer: A made-up authority\nrenewal: by-hand\nexpires_on: 2027-02-26\nowner: ../../teams/it-desk.yaml\n"
+        },
+        {
+          "path": "inventory/domains/example-com.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: example.com\nregistrar: ../../suppliers/domain-registrar.yaml\nzone_served_by: ../../suppliers/hosting-company.yaml\nowner: ../../teams/it-desk.yaml\nexpires_on: 2027-08-14\nrenewal: automatic\napplications:\n  - ../applications/web-shop.yaml\n  - ../applications/email.yaml\n  - ../applications/old-intranet.yaml\nnotes: The one domain of the example, reserved for documentation. Made up for the example.\n"
+        },
+        {
+          "path": "inventory/servers/db-01.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: db-01\nhostname: db-01.example.com\nenvironment: production\ncores: 8\nmemory_gb: 64\nvirtual: false\ncommissioned: 2023-09-11\nsupport_ends: 2027-09-30\nowner: ../../teams/it-desk.yaml\nlocation:\n  site: Warehouse\n  room: Rack 2\ndisks:\n  - mount: /data\n    size_gb: 2000\nnotes: The stock's database. Made up for the example.\n"
+        },
+        {
+          "path": "inventory/servers/intranet-01.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: intranet-01\nhostname: intranet-01.example.com\nenvironment: production\ncores: 2\nmemory_gb: 8\nvirtual: false\ncommissioned: 2019-05-06\nsupport_ends: 2027-03-31\nowner: ../../teams/it-desk.yaml\nlocation:\n  site: Head office\n  room: Cupboard B\nnotes: Switched off once the old intranet has stopped. Made up for the example.\n"
+        },
+        {
+          "path": "inventory/servers/staging-01.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: staging-01\nhostname: staging-01.example.com\nenvironment: staging\ncores: 4\nmemory_gb: 16\nvirtual: true\ncommissioned: 2024-03-04\nsupport_ends: 2028-03-31\nowner: ../../teams/online.yaml\nsupplier: ../../suppliers/hosting-company.yaml\nnotes: Where the web shop is tried before it goes out. Made up for the example.\n"
+        },
+        {
+          "path": "inventory/servers/web-01.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: web-01\nhostname: web-01.example.com\nenvironment: production\ncores: 4\nmemory_gb: 16\nvirtual: true\ncommissioned: 2024-03-04\nsupport_ends: 2028-03-31\nowner: ../../teams/it-desk.yaml\nsupplier: ../../suppliers/hosting-company.yaml\n"
+        },
+        {
+          "path": "suppliers/accounts-vendor.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Accounts vendor\nprovides: The accounting software, as a service.\nowner: ../teams/finance.yaml\ncontract_ends: 2027-12-31\nnotes: Made up for the example.\n"
+        },
+        {
+          "path": "suppliers/card-processor.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Card processor\nprovides: Takes card payments for the web shop, as a service.\nowner: ../teams/finance.yaml\ncontract_ends: 2027-06-30\nnotes: Made up for the example.\n"
+        },
+        {
+          "path": "suppliers/domain-registrar.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Domain registrar\nprovides: Holds the registration of example.com.\nowner: ../teams/it-desk.yaml\nnotes: Made up for the example.\n"
+        },
+        {
+          "path": "suppliers/hosting-company.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Hosting company\nprovides: Hosts the virtual machines of the web shop, and serves the zone of example.com.\nowner: ../teams/it-desk.yaml\ncontract_ends: 2028-03-31\nnotes: Made up for the example.\n"
+        },
+        {
+          "path": "suppliers/mail-provider.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Mail provider\nprovides: Email and calendars for every person, as a service.\nowner: ../teams/it-desk.yaml\ncontract_ends: 2027-01-31\nnotes: Made up for the example.\n"
+        },
+        {
+          "path": "teams/finance.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Finance\nemail: finance@example.com\nchannel: \"#finance\"\n"
+        },
+        {
+          "path": "teams/it-desk.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: IT desk\nemail: it-desk@example.com\nchannel: \"#it-desk\"\n"
+        },
+        {
+          "path": "teams/online.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Online\nemail: online@example.com\nchannel: \"#online\"\n"
+        },
+        {
+          "path": "teams/warehouse.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Warehouse\nemail: warehouse@example.com\nchannel: \"#warehouse\"\n"
+        }
+      ],
+      "needs": [
+        "inventory"
+      ]
+    },
+    {
       "id": "meetings",
       "title": "Meetings",
       "description": "The minutes of the groups that decide for the organisation, such as a board, a committee or a steering group, kept as pages anyone allowed may read: when each group met, whether enough of its members took part, what it decided, as decisions, and what it asked of whom, as actions. It starts with a first meeting to rename and a page on how a meeting is minuted.",
