@@ -7,7 +7,7 @@ x-studio:
   folder: risks
   title: title
   rank: rank
-  columns: [likelihood, impact, roam, owner]
+  columns: [type, likelihood, impact, roam, owner]
   ready:
     - filled: likelihood
     - filled: impact
@@ -16,6 +16,7 @@ x-studio:
   views:
     - { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner] }
     - { type: board, group: roam, card: [owner] }
+    - { type: board, title: By type, group: type, card: [owner, roam] }
     - type: table
 type: object
 required: [title]
@@ -26,6 +27,13 @@ properties:
   rank:
     type: string
     title: Place
+  type:
+    type: string
+    title: Type
+    description: >-
+      Where it comes from. Business for the market and the money, people for the team and those it depends on, technical for what
+      is built and run, schedule for dates.
+    enum: [business, people, technical, schedule]
   likelihood:
     type: integer
     title: Likelihood

@@ -7,7 +7,7 @@ x-studio:
   folder: product/stories
   title: title
   rank: rank
-  columns: [feature, persona, status, points]
+  columns: [feature, persona, iteration, status, points]
   page: true
   ready:
     - filled: want
@@ -15,6 +15,7 @@ x-studio:
     - filled: points
   views:
     - { type: board, group: status, sum: points, card: [feature, points] }
+    - { type: board, title: By iteration, group: iteration, sum: points, card: [feature, points, status] }
     - type: table
 type: object
 required: [title, status]
@@ -33,6 +34,11 @@ properties:
     type: string
     title: As
     x-kind: persona
+  iteration:
+    type: string
+    title: Iteration
+    description: The iteration the team plans it in. Empty until it is planned.
+    x-kind: iteration
   want:
     type: string
     title: I want

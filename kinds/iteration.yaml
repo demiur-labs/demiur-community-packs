@@ -1,0 +1,52 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Iteration
+description: >-
+  A stretch of days the team plans together and ends on something to show. A story names the iteration it is planned in, and
+  the stories of each are a column of a board.
+x-studio:
+  plural: Iterations
+  icon: tag
+  folder: product/iterations
+  title: title
+  rank: rank
+  columns: [starts, ends, goal, capacity]
+  ready:
+    - filled: starts
+    - filled: ends
+    - filled: goal
+    - pointedBy: { kind: story, field: iteration }
+  views:
+    - { type: timeline, start: starts, end: ends, card: [goal, capacity] }
+    - type: table
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  rank:
+    type: string
+    title: Place
+  starts:
+    type: string
+    format: date
+    title: Starts
+  ends:
+    type: string
+    format: date
+    title: Ends
+  goal:
+    type: string
+    title: Goal
+    x-studio:
+      long: true
+  capacity:
+    type: integer
+    title: Capacity
+    description: The points the team thinks it can finish, to read beside what the board of stories adds up.
+    minimum: 0
+    maximum: 1000
+  win:
+    type: string
+    title: Win to celebrate
+    description: What the team shows, and marks together, at its end.

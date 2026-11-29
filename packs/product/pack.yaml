@@ -1,5 +1,6 @@
 title: Product
 description: >-
-  A product kept as files: its vision, the people it is for, a story map of activities and features, stories, releases,
-  risks, decisions and questions. It starts with an empty vision, three activities and two releases, for the team to rename.
-kinds: [vision, persona, activity, feature, story, release, risk, decision, question]
+  A product kept as files: its vision, the people it is for, a story map of activities and features, stories, releases on a
+  roadmap, iterations, risks, decisions and questions. It starts with an empty vision, three activities and two releases, for
+  the team to rename.
+kinds: [vision, persona, activity, feature, story, release, iteration, risk, decision, question]

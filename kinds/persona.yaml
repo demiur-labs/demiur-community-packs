@@ -1,6 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Persona
-description: Someone the product is made for, as the team pictures them. Its page tells their day; its fields what they want and what gets in their way.
+description: >-
+  Someone the product is made for, as the team pictures them. Its page tells their day; its fields what they want, where they
+  meet the product and what gets in their way. Its sheet is one page to print or to show.
 x-studio:
   plural: Personas
   icon: person
@@ -14,6 +16,10 @@ x-studio:
     - pointedBy: { kind: story, field: persona }
   views:
     - { type: gallery, summary: job, card: [segment] }
+    - type: canvas
+      title: Sheets
+      areas: [segment, job, context, uses, goals, frustrations, influences, quote]
+      grid: 4
     - type: table
 type: object
 required: [name]
@@ -27,6 +33,16 @@ properties:
   job:
     type: string
     title: What they do
+  context:
+    type: string
+    title: Their context
+    description: Where and when they meet the product, and with what. The place, the device, the time they have.
+    x-studio:
+      long: true
+  uses:
+    type: array
+    title: What they use it for
+    items: { type: string }
   goals:
     type: array
     title: Goals
@@ -35,3 +51,12 @@ properties:
     type: array
     title: Frustrations
     items: { type: string }
+  influences:
+    type: array
+    title: What influences them
+    description: Who or what they listen to before they choose.
+    items: { type: string }
+  quote:
+    type: string
+    title: In their words
+    description: One sentence they could have said.
