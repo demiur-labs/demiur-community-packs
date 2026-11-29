@@ -1,0 +1,6 @@
+# Made up for the product-example pack: no such organisation, product or team exists.
+title: Old phone tests
+status: open
+owner: ../teams/mobile.yaml
+due_on: 2026-12-11
+details: Try each story on two phones at least four years old before it is called done, and say on the story which ones.

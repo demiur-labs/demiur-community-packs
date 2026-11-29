@@ -1,0 +1,8 @@
+# Made up for the product-example pack: no such organisation, product or team exists.
+title: Iteration 4
+rank: d
+starts: 2026-11-16
+ends: 2026-11-27
+goal: A reader finds a book by its title, and stays signed in.
+capacity: 10
+win: Search by title, shown on a phone to the whole bookshop

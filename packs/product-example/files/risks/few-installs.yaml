@@ -1,0 +1,13 @@
+# Made up for the product-example pack: no such organisation, product or team exists.
+title: Few installs
+rank: n
+type: business
+likelihood: 3
+impact: 5
+roam: owned
+owner: ../teams/marketing.yaml
+due: 2027-03-26
+description: >-
+  Readers keep buying on the web shop from their phones and never install the app, so the launch changes nothing.
+response: >-
+  Banner installs tests the banner before the launch. The store page is written again if it says the banner brings nothing.

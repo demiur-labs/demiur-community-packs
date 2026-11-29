@@ -1,0 +1,13 @@
+# Made up for the product-example pack: no such organisation, product or team exists.
+title: Card step fails
+rank: t
+type: technical
+likelihood: 2
+impact: 5
+roam: mitigated
+owner: ../teams/mobile.yaml
+due: 2027-03-12
+description: >-
+  The payment provider's page for a card does not open in the app on some phones, and the reader cannot pay.
+response: >-
+  Where the page does not open, the app sends the reader to the web shop to pay, with the same basket.

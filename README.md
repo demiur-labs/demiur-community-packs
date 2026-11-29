@@ -62,6 +62,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | Pack                                  | Its example                                           | Its previews                                       |
 | ------------------------------------- | ----------------------------------------------------- | -------------------------------------------------- |
 | [`architecture`](packs/architecture/) | [`architecture-example`](packs/architecture-example/) | [`previews/architecture/`](previews/architecture/) |
+| [`product`](packs/product/)           | [`product-example`](packs/product-example/)           | [`previews/product/`](previews/product/)           |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 

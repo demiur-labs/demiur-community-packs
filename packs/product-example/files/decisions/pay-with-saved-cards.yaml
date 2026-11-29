@@ -1,0 +1,9 @@
+# Made up for the product-example pack: no such organisation, product or team exists.
+title: Pay with saved cards
+status: proposed
+owner: ../teams/mobile.yaml
+context: >-
+  Paying in the app means typing a card's number on a phone, which readers say they do not want to do on the train.
+decision: >-
+  The app pays with a card the reader has saved with the payment provider on the web shop, and asks for a new one only where
+  there is none. The app never sees a card's number.
