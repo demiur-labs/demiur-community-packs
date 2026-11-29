@@ -59,6 +59,11 @@ needs a `title` among its properties and a status among the three. Until it has 
 what it lacks, and the board shows it apart from the three statuses. Its owner, who it applies to, its next review and two of
 its parts are what makes it ready: the page of the policy lists those it still lacks, and the health page does not.
 
+## Beside other packs
+
+- **Interfaces:** a waiver there sets aside a rule an interface is held to, for a time, as an exception here sets aside a
+  policy. The two kinds have the same shape and stay apart: each names a kind of its own pack, and each pack comes alone.
+
 ## What it does not do
 
 - It holds no policy: the rules are the organisation's to write. It carries no text of a law or a standard, and says nothing of

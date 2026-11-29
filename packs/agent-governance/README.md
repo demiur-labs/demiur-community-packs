@@ -61,8 +61,8 @@ the organisation to fill in.
 ## Beside other packs
 
 - **Operations:** an agent incident is this pack's own, with the agent it names. Where an agent also stopped a system the
-  organisation runs, the operations pack records an incident too: link each page from the other, as neither kind names the
-  other.
+  organisation runs, the operations pack records an incident too: link each page from the other in its text, as neither kind names
+  the other.
 
 ## What it does not do
 

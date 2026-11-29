@@ -84,6 +84,8 @@ private person.
 
 ## Beside other packs
 
+- **Services a team builds and runs:** each service of this catalogue is a record of the kind Offering, not Service, so that it is
+  never mistaken for a kind that keeps the software a team deploys, which another pack may bring.
 - **Inventory:** an offering names the applications that deliver it, as records of the shared kind Application. With the
   inventory pack, the skill What a level rests on reads where each of those applications is in its life, and when the support
   of the servers it runs on ends.

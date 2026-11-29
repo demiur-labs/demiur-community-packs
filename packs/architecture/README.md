@@ -67,6 +67,15 @@ italics that says what it holds, for a person to replace. Changing the parts of 
 never one already written. A design document is ready only once The problem, Options and What we would do are written, as well as
 its owner, its reviewers and its day to decide by. A part that holds nothing but its hint is not written.
 
+## Beside other packs
+
+- **Inventory:** a component says how a system is made; an application of the inventory says what the organisation runs, who
+  owns it and what stops with it. One thing may be both, kept in each pack's terms: neither names a kind of the other, so that
+  each pack comes alone. Link a component's description to the application's record where it helps.
+- **Interfaces:** who produces and uses an API is the interfaces pack's. Both packs link the same descriptions.
+- **Scoping:** it needs this pack. Its workshop on the architecture leaves components with a status, the environments, and the
+  page on how the code is built and tested.
+
 ## What it does not do
 
 - It draws what the records say: it reads no code and no running system. A component's status, and what runs in an
