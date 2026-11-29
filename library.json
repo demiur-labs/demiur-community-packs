@@ -163,9 +163,10 @@
     {
       "id": "architecture",
       "title": "Architecture",
-      "description": "The parts of a system, what each uses and the APIs it offers, drawn as a graph on the space's home, with the qualities the system must keep, the design documents written before a change is built and the decisions behind it. Each component links the descriptions of APIs the space already holds.",
+      "description": "The parts of a system, what each uses and the APIs it offers, drawn as a graph on the space's home and as it is today and as it is aimed at, with the environments it runs in, the qualities it must keep, the design documents written before a change is built and the decisions behind it. Each component links the descriptions of APIs the space already holds.",
       "kinds": [
         "component",
+        "environment",
         "quality-scenario",
         "design-document",
         "decision"
@@ -182,6 +183,14 @@
         {
           "name": "quality-scenarios",
           "text": "title: Quality scenarios\nkind: quality-scenario\nview: { type: board, group: quality, card: [measure] }\n"
+        },
+        {
+          "name": "target",
+          "text": "title: Target\nkind: component\nview: { type: graph, edges: [uses], links: [apis] }\nfilter: { status: [live, planned] }\n"
+        },
+        {
+          "name": "today",
+          "text": "title: Today\nkind: component\nview: { type: graph, edges: [uses], links: [apis] }\nfilter: { status: [live, retiring] }\n"
         }
       ],
       "files": [
@@ -194,12 +203,28 @@
           "text": "# Context and scope\n\nWhat the system is for, who and what it talks to, and where it stops. Fill this in before the first component: it says which\ncomponents are yours, and which are outside. [Constraints](constraints.md) says what is settled before any choice.\n\n## What it is for\n\n_One paragraph: the need it answers, and for whom._\n\n## Who uses it\n\n- _A sort of person, and what they come to do._\n\n## What it talks to\n\n- _A system outside yours, what you send it and what it sends you. Record each as a component of the type \"external\"._\n\n## What it leaves out\n\n- _Something a person could expect of it, and that another system or another team answers._\n"
         },
         {
+          "path": "architecture/environments/development.yaml",
+          "text": "name: Development\nrank: c\n"
+        },
+        {
+          "path": "architecture/environments/production.yaml",
+          "text": "name: Production\nrank: t\n"
+        },
+        {
+          "path": "architecture/environments/test.yaml",
+          "text": "name: Test\nrank: k\n"
+        },
+        {
           "path": "architecture/how-a-decision-is-taken.md",
           "text": "# How a decision is taken\n\nA decision that changes what a component is, what it uses, or a quality the system must keep, is written down before it is\nbuilt. It is one record of the kind Decision, proposed in a draft like any other change, so that who agreed, and when, is the\nhistory of its file. [Context and scope](context-and-scope.md) says which components are the team's own. Where the change is\nlarge enough, a design document comes first, and the decision records what it settled:\n[How a design is reviewed](how-a-design-is-reviewed.md) says when.\n\n- [ ] Write the question, and why it comes up now.\n- [ ] Say who decides, and who must be heard first.\n- [ ] Write at least two options, each with what it costs and what it rules out.\n- [ ] Record the decision with the status \"proposed\", in a draft, and propose it.\n- [ ] Once it is agreed, set its status to \"accepted\" and its date.\n- [ ] Change the components and the quality scenarios it bears on, in the same draft where that is possible.\n- [ ] Where it replaces an earlier decision, say which: the earlier one stays, with the status \"replaced\".\n\nA decision nobody reads again is still worth its page: it keeps the same question from being decided twice without knowing.\n"
         },
         {
           "path": "architecture/how-a-design-is-reviewed.md",
           "text": "# How a design is reviewed\n\nA change that reaches another team, that is hard to undo, or that takes long to build, is written down before it is built, as\na design document that those who must agree to it read. Each is one page of the kind Design document, in `designs/`. Every design\ndocument has the same seven parts, those of [the first design document](../designs/a-first-design-document.md). What it settles is\nthen recorded as a decision: [How a decision is taken](how-a-decision-is-taken.md) says how.\n\n## When one is written\n\nChange these to how the team works.\n\n- _A change that reaches a component or an API another team owns, or uses._\n- _A change that is hard to undo once it is in use._\n- _A change that takes longer to build than the team sets here._\n\n## From a draft to a decision\n\n- [ ] Add a page of the kind Design document, named after the change. Name the team that writes it. It starts as a draft.\n- [ ] Copy into it the seven parts of the first design document: a new page starts empty.\n- [ ] Write at least two options, each with what it costs and what it rules out. Doing nothing is one, where it is.\n- [ ] Name the reviewers, as the table below says, and the day to decide by.\n- [ ] Set the status to in review, and propose the change. The reviewers say what they think in the proposal's review.\n- [ ] Change the page as the review goes on: its history keeps what changed, and who asked.\n- [ ] Once the reviewers have said, set the status to accepted or declined, with the day.\n- [ ] Record each thing it settled as a decision, and name each one under Decisions.\n- [ ] Once it is built, change the components, the APIs and the quality scenarios it bears on.\n- [ ] Where a later design document takes its place, say so on the later one, and set this one to replaced.\n\n## Who reviews what\n\n| What the change reaches         | Who reviews | Days to decide |\n| ------------------------------- | ----------- | -------------- |\n| A component the team owns       |             |                |\n| A component another team owns   |             |                |\n| An API that others use          |             |                |\n| A quality the system must keep  |             |                |\n\nWhat makes a design document ready is said by its kind, in the kind's own file. Change it there where the team's rule differs,\nand change this page with it.\n"
+        },
+        {
+          "path": "architecture/how-the-code-is-built-and-tested.md",
+          "text": "# How the code is built and tested\n\nWhat the team agrees on, from a change written on a laptop to the same change running in production. Each environment it goes\nthrough is a record of the kind Environment, in `architecture/environments/`, in the order a change meets them. Change this page\nwhere the team changes how it works, and say why in the proposal.\n\n## How code is written\n\nChange these to what the team does.\n\n- _How a change is reviewed before it is merged, and by how many people._\n- _What a change must hold before it is merged: tests, notes, a decision where it settles one._\n- _The rules the team writes code by, and where they are written._\n\n## The tests\n\n| Kind of test | What it shows | Where it runs | Who looks at it when it fails |\n| ------------ | ------------- | ------------- | ----------------------------- |\n| _Unit_       |               |               |                               |\n| _End to end_ |               |               |                               |\n| _Load_       |               |               |                               |\n\n## From a commit to a running system\n\n- [ ] _What runs on each commit, and how long it may take._\n- [ ] _What a change needs before it reaches each environment, in the order of their records._\n- [ ] _Who may put a change in production, and when the team does not._\n- [ ] _How a change is taken back out, and who decides._\n\n## What is not settled yet\n\nRecord each as a question, with an owner and a date. Once it is answered, record what was decided.\n"
         },
         {
           "path": "designs/a-first-design-document.md",
@@ -209,7 +234,11 @@
       "ownKinds": [
         {
           "id": "component",
-          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Component\ndescription: A part of the system, as an application, a service, a store or a system outside, with what it uses and the APIs it offers. Drawn as a graph.\nx-studio:\n  plural: Components\n  icon: server\n  folder: architecture\n  title: name\n  columns: [type, technology, team]\n  ready:\n    - filled: type\n    - filled: team\n  views:\n    - { type: graph, edges: [uses], links: [apis] }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  type:\n    type: string\n    title: Type\n    enum: [system, container, component, external]\n  technology:\n    type: string\n    title: Technology\n  team:\n    type: string\n    title: Team\n    x-kind: team\n  uses:\n    type: array\n    title: Uses\n    items:\n      type: string\n      x-kind: component\n  apis:\n    type: array\n    title: APIs\n    description: The APIs it offers, or the operations of one, each a link to its description.\n    items:\n      type: string\n      x-link: api\n  description:\n    type: string\n    title: Description\n    x-studio:\n      long: true\n"
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Component\ndescription: >-\n  A part of the system, as an application, a service, a store or a system outside, with what it uses, the APIs it offers and\n  whether it is there today or aimed at. Drawn as a graph.\nx-studio:\n  plural: Components\n  icon: server\n  folder: architecture\n  title: name\n  columns: [type, status, technology, team]\n  ready:\n    - filled: type\n    - filled: team\n  views:\n    - { type: graph, edges: [uses], links: [apis] }\n    - { type: board, group: status, card: [type, team] }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  type:\n    type: string\n    title: Type\n    enum: [system, container, component, external]\n  status:\n    type: string\n    title: Status\n    description: >-\n      Planned while it is aimed at and not there yet, live while it is there, retiring once it has a day to go, retired once it\n      has gone. Today is what is live or retiring; the target is what is live or planned.\n    enum: [planned, live, retiring, retired]\n  technology:\n    type: string\n    title: Technology\n  team:\n    type: string\n    title: Team\n    x-kind: team\n  uses:\n    type: array\n    title: Uses\n    items:\n      type: string\n      x-kind: component\n  apis:\n    type: array\n    title: APIs\n    description: The APIs it offers, or the operations of one, each a link to its description.\n    items:\n      type: string\n      x-link: api\n  description:\n    type: string\n    title: Description\n    x-studio:\n      long: true\n"
+        },
+        {
+          "id": "environment",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Environment\ndescription: >-\n  A place where the system runs: what it is for, what is tested there, with which data, who uses it and how often it is updated.\n  In the order a change goes through them, from the first to production.\nx-studio:\n  plural: Environments\n  icon: server\n  folder: architecture/environments\n  title: name\n  rank: rank\n  columns: [purpose, tests, data, updated]\n  ready:\n    - filled: purpose\n    - filled: tests\n    - filled: data\n  views:\n    - { type: gallery, summary: purpose, card: [tests, data, updated] }\n    - { type: board, group: updated, card: [purpose, data] }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  rank:\n    type: string\n    title: Place\n  purpose:\n    type: string\n    title: What it is for\n  tests:\n    type: string\n    title: What is tested there\n    description: The kinds of test that run there, in a few words, as unit tests, end to end, load.\n  data:\n    type: string\n    title: With which data\n    description: Made up, copied from production and masked, or real. Say which, and where it comes from.\n  users:\n    type: array\n    title: Who uses it\n    items: { type: string }\n  updated:\n    type: string\n    title: How often it is updated\n    enum: [each change, each day, each release, by hand]\n  components:\n    type: array\n    title: What runs there\n    items:\n      type: string\n      x-kind: component\n  notes:\n    type: string\n    title: Notes\n    x-studio:\n      long: true\n"
         },
         {
           "id": "quality-scenario",
