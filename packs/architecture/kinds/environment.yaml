@@ -1,0 +1,59 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Environment
+description: >-
+  A place where the system runs: what it is for, what is tested there, with which data, who uses it and how often it is updated.
+  In the order a change goes through them, from the first to production.
+x-studio:
+  plural: Environments
+  icon: server
+  folder: architecture/environments
+  title: name
+  rank: rank
+  columns: [purpose, tests, data, updated]
+  ready:
+    - filled: purpose
+    - filled: tests
+    - filled: data
+  views:
+    - { type: gallery, summary: purpose, card: [tests, data, updated] }
+    - { type: board, group: updated, card: [purpose, data] }
+    - type: table
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+  rank:
+    type: string
+    title: Place
+  purpose:
+    type: string
+    title: What it is for
+  tests:
+    type: string
+    title: What is tested there
+    description: The kinds of test that run there, in a few words, as unit tests, end to end, load.
+  data:
+    type: string
+    title: With which data
+    description: Made up, copied from production and masked, or real. Say which, and where it comes from.
+  users:
+    type: array
+    title: Who uses it
+    items: { type: string }
+  updated:
+    type: string
+    title: How often it is updated
+    enum: [each change, each day, each release, by hand]
+  components:
+    type: array
+    title: What runs there
+    items:
+      type: string
+      x-kind: component
+  notes:
+    type: string
+    title: Notes
+    x-studio:
+      long: true

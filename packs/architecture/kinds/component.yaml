@@ -1,17 +1,20 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Component
-description: A part of the system, as an application, a service, a store or a system outside, with what it uses and the APIs it offers. Drawn as a graph.
+description: >-
+  A part of the system, as an application, a service, a store or a system outside, with what it uses, the APIs it offers and
+  whether it is there today or aimed at. Drawn as a graph.
 x-studio:
   plural: Components
   icon: server
   folder: architecture
   title: name
-  columns: [type, technology, team]
+  columns: [type, status, technology, team]
   ready:
     - filled: type
     - filled: team
   views:
     - { type: graph, edges: [uses], links: [apis] }
+    - { type: board, group: status, card: [type, team] }
     - type: table
 type: object
 required: [name]
@@ -23,6 +26,13 @@ properties:
     type: string
     title: Type
     enum: [system, container, component, external]
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned while it is aimed at and not there yet, live while it is there, retiring once it has a day to go, retired once it
+      has gone. Today is what is live or retiring; the target is what is live or planned.
+    enum: [planned, live, retiring, retired]
   technology:
     type: string
     title: Technology
