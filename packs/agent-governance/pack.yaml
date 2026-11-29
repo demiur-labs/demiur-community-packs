@@ -4,4 +4,4 @@ description: >-
   it acts alone and when it is next reviewed, with the guardrails that apply to it, its incidents and the decisions taken. It
   starts with four pages to fill in: a charter of use, levels and classes, the life of an agent and what to do when one goes
   wrong.
-kinds: [agent, guardrail, incident, decision]
+kinds: [agent, guardrail, agent-incident, decision]

@@ -1,0 +1,7 @@
+title: Operations
+description: >-
+  How a team keeps what the organisation runs going, kept as pages anyone may read: each incident with how badly it hurt and the
+  team that leads it, the post-mortem that follows with the actions it gives, the runbooks that say how each operation is done,
+  and the exercises that try them before they are needed. It starts with a first runbook, a first post-mortem and a first
+  exercise, each with its parts to fill in, and three pages on how the team works.
+kinds: [incident, postmortem, runbook, exercise, action]

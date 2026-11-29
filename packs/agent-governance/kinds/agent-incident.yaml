@@ -1,10 +1,10 @@
 $schema: https://json-schema.org/draft/2020-12/schema
-title: Incident
+title: Agent incident
 description: >-
   Something an agent did, or nearly did, that it should not have: what was stopped, who was told and what changed since. One
   that was avoided is recorded too. Its page tells what happened, as facts.
 x-studio:
-  plural: Incidents
+  plural: Agent incidents
   icon: events
   folder: agent-governance/incidents
   title: title

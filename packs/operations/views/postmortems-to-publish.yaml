@@ -1,0 +1,6 @@
+title: Post-mortems to publish
+kind: postmortem
+view: { type: timeline, start: due_on, card: [owner, status] }
+filter: { status: [draft, in-review] }
+home: true
+rank: n

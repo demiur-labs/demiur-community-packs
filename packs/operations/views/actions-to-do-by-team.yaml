@@ -1,0 +1,6 @@
+title: Actions to do, by team
+kind: action
+view: { type: board, group: owner, card: [due_on, status] }
+filter: { status: [open, doing] }
+home: true
+rank: t
