@@ -1,6 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Vision
-description: What a product is for, for whom, and what it is not. One per product, drawn as a canvas on its home.
+description: >-
+  What a product is for, for whom, and what it is not, with its manifesto as one sentence in four parts. One per product, drawn
+  as a canvas on its home.
 x-studio:
   plural: Visions
   icon: image
@@ -12,7 +14,9 @@ x-studio:
     - atLeast: { field: needs, count: 1 }
     - atLeast: { field: value, count: 1 }
   views:
-    - { type: canvas, areas: [users, needs, stakes, value, success, is, is_not], grid: 4 }
+    - type: canvas
+      areas: [for_whom, their_need, we_offer, how_far, users, needs, stakes, value, success, is, is_not]
+      grid: 4
     - type: table
 type: object
 required: [name]
@@ -20,6 +24,22 @@ properties:
   name:
     type: string
     title: Product
+  for_whom:
+    type: string
+    title: 'Manifesto: for'
+    description: The first part of the manifesto. The people the product is for, in a few words.
+  their_need:
+    type: string
+    title: 'Manifesto: who need'
+    description: Its second part. What they need, or what gets in their way today.
+  we_offer:
+    type: string
+    title: 'Manifesto: we offer'
+    description: Its third part. What the product gives them.
+  how_far:
+    type: string
+    title: 'Manifesto: as far as'
+    description: Its last part. How far the team takes it, and what it must do best.
   users:
     type: array
     title: For whom

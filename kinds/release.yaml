@@ -1,20 +1,23 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Release
-description: What the product holds at a date, and why. The releases are the lanes of a story map.
+description: >-
+  What the product holds at a date, and why, with the win the team celebrates then. The releases are the lanes of a story map,
+  and a roadmap on a timeline.
 x-studio:
   plural: Releases
   icon: tag
   folder: product/releases
   title: title
   rank: rank
-  columns: [starts, ends, goal]
+  columns: [horizon, starts, ends, goal]
   ready:
     - filled: starts
     - filled: goal
     - pointedBy: { kind: feature, field: release }
   views:
     - type: table
-    - { type: timeline, start: starts, end: ends, card: [goal] }
+    - { type: timeline, start: starts, end: ends, card: [horizon, win] }
+    - { type: board, title: 'Now, next, later', group: horizon, card: [starts, goal] }
 type: object
 required: [title]
 properties:
@@ -24,6 +27,11 @@ properties:
   rank:
     type: string
     title: Place
+  horizon:
+    type: string
+    title: Horizon
+    description: Now for what the team works on, next for what follows, later for what is not planned yet.
+    enum: [now, next, later]
   starts:
     type: string
     format: date
@@ -37,6 +45,15 @@ properties:
     title: Goal
     x-studio:
       long: true
+  win:
+    type: string
+    title: Win to celebrate
+    description: What the team shows, and marks together, once the release is out.
+  watch:
+    type: array
+    title: What to watch
+    description: What could slow the team while the release lasts. A holiday, a freeze, a date another team holds.
+    items: { type: string }
   risks:
     type: array
     title: Risks
