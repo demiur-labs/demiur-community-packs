@@ -144,8 +144,8 @@ Anyone may propose one, by hand or through a coding agent. [`CONTRIBUTING.md`](C
    starts a space with: each file under `files/` is a record of one of the pack's kinds, which reads with no problem, or a page
    of Markdown. A pack names, or leans on, every kind it holds.
 3. Open a pull request, and leave `library.json` as it is: it is written by the check.
-4. The pull request is merged once the check passes and someone other than its author has read it. The maintainer reviews every
-   proposal, as [`CODEOWNERS`](CODEOWNERS) says, until a pack has a second keeper.
+4. The pull request is merged once the check passes and the maintainer has read it, as [`CODEOWNERS`](CODEOWNERS) says. Until a
+   pack has a second keeper, a proposal the maintainer writes is read by no one else.
 
 ## The check
 

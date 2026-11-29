@@ -120,8 +120,8 @@ Commits follow the history: a subject such as `feat(architecture): the pack brin
 ## How a pull request is merged
 
 The maintainer runs the Studio's check on the branch, adds `library.json`, and reads the proposal against the rules of the library.
-A pull request is merged once the check offers what it adds and someone other than its author has read it. The maintainer reviews
-every proposal, as [`CODEOWNERS`](CODEOWNERS) says, until a pack has a second keeper.
+A pull request is merged once the check offers what it adds and the maintainer has read it, as [`CODEOWNERS`](CODEOWNERS)
+says. Until a pack has a second keeper, a proposal the maintainer writes is read by no one else.
 
 A proposal the check does not offer, or that breaks a rule, gets a comment that says which, and why.
 
