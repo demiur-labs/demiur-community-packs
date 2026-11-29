@@ -1,0 +1,8 @@
+# Made up for the scoping-example pack: no such organisation, product, team or person exists.
+title: Books bought back
+rank: b
+measure: The used books readers sell back to the bookshop each month, counted from its orders.
+now: 1
+in_a_year: 5
+in_two_years: 8
+vision: ../../product/book-buy-back.md

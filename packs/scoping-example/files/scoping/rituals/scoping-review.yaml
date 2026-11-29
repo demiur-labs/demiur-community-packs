@@ -1,0 +1,10 @@
+# Made up for the scoping-example pack: no such organisation, product, team or person exists.
+name: Scoping review
+rank: b
+purpose: Read what the workshops of the week decided, and what is still open
+rhythm: weekly
+length: 30 minutes
+leader: ../roles/scoping-lead.yaml
+attends:
+  - ../roles/sponsor.yaml
+  - ../roles/product-owner.yaml

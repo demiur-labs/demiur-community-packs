@@ -1256,6 +1256,117 @@
       ]
     },
     {
+      "id": "scoping-example",
+      "title": "Scoping, a made-up example",
+      "description": "The made-up scoping of a new product of an online bookshop, just begun, drawn with the scoping pack, for a demonstration or to see the pack filled before a team writes its own: three workshops held or planned before the nine, a first vision and four success criteria from its kick-off, five roles and the five people who hold them, four rituals and a first way of working. No such organisation, product, team or person exists. It needs the scoping pack, and comes with it and the packs that pack needs.",
+      "kinds": [
+        "workshop",
+        "success-criterion",
+        "role",
+        "ritual",
+        "way-of-working",
+        "vision"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "people/alex.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Alex\nrole: Designer\nemail: alex@example.com\n"
+        },
+        {
+          "path": "people/kim.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Kim\nrole: Developer\nemail: kim@example.com\n"
+        },
+        {
+          "path": "people/noor.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Noor\nrole: Leads the scoping\nemail: noor@example.com\n"
+        },
+        {
+          "path": "people/robin.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Robin\nrole: Head of the bookshop's online sales\nemail: robin@example.com\n"
+        },
+        {
+          "path": "people/sam.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Sam\nrole: Product owner of Book buy-back\nemail: sam@example.com\n"
+        },
+        {
+          "path": "product/book-buy-back.md",
+          "text": "---\nkind: vision\nname: Book buy-back\nfor_whom: Readers of the web shop who keep the books they have read\ntheir_need: To make room on a shelf, and get something back for a book\nwe_offer: Credit at the bookshop for each read book they send back\nhow_far: Up to the book on sale again, bought from readers alone\nusers:\n  - Readers who buy a book a month or more\nneeds:\n  - Make room on a shelf\n  - Pay less for the next book\nstakes:\n  - Other sites buy read books today\nvalue:\n  - Credit within a week of sending a book\nsuccess:\n  - Readers sell books back, and sell again\n  - Used books sell within months\nis:\n  - A way to sell a read book to the bookshop\nis_not:\n  - A place where readers sell to each other\n---\n\n# Book buy-back\n\nMade up for the scoping-example pack: no such organisation, product, team or person exists.\n\nDrafted at the kick-off, in a morning, so that the scoping starts from a sentence. The workshop on the vision finishes it, with\nthe people it is for, and scores its success criteria again.\n"
+        },
+        {
+          "path": "scoping/a-first-way-of-working.md",
+          "text": "---\nkind: way-of-working\ntitle: A first way of working\nmethod: Iterations of two weeks, with a board the whole team reads\niteration_length: Two weeks, from a Monday to a Friday\nsizing: In points, 1, 2, 3, 5 or 8, by the developers, at the planning\ncolumns:\n  - Ready\n  - Doing\n  - In review\n  - Done\nready:\n  - The product owner has read it with a developer\n  - It says how the team knows it is done\n  - The designer has drawn its pages\ndone:\n  - Its tests pass, and another developer has read it\n  - The product owner has tried it\n  - It is online, behind a switch where it is not finished\nmeasures:\n  - The points done in each iteration\n  - The days from ready to done\nshown: On the team's board, and at each review\n---\n\n# A first way of working\n\nMade up for the scoping-example pack: no such organisation, product, team or person exists.\n\nWritten at the kick-off, for the team to start from. The workshop on the way of working changes it, and says here what its\nproperties do not: how the team plans, reviews and looks back, and what it does when something goes wrong.\n"
+        },
+        {
+          "path": "scoping/rituals/planning.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Planning\nrank: f\npurpose: Choose the stories of the next iteration, and size them\nrhythm: each-iteration\nlength: 1 hour\nleader: ../roles/product-owner.yaml\nattends:\n  - ../roles/developer.yaml\n  - ../roles/designer.yaml\n"
+        },
+        {
+          "path": "scoping/rituals/review.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Review\nrank: h\npurpose: Show what the iteration built to those who asked for it\nrhythm: each-iteration\nlength: 45 minutes\nleader: ../roles/product-owner.yaml\nattends:\n  - ../roles/sponsor.yaml\n  - ../roles/developer.yaml\n  - ../roles/designer.yaml\n"
+        },
+        {
+          "path": "scoping/rituals/scoping-review.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Scoping review\nrank: b\npurpose: Read what the workshops of the week decided, and what is still open\nrhythm: weekly\nlength: 30 minutes\nleader: ../roles/scoping-lead.yaml\nattends:\n  - ../roles/sponsor.yaml\n  - ../roles/product-owner.yaml\n"
+        },
+        {
+          "path": "scoping/rituals/stand-up.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Stand-up\nrank: d\npurpose: Say what each did, what each does next, and what is in the way\nrhythm: daily\nlength: 15 minutes\nleader: ../roles/developer.yaml\nattends:\n  - ../roles/product-owner.yaml\n  - ../roles/designer.yaml\n"
+        },
+        {
+          "path": "scoping/roles/designer.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Designer\nrank: j\npurpose: Makes the product easy for the people it is for\ndoes:\n  - Meets readers with the product owner\n  - Draws the pages before they are built\ndecides:\n  - How a page looks and reads\nowes:\n  - A drawing of each page before its story is ready\npeople:\n  - ../../people/alex.yaml\n"
+        },
+        {
+          "path": "scoping/roles/developer.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Developer\nrank: h\npurpose: Builds the product, and says what it costs\ndoes:\n  - Sizes the stories\n  - Draws the components with the architecture workshop\ndecides:\n  - How a story is built, and when it is done\nowes:\n  - A size for each story before the planning\npeople:\n  - ../../people/kim.yaml\n"
+        },
+        {
+          "path": "scoping/roles/product-owner.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Product owner\nrank: d\npurpose: Says what the product does next, and why\ndoes:\n  - Keeps the story map and the backlog in order\n  - Meets the people the product is for\ndecides:\n  - What goes in each release\n  - When a story is ready\nowes:\n  - Answers to the team on the day\n  - A backlog ready a week ahead\npeople:\n  - ../../people/sam.yaml\n"
+        },
+        {
+          "path": "scoping/roles/scoping-lead.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Scoping lead\nrank: f\npurpose: Runs the workshops, and writes up what each decides\ndoes:\n  - Plans each workshop, and invites those it needs\n  - Writes its minutes, and proposes what it decided\ndecides:\n  - The order and the length of the workshops\nowes:\n  - Minutes within two days of a workshop\npeople:\n  - ../../people/noor.yaml\n"
+        },
+        {
+          "path": "scoping/roles/sponsor.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Sponsor\nrank: b\npurpose: Pays for the product, and says what the bookshop needs of it\ndoes:\n  - Opens the scoping, and comes to its review\n  - Scores the success criteria with the team\ndecides:\n  - Whether the product goes on after the scoping\n  - The budget, and the date of the first release\nowes:\n  - An answer within a week\n  - The bookshop's numbers the team needs\npeople:\n  - ../../people/robin.yaml\n"
+        },
+        {
+          "path": "scoping/success-criteria/books-bought-back.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\ntitle: Books bought back\nrank: b\nmeasure: The used books readers sell back to the bookshop each month, counted from its orders.\nnow: 1\nin_a_year: 5\nin_two_years: 8\nvision: ../../product/book-buy-back.md\n"
+        },
+        {
+          "path": "scoping/success-criteria/priced-in-a-day.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\ntitle: Priced in a day\nrank: f\nmeasure: The share of used books priced and online within a day of reaching the warehouse.\nnow: 2\nin_a_year: 6\nin_two_years: 9\nvision: ../../product/book-buy-back.md\n"
+        },
+        {
+          "path": "scoping/success-criteria/sellers-who-come-back.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\ntitle: Sellers who come back\nrank: d\nmeasure: The share of readers who sell a second book within six months of the first.\nnow: 1\nin_a_year: 4\nin_two_years: 7\nvision: ../../product/book-buy-back.md\n"
+        },
+        {
+          "path": "scoping/success-criteria/sold-in-three-months.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\ntitle: Sold in three months\nrank: h\nmeasure: The share of used books sold within three months of being online.\nnow: 1\nin_a_year: 5\nin_two_years: 7\nvision: ../../product/book-buy-back.md\n"
+        },
+        {
+          "path": "scoping/workshops/interviews.md",
+          "text": "---\nkind: workshop\ntitle: Interviews\nrank: am\nstatus: held\nabout: What readers do today with the books they have read\ngoal: Hear eight readers say where their read books go\nheld_on: 2026-11-23\nlength: Two days\nleader: ../../people/alex.yaml\ninvited: The designer and the product owner, with one reader at a time\nbring: Eight readers who buy often, and a list of questions\nleaves: Notes for the workshop on personas\n---\n\n# Interviews\n\nMade up for the scoping-example pack: no such organisation, product, team or person exists.\n\n## Who took part\n\n- The designer and the product owner, with eight readers of the web shop, one at a time, for half an hour each.\n\n## What was decided\n\n- Five readers give their read books away or keep them; three sell some, on other sites, a few times a year.\n- Each of the three said the price was not worth the time it takes to list a book.\n- The notes go to the workshop on personas, with no reader's name.\n\n## What is still open\n\n- Whether readers who keep their books would sell them for credit. To publish once the workshop on personas has read the notes.\n"
+        },
+        {
+          "path": "scoping/workshops/kick-off.md",
+          "text": "---\nkind: workshop\ntitle: Kick-off\nrank: a\nstatus: published\nabout: Why the bookshop wants Book buy-back, and how the scoping runs\ngoal: Agree on why the product is worth scoping, and who does what\nheld_on: 2026-11-09\nlength: A morning\nleader: ../../people/noor.yaml\ninvited: The sponsor, the product owner and the team\nbring: The bookshop's numbers on books returned and resold\nleaves: A first vision and its success criteria, the roles, the rituals and a way of working\n---\n\n# Kick-off\n\nMade up for the scoping-example pack: no such organisation, product, team or person exists.\n\n## Who took part\n\n- The sponsor, the product owner, the scoping lead, a developer and a designer, five people in all.\n\n## What was decided\n\n- Book buy-back lets a reader sell a read book back to the bookshop, for credit, and sells it again online.\n- A [first draft of the vision](../../product/book-buy-back.md), its manifesto in four parts, and four success criteria, scored\n  now, in a year and in two.\n- Five roles, each held by one person, and four rituals.\n- A [first way of working](../a-first-way-of-working.md), for the team to start from until the workshop on it.\n- The nine workshops follow, from the vision to the backlog, after the interviews and the visit to the warehouse.\n\n## What is still open\n\n- Whether a reader is paid in credit alone, or may be paid in money: for the workshop on the vision.\n"
+        },
+        {
+          "path": "scoping/workshops/warehouse-visit.md",
+          "text": "---\nkind: workshop\ntitle: Warehouse visit\nrank: ar\nstatus: planned\nabout: How a returned book is sorted today, and what a used one would add\ngoal: See where a used book would be checked, priced and kept\nheld_on: 2026-12-07\nlength: An afternoon\nleader: ../../people/sam.yaml\ninvited: The product owner, a developer and the warehouse's lead\nbring: A box of twenty read books, to follow through the warehouse\nleaves: Notes for the workshops on the story map and on the architecture\n---\n\n# Warehouse visit\n\nMade up for the scoping-example pack: no such organisation, product, team or person exists.\n\n## Who took part\n\n## What was decided\n\n## What is still open\n"
+        }
+      ],
+      "needs": [
+        "scoping"
+      ]
+    },
+    {
       "id": "service-catalogue",
       "title": "Service catalogue",
       "description": "The services the organisation offers, kept as pages its people may read: each with who answers for it, who it is for, how to ask for it, where it is in its life and the applications that deliver it; its levels side by side, as tiers or plans, with what each promises and costs; and who holds which level, until when. It starts with two pages: what each tier promises, and how a service is offered, changed and withdrawn.",

@@ -1,0 +1,10 @@
+# Made up for the scoping-example pack: no such organisation, product, team or person exists.
+name: Stand-up
+rank: d
+purpose: Say what each did, what each does next, and what is in the way
+rhythm: daily
+length: 15 minutes
+leader: ../roles/developer.yaml
+attends:
+  - ../roles/product-owner.yaml
+  - ../roles/designer.yaml

@@ -1,0 +1,11 @@
+# Made up for the scoping-example pack: no such organisation, product, team or person exists.
+name: Review
+rank: h
+purpose: Show what the iteration built to those who asked for it
+rhythm: each-iteration
+length: 45 minutes
+leader: ../roles/product-owner.yaml
+attends:
+  - ../roles/sponsor.yaml
+  - ../roles/developer.yaml
+  - ../roles/designer.yaml

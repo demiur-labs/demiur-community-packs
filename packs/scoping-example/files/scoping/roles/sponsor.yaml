@@ -1,0 +1,15 @@
+# Made up for the scoping-example pack: no such organisation, product, team or person exists.
+name: Sponsor
+rank: b
+purpose: Pays for the product, and says what the bookshop needs of it
+does:
+  - Opens the scoping, and comes to its review
+  - Scores the success criteria with the team
+decides:
+  - Whether the product goes on after the scoping
+  - The budget, and the date of the first release
+owes:
+  - An answer within a week
+  - The bookshop's numbers the team needs
+people:
+  - ../../people/robin.yaml

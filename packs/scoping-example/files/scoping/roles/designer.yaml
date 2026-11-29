@@ -1,0 +1,13 @@
+# Made up for the scoping-example pack: no such organisation, product, team or person exists.
+name: Designer
+rank: j
+purpose: Makes the product easy for the people it is for
+does:
+  - Meets readers with the product owner
+  - Draws the pages before they are built
+decides:
+  - How a page looks and reads
+owes:
+  - A drawing of each page before its story is ready
+people:
+  - ../../people/alex.yaml
