@@ -1,0 +1,8 @@
+title: Meetings, a made-up example
+description: >-
+  A made-up energy cooperative drawn with the meetings pack, for a demonstration or to see the pack filled before a group writes
+  its own minutes: eleven meetings of its board, its finance committee and its solar roof group, approved, held, planned and one
+  cancelled, with the decisions they took and the actions they asked of three teams. No such organisation, group or person
+  exists. It needs the meetings pack, and comes with it.
+needs: [meetings]
+kinds: [meeting, decision, action]
