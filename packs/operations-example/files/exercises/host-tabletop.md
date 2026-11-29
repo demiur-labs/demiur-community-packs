@@ -25,12 +25,7 @@ Made up for the operations-example pack: no such organisation, system or team ex
 
 ## What happened
 
-- To be written on the day.
-
 ## What the runbooks missed
-
-- To be written on the day.
 
 ## Actions
 
-- To be written on the day.

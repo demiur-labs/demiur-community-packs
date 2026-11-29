@@ -29,7 +29,7 @@ as every other of its kind, so that a reader who did not write it finds what the
 - **Records to rename:** a first runbook, post-mortem, exercise, change and continuity plan, each with the parts every page of its
   kind has, to fill in.
 - **Pages:** How an incident is run, How a post-mortem is held, What a runbook holds, How a change is made and How continuity is
-  planned, each a checklist to follow or to change, with a table to fill in.
+  planned, each a checklist to follow or to change, and all but How a post-mortem is held with a table to fill in.
 - **An agent plugin, `operations`:** four skills a coding agent of the organisation may follow. Write a post-mortem drafts the
   post-mortem of one incident, with the status draft and its eight parts, from the incident's page and what a person says, and
   proposes each thing to do as an action. Plan a change writes one change with the status planned and its six parts, asks again

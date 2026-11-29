@@ -3,7 +3,7 @@
 The [operations pack](../operations/), filled with a made-up online grocer that delivers in one city, so that its views have
 something to draw. No such organisation, system or team exists.
 
-![The grocer's home, with the incidents not closed and the days ahead](../../previews/operations/home.png)
+![The grocer's home, with the incidents not closed](../../previews/operations/home.png)
 
 The operations pack's README shows [each of its views](../operations/README.md#what-it-looks-like) with these records.
 

@@ -20,8 +20,7 @@ one usable. A new runbook starts with these six parts.
 
 ## Steps
 
-1. _One thing to do._ Check: _what you see once it worked._
-2. _The next thing to do._ Check: _what you see once it worked._
+- _Each thing to do, numbered and in order, and after each its check: what you see once it worked._
 
 ## How to know it worked
 
