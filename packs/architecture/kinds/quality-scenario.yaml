@@ -1,6 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Quality scenario
-description: A quality the system must keep, said as one situation, with what happens, what the system must then do and how that is measured. Drawn as a board by quality.
+description: >-
+  A quality the system must keep, said as one situation, with what happens, what the system must then do and how that is
+  measured. Drawn as a board by quality.
 x-studio:
   plural: Quality scenarios
   icon: events

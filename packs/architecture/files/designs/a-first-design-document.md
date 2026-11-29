@@ -20,13 +20,8 @@ design document starts with these seven parts.
 
 ## Options
 
-### A first option
-
-- _What it is, what it costs, and what it rules out._
-
-### A second option
-
-- _The same. Doing nothing is an option too, where it is one._
+- _Two or more, each under a heading of its own: what it is, what it costs, and what it rules out. Doing nothing is an option
+  too, where it is one._
 
 ## What we would do
 

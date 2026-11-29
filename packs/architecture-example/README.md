@@ -19,7 +19,8 @@ space a team keeps: its records would sit among the team's own.
   sign-in outside, all live; a database search, retiring; and a mobile app and a search index, planned. Today and Target draw
   each.
 - **Four teams,** Storefront, Catalogue, Checkout and Platform, that own the components, the design documents and the decisions.
-- **Four quality scenarios,** one each for availability, performance, security and usability, with a number to read.
+- **Four quality scenarios,** one each for availability, performance, security and usability, each with its measure and where it
+  is read.
 - **Three design documents,** with their seven parts: one in review and one draft, on the timeline of the space's home, and one
   accepted.
 - **Three decisions:** two accepted and one proposed.
@@ -27,6 +28,12 @@ space a team keeps: its records would sit among the team's own.
 Each record says that it is made up: a YAML record on its first line, a page under its title. The pages and the three
 environments of the architecture pack stay as that pack writes them. The space's library lists the kinds this example fills a
 second time, under its own title, beside the architecture pack.
+
+## What it lacks
+
+A component of the architecture pack links the descriptions the space holds of the APIs it offers. A pack starts a space with
+records and pages of Markdown alone, so this example holds no description, and its components link none: its graphs draw what
+each component uses, and no API. In a team's space, link each component to the descriptions the space holds.
 
 ## Taking it out
 

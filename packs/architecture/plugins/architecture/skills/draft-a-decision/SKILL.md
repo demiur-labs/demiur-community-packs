@@ -5,8 +5,8 @@ description: Drafts a record of a decision from a question and its options, in t
 
 # Draft a decision
 
-A decision is one file in `decisions/`, a record of the kind Decision, which `.demiur/kinds/decision.yaml` describes. Read that file
-first: its fields and their titles are what the space expects, and they win over this page.
+A decision is one file in `decisions/`, a record of the kind Decision, which `.demiur/kinds/decision.yaml` describes. Read that
+file first: its fields and their titles are what the space expects, and they win over this page.
 
 ## What to ask for
 
