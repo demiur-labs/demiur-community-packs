@@ -23,6 +23,29 @@ organisation is bound by: a manager, an accountant, an auditor, a buyer. None of
   for a decision lists the dates to decide by that are late or near and the ends that have passed, and changes nothing. The
   Studio runs neither.
 
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../contracts-example/), the contracts of a bakery that no
+organisation runs. Adding that example to a space adds this pack with it, for a demonstration. Its contracts link no signed copy,
+as a pack starts a space with records and pages alone.
+
+The space's home, with the contracts to decide on:
+
+![The space's home, with the contracts to decide on drawn on a timeline](../../previews/contracts/home.png)
+
+The contracts to decide on, those in force, on a timeline of the dates to decide by:
+
+![The contracts in force, on a timeline of the dates to decide by](../../previews/contracts/contracts-to-decide-on.png)
+
+The contracts by status. The pack's own first contract is one of the drafts:
+
+![The contracts, as a board by status](../../previews/contracts/contracts-by-status.png)
+
+What contracts cost a year, by team: the purchases, leases and insurances in force or ending, with what each team's add up to. A
+last column, No value, holds those with no team: it is empty here, and cut at the right:
+
+![What contracts cost a year, as a board by team with its sums](../../previews/contracts/what-contracts-cost-a-year.png)
+
 ## What to do first
 
 1. Rename the first contract to one the organisation already has, the one whose end is nearest, and write its four parts.
