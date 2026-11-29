@@ -26,6 +26,36 @@ A team that decides what a product does next, and whoever needs to read why: the
   parts from the notes a person gives, never says who said what, and proposes each thing to try as an action. What is not ready
   lists the records that miss what their kind expects, and changes nothing. The Studio runs none of them.
 
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../product-example/), the mobile app of a bookshop that no
+organisation runs. Adding that example to a space adds this pack with it, for a demonstration.
+
+The space's home, with the vision drawn as a canvas, its manifesto in four parts above its notes:
+
+![The space's home, with the vision drawn as a canvas](../../previews/product/home.png)
+
+![The vision, as a canvas](../../previews/product/vision.png)
+
+The story map, the features by activity across and by release down. The example's four activities come first; the three this
+pack writes follow, with no feature, until a team renames them:
+
+![The story map, features by activity and release](../../previews/product/story-map.png)
+
+The releases on a roadmap. A release with no day to start is listed under it:
+
+![The roadmap, the releases on a timeline](../../previews/product/roadmap.png)
+
+The risks, by impact across and likelihood up:
+
+![The risks, as a matrix of impact and likelihood](../../previews/product/risks.png)
+
+The experiments planned or running, on a timeline of the days each runs, and the questions still open:
+
+![The experiments under way, on a timeline](../../previews/product/experiments-under-way.png)
+
+![The open questions, as a table](../../previews/product/open-questions.png)
+
 ## What to do first
 
 1. Rename the product, and fill in its vision with the team, a few words a note.

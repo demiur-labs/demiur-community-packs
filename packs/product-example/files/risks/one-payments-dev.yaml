@@ -1,0 +1,13 @@
+# Made up for the product-example pack: no such organisation, product or team exists.
+title: One payments dev
+rank: r
+type: people
+likelihood: 2
+impact: 4
+roam: accepted
+owner: ../teams/mobile.yaml
+due: 2027-02-01
+description: >-
+  One developer of the team knows how the payment provider is called. Where they are away, paying in the app waits.
+response: >-
+  Accepted for the launch: the payment step is written in pairs, and its page says how it is called.

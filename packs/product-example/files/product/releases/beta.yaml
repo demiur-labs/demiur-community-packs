@@ -1,0 +1,13 @@
+# Made up for the product-example pack: no such organisation, product or team exists.
+title: Beta
+rank: b
+horizon: now
+starts: 2026-10-05
+ends: 2026-12-18
+goal: Two hundred readers of the web shop, invited, find a book and sign in from their phones, and say what is missing.
+win: The two hundredth reader signs in
+watch:
+  - Each app store reviews each version before it is out, which takes from one day to a week.
+risks:
+  - ../../risks/store-review-late.yaml
+  - ../../risks/old-phones-slow.yaml

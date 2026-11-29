@@ -1,0 +1,8 @@
+title: Product, a made-up example
+description: >-
+  The made-up mobile app of an online bookshop, drawn with the product pack, for a demonstration or to see the pack filled before
+  a team writes its own: its vision, three personas, a story map of twelve features under four activities in three releases,
+  stories and iterations, experiments, retrospectives, risks, decisions and questions. No such organisation, product or team
+  exists. It needs the product pack, and comes with it.
+needs: [product]
+kinds: [vision, persona, activity, feature, story, release, iteration, experiment, retrospective, risk, decision, question]

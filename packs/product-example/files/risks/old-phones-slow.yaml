@@ -1,0 +1,13 @@
+# Made up for the product-example pack: no such organisation, product or team exists.
+title: Old phones slow
+rank: k
+type: technical
+likelihood: 3
+impact: 4
+roam: mitigated
+owner: ../teams/mobile.yaml
+due: 2026-12-18
+description: >-
+  Search is slow on phones older than four years, which a third of the web shop's readers on a phone use.
+response: >-
+  Each story is tried on two older phones before it is done, and search keeps its results on the phone for a minute.

@@ -1,0 +1,14 @@
+# Made up for the product-example pack: no such organisation, product or team exists.
+title: Launch
+rank: c
+horizon: next
+starts: 2027-01-11
+ends: 2027-03-26
+goal: Anyone may install the app, find a book, pay for it and follow its delivery.
+win: The first order paid in the app
+watch:
+  - The web shop changes nothing during its winter sale, until 22 January.
+risks:
+  - ../../risks/few-installs.yaml
+  - ../../risks/one-payments-dev.yaml
+  - ../../risks/card-step-fails.yaml

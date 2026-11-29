@@ -1,0 +1,13 @@
+# Made up for the product-example pack: no such organisation, product or team exists.
+title: Store review late
+rank: g
+type: schedule
+likelihood: 4
+impact: 3
+roam: owned
+owner: ../teams/mobile.yaml
+due: 2027-01-08
+description: >-
+  Each app store reviews each version before it is out. A review that takes a week holds a fix, or the launch, for a week.
+response: >-
+  Send each version for review on a Tuesday, never the week of a date, and keep the version before it ready to send again.
