@@ -26,6 +26,8 @@ Change these to how the team works, then keep to them.
 - [ ] Make each gap an action of the space, or change the runbook in the same proposal.
 - [ ] A runbook followed for real during an incident, that worked, counts too: name it on the post-mortem, and set its Last
       tried on.
+- [ ] An exercise may try a continuity plan too, with its runbooks: name it under Continuity plans, and set the plan's Last tried
+      on once it is held. [How continuity is planned](how-continuity-is-planned.md) says how a plan is written.
 
 ## How often each is tried
 

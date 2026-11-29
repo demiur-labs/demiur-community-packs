@@ -2,7 +2,7 @@ title: Operations
 description: >-
   How a team keeps what the organisation runs going, kept as pages anyone may read: each incident with how badly it hurt and the
   team that leads it, the post-mortem that follows with the actions it gives, the runbooks that say how each operation is done,
-  the exercises that try them before they are needed, and the changes made by hand, each with its way back. It starts with a
-  first runbook, a first post-mortem, a first exercise and a first change, each with its parts to fill in, and four pages on how
-  the team works.
-kinds: [incident, postmortem, runbook, exercise, change, action]
+  the exercises that try them before they are needed, the changes made by hand, each with its way back, and the plans that keep
+  the organisation going if it loses something it cannot do without. It starts with a first runbook, post-mortem, exercise,
+  change and continuity plan, each with its parts to fill in, and five pages on how the team works.
+kinds: [incident, postmortem, runbook, exercise, change, continuity-plan, action]

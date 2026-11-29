@@ -1,0 +1,89 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Continuity plan
+description: >-
+  How the organisation keeps going if it loses something it cannot do without, such as a system, a supplier, a site or what
+  only a few people know: how long it can wait, how much data it may lose, who decides to follow the plan, what it does
+  meanwhile and how it gets back. Its page has the same parts in every plan. Its properties say when it was last tried, in an
+  exercise, and when it is tried next.
+x-studio:
+  plural: Continuity plans
+  icon: document
+  folder: continuity
+  title: title
+  columns: [status, owner, longest_wait, next_try]
+  page: true
+  ready:
+    - filled: owner
+    - filled: decided_by
+    - filled: longest_wait
+    - filled: tried_on
+    - filled: next_try
+  views:
+    - { type: board, group: status, card: [owner, longest_wait] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Draft until those who answer for the organisation agree to it, in force while it would be followed, retired once what it
+      covers is gone.
+    enum: [draft, in-force, retired]
+  if_we_lose:
+    type: string
+    title: If we lose
+    description: What is lost, in a line, such as a system, a supplier, a site, or what only a few people know.
+  applications:
+    type: array
+    title: Applications
+    description: The applications it covers, each an application of the space.
+    items:
+      type: string
+      x-kind: application
+  suppliers:
+    type: array
+    title: Suppliers
+    description: The suppliers it covers, each a supplier of the space.
+    items:
+      type: string
+      x-kind: supplier
+  owner:
+    type: string
+    title: Owner
+    description: The team that keeps the plan true, and prepares what it needs.
+    x-kind: team
+  decided_by:
+    type: string
+    title: Decided by
+    description: Who decides that the plan is followed, by role, and who stands in for them.
+  longest_wait:
+    type: string
+    title: Longest we can wait
+    description: >-
+      How long the organisation can be without it before the harm is more than it will bear, as those who answer for the
+      organisation set it.
+  data_loss:
+    type: string
+    title: Data we may lose
+    description: How much of the latest data may be lost, such as the last hour of orders. Empty where it covers no data.
+  runbooks:
+    type: array
+    title: Runbooks
+    description: The runbooks it follows to keep going and to get back.
+    items:
+      type: string
+      x-kind: runbook
+  tried_on:
+    type: string
+    format: date
+    title: Last tried on
+    description: The last day an exercise tried it from start to end. An exercise of the space says which.
+  next_try:
+    type: string
+    format: date
+    title: Next try
