@@ -1,8 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Waiver
 description: >-
-  A rule the team agreed not to hold one interface to, for a time: which rule, why, and until when. Who asked and who agreed
-  are those of the proposal that added it. No check reads it: it says what was agreed.
+  A rule the team agreed not to hold one interface to, for a time: which rule, why, who asked, and until when. Who agreed is the
+  one who accepted the proposal that added it. No check reads it: it says what was agreed.
 x-studio:
   plural: Waivers
   icon: document

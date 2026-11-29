@@ -31,7 +31,7 @@ interfaces pack.
 ## What it lacks
 
 A record of the interfaces pack links the description the space holds of an API, of events or of a data model: an OpenAPI or an
-AsyncAPI document, or a JSON Schema. A pack starts a space with records and pages of Markdown alone, so this example holds no
+AsyncAPI document, or an Avro schema. A pack starts a space with records and pages of Markdown alone, so this example holds no
 description, and its interfaces and consumers link none. The page of a description, which lists the interfaces and the consumers
 that lead to it, is not shown, and the interfaces' graph draws only what replaces what. In a team's space, link each record to the
 descriptions the space holds.
