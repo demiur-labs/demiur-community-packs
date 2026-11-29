@@ -1,22 +1,22 @@
 ---
 name: what-is-not-followed-up
-description: Lists what the operations of a space leave without a follow-up, from the files it holds, such as an incident with no post-mortem, a post-mortem late to publish or with no action, an action past its day, a runbook that was never tried or is due for a try, and an exercise whose gaps gave no action. Use when someone asks what is late, what is open, or to read the incidents and runbooks before a review.
+description: Lists what the operations of a space leave without a follow-up, from the files it holds, such as an incident with no post-mortem, a post-mortem late to publish or with no action, an action past its day, a runbook that was never tried or is due for a try, an exercise whose gaps gave no action, and a change whose window has passed with no word of how it went. Use when someone asks what is late, what is open, or to read the incidents and runbooks before a review.
 ---
 
 # What is not followed up
 
-The operations of a space are the pages of `incidents/`, `postmortems/`, `runbooks/` and `exercises/`, with the records of
-`actions/`. Each is a record of a kind that a file of `.demiur/kinds/` describes: `incident.yaml`, `postmortem.yaml`,
-`runbook.yaml`, `exercise.yaml`, `action.yaml`. Read those files first, and the pages of `operations/`: their folders, their
-fields, their titles and what each kind says under `x-studio.ready` are what the space expects, and they win over this page. This
-skill reads those files; it changes nothing.
+The operations of a space are the pages of `incidents/`, `postmortems/`, `runbooks/`, `exercises/` and `changes/`, with the
+records of `actions/`. Each is a record of a kind that a file of `.demiur/kinds/` describes: `incident.yaml`, `postmortem.yaml`,
+`runbook.yaml`, `exercise.yaml`, `change.yaml`, `action.yaml`. Read those files first, and the pages of `operations/`: their
+folders, their fields, their titles and what each kind says under `x-studio.ready` are what the space expects, and they win over
+this page. This skill reads those files; it changes nothing.
 
 ## Steps
 
-1. Read the records of the five kinds: the files directly in each kind's folder, and any other file that says `kind:` with its
+1. Read the records of the six kinds: the files directly in each kind's folder, and any other file that says `kind:` with its
    id. The fields of a page are the properties at its top.
-2. Leave out the incidents whose `status` is `closed`, the runbooks that are `retired`, the exercises that are `cancelled` and
-   the actions that are `done` or `dropped`, unless someone asks about them.
+2. Leave out the incidents whose `status` is `closed`, the runbooks that are `retired`, the exercises and the changes that are
+   `cancelled`, and the actions that are `done` or `dropped`, unless someone asks about them.
 3. Hold what is left to the questions below. Ask for today's date where you do not have it.
    - **Not ready.** A record misses what its kind expects of a ready one: a field with no value or a list with too few items.
    - **Incident with no post-mortem.** An incident that is `resolved`, with no post-mortem that names it under `incidents`. Read
@@ -31,6 +31,10 @@ skill reads those files; it changes nothing.
      or within what the person asked.
    - **Exercise with gaps and no action.** An exercise that is `held`, whose `outcome` is `worked-with-gaps` or `failed`, and that
      names no action.
+   - **Change not closed.** A change that is `planned` or `approved` and whose `ends_on`, or else `starts_on`, is before today: it
+     was made, taken back or not made, and its page is late. A person says which.
+   - **Change made without approval.** A change whose `status` is `done` or `rolled-back`, with no `approved_by`, where the table
+     "What each risk means here" of `operations/how-a-change-is-made.md` names who approves its risk.
    - **Link that leads nowhere.** A record that names an incident, a runbook, an action or a team by a path that leads to no
      record.
 
