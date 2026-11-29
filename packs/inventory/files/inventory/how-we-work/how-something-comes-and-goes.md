@@ -1,0 +1,38 @@
+# How something comes and goes
+
+Something the organisation runs or uses is planned, goes live, changes, and stops. Each step is a change to its record, saved in
+a draft and proposed like any other change, so that who asked, who agreed, and when, is the history of that record.
+[What the inventory keeps](../what-the-inventory-keeps.md) says what is recorded at all.
+
+## Before it goes live
+
+- [ ] Record it as an application with the status "planned", the team that owns it and what it does.
+- [ ] Give it its tier, the applications it depends on, and the servers it runs on or the supplier it is bought from.
+- [ ] Record the domains and the certificates it needs, each with the team that renews it.
+
+## Once it is live
+
+- [ ] Set its status to "live".
+- [ ] When it comes to depend on something, or stops depending on it, change its record in the same proposal as the change.
+
+## Before a day comes
+
+- [ ] Read the domains, and the certificates renewed by hand, whose day is near, on their timelines. Renew each, then set its
+      next day.
+- [ ] Read the servers whose support ends soon, and decide what takes their place.
+
+## Before it stops
+
+- [ ] Read what depends on it: the applications that name it, and the domains and the certificates that lead to it. Tell the
+      team that owns each.
+- [ ] Set its status to "retiring", with the day it is to stop.
+- [ ] Where something takes its place, change the records that depend on it to name what replaces it.
+
+## Once it has stopped
+
+- [ ] Set its status to "retired". Its record stays: it says what ran, and what it depended on.
+- [ ] For a server, set the day it was decommissioned.
+- [ ] Let go of the domains it alone led to, or say in their records why they are kept.
+
+What makes a record ready is said by its kind, in the kind's own file. Change it there where the organisation's rule differs, and
+change this page with it.

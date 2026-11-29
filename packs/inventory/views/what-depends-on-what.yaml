@@ -1,0 +1,6 @@
+title: What depends on what
+kind: application
+view: { type: graph, edges: [depends_on, runs_on] }
+filter: { status: [planned, live, retiring] }
+home: true
+rank: g

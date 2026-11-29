@@ -1,0 +1,72 @@
+# Inventory
+
+What the organisation runs and uses, kept as files: each application, its own or bought as a service, with who owns it, where it
+is in its life, what it depends on and the servers it runs on, with the suppliers behind them, the domains the organisation holds
+and its certificates. Some teams call such a register a CMDB.
+
+## Who it is for
+
+Whoever answers for the systems of a small or mid-size organisation and must say what it runs, who owns each part, and what stops
+when one part stops; the teams that own those parts; and whoever asks for that list: an auditor, an insurer, a new manager.
+
+## What it adds
+
+- **Kinds it shares, made for it:** Application, drawn as a board by status and as a graph of what each depends on and runs on;
+  Server, drawn as a board by environment and on a timeline from the day it was commissioned to the day its support ends.
+- **Kinds of its own:** Domain, drawn on a timeline of the days each expires; Certificate, drawn as a board by how it renews.
+- **Kinds it shares:** the Supplier behind an application, a server or a domain, with the Person to call there, and the Team
+  that owns each record.
+- **Views:** on the space's home, what depends on what, as a graph of the applications that are not retired with the servers they
+  run on, and the applications by status; in the library alone, the certificates renewed by hand, on a timeline of the days they
+  expire.
+- **Pages:** What the inventory keeps, to fill in, and How something comes and goes, a checklist to follow or to change.
+- **An agent plugin, `inventory`:** two skills a coding agent of the organisation may follow. Record what runs writes one
+  application, server, domain or certificate from what a person says of it, and asks for what is missing. What stopping it
+  reaches lists the applications that depend on one record, those that depend on them in turn, and the teams to tell, and changes
+  nothing. The Studio runs neither.
+
+## What to do first
+
+1. Fill in What the inventory keeps: what is recorded here, what is left to other tools, and what each tier means.
+2. Record the three applications that matter most, the team that owns each, and what each depends on. Where one runs on a server
+   the organisation keeps, record the server; where it is bought as a service, name its supplier.
+3. Record the domains the organisation holds, with the day each expires.
+
+An application added by its name starts as planned, unless another status is chosen with the name. The page that adds it offers
+the space's teams as its owner: one added without an owner reads as not conforming, and the health page lists it until it has
+one.
+
+## Applications and servers the space already holds
+
+A space that already has the kinds Application or Server keeps its own: the pack leaves them as they are. The two views on the
+home need an application's Status and Depends on. Where the space's own Application lacks them, the health page lists both
+views, the board by status is not drawn, and the graph draws every application with only the servers each runs on. Copy the
+fields the space lacks from the library's Application and Server into the space's own kinds, then fill them in.
+
+## Certificates
+
+Most certificates today are renewed by a tool, every few weeks. Their record says which tool renews them, and holds no date: a
+date would change each time, and the record would be wrong by the next month. Only the certificates a person renews keep the day
+they expire, and only those are on the timeline.
+
+## Beside other packs
+
+- **Architecture:** a component says how a system is made. An application says what the organisation runs, who owns it and what
+  stops with it. A space may hold both: neither names a kind of the other.
+- **Contracts:** a contract may name the supplier of an application or a server. The skill What stopping it reaches lists such
+  contracts too, where the space holds them.
+- **Interfaces:** a consumer names who uses an interface by a name of its own, not by a record of the inventory: neither pack
+  names a kind of the other.
+
+## What it does not do
+
+- It reads no running system, no cloud account and no network: a record is what someone wrote, and what nobody recorded is not
+  there.
+- It is no place for what comes and goes by itself, as a container or a machine a service starts and stops: the tool that makes
+  them knows them better.
+- It holds no password, no key, no token, and no computer or phone given to a person.
+- It renews nothing and tells nobody that a day is near: a timeline shows each day beside today's.
+- The graph on the home draws 120 records at most, servers included, and says how many more there are.
+- It follows no published framework for keeping such a register, and uses none of their words.
+- It says what is filled, what is linked and what is missing, never that the inventory is complete or that stopping something is
+  safe.
