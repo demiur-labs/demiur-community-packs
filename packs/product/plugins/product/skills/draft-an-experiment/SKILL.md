@@ -14,7 +14,7 @@ their titles and the rules that page keeps are what the space expects, and they 
 - The belief, in one sentence: what the team believes about the people who use the product.
 - The feature it bears on, as a record of the space's features, where there is one.
 - Why the team holds it: what was seen, heard or counted.
-- What will be measured, where, across how many people or days, and the day it ends.
+- What will be measured, where, across how many people or days, and the days it starts and ends.
 - The result that would say the belief is wrong.
 - What the team does on each result: where it keeps the belief, where it says it is wrong, where it says neither.
 - The team that runs it, as a record of the space's teams.
@@ -35,6 +35,7 @@ status: planned
 owner: ../../teams/shop.yaml
 measure: Share of orders placed from the order history, over two weeks
 wrong_if: Fewer than one order in twenty is placed from the history
+starts_on: 2027-01-31
 ends_on: 2027-02-14
 features:
   - ../features/order-history.md
@@ -72,7 +73,8 @@ The example is made up: no such organisation, product or team exists.
 - `status` is always `planned`: a person sets it running once it starts, and done once its result is read.
 - `owner` and `features` are the paths of their records, from the page's own folder. Read the space's kinds for where they are.
   Where one has no record, leave it out and say so.
-- `starts_on` is left out unless the person gives a day. `outcome` and `decisions` are left out: they come once it is done.
+- `starts_on` is left out unless the person gives a day: say that the experiment is then under "Not dated" in Experiments
+  under way. `outcome` and `decisions` are left out: they come once it is done.
 
 ## What not to do
 

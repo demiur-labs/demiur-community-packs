@@ -32,9 +32,11 @@ A team that decides what a product does next, and whoever needs to read why: the
 Drawn by the Studio with the records of [its made-up example](../product-example/), the mobile app of a bookshop that no
 organisation runs. Adding that example to a space adds this pack with it, for a demonstration.
 
-The space's home, with the vision drawn as a canvas, its manifesto in four parts above its notes:
+The space's home, which opens on the story map, the pack's main view, and names the vision next:
 
-![The space's home, with the vision drawn as a canvas](../../previews/product/home.png)
+![The space's home, with the story map](../../previews/product/home.png)
+
+The vision, drawn as a canvas, its manifesto in four parts above its notes:
 
 ![The vision, as a canvas](../../previews/product/vision.png)
 

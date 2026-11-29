@@ -5,4 +5,4 @@ view:
   areas: [for_whom, their_need, we_offer, how_far, users, needs, stakes, value, success, is, is_not]
   grid: 4
 home: true
-rank: c
+rank: i

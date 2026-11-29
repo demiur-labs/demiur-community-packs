@@ -41,6 +41,8 @@ status: draft
 As a reader, I want to renew a book from my phone, so that I pay no late fee when I cannot come by.
 ```
 
+The example is made up: no such organisation, product or team exists.
+
 - `feature` and `persona` are the paths of their pages, from the story's own folder.
 - `status` is always `draft`: a person says a story is ready, never this skill.
 - `points` is left out: the team sizes a story, not whoever wrote it.
