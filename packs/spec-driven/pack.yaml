@@ -1,4 +1,5 @@
 title: Spec-driven development
+area: product
 description: >-
   What a product must do, kept as files a person and a coding agent both read: requirements, each with what makes it done and
   the files that prove it, the milestones they belong to, and the decisions and questions behind them. It starts with two

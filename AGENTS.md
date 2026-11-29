@@ -10,7 +10,7 @@ The repository is a library of kinds and packs for Demiur Studio, held as YAML a
 
 ```text
 kinds/<id>.yaml              a kind any pack may name, or a space may add alone
-packs/<id>/pack.yaml         a pack: its title, its description, its kinds in the order shown, the packs it needs
+packs/<id>/pack.yaml         a pack: its title, its area, its description, its kinds in the order shown, the packs it needs
 packs/<id>/README.md         who the pack is for, what to do first, what it does not do
 packs/<id>/kinds/*.yaml      kinds that come with this pack alone
 packs/<id>/views/*.yaml      the views it saves

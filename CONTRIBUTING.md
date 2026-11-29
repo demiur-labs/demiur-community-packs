@@ -24,8 +24,9 @@ own `kinds/` folder instead.
 
 Add a folder to `packs/`, named after the pack:
 
-- `pack.yaml`: its title, its description, the kinds it adds in the order the library shows them, and, under `needs:`, the packs it
-  leans on.
+- `pack.yaml`: its title; under `area:`, the area of work it is for, one of `product`, `architecture`, `operations` and
+  `governance`, which the Studio groups the library's packs by; its description; the kinds it adds in the order the library shows
+  them; and, under `needs:`, the packs it leans on. A pack with no area, or with another word, is shown under "More packs".
 - `README.md`: who it is for, what to do first, and what it does not do. It stays here: it is not copied to a space.
 - `kinds/`: the kinds that are its own.
 - `views/`: the views it saves, each copied to the space's `.demiur/views/`. A view that says `home: true` is on the space's

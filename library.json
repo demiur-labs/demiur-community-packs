@@ -94,6 +94,7 @@
       "id": "agent-governance",
       "title": "Governance of AI agents",
       "description": "The register of the AI agents an organisation runs: what each does, who answers for it, what data and tools it has, how far it acts alone and when it is next reviewed, with the guardrails that apply to it, its incidents and the decisions taken. It starts with four pages to fill in: a charter of use, levels and classes, the life of an agent and what to do when one goes wrong.",
+      "area": "governance",
       "kinds": [
         "agent",
         "guardrail",
@@ -329,6 +330,7 @@
       "id": "architecture",
       "title": "Architecture",
       "description": "The parts of a system, what each uses and the APIs it offers, drawn as a graph on the space's home and as it is today and as it is aimed at, with the environments it runs in, the qualities it must keep, the design documents written before a change is built and the decisions behind it. Each component links the descriptions of APIs the space already holds.",
+      "area": "architecture",
       "kinds": [
         "component",
         "environment",
@@ -549,6 +551,7 @@
       "id": "contracts",
       "title": "Contracts",
       "description": "What the organisation signed, kept as pages anyone may read: each contract with whom it is with, the team that answers for it, what it amounts to in a year, when it ends and the date by which to decide whether it goes on, with the suppliers it buys from. It starts with one contract to rename and a page on how a contract is followed.",
+      "area": "governance",
       "kinds": [
         "contract",
         "supplier"
@@ -688,6 +691,7 @@
       "id": "interfaces",
       "title": "Interfaces",
       "description": "A catalogue of the interfaces a space describes, its APIs, its events and its data models: who owns each, who it is for, where it is in its life and what replaces it, with those who use it and what they use of it, and the rules the team agreed not to hold one to for a time. Each record links the descriptions the space already holds.",
+      "area": "architecture",
       "kinds": [
         "interface",
         "consumer",
@@ -889,6 +893,7 @@
       "id": "inventory",
       "title": "Inventory",
       "description": "What the organisation runs and uses, kept as files: each application, its own or bought as a service, with who owns it, where it is in its life, what it depends on and the servers it runs on, drawn as a graph on the space's home, with the suppliers behind them, the domains the organisation holds and its certificates, each with the day it expires where a person renews it. It starts with two pages: what the inventory keeps, and how something comes and goes.",
+      "area": "operations",
       "kinds": [
         "application",
         "server",
@@ -1078,6 +1083,7 @@
       "id": "meetings",
       "title": "Meetings",
       "description": "The minutes of the groups that decide for the organisation, such as a board, a committee or a steering group, kept as pages anyone allowed may read: when each group met, whether enough of its members took part, what it decided, as decisions, and what it asked of whom, as actions. It starts with a first meeting to rename and a page on how a meeting is minuted.",
+      "area": "governance",
       "kinds": [
         "meeting",
         "decision",
@@ -1281,6 +1287,7 @@
       "id": "operations",
       "title": "Operations",
       "description": "How a team keeps what the organisation runs going, kept as pages anyone may read: each incident with how badly it hurt and the team that leads it, the post-mortem that follows with the actions it gives, the runbooks that say how each operation is done, the exercises that try them before they are needed, the changes made by hand, each with its way back, and the plans that keep the organisation going if it loses something it cannot do without. It starts with a first runbook, post-mortem, exercise, change and continuity plan, each with its parts to fill in, and five pages on how the team works.",
+      "area": "operations",
       "kinds": [
         "incident",
         "postmortem",
@@ -1626,6 +1633,7 @@
       "id": "policies",
       "title": "Policies",
       "description": "The rules people follow, kept as pages anyone may read and propose a change to: each policy with who answers for it, who must follow it, whether it is in force and when it is next reviewed, and the exceptions agreed to one, each until a date. It starts with one policy to rename and a page on how a policy changes.",
+      "area": "governance",
       "kinds": [
         "policy",
         "exception"
@@ -1761,6 +1769,7 @@
       "id": "product",
       "title": "Product",
       "description": "A product kept as files: its vision, the people it is for, a story map of activities and features, stories, releases on a roadmap, iterations, the experiments that test what the team believes, the retrospectives that look back on its work, risks, decisions and questions. It starts with an empty vision, three activities, two releases, a first experiment and a first retrospective, for the team to rename.",
+      "area": "product",
       "kinds": [
         "vision",
         "persona",
@@ -2118,6 +2127,7 @@
       "id": "scoping",
       "title": "Scoping",
       "description": "A scoping kept as files, beside the product and the architecture it shapes: nine workshops in order, from the vision to the first stories, each with its goal, who to invite and what it must leave; the success criteria, scored now and later; the roles and the rituals of the team; and the way it works. It needs the product and the architecture packs, and comes with them.",
+      "area": "product",
       "kinds": [
         "workshop",
         "success-criterion",
@@ -2327,6 +2337,7 @@
       "id": "service-catalogue",
       "title": "Service catalogue",
       "description": "The services the organisation offers, kept as pages its people may read: each with who answers for it, who it is for, how to ask for it, where it is in its life and the applications that deliver it; its levels side by side, as tiers or plans, with what each promises and costs; and who holds which level, until when. It starts with two pages: what each tier promises, and how a service is offered, changed and withdrawn.",
+      "area": "operations",
       "kinds": [
         "offering",
         "service-level",
@@ -2524,6 +2535,7 @@
       "id": "spec-driven",
       "title": "Spec-driven development",
       "description": "What a product must do, kept as files a person and a coding agent both read: requirements, each with what makes it done and the files that prove it, the milestones they belong to, and the decisions and questions behind them. It starts with two milestones, for the team to rename.",
+      "area": "product",
       "kinds": [
         "requirement",
         "milestone",
