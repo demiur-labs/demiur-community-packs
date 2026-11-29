@@ -54,8 +54,8 @@ space's health page lists it with what it lacks, and the board shows it apart fr
 
 - It holds no policy: the rules are the organisation's to write. It carries no text of a law or a standard, and says nothing of
   what either asks.
-- It writes no page for a new policy: one added by its name starts empty, and the five parts of the first policy are there to
-  copy.
+- It fills in no part of a policy: one added by its name starts with its five parts, holding nothing but a line in italics that
+  says what each is for.
 - It names no approver: whoever approves the proposal that changes a policy agrees to it, as the space's own rules of approval
   say.
 - It tells nobody that a review is late: the timeline shows each date beside today's, and the skill lists those that have passed.

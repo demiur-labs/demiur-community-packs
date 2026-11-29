@@ -53,10 +53,10 @@ or without minutes to approve:
 
 ## The parts of the minutes
 
-Minutes are worth their parts: the same six headings each time, from who took part to the next meeting. A record added by its
-name starts with an empty page, as the Studio writes it today: the parts do not come with it. They are in the first meeting, in
-How a meeting is minuted, and in the skill Write up the minutes. Copy them from there. A page that lacks a part is not told
-apart from one that has it: what makes a record ready reads its properties alone.
+Minutes are worth their parts: the same six headings each time, from who took part to the next meeting. The kind lists them, and a
+record added by its name starts with them below its properties, each with a line in italics that says what it holds, for a person
+to replace. Changing the parts of the kind changes the meetings added after, never minutes already written. A page that lacks a
+part is not told apart from one that has it: what makes a record ready reads its properties alone.
 
 ## Beside other packs
 

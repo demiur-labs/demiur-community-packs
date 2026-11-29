@@ -6,9 +6,9 @@ status: planned
 
 # A first change
 
-Rename this page to the next change the team will make by hand to something it runs. Fill in the properties above, then the
-six parts below, in your own words, before it starts. [How a change is made](../operations/how-a-change-is-made.md) says what
-happens next. A new change starts with an empty page: copy these six parts into it.
+Rename this page to the next change the team will make by hand to something it runs. Fill in the properties above, then the six
+parts below, in your own words, before it starts. [How a change is made](../operations/how-a-change-is-made.md) says what happens
+next. A new change starts with these six parts.
 
 ## What changes, and why
 

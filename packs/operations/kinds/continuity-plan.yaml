@@ -12,6 +12,23 @@ x-studio:
   title: title
   columns: [status, owner, longest_wait, next_try]
   page: true
+  parts:
+    - title: What we lose
+      hint: What stops, for whom, and what it costs the organisation each hour or day it lasts.
+    - title: How we know
+      hint: The signs that it has happened, and who sees them first.
+    - title: Who decides, and who is told
+      hint: >-
+        Who decides that the plan is followed, by role, and who stands in; who is told, inside and outside, by whom and how, even
+        where the usual tools are gone.
+    - title: What we do meanwhile
+      hint: "How the organisation keeps going without it: by hand, elsewhere, with less, and for how long that holds."
+    - title: How we get back
+      hint: The steps to get it back, in order, each a runbook named above where there is one, with how long each takes.
+    - title: What must be ready before
+      hint: >-
+        What has to exist already for the plan to work: a copy of the data kept elsewhere, a second supplier, a place to work, a
+        list of who to call kept outside the systems it covers.
   ready:
     - filled: owner
     - filled: decided_by

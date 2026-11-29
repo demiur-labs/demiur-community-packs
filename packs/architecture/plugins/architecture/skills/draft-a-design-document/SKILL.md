@@ -71,8 +71,8 @@ Nothing changes in the services. How many files there are stays unknown.
 
 The example is made up: no such organisation, system or team exists.
 
-- Keep the seven parts in this order, with these headings, as the first design document of the space has them. Where a part
-  was not given, leave its heading with nothing under it.
+- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these seven, unless the space
+  changed them. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.
 - `status` is always `draft`: the team puts it in review, and the reviewers decide.
 - `owner` and `reviewers` are the paths of team records, from the page's own folder. Read the space's kind Team for where they
   are. Where a team has no record, leave it out and say so.

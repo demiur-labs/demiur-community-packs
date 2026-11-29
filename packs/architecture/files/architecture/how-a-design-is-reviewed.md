@@ -15,8 +15,8 @@ Change these to how the team works.
 
 ## From a draft to a decision
 
-- [ ] Add a page of the kind Design document, named after the change. Name the team that writes it. It starts as a draft.
-- [ ] Copy into it the seven parts of the first design document: a new page starts empty.
+- [ ] Add a page of the kind Design document, named after the change. Name the team that writes it. It starts as a draft, with
+      its seven parts.
 - [ ] Write at least two options, each with what it costs and what it rules out. Doing nothing is one, where it is.
 - [ ] Name the reviewers, as the table below says, and the day to decide by.
 - [ ] Set the status to in review, and propose the change. The reviewers say what they think in the proposal's review.

@@ -6,9 +6,9 @@ status: draft
 
 # A first runbook
 
-Rename this page to an operation the team does by hand, the one it would least like to get wrong at night. Fill in the
-properties above, then the six parts below, in your own words. [What a runbook holds](../operations/what-a-runbook-holds.md) says
-what makes one usable. A new runbook starts with an empty page: copy these six parts into it.
+Rename this page to an operation the team does by hand, the one it would least like to get wrong at night. Fill in the properties
+above, then the six parts below, in your own words. [What a runbook holds](../operations/what-a-runbook-holds.md) says what makes
+one usable. A new runbook starts with these six parts.
 
 ## When to use it
 

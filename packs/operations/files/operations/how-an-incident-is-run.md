@@ -36,7 +36,7 @@ below says so, a post-mortem follows: [How a post-mortem is held](how-a-post-mor
 
 ## What an incident's page holds
 
-A new incident starts with an empty page. Copy these three parts into it:
+A new incident starts with these three parts, below its properties:
 
 ```markdown
 ## What we see

@@ -8,7 +8,7 @@ status: planned
 
 Rename this page to the first exercise the team will hold, and name above the runbook it tries, its type, the day and the team.
 Fill in the five parts below as it is held. [What a runbook holds](../operations/what-a-runbook-holds.md) says what follows. A new
-exercise starts with an empty page: copy these five parts into it.
+exercise starts with these five parts.
 
 ## What we try
 

@@ -17,8 +17,7 @@ Change these to how the team works, then keep to them.
 ## From the incident to the actions
 
 - [ ] Add a page of the kind Post-mortem, named after the incident. Name the incident, the team that writes it, and the day to
-      publish by. It starts as a draft.
-- [ ] Copy into it the eight parts of the first post-mortem: a new page starts empty.
+      publish by. It starts as a draft, with its eight parts.
 - [ ] Write the timeline from the incident's page, before anyone meets.
 - [ ] Meet those who took part. Go through the timeline first, then what made the incident possible. Record the day as Held on.
 - [ ] Write each thing to do as an action of the space, with its team and the day it is due, and name it in Actions.

@@ -67,8 +67,8 @@ The share of orders placed from the order history, across everyone who orders ov
 
 The example is made up: no such organisation, product or team exists.
 
-- Keep the six parts in this order, with these headings, as the first experiment of the space has them. Leave "What happened"
-  and "What we decided" with nothing under them.
+- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these six, unless the space
+  changed them. Write no part's hint into the page. Leave "What happened" and "What we decided" with nothing under them.
 - `status` is always `planned`: a person sets it running once it starts, and done once its result is read.
 - `owner` and `features` are the paths of their records, from the page's own folder. Read the space's kinds for where they are.
   Where one has no record, leave it out and say so.

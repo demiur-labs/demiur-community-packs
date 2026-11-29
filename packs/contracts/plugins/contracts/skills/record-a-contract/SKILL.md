@@ -69,8 +69,9 @@ The example is made up: no such organisation or contract exists.
   the end of the term and the notice it is worked out from. You may say which day those two seem to give, as a day to check.
 - `signed_copy` is the path of the copy, from the contract's own folder, where the space already holds it as a PDF. Do not add
   the copy to the space: a person decides whether the space holds it.
-- Write the four parts in the person's words or your own, each short. Do not copy clauses of the contract into the page. Where
-  a part was not given, leave its heading with nothing under it.
+- Write the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings, in the person's words or
+  your own, each short. Write no part's hint into the page. Do not copy clauses of the contract into the page. Where a part was
+  not given, leave its heading with nothing under it.
 
 ## What not to do
 

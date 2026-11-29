@@ -8,8 +8,8 @@ status: planned
 
 Rename this page to the belief the team is least sure of, behind a feature it is about to build. Fill in the properties above
 before it starts, then the six parts below, in your own words.
-[How an experiment is run](../how-we-work/how-an-experiment-is-run.md) says what happens next. A new experiment starts with an
-empty page: copy these six parts into it.
+[How an experiment is run](../how-we-work/how-an-experiment-is-run.md) says what happens next. A new experiment starts with these
+six parts.
 
 ## What we believe
 

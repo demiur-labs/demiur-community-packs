@@ -8,7 +8,7 @@ status: draft
 
 Rename this page to the last incident that mattered, name that incident above, then fill in the eight parts below, in your own
 words. [How a post-mortem is held](../operations/how-a-post-mortem-is-held.md) says what happens next. A new post-mortem starts
-with an empty page: copy these eight parts into it.
+with these eight parts.
 
 ## Summary
 

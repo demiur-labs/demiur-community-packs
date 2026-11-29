@@ -83,9 +83,10 @@ The actions to do, by team:
 ## The parts of a page
 
 A post-mortem, a runbook, an exercise, a change or a continuity plan is worth its parts: the same headings in every page of its
-kind. A record added by its name starts with an empty page, as the Studio writes it today: the parts do not come with it. They are
-in the first page of each kind, in the pages of `operations/`, and in the skills that write them. Copy them from there. A page
-that lacks a part is not told apart from one that has it: what makes a record ready reads its properties alone.
+kind. Each kind lists its parts, and a record added by its name starts with them below its properties, each with a line in italics
+that says what it holds, for a person to replace. An incident starts with its three, with no such line. Changing the parts of a
+kind changes the pages added after, never a page already written. A page that lacks a part is not told apart from one that has it:
+what makes a record ready reads its properties alone.
 
 ## Beside other packs
 

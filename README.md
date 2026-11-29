@@ -94,6 +94,8 @@ x-studio:
     - { type: board, group: environment, card: [owner] }
   # rank: place               # a field of one line of text that orders its records, as cards moved by hand
   # page: true                # its records are pages of Markdown, their fields the page's properties
+  # parts:                    # for a kind of pages: the headings a page added by its name starts with
+  #   - { title: When to use it, hint: The sign that says this is the one to follow. }
 type: object
 required: [name]
 properties:
@@ -106,6 +108,11 @@ A field is text, a number, a yes or no, a date, a choice among a few, a relation
 a group of fields. A kind may relate to, or nest, another kind of this library, which then comes with it. Its views are a table, a
 board, a gallery, a matrix, a timeline, a tree, a map, a canvas or a graph, each named by the fields it is drawn by. A field may
 also link a file of the space, or a place in one such as an operation of an API, with `x-link`.
+
+A kind of pages may list its parts, at most twelve, in order: a title each, of at most 80 characters, and a hint, one line of at
+most 240 that says what the part holds. A page added by its name starts with them below its properties, each title a heading and
+each hint a line in italics, for a person to replace. A page already written keeps its parts as they are. Give a kind of pages its
+parts where every page of it has the same headings, and a first page that shows them.
 
 A kind's id is its file's name, and is one kind in the whole library, whichever folder holds it: a pack whose kind takes an id
 the library has already is not offered, and neither is the other pack that holds it. A kind of `kinds/` may be added alone, and

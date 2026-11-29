@@ -64,8 +64,8 @@ contract holds the dates: leave that field empty, or take it out of the space's 
   their own words.
 - It is no place for a contract with an employee or with a private person: the history of a space keeps what was once written
   there.
-- It writes no page for a new contract: one added by its name starts empty, and the four parts of the first contract are
-  there to copy.
+- It fills in no part of a contract: one added by its name starts with its four parts, holding nothing but a line in italics that
+  says what each is for.
 - It works out no date. The date to decide by is the one a person recorded, and is theirs to set again once it has passed.
 - It tells nobody that a date is near: the timeline shows each date beside today's, and the skill lists those that have passed.
 - It adds the amounts as numbers: it knows no currency and no tax, and a contract with no amount adds nothing.

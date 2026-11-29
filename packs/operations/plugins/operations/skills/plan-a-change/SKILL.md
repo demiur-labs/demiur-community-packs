@@ -72,8 +72,8 @@ Where the counts differ, or by 22:30: point the shop back at the old server, and
 
 The example is made up: no such organisation, system or team exists.
 
-- Keep the six parts in this order, with these headings, as the first change of the space has them. Leave "What happened" with
-  nothing under it.
+- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these six, unless the space
+  changed them. Write no part's hint into the page. Leave "What happened" with nothing under it.
 - `status` is always `planned`: a person approves it, makes it, and says how it went.
 - `risk` and `approved_by` are left out: a person chooses the risk, and the table says who approves.
 - `applications`, `owner` and `runbooks` are the paths of their records, from the page's own folder. Read the space's kinds for

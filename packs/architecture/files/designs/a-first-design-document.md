@@ -6,9 +6,9 @@ status: draft
 
 # A first design document
 
-Rename this page to the next change the team must agree on before it builds it. Fill in the properties above, then the seven
-parts below, in your own words. [How a design is reviewed](../architecture/how-a-design-is-reviewed.md) says what happens next. A
-new design document starts with an empty page: copy these seven parts into it.
+Rename this page to the next change the team must agree on before it builds it. Fill in the properties above, then the seven parts
+below, in your own words. [How a design is reviewed](../architecture/how-a-design-is-reviewed.md) says what happens next. A new
+design document starts with these seven parts.
 
 ## The problem
 
