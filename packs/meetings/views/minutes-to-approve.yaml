@@ -1,0 +1,6 @@
+title: Minutes to approve, by group
+kind: meeting
+view: { type: board, group: group, card: [held_on, quorum] }
+filter: { status: [held] }
+home: true
+rank: n
