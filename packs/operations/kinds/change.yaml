@@ -12,6 +12,22 @@ x-studio:
   title: title
   columns: [status, risk, starts_on, window, owner]
   page: true
+  parts:
+    - title: What changes, and why
+      hint: What will be different once it is done, and why now.
+    - title: Who it reaches
+      hint: >-
+        Who may notice it while it is made, and after: people who use the service, other teams, customers. Who is told, and when.
+    - title: Steps
+      hint: "Each thing to do, numbered and in order, and after each its check: what you see once it worked."
+    - title: How we know it worked
+      hint: What shows that the change is done, and where to look.
+    - title: How we go back
+      hint: >-
+        What makes the team go back, decided before it starts, and the steps that put things as they were. Or that it cannot be
+        undone, and why it is made anyway.
+    - title: What happened
+      hint: "Once it is made: how it went, what differed from the steps, and whether it was taken back."
   ready:
     - atLeast: { field: applications, count: 1 }
     - filled: owner

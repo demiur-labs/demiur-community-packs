@@ -19,8 +19,7 @@ Change these to how the team works, then keep to them.
 
 ## From a belief to a decision
 
-- [ ] Add a page of the kind Experiment, named after the belief. It starts as planned.
-- [ ] Copy into it the six parts of the first experiment: a new page starts empty.
+- [ ] Add a page of the kind Experiment, named after the belief. It starts as planned, with its six parts.
 - [ ] Write the belief, the feature it bears on, and why the team holds it.
 - [ ] Fill in the measure, the result that would say the belief is wrong, the team that runs it, and the days it starts and
       ends. Write what the team does on each result.

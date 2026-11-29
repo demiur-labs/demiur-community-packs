@@ -8,7 +8,7 @@ status: planned
 
 Rename this page to the next meeting of a group that decides, named after the group and the day. Fill in the properties above,
 then the six parts below. [How a meeting is minuted](how-we-work/how-a-meeting-is-minuted.md) says what happens next. A new
-meeting starts with an empty page: copy these six parts into it.
+meeting starts with these six parts.
 
 ## Who took part
 

@@ -11,6 +11,16 @@ x-studio:
   title: title
   columns: [counterparty, type, status, decide_by, owner]
   page: true
+  parts:
+    - title: What it covers
+      hint: What the organisation gets, or gives, in a sentence or two.
+    - title: What it asks of us
+      hint: What the organisation must do, pay or keep to, and by when.
+    - title: How it ends
+      hint: >-
+        When its term ends, what happens then, and how a side says it will not go on: to whom, in what form, how long before.
+    - title: Who to ask
+      hint: The team that answers for it here, and who to reach on the other side, by their role.
   ready:
     - filled: counterparty
     - filled: owner

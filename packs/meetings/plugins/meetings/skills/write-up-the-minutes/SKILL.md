@@ -67,8 +67,8 @@ The chair, the head of sales and the head of product. The head of finance sent a
 
 The example is made up: no such organisation, group or meeting exists.
 
-- Keep the six parts in this order, with these headings, as the first meeting of the space has them. Where a part was not
-  given, leave its heading with nothing under it.
+- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these six, unless the space
+  changed them. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.
 - `status` is `held` only where the person says the group met, with the day; else it is `planned`. Never write `approved`: the
   group approves its own minutes.
 - `group`, `previous`, `decisions` and `actions` are the paths of their records, from the page's own folder.

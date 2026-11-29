@@ -19,7 +19,7 @@ Change these to how the team works, then keep to them.
 ## How runbooks are tried
 
 - [ ] Plan an exercise: a page of the kind Exercise, with the runbooks it tries, its type, the day and the team. It starts as
-      planned. Copy into it the parts of [the first exercise](../exercises/a-first-exercise.md): a new page starts empty.
+      planned, with the five parts of [the first exercise](../exercises/a-first-exercise.md).
 - [ ] Hold it. Follow each runbook as it is written. Where someone does what it does not say, write it down.
 - [ ] Record the outcome, and set the status to held.
 - [ ] For each runbook that worked, set Last tried on to that day, and Next try to the day the table below gives.

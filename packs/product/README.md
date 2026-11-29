@@ -69,8 +69,9 @@ what the team does on each result. The first two are properties, and an experime
 its six parts, the same in every experiment. A retrospective is worth what the team tries next: it is not ready without an
 action, and its five parts start with what became of the last ones.
 
-A record added by its name starts with an empty page, as the Studio writes it today: the parts are in the first experiment and
-the first retrospective, in the pages that say how each is run, and in the skills that write them. Copy them from there.
+Each kind lists its parts, and a record added by its name starts with them below its properties, each with a line in italics that
+says what it holds, for a person to replace. Changing the parts of a kind changes the pages added after, never one already
+written. A page that lacks a part is not told apart from one that has it: what makes a record ready reads its properties alone.
 
 ## What it does not do
 

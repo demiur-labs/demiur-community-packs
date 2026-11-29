@@ -70,8 +70,8 @@ The shop shows that orders are paused, and support takes urgent orders by phone.
 
 The example is made up: no such organisation, system or team exists.
 
-- Keep the six parts in this order, with these headings, as the first continuity plan of the space has them. Where a part was
-  not given, leave its heading with nothing under it.
+- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these six, unless the space
+  changed them. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.
 - `status` is always `draft`: those who answer for the organisation set it in force.
 - `tried_on` and `next_try` are left out: an exercise sets the first, and a person the second. Say that the plan is not ready
   without them.

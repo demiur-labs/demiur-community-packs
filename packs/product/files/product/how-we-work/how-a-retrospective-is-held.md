@@ -20,8 +20,7 @@ Change these to how the team works, then keep to them.
 ## From the end of a stretch to what the team tries next
 
 - [ ] Add a page of the kind Retrospective, named after what it looks back on. Name the team, the iteration or the release, the
-      retrospective before it and the day it is held. It starts as planned.
-- [ ] Copy into it the five parts of the first retrospective: a new page starts empty.
+      retrospective before it and the day it is held. It starts as planned, with its five parts.
 - [ ] Before the team meets, write what became of each action of the retrospective before.
 - [ ] Meet. Set the status to held.
 - [ ] Write the parts in the team's words, as the team agrees to write them.

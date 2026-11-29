@@ -71,8 +71,8 @@ Nothing watched the queue, and it stops without an error when its disk is full.
 
 The example is made up: no such organisation, system or incident exists.
 
-- Keep the eight parts in this order, with these headings, as the first post-mortem of the space has them. Where a part was not
-  given, leave its heading with nothing under it.
+- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these eight, unless the space
+  changed them. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.
 - `status` is always `draft`: those who took part say when it is in review and when it is published.
 - `incidents`, `owner` and `actions` are the paths of their records, from the post-mortem's own folder. Read the space's kinds for
   where their records are.

@@ -11,6 +11,17 @@ x-studio:
   title: title
   columns: [type, status, held_on, outcome]
   page: true
+  parts:
+    - title: What we try
+      hint: The runbook, the system it acts on, and the situation made up for it.
+    - title: Who takes part
+      hint: "Each by role: who follows the runbook, who watches and notes, who plays those outside."
+    - title: What happened
+      hint: Each step as it went, with its time, and each place where someone did what the runbook does not say.
+    - title: What the runbooks missed
+      hint: Each gap, and whether it became an action or a change to the runbook.
+    - title: Actions
+      hint: Each thing to do, as an action of the space, named in the properties above.
   ready:
     - atLeast: { field: runbooks, count: 1 }
     - filled: owner

@@ -28,8 +28,7 @@ Change these to how the organisation works, then keep to them.
 ## From a line of the table to a plan in force
 
 - [ ] Add a page of the kind Continuity plan, named after what is lost. Say what it covers, the team that keeps it, who decides
-      to follow it, how long the organisation can wait and how much data it may lose. It starts as a draft.
-- [ ] Copy into it the six parts of the first continuity plan: a new page starts empty.
+      to follow it, how long the organisation can wait and how much data it may lose. It starts as a draft, with its six parts.
 - [ ] Name the runbooks that get things back. Where one is missing, write it.
 - [ ] Propose the change. Once those who answer for the organisation agree, set the status to in force.
 - [ ] Plan an exercise that names the plan and its runbooks. Once it is held, set Last tried on to that day, and Next try.

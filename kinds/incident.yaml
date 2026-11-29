@@ -11,6 +11,10 @@ x-studio:
   title: title
   columns: [severity, status, started_on, owner]
   page: true
+  parts:
+    - title: What we see
+    - title: What we did, with times
+    - title: Who was told
   ready:
     - filled: severity
     - filled: started_on

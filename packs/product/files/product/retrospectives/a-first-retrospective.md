@@ -6,10 +6,10 @@ status: planned
 
 # A first retrospective
 
-Rename this page to the next time the team looks back on its work, at the end of the iteration or the release nearest to its
-end. Fill in the properties above, then the five parts below, as the team agrees to write them.
-[How a retrospective is held](../how-we-work/how-a-retrospective-is-held.md) says how. A new retrospective starts with an empty
-page: copy these five parts into it.
+Rename this page to the next time the team looks back on its work, at the end of the iteration or the release nearest to its end.
+Fill in the properties above, then the five parts below, as the team agrees to write them.
+[How a retrospective is held](../how-we-work/how-a-retrospective-is-held.md) says how. A new retrospective starts with these five
+parts.
 
 ## What became of what we tried
 

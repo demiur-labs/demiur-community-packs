@@ -8,8 +8,7 @@ status: draft
 
 Rename this page to what the organisation could least do without, as the table of
 [How continuity is planned](../operations/how-continuity-is-planned.md) names it. Fill in the properties above with those who
-answer for the organisation, then the six parts below, in your own words. A new plan starts with an empty page: copy these six
-parts into it.
+answer for the organisation, then the six parts below, in your own words. A new plan starts with these six parts.
 
 ## What we lose
 

@@ -24,8 +24,7 @@ Change these to how the organisation works, then keep to them.
 ## From the agenda to approved minutes
 
 - [ ] Add a page of the kind Meeting, named after the group and the day. Name the group, the day and the meeting before. It
-      starts as planned.
-- [ ] Copy into it the six parts of the first meeting: a new page starts empty.
+      starts as planned, with its six parts.
 - [ ] Before it meets, write the agenda and what became of the last actions, and propose the change, so that the members read
       them first.
 - [ ] Once it has met, say whether the quorum was reached, and set the status to held.

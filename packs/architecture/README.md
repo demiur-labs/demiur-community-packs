@@ -62,9 +62,10 @@ The design documents to decide on, on a timeline of the days to decide by. One w
 ## The parts of a design document
 
 A design document is worth its parts: the same seven headings in every one, so that a reviewer compares the options instead of
-looking for them. A record added by its name starts with an empty page, as the Studio writes it today: the parts do not come with
-it. They are in the first design document, in How a design is reviewed, and in the skill Draft a design document. Copy them from
-there. A page that lacks a part is not told apart from one that has it: what makes a record ready reads its properties alone.
+looking for them. The kind lists them, and a record added by its name starts with them below its properties, each with a line in
+italics that says what it holds, for a person to replace. Changing the parts of the kind changes the design documents added after,
+never one already written. A page that lacks a part is not told apart from one that has it: what makes a record ready reads its
+properties alone.
 
 ## What it does not do
 

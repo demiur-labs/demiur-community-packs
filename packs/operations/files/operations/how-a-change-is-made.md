@@ -27,9 +27,8 @@ Change these to how the team works, then keep to them.
 ## From a plan to a change made
 
 - [ ] Add a page of the kind Change, named after what it does. Name the applications it changes, the team that makes it, its
-      risk, the day it starts and its window. It starts as planned.
-- [ ] Copy into it the six parts of the first change: a new page starts empty. Write the steps and the way back before
-      anything else.
+      risk, the day it starts and its window. It starts as planned, with its six parts.
+- [ ] Write the steps and the way back before anything else.
 - [ ] Propose the change. Where its risk asks for it, the team the table names approves it: set the status to approved, with
       the team and the day.
 - [ ] Tell those it may reach, as the table says.
