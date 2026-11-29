@@ -1,0 +1,70 @@
+# Operations
+
+How a team keeps what the organisation runs going, kept as pages anyone may read: each incident with how badly it hurt and the
+team that leads it, the post-mortem that follows with the actions it gives, the runbooks that say how each operation is done, and
+the exercises that try them before they are needed.
+
+## Who it is for
+
+The teams that run an organisation's systems and are called when one stops; whoever leads the response to an incident; and
+whoever asks what went wrong and what changed since: a manager, a customer, an insurer, an auditor. Each page has the same parts
+as every other of its kind, so that a reader who did not write it finds what they look for.
+
+## What it adds
+
+- **Kinds it shares, made for it:** Incident, a page drawn as a board by status and on a timeline from the day it started to the
+  day it was resolved; Action, drawn as a board by status and on a timeline of the days each is due.
+- **Kinds of its own:** Post-mortem, a page drawn as a board by status; Runbook, a page drawn as a board by status; Exercise, a
+  page drawn on a timeline and as a board by outcome. Each added by its name starts at the first of its statuses: an incident
+  as open, a post-mortem and a runbook as a draft, an exercise as planned, an action as open. Its other fields start empty: a
+  new incident is in the column with no severity until someone gives it one, and a new action in the column with no team.
+- **Kinds it shares:** the Application an incident stops or a runbook acts on, with the kinds an application names: the Server
+  it runs on, with its Location, and the Supplier it is bought from, with the Person to call there; and the Team that owns each
+  record. A space that has the inventory has them already.
+- **Views:** on the space's home, the incidents not closed, by severity; the post-mortems to publish, on a timeline of the days
+  each is due; the runbooks to try, on a timeline of their next try; and the actions to do, by team.
+- **Records to rename:** a first runbook, a first post-mortem and a first exercise, each with the parts every page of its kind
+  has, to fill in.
+- **Pages:** How an incident is run, How a post-mortem is held and What a runbook holds, each a checklist to follow or to change,
+  with a table to fill in.
+- **An agent plugin, `operations`:** two skills a coding agent of the organisation may follow. Write a post-mortem drafts the
+  post-mortem of one incident, with the status draft and its eight parts, from the incident's page and what a person says, and
+  proposes each thing to do as an action. What is not followed up lists an incident with no post-mortem, a post-mortem that is
+  late or has no action, an action past its day, a runbook never tried or due for a try, and changes nothing. The Studio runs
+  neither.
+
+## What to do first
+
+1. Fill in the table of How an incident is run with whoever leads incidents: what each severity means here, who is told, and
+   which get a post-mortem.
+2. Rename the first runbook to the operation the team would least like to get wrong at night, and write its six parts.
+3. Plan the first exercise to try it, and name the runbook on it.
+4. Rename the first post-mortem to the last incident that mattered, record that incident, and write its eight parts.
+
+## The parts of a page
+
+A post-mortem, a runbook or an exercise is worth its parts: the same headings in every page of its kind. A record added by its
+name starts with an empty page, as the Studio writes it today: the parts do not come with it. They are in the first page of each
+kind, in the pages of `operations/`, and in the skill Write a post-mortem. Copy them from there. A page that lacks a part is not
+told apart from one that has it: what makes a record ready reads its properties alone.
+
+## Beside other packs
+
+- **Inventory:** an incident and a runbook name the applications of the space, which the inventory keeps. With it, its skill What
+  stopping it reaches lists the applications that depend on the one an incident stopped, and the teams to tell.
+- **Governance of AI agents:** an incident that an agent caused is an agent incident there, with the agent it names. Where it
+  also stopped a system, record it here too, and link each page from the other.
+- **Contracts:** where an incident came from a supplier, its page may link the contract that covers what was bought.
+
+## What it does not do
+
+- It reads no alert, no monitor and no log: an incident is what someone recorded, and what nobody recorded is not there.
+- It calls nobody, pages nobody and tells nobody that a day is near: a timeline shows each day beside today's, and the skill
+  lists those that have passed.
+- It runs no runbook: a runbook is a page a person follows. It holds no password, no key and no token, and says where each is
+  kept.
+- It is no place to say who is to blame: a post-mortem looks for what made an incident possible in how things work.
+- It does not say what a law, a contract or a customer asks of the organisation when an incident reaches them or exposes data.
+- It follows no published framework for handling incidents, and uses none of their text.
+- It says what is filled, what is linked and what is missing, never that an incident is handled, that a runbook works, or that
+  the operations of the organisation are in order.

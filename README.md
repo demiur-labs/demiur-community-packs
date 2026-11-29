@@ -22,6 +22,7 @@ The packs here are drafts: no team other than their author has used one yet.
 | [`contracts`](packs/contracts/)                 | What the organisation signed, as pages: with whom, who answers for each, what it amounts to in a year and the date to decide by        |
 | [`inventory`](packs/inventory/)                 | What the organisation runs and uses: its applications, what each depends on, its servers, domains and certificates, and who owns each  |
 | [`service-catalogue`](packs/service-catalogue/) | The services the organisation offers its people: who answers for each, its levels as tiers or plans, and who holds which level         |
+| [`operations`](packs/operations/)               | Incidents, the post-mortems that follow and their actions, runbooks and the exercises that try them, each page with its parts          |
 
 ## What the repository holds
 

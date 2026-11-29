@@ -1,0 +1,51 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Action
+description: >-
+  Something a team said it would do after a review, an exercise or a meeting: what, which team does it, by when, and whether it
+  is done. Use it wherever a page ends with things to do, so that they are followed in one place. The page it comes from names
+  it.
+x-studio:
+  plural: Actions
+  icon: record
+  folder: actions
+  title: title
+  columns: [status, owner, due_on]
+  ready:
+    - filled: owner
+    - filled: due_on
+  views:
+    - { type: board, group: status, card: [owner, due_on] }
+    - { type: timeline, start: due_on, card: [owner, status] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Open until someone starts it, doing while they work on it, done once it is, dropped where the team decides it will not be
+      done, and says why.
+    enum: [open, doing, done, dropped]
+  owner:
+    type: string
+    title: Owner
+    description: The team that does it.
+    x-kind: team
+  due_on:
+    type: string
+    format: date
+    title: Due on
+  done_on:
+    type: string
+    format: date
+    title: Done on
+  details:
+    type: string
+    title: Details
+    description: What to do, how the team will know it is done, and, where it is dropped, why.
+    x-studio:
+      long: true

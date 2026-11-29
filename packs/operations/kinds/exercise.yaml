@@ -1,0 +1,70 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Exercise
+description: >-
+  A time a team tries its runbooks on purpose, before it needs them: a drill that follows the steps on a system, a restore that
+  brings data back from a copy, or a walk through a made-up incident, around a table. Its page says what was tried, what
+  happened and what the runbooks missed.
+x-studio:
+  plural: Exercises
+  icon: record
+  folder: exercises
+  title: title
+  columns: [type, status, held_on, outcome]
+  page: true
+  ready:
+    - atLeast: { field: runbooks, count: 1 }
+    - filled: owner
+    - filled: held_on
+  views:
+    - { type: timeline, start: held_on, card: [type, outcome] }
+    - { type: board, group: outcome, card: [type, held_on] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: Planned until it is held, held once it is, cancelled where it will not be.
+    enum: [planned, held, cancelled]
+  type:
+    type: string
+    title: Type
+    description: >-
+      A drill follows the steps on a system, a restore brings data back from a copy, a tabletop walks through a made-up incident
+      by talking.
+    enum: [drill, restore, tabletop]
+  held_on:
+    type: string
+    format: date
+    title: Held on
+    description: The day it is held, or is to be.
+  owner:
+    type: string
+    title: Owner
+    description: The team that prepares it and follows its actions.
+    x-kind: team
+  runbooks:
+    type: array
+    title: Runbooks
+    description: The runbooks it tries, each a runbook of the space.
+    items:
+      type: string
+      x-kind: runbook
+  outcome:
+    type: string
+    title: Outcome
+    description: >-
+      Whether the runbooks worked as they were written, worked once someone did something they do not say, or did not work. Empty
+      until it is held.
+    enum: [worked, worked-with-gaps, failed]
+  actions:
+    type: array
+    title: Actions
+    description: What the team will do, each an action of the space.
+    items:
+      type: string
+      x-kind: action

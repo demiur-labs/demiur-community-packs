@@ -1,0 +1,67 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Runbook
+description: >-
+  How to do one operation on what the organisation runs, step by step, for someone who did not write it and may read it at the
+  worst moment: when to use it, what to have first, each step with how to check it, how to undo it, and when to stop and call for
+  help. Its page holds the steps. Its properties say when it was last tried and when it is tried next.
+x-studio:
+  plural: Runbooks
+  icon: gear
+  folder: runbooks
+  title: title
+  columns: [status, owner, tried_on, next_try]
+  page: true
+  ready:
+    - atLeast: { field: applications, count: 1 }
+    - filled: owner
+    - filled: used_when
+    - filled: tried_on
+    - filled: next_try
+  views:
+    - { type: board, group: status, card: [owner, next_try] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Draft until someone has followed it from start to end and it worked, in use while people may follow it, retired once it no
+      longer applies.
+    enum: [draft, in-use, retired]
+  applications:
+    type: array
+    title: Applications
+    description: What it acts on, each an application of the space.
+    items:
+      type: string
+      x-kind: application
+  owner:
+    type: string
+    title: Owner
+    description: The team that keeps it true, and that is called where it does not work.
+    x-kind: team
+  used_when:
+    type: string
+    title: Used when
+    description: The alert, the sign or the request that calls for it, in a line.
+  two_people:
+    type: boolean
+    title: Two people
+    description: Whether it is followed by two people, one who does each step and one who checks it.
+  tried_on:
+    type: string
+    format: date
+    title: Last tried on
+    description: >-
+      The last day someone followed it from start to end and it worked, in an exercise or for real. An exercise of the space
+      says which.
+  next_try:
+    type: string
+    format: date
+    title: Next try
+    description: The day it is to be tried again, as the space's page on runbooks says how often.
