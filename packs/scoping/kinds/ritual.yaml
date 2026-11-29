@@ -1,0 +1,47 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Ritual
+description: >-
+  A meeting the team holds again and again, as a daily stand-up, a planning or a review: what it is for, how often and how
+  long, which role leads it and which roles attend.
+x-studio:
+  plural: Rituals
+  icon: events
+  folder: scoping/rituals
+  title: name
+  rank: rank
+  columns: [rhythm, length, leader]
+  ready:
+    - filled: leader
+    - filled: rhythm
+  views:
+    - type: table
+    - { type: board, group: rhythm, card: [length, leader] }
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+  rank:
+    type: string
+    title: Place
+  purpose:
+    type: string
+    title: What it is for
+  rhythm:
+    type: string
+    title: How often
+    enum: [daily, weekly, each-iteration, monthly, quarterly]
+  length:
+    type: string
+    title: How long
+  leader:
+    type: string
+    title: Led by
+    x-kind: role
+  attends:
+    type: array
+    title: Who attends
+    items:
+      type: string
+      x-kind: role

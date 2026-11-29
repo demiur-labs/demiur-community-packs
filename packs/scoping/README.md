@@ -1,0 +1,35 @@
+# Scoping
+
+A scoping kept as files, beside the product and the architecture it shapes: nine workshops in order, from the vision to the
+first stories, each with its goal, who to invite and what it must leave; the success criteria, scored now and later; the roles
+and the rituals of the team; and the way it works.
+
+## Who it is for
+
+A team about to build a product, with whoever leads its scoping and whoever pays for it. The workshops may be held in a room;
+what each decides is written here afterwards, as a draft those it concerns review.
+
+## What it adds
+
+- **The packs it needs:** Product and Architecture, added with it where the space does not hold them yet.
+- **Kinds of its own:** Workshop, a page drawn as a board by status and on a timeline; Success criterion, scored from 1 to 10
+  now, in a year and in two; Role and Ritual; and Way of working, one record drawn as a canvas.
+- **Views, each on the space's home:** the workshops by status, the success criteria, and the way of working.
+- **Records to fill in:** nine workshops in order, Vision, Roles, Personas, Story map, Architecture, Risks, Roadmap, Way of
+  working and Backlog, each with its goal, who to invite, what to bring and what it must leave, and no day yet; and an empty way
+  of working.
+- **A page:** How a scoping runs, a checklist from the first workshop to a team ready to start.
+
+## What to do first
+
+1. Give each workshop a day, a length and who leads it, in How a scoping runs.
+2. Hold the first, on the vision, and write what it decided into the vision and its success criteria, as a draft.
+3. Propose the draft, and set the workshop's status to published once it is merged.
+
+## What it does not do
+
+- It runs no workshop: no timer, no votes, no notes on a shared wall. A workshop is held where the team holds it, and written up
+  here.
+- It follows no published method and uses none of its words, nor its name.
+- It says what is filled, what is linked and what is missing, never that a team is ready: the team says so, in its own words, in
+  How a scoping runs.

@@ -1,0 +1,53 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Way of working
+description: >-
+  How the team works, in one record: its method, how long an iteration lasts, the columns of its board, what makes a story ready
+  and what makes it done, what it measures and where that is shown, and how it sizes its stories. Its page says the rest.
+x-studio:
+  plural: Ways of working
+  icon: gear
+  folder: scoping
+  title: title
+  page: true
+  ready:
+    - atLeast: { field: columns, count: 2 }
+    - atLeast: { field: done, count: 1 }
+  views:
+    - type: canvas
+      areas: [method, iteration_length, sizing, columns, ready, done, measures, shown]
+      grid: 4
+    - type: table
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  method:
+    type: string
+    title: Method
+  iteration_length:
+    type: string
+    title: An iteration lasts
+  sizing:
+    type: string
+    title: How stories are sized
+  columns:
+    type: array
+    title: The board's columns
+    items: { type: string }
+  ready:
+    type: array
+    title: A story is ready when
+    items: { type: string }
+  done:
+    type: array
+    title: A story is done when
+    items: { type: string }
+  measures:
+    type: array
+    title: What is measured
+    items: { type: string }
+  shown:
+    type: string
+    title: Where it is shown

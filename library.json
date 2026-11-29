@@ -783,6 +783,104 @@
       }
     },
     {
+      "id": "scoping",
+      "title": "Scoping",
+      "description": "A scoping kept as files, beside the product and the architecture it shapes: nine workshops in order, from the vision to the first stories, each with its goal, who to invite and what it must leave; the success criteria, scored now and later; the roles and the rituals of the team; and the way it works. It needs the product and the architecture packs, and comes with them.",
+      "kinds": [
+        "workshop",
+        "success-criterion",
+        "role",
+        "ritual",
+        "way-of-working"
+      ],
+      "views": [
+        {
+          "name": "success-criteria",
+          "text": "title: Success criteria\nkind: success-criterion\nview: { type: table }\nhome: true\nrank: h\n"
+        },
+        {
+          "name": "way-of-working",
+          "text": "title: Way of working\nkind: way-of-working\nview: { type: canvas, areas: [method, iteration_length, sizing, columns, ready, done, measures, shown], grid: 4 }\nhome: true\nrank: w\n"
+        },
+        {
+          "name": "workshops",
+          "text": "title: Workshops\nkind: workshop\nview: { type: board, group: status, card: [goal, invited, leaves] }\nhome: true\nrank: g\n"
+        }
+      ],
+      "files": [
+        {
+          "path": "scoping/how-we-work/how-a-scoping-runs.md",
+          "text": "# How a scoping runs\n\nA scoping takes a team from an idea of a product to the first stories it builds, in a few weeks, through nine workshops. Each is\none page of the kind Workshop, in `scoping/workshops/`, in the order they are held. What each decides is written where it\nbelongs: the vision, the personas and the story map in `product/`, the components and the environments in `architecture/`.\n\n## Before the first workshop\n\n- [ ] Choose who leads the scoping, and record them as a person of the space.\n- [ ] Give each workshop a day, a length and who leads it. Its status is then planned.\n- [ ] Send each workshop's goal, who is invited and what to bring, well before its day.\n\n## For each workshop\n\n- [ ] Hold it where the team works best, in a room with notes on a wall or around a screen.\n- [ ] Set its status to held, and write its minutes on its page: who took part, what was decided, what is still open.\n- [ ] Write what it decided into the records it is about, in one draft: a feature, a risk, a role, an environment.\n- [ ] Propose the draft, and ask those it concerns to review it. Once it is merged, set the workshop's status to published.\n- [ ] Record what is still open as questions, each with an owner and a day.\n\n## When the team is ready to start\n\nChange these to what the team agrees.\n\n- _Each workshop is published._\n- _The vision has its success criteria, each scored now and later._\n- _Each role is held by someone, and the way of working says what done means._\n- _The first iteration's stories are ready, and add up to what the team can do._\n"
+        },
+        {
+          "path": "scoping/way-of-working.md",
+          "text": "---\nkind: way-of-working\ntitle: How we work\n---\n\n# How we work\n\nFill in its properties in the workshop on the way of working, then say here what they do not: how the team plans, reviews and\nlooks back, and what it does when something goes wrong.\n"
+        },
+        {
+          "path": "scoping/workshops/architecture.md",
+          "text": "---\nkind: workshop\ntitle: Architecture\nrank: j\nstatus: to-plan\nabout: What the system is made of, where it runs, and how it is built\ngoal: Agree on the parts of the system as they are and as they are aimed at, and on where and how it runs\ninvited: The team, its architects, and the teams of the systems around it\nbring: What exists already, as systems, interfaces and constraints\nleaves: Components with a status, the environments, and the page on how the code is built and tested\n---\n\n# Architecture\n\nGive it a day, a length and who leads it once it is planned. Write its minutes here once it is held.\n\n## Who took part\n\n## What was decided\n\n## What is still open\n"
+        },
+        {
+          "path": "scoping/workshops/backlog.md",
+          "text": "---\nkind: workshop\ntitle: Backlog\nrank: r\nstatus: to-plan\nabout: The first stories to build\ngoal: Write the stories of the first iteration, each ready to start\ninvited: The product owner and the team\nbring: The story map, the roadmap and the way of working\nleaves: Stories for the first iteration, each with what makes it done and its points\n---\n\n# Backlog\n\nGive it a day, a length and who leads it once it is planned. Write its minutes here once it is held.\n\n## Who took part\n\n## What was decided\n\n## What is still open\n"
+        },
+        {
+          "path": "scoping/workshops/personas.md",
+          "text": "---\nkind: workshop\ntitle: Personas\nrank: f\nstatus: to-plan\nabout: The people the product is for\ngoal: Picture each type of person the product is for, well enough to decide for them\ninvited: The product owner, the team, and people who know those it is for\nbring: The users and needs named in the vision\nleaves: A persona for each type of person, each read as a sheet\n---\n\n# Personas\n\nGive it a day, a length and who leads it once it is planned. Write its minutes here once it is held.\n\n## Who took part\n\n## What was decided\n\n## What is still open\n"
+        },
+        {
+          "path": "scoping/workshops/risks.md",
+          "text": "---\nkind: workshop\ntitle: Risks\nrank: l\nstatus: to-plan\nabout: What could go wrong, and what the team does about it\ngoal: Name the risks of the product, place each by likelihood and impact, and decide what to do about each\ninvited: The product owner, the team and the sponsor\nbring: The vision, the story map and the architecture as they stand\nleaves: Risks, each with a type, a score, what the team does about it and who owns it\n---\n\n# Risks\n\nGive it a day, a length and who leads it once it is planned. Write its minutes here once it is held.\n\n## Who took part\n\n## What was decided\n\n## What is still open\n"
+        },
+        {
+          "path": "scoping/workshops/roadmap.md",
+          "text": "---\nkind: workshop\ntitle: Roadmap\nrank: n\nstatus: to-plan\nabout: What comes when, and what to celebrate\ngoal: Place the features in releases over the next months, with what to watch and a win for each\ninvited: The product owner, the team and the sponsor\nbring: The story map with its sizes, and the risks\nleaves: Releases with dates, a horizon, a win and what to watch, and the first iterations\n---\n\n# Roadmap\n\nGive it a day, a length and who leads it once it is planned. Write its minutes here once it is held.\n\n## Who took part\n\n## What was decided\n\n## What is still open\n"
+        },
+        {
+          "path": "scoping/workshops/roles.md",
+          "text": "---\nkind: workshop\ntitle: Roles\nrank: d\nstatus: to-plan\nabout: Who does what in the team, and where they meet\ngoal: Agree on the roles, who holds each, and the meetings where they work together\ninvited: The product owner, the team and those it depends on\nbring: The people who will work on the product, and the teams around it\nleaves: A role for each part someone plays, with who holds it, and the rituals where roles meet\n---\n\n# Roles\n\nGive it a day, a length and who leads it once it is planned. Write its minutes here once it is held.\n\n## Who took part\n\n## What was decided\n\n## What is still open\n"
+        },
+        {
+          "path": "scoping/workshops/story-map.md",
+          "text": "---\nkind: workshop\ntitle: Story map\nrank: h\nstatus: to-plan\nabout: What people do with the product, and what it offers for each step\ngoal: Lay out the steps of the people the product is for, and the features under each, by priority\ninvited: The product owner, the team, and people who know those it is for\nbring: The vision and the personas\nleaves: Activities in order, and features under each with a priority and a size\n---\n\n# Story map\n\nGive it a day, a length and who leads it once it is planned. Write its minutes here once it is held.\n\n## Who took part\n\n## What was decided\n\n## What is still open\n"
+        },
+        {
+          "path": "scoping/workshops/vision.md",
+          "text": "---\nkind: workshop\ntitle: Vision\nrank: b\nstatus: to-plan\nabout: Who the product is for, what they need and what it offers them\ngoal: Agree on what the product is, and is not, and on how its success will be told\ninvited: The sponsor, the product owner, the team and a few of the people it is for\nbring: What is known of the people it is for, and of what exists already\nleaves: The vision filled in, its manifesto in four parts, and success criteria scored now and later\n---\n\n# Vision\n\nGive it a day, a length and who leads it once it is planned. Write its minutes here once it is held.\n\n## Who took part\n\n## What was decided\n\n## What is still open\n"
+        },
+        {
+          "path": "scoping/workshops/way-of-working.md",
+          "text": "---\nkind: workshop\ntitle: Way of working\nrank: p\nstatus: to-plan\nabout: How the team works from one day to the next\ngoal: Agree on the method, the board, what ready and done mean, and what is measured\ninvited: The team and the product owner\nbring: The roles, and how the team has worked so far\nleaves: The way of working filled in, and the rituals\n---\n\n# Way of working\n\nGive it a day, a length and who leads it once it is planned. Write its minutes here once it is held.\n\n## Who took part\n\n## What was decided\n\n## What is still open\n"
+        }
+      ],
+      "ownKinds": [
+        {
+          "id": "ritual",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Ritual\ndescription: >-\n  A meeting the team holds again and again, as a daily stand-up, a planning or a review: what it is for, how often and how\n  long, which role leads it and which roles attend.\nx-studio:\n  plural: Rituals\n  icon: events\n  folder: scoping/rituals\n  title: name\n  rank: rank\n  columns: [rhythm, length, leader]\n  ready:\n    - filled: leader\n    - filled: rhythm\n  views:\n    - type: table\n    - { type: board, group: rhythm, card: [length, leader] }\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  rank:\n    type: string\n    title: Place\n  purpose:\n    type: string\n    title: What it is for\n  rhythm:\n    type: string\n    title: How often\n    enum: [daily, weekly, each-iteration, monthly, quarterly]\n  length:\n    type: string\n    title: How long\n  leader:\n    type: string\n    title: Led by\n    x-kind: role\n  attends:\n    type: array\n    title: Who attends\n    items:\n      type: string\n      x-kind: role\n"
+        },
+        {
+          "id": "role",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Role\ndescription: >-\n  A part someone plays in the team: what it is for, what it does, what it may decide on its own, what it owes the others, and\n  the people who hold it. One person may hold several roles, and a role several people.\nx-studio:\n  plural: Roles\n  icon: person\n  folder: scoping/roles\n  title: name\n  rank: rank\n  columns: [purpose, people]\n  ready:\n    - atLeast: { field: people, count: 1 }\n  views:\n    - { type: gallery, summary: purpose, card: [people] }\n    - { type: canvas, areas: [purpose, does, decides, owes, people], grid: 3 }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  rank:\n    type: string\n    title: Place\n  purpose:\n    type: string\n    title: What it is for\n  does:\n    type: array\n    title: What it does\n    items: { type: string }\n  decides:\n    type: array\n    title: What it decides\n    items: { type: string }\n  owes:\n    type: array\n    title: What it owes the others\n    items: { type: string }\n  people:\n    type: array\n    title: Held by\n    items:\n      type: string\n      x-kind: person\n"
+        },
+        {
+          "id": "success-criterion",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Success criterion\ndescription: >-\n  What tells the team the product succeeds: what is measured and how, with a score from 1 to 10 as things stand now, the score\n  aimed at in a year and the one aimed at in two. Each belongs to the vision of its product.\nx-studio:\n  plural: Success criteria\n  icon: tag\n  folder: scoping/success-criteria\n  title: title\n  rank: rank\n  columns: [now, in_a_year, in_two_years, measure]\n  ready:\n    - filled: measure\n    - filled: now\n    - filled: in_a_year\n    - filled: in_two_years\n  views:\n    - type: table\n    - { type: matrix, x: in_a_year, y: now, card: [in_two_years] }\ntype: object\nrequired: [title]\nproperties:\n  title:\n    type: string\n    title: Title\n  rank:\n    type: string\n    title: Place\n  measure:\n    type: string\n    title: How it is measured\n  now:\n    type: integer\n    title: Now\n    description: From 1, far from it, to 10, there.\n    minimum: 1\n    maximum: 10\n  in_a_year:\n    type: integer\n    title: In a year\n    minimum: 1\n    maximum: 10\n  in_two_years:\n    type: integer\n    title: In two years\n    minimum: 1\n    maximum: 10\n  vision:\n    type: string\n    title: Vision\n    x-kind: vision\n"
+        },
+        {
+          "id": "way-of-working",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Way of working\ndescription: >-\n  How the team works, in one record: its method, how long an iteration lasts, the columns of its board, what makes a story ready\n  and what makes it done, what it measures and where that is shown, and how it sizes its stories. Its page says the rest.\nx-studio:\n  plural: Ways of working\n  icon: gear\n  folder: scoping\n  title: title\n  page: true\n  ready:\n    - atLeast: { field: columns, count: 2 }\n    - atLeast: { field: done, count: 1 }\n  views:\n    - type: canvas\n      areas: [method, iteration_length, sizing, columns, ready, done, measures, shown]\n      grid: 4\n    - type: table\ntype: object\nrequired: [title]\nproperties:\n  title:\n    type: string\n    title: Title\n  method:\n    type: string\n    title: Method\n  iteration_length:\n    type: string\n    title: An iteration lasts\n  sizing:\n    type: string\n    title: How stories are sized\n  columns:\n    type: array\n    title: The board's columns\n    items: { type: string }\n  ready:\n    type: array\n    title: A story is ready when\n    items: { type: string }\n  done:\n    type: array\n    title: A story is done when\n    items: { type: string }\n  measures:\n    type: array\n    title: What is measured\n    items: { type: string }\n  shown:\n    type: string\n    title: Where it is shown\n"
+        },
+        {
+          "id": "workshop",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Workshop\ndescription: >-\n  A working session of a scoping: what it is about, its goal, who leads it and who is invited, what to bring and what it must\n  leave. Its page holds its minutes. What it decides is written in the records it is about, as a draft its people propose.\nx-studio:\n  plural: Workshops\n  icon: team\n  folder: scoping/workshops\n  title: title\n  rank: rank\n  columns: [status, held_on, leader, about]\n  page: true\n  ready:\n    - filled: held_on\n    - filled: leader\n  views:\n    - { type: board, group: status, card: [goal, invited, leaves] }\n    - { type: timeline, start: held_on, card: [status, leader] }\n    - type: table\ntype: object\nrequired: [title, status]\nproperties:\n  title:\n    type: string\n    title: Title\n  rank:\n    type: string\n    title: Place\n  status:\n    type: string\n    title: Status\n    description: >-\n      To plan until it has a day, planned once it has one, held once it has met, published once what it decided is in the\n      records it is about.\n    enum: [to-plan, planned, held, published]\n  about:\n    type: string\n    title: About\n  goal:\n    type: string\n    title: Goal\n  held_on:\n    type: string\n    format: date\n    title: Held on\n  length:\n    type: string\n    title: How long\n    description: As an hour, a morning or a day.\n  leader:\n    type: string\n    title: Led by\n    x-kind: person\n  invited:\n    type: string\n    title: Who is invited\n    description: The roles to bring together, in a few words.\n  bring:\n    type: string\n    title: What to bring\n    description: What those invited read or prepare before it.\n  leaves:\n    type: string\n    title: What it must leave\n    description: The records and pages that hold its outcome, once it is published.\n"
+        }
+      ],
+      "needs": [
+        "product",
+        "architecture"
+      ]
+    },
+    {
       "id": "service-catalogue",
       "title": "Service catalogue",
       "description": "The services the organisation offers, kept as pages its people may read: each with who answers for it, who it is for, how to ask for it, where it is in its life and the applications that deliver it; its levels side by side, as tiers or plans, with what each promises and costs; and who holds which level, until when. It starts with two pages: what each tier promises, and how a service is offered, changed and withdrawn.",
