@@ -1,0 +1,7 @@
+# Made up for the spec-driven-example pack: no such organisation, product or team exists.
+title: Cards in the app
+rank: d
+status: planned
+outcome: A person buys a gift card in the bookshop's app, and pays with one there.
+reached_when:
+  - A card bought in the app can be spent on the web shop, and one bought on the web shop in the app.
