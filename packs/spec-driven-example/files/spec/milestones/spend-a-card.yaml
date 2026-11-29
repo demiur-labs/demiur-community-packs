@@ -1,0 +1,8 @@
+# Made up for the spec-driven-example pack: no such organisation, product or team exists.
+title: Spend a card
+rank: c
+status: current
+outcome: A person pays for all or part of an order on the web shop with a gift card, and sees what is left on it.
+reached_when:
+  - An order paid with a card's code alone, and one paid with a code and a bank card, are both delivered.
+  - A card's balance after an order is what it was, less what the order took.

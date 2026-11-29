@@ -1,0 +1,8 @@
+# Made up for the spec-driven-example pack: no such organisation, product or team exists.
+title: Buy a card
+rank: b
+status: closed
+outcome: A person buys a gift card on the web shop, for an amount they choose, and it is sent by email to whoever they name.
+reached_when:
+  - A card bought on the web shop arrives by email within a minute, with its code and its amount.
+  - The bookshop's finance team sees each card sold, with its amount, in the day's sales.

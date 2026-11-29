@@ -1393,6 +1393,119 @@
           }
         ]
       }
+    },
+    {
+      "id": "spec-driven-example",
+      "title": "Spec-driven development, a made-up example",
+      "description": "The made-up gift cards of an online bookshop, drawn with the spec-driven pack, for a demonstration or to see the pack filled before a team writes its own: fourteen requirements in three milestones, with what makes each done and the files that prove it, and the decisions and questions behind them. No such organisation, product or team exists. It needs the spec-driven pack, and comes with it.",
+      "kinds": [
+        "requirement",
+        "milestone",
+        "decision",
+        "question"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "decisions/codes-of-sixteen-signs.yaml",
+          "text": "# Made up for the spec-driven-example pack: no such organisation, product or team exists.\ntitle: Codes of sixteen signs\nstatus: accepted\ndecided_on: 2026-09-14\nowner: ../teams/gift-cards.yaml\ncontext: >-\n  A card's code is all a person needs to spend it. A short code is easy to type and easy to guess; a long one is the other way\n  round.\ndecision: >-\n  A code has sixteen letters and digits, drawn at random, shown in four groups of four. The letters that read as digits, O and I,\n  are left out.\n"
+        },
+        {
+          "path": "decisions/one-code-per-order.yaml",
+          "text": "# Made up for the spec-driven-example pack: no such organisation, product or team exists.\ntitle: One code per order\nstatus: proposed\nowner: ../teams/gift-cards.yaml\ncontext: >-\n  Several cards at once would change the payment page, the refunds and the emails, for few orders.\ndecision: >-\n  An order takes one card's code at most, until the cards in the app are reached. Several cards stays proposed until then.\n"
+        },
+        {
+          "path": "decisions/the-shop-keeps-balances.yaml",
+          "text": "# Made up for the spec-driven-example pack: no such organisation, product or team exists.\ntitle: The shop keeps balances\nstatus: accepted\ndecided_on: 2026-10-05\nowner: ../teams/gift-cards.yaml\ncontext: >-\n  The payment provider offers to keep the cards and their balances, for a fee on each card. The bookshop's orders already keep\n  what each one cost.\ndecision: >-\n  The bookshop keeps each card's balance itself, beside its orders. The payment provider takes the part a bank card pays, and\n  never sees a card's code.\n"
+        },
+        {
+          "path": "questions/how-long-is-a-card-valid.md",
+          "text": "---\nkind: question\ntitle: How long is a card valid?\nstatus: open\nowner: ../teams/gift-cards.yaml\ndue: 2026-12-15\n---\n\n# How long is a card valid?\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nThe cards sold so far say nothing of how long they last. The finance team says what the bookshop wants, and the team then says it\non the card, in the email and on the balance's page.\n"
+        },
+        {
+          "path": "questions/refund-to-the-card-or-the-bank.md",
+          "text": "---\nkind: question\ntitle: Refund to the card or the bank?\nstatus: open\nowner: ../teams/gift-cards.yaml\ndue: 2027-01-15\n---\n\n# Refund to the card or the bank?\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nWhere an order paid in part with a card is returned, the support team refunds it by hand today. Nobody has said yet whether the\ncard's part goes back on the card or to the bank card.\n"
+        },
+        {
+          "path": "questions/sold-outside-the-country.md",
+          "text": "---\nkind: question\ntitle: Sold outside the country?\nstatus: answered\nowner: ../teams/gift-cards.yaml\ndue: 2026-09-30\nanswer: >-\n  No: a card is sold where the web shop delivers, and spent there.\n---\n\n# Sold outside the country?\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nAsked before the first milestone, by Marketing.\n"
+        },
+        {
+          "path": "spec/milestones/buy-a-card.yaml",
+          "text": "# Made up for the spec-driven-example pack: no such organisation, product or team exists.\ntitle: Buy a card\nrank: b\nstatus: closed\noutcome: A person buys a gift card on the web shop, for an amount they choose, and it is sent by email to whoever they name.\nreached_when:\n  - A card bought on the web shop arrives by email within a minute, with its code and its amount.\n  - The bookshop's finance team sees each card sold, with its amount, in the day's sales.\n"
+        },
+        {
+          "path": "spec/milestones/cards-in-the-app.yaml",
+          "text": "# Made up for the spec-driven-example pack: no such organisation, product or team exists.\ntitle: Cards in the app\nrank: d\nstatus: planned\noutcome: A person buys a gift card in the bookshop's app, and pays with one there.\nreached_when:\n  - A card bought in the app can be spent on the web shop, and one bought on the web shop in the app.\n"
+        },
+        {
+          "path": "spec/milestones/spend-a-card.yaml",
+          "text": "# Made up for the spec-driven-example pack: no such organisation, product or team exists.\ntitle: Spend a card\nrank: c\nstatus: current\noutcome: A person pays for all or part of an order on the web shop with a gift card, and sees what is left on it.\nreached_when:\n  - An order paid with a card's code alone, and one paid with a code and a bank card, are both delivered.\n  - A card's balance after an order is what it was, less what the order took.\n"
+        },
+        {
+          "path": "spec/requirements/amount-10-to-200.md",
+          "text": "---\nkind: requirement\ntitle: Amount 10 to 200\nrank: g\ntype: functional\npriority: must\nstatus: done\nmilestone: ../milestones/buy-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - A card is sold for any whole amount from 10 to 200 euros.\n  - An amount outside it is refused, with a line that says the limits.\nevidence:\n  - tests/gift-cards/amount.test.ts\n---\n\n# Amount 10 to 200\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nThe finance team keeps no card under 10 euros, which costs more to handle than it brings, and none over 200, the most a person may\nspend on gifts at once without a check by the bookshop.\n"
+        },
+        {
+          "path": "spec/requirements/balance-shown.md",
+          "text": "---\nkind: requirement\ntitle: Balance shown\nrank: n\ntype: functional\npriority: should\nstatus: planned\nmilestone: ../milestones/spend-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - After each order, the payment page and the order's email say what is left on the card.\n  - A person may read what is left on a card from its code alone, on the gift cards page.\nquestions:\n  - ../../questions/how-long-is-a-card-valid.md\n---\n\n# Balance shown\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nPeople keep a card for months, and forget what is on it. The question of how long a card is valid changes what the page says.\n"
+        },
+        {
+          "path": "spec/requirements/buy-in-the-app.md",
+          "text": "---\nkind: requirement\ntitle: Buy in the app\nrank: g\ntype: functional\npriority: should\nstatus: proposed\nmilestone: ../milestones/cards-in-the-app.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - A person buys a card in the app, as on the web shop, with the same amounts and the same email.\n---\n\n# Buy in the app\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nThe app sells books from its launch. Cards would follow, on the same rules as the web shop.\n"
+        },
+        {
+          "path": "spec/requirements/card-in-a-wallet.md",
+          "text": "---\nkind: requirement\ntitle: Card in a wallet\nrank: n\ntype: functional\npriority: could\nstatus: proposed\nmilestone: ../milestones/cards-in-the-app.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - The email holds a button that adds the card to the phone's wallet, with its code and what is left on it.\n---\n\n# Card in a wallet\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nProposed by the Mobile team. Nobody has asked for it yet.\n"
+        },
+        {
+          "path": "spec/requirements/choose-a-design.md",
+          "text": "---\nkind: requirement\ntitle: Choose a design\nrank: t\ntype: functional\npriority: could\nstatus: dropped\nmilestone: ../milestones/buy-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - The buyer picks one of four pictures for the email.\n---\n\n# Choose a design\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nAsked by Marketing in September, and dropped in October: the email with no picture was opened as often in a test, and the four\npictures would have to be drawn again each year.\n"
+        },
+        {
+          "path": "spec/requirements/code-by-email.md",
+          "text": "---\nkind: requirement\ntitle: Code by email\nrank: k\ntype: functional\npriority: must\nstatus: done\nmilestone: ../milestones/buy-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - The person the buyer names gets an email with the code, the amount and the buyer's message, within a minute of the payment.\n  - The buyer gets a copy, without the code.\nevidence:\n  - tests/gift-cards/email.test.ts\n  - reports/gift-cards/emails-sent-in-october.md\n---\n\n# Code by email\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nA card is a code someone receives. The buyer gets no code, so that only the person it is for can spend it.\n"
+        },
+        {
+          "path": "spec/requirements/no-code-in-logs.md",
+          "text": "---\nkind: requirement\ntitle: No code in logs\nrank: t\ntype: quality\npriority: must\nstatus: planned\nmilestone: ../milestones/spend-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - No log, report or email to the bookshop's staff holds more of a card's code than its last four signs.\ndecisions:\n  - ../../decisions/the-shop-keeps-balances.yaml\n---\n\n# No code in logs\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nA code read in a log is a card anyone can spend. Staff who answer a person need the last four signs alone, to find the card.\n"
+        },
+        {
+          "path": "spec/requirements/part-of-an-order.md",
+          "text": "---\nkind: requirement\ntitle: Part of an order\nrank: k\ntype: functional\npriority: must\nstatus: doing\nmilestone: ../milestones/spend-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - Where a card holds less than the order, the card pays what it holds and a bank card pays the rest.\n  - Where it holds more, what is left stays on the card.\n---\n\n# Part of an order\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nMost orders are not the card's exact amount. A person must not lose what is left, nor be refused for an order that costs more.\n"
+        },
+        {
+          "path": "spec/requirements/pay-with-a-code.md",
+          "text": "---\nkind: requirement\ntitle: Pay with a code\nrank: g\ntype: functional\npriority: must\nstatus: doing\nmilestone: ../milestones/spend-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - On the web shop's payment page, a person types a card's code, and the order is paid from the card.\n  - A code that is wrong, spent or past its date is refused, with a line that says which.\nevidence:\n  - tests/gift-cards/pay-with-a-code.test.ts\n---\n\n# Pay with a code\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nThe reason a card is bought. Until this is done, a card can be sold and not spent.\n"
+        },
+        {
+          "path": "spec/requirements/quick-code-check.md",
+          "text": "---\nkind: requirement\ntitle: Quick code check\nrank: u\ntype: quality\npriority: must\nstatus: planned\nmilestone: ../milestones/spend-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - A code typed on the payment page is accepted or refused within one second, for 95 people in 100, on the busiest day of the\n    sale.\n---\n\n# Quick code check\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nA payment page that waits loses the order.\n"
+        },
+        {
+          "path": "spec/requirements/random-codes.md",
+          "text": "---\nkind: requirement\ntitle: Random codes\nrank: n\ntype: quality\npriority: must\nstatus: done\nmilestone: ../milestones/buy-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - A code has sixteen letters and digits, drawn at random, with no letter that reads as a digit.\n  - No two cards sold have the same code.\nevidence:\n  - tests/gift-cards/codes.test.ts\ndecisions:\n  - ../../decisions/codes-of-sixteen-signs.yaml\n---\n\n# Random codes\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nA code that can be guessed is money anyone can spend. [Codes of sixteen signs](../../decisions/codes-of-sixteen-signs.yaml) says\nhow long, and why.\n"
+        },
+        {
+          "path": "spec/requirements/refund-to-the-card.md",
+          "text": "---\nkind: requirement\ntitle: Refund to card\nrank: w\ntype: functional\npriority: should\nstatus: proposed\nmilestone: ../milestones/spend-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - Where an order paid with a card is returned, what the card paid goes back on the card.\nquestions:\n  - ../../questions/refund-to-the-card-or-the-bank.md\n---\n\n# Refund to card\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nAsked by the support team: today a returned order paid with a card is refunded by hand. Whether it goes back on the card or to the\nbank card is the open question.\n"
+        },
+        {
+          "path": "spec/requirements/several-cards.md",
+          "text": "---\nkind: requirement\ntitle: Several cards\nrank: y\ntype: functional\npriority: could\nstatus: proposed\nmilestone: ../milestones/spend-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - A person types two codes or more for one order, and each pays its part.\ndecisions:\n  - ../../decisions/one-code-per-order.yaml\n---\n\n# Several cards\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nAsked by three people who got two cards for the same birthday. Few orders would use it.\n"
+        },
+        {
+          "path": "spec/requirements/spend-in-the-app.md",
+          "text": "---\nkind: requirement\ntitle: Spend in the app\nrank: k\ntype: functional\npriority: should\nstatus: planned\nmilestone: ../milestones/cards-in-the-app.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - A person types a card's code on the app's payment page, and the order is paid from the card, in part or in whole.\n---\n\n# Spend in the app\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nOnce the app takes payments, a person with a card expects to spend it there too.\n"
+        },
+        {
+          "path": "teams/gift-cards.yaml",
+          "text": "# Made up for the spec-driven-example pack: no such organisation, product or team exists.\nname: Gift cards\nemail: gift-cards@example.com\nchannel: \"#gift-cards\"\n"
+        }
+      ],
+      "needs": [
+        "spec-driven"
+      ]
     }
   ]
 }

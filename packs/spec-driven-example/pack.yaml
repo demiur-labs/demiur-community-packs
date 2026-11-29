@@ -1,0 +1,8 @@
+title: Spec-driven development, a made-up example
+description: >-
+  The made-up gift cards of an online bookshop, drawn with the spec-driven pack, for a demonstration or to see the pack filled
+  before a team writes its own: fourteen requirements in three milestones, with what makes each done and the files that prove
+  it, and the decisions and questions behind them. No such organisation, product or team exists. It needs the spec-driven pack,
+  and comes with it.
+needs: [spec-driven]
+kinds: [requirement, milestone, decision, question]
