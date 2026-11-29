@@ -1,0 +1,63 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Retrospective
+description: >-
+  A team looking back together on a stretch of its work, such as an iteration or a release, to change how it works: what became
+  of what it tried last time, what it set out to do, what went well, what got in the way, and the few things it tries next, each
+  an action. Its page has the same parts every time, so that the next one starts from what the last one decided to try.
+x-studio:
+  plural: Retrospectives
+  icon: record
+  folder: product/retrospectives
+  title: title
+  columns: [status, team, held_on, iteration, release]
+  page: true
+  ready:
+    - filled: team
+    - filled: held_on
+    - atLeast: { field: actions, count: 1 }
+  views:
+    - { type: timeline, start: held_on, card: [team, iteration, release] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: Planned until the team meets, held once it has, cancelled where it will not.
+    enum: [planned, held, cancelled]
+  team:
+    type: string
+    title: Team
+    description: The team that looks back on its own work.
+    x-kind: team
+  held_on:
+    type: string
+    format: date
+    title: Held on
+    description: The day the team meets, or met.
+  iteration:
+    type: string
+    title: Iteration
+    description: The iteration it looks back on, where it looks back on one.
+    x-kind: iteration
+  release:
+    type: string
+    title: Release
+    description: The release it looks back on, where it looks back on one.
+    x-kind: release
+  previous:
+    type: string
+    title: After
+    description: The retrospective before this one, whose actions it reads first.
+    x-kind: retrospective
+  actions:
+    type: array
+    title: Actions
+    description: The few things the team tries next, each an action of the space.
+    items:
+      type: string
+      x-kind: action

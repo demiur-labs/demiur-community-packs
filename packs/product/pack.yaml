@@ -1,6 +1,7 @@
 title: Product
 description: >-
   A product kept as files: its vision, the people it is for, a story map of activities and features, stories, releases on a
-  roadmap, iterations, the experiments that test what the team believes, risks, decisions and questions. It starts with an
-  empty vision, three activities, two releases and a first experiment, for the team to rename.
-kinds: [vision, persona, activity, feature, story, release, iteration, experiment, risk, decision, question]
+  roadmap, iterations, the experiments that test what the team believes, the retrospectives that look back on its work, risks,
+  decisions and questions. It starts with an empty vision, three activities, two releases, a first experiment and a first
+  retrospective, for the team to rename.
+kinds: [vision, persona, activity, feature, story, release, iteration, experiment, retrospective, risk, decision, question]
