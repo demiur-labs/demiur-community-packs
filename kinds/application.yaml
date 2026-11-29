@@ -1,14 +1,23 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Application
-description: Software you run, with who owns it, how much it matters and what it runs on.
+description: >-
+  Software the organisation runs or uses, its own or bought as a service: who owns it, how much it matters, where it is in its
+  life, what it needs to work and what it runs on.
 x-studio:
   plural: Applications
   icon: box
   folder: inventory/applications
   title: name
-  columns: [tier, owner]
+  columns: [status, tier, owner, supplier]
+  ready:
+    - filled: tier
+    - filled: summary
+  views:
+    - { type: board, group: status, card: [owner, tier] }
+    - { type: graph, edges: [depends_on, runs_on] }
+    - type: table
 type: object
-required: [name, owner]
+required: [name, owner, status]
 properties:
   name:
     type: string
@@ -18,6 +27,12 @@ properties:
     title: What it does
     x-studio:
       long: true
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned until people use it, live while they do, retiring once it has a day to stop, retired once it has stopped.
+    enum: [planned, live, retiring, retired]
   tier:
     type: string
     title: Tier
@@ -27,12 +42,29 @@ properties:
     type: string
     title: Owner
     x-kind: team
+  supplier:
+    type: string
+    title: Supplier
+    description: Who it is bought from, where it is bought as a service or a licence.
+    x-kind: supplier
+  depends_on:
+    type: array
+    title: Depends on
+    description: The other applications it needs to work. Where one of them stops, this one stops or does less.
+    items:
+      type: string
+      x-kind: application
   runs_on:
     type: array
     title: Runs on
     items:
       type: string
       x-kind: server
+  retires_on:
+    type: string
+    format: date
+    title: Retires on
+    description: The day it is to stop, once that is decided.
   repository:
     type: string
     format: uri

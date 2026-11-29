@@ -1,15 +1,18 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Server
-description: A machine you run, physical or virtual, with who answers for it and where it is.
+description: >-
+  A machine you run, physical or virtual, with who answers for it, where it is, who hosts or maintains it and until when it is
+  supported.
 x-studio:
   plural: Servers
   icon: server
   folder: inventory/servers
   title: name
-  columns: [environment, cores, memory_gb, owner]
+  columns: [environment, cores, memory_gb, owner, support_ends]
   views:
     - type: table
     - { type: board, group: environment, sum: cores, card: [owner, cores] }
+    - { type: timeline, start: commissioned, end: support_ends, card: [owner, environment] }
 type: object
 required: [name, environment]
 properties:
@@ -38,10 +41,27 @@ properties:
     type: string
     format: date
     title: Commissioned
+  support_ends:
+    type: string
+    format: date
+    title: Support ends
+    description: >-
+      The last day it is supported: by its maker's warranty or maintenance, by its host, or for the version of the system it runs,
+      whichever comes first.
+  decommissioned:
+    type: string
+    format: date
+    title: Decommissioned
+    description: The day it was switched off for good. Its record stays, to say what it ran.
   owner:
     type: string
     title: Owner
     x-kind: team
+  supplier:
+    type: string
+    title: Supplier
+    description: Who hosts it or maintains it, where that is not the organisation itself.
+    x-kind: supplier
   location:
     title: Location
     $ref: ./location.yaml

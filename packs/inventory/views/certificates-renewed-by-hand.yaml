@@ -1,0 +1,4 @@
+title: Certificates renewed by hand
+kind: certificate
+view: { type: timeline, start: expires_on, card: [owner, domain] }
+filter: { renewal: [by-hand] }

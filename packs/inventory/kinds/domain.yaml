@@ -1,0 +1,64 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Domain
+description: >-
+  A domain name the organisation holds, as example.com: who it is registered with, who answers for it, the day it expires, how it
+  renews and the applications it leads to. Its record holds no password and none of its zone's settings.
+x-studio:
+  plural: Domains
+  icon: place
+  folder: inventory/domains
+  title: name
+  columns: [registrar, owner, expires_on, renewal]
+  ready:
+    - filled: registrar
+    - filled: owner
+    - filled: expires_on
+    - filled: renewal
+  views:
+    - { type: timeline, start: expires_on, card: [owner, renewal] }
+    - type: table
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+    description: The domain, as it is registered.
+  registrar:
+    type: string
+    title: Registrar
+    description: The supplier it is registered with.
+    x-kind: supplier
+  zone_served_by:
+    type: string
+    title: Zone served by
+    description: The supplier that answers for its names, where it is not the registrar.
+    x-kind: supplier
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it, and that renews it or lets it go.
+    x-kind: team
+  expires_on:
+    type: string
+    format: date
+    title: Expires on
+    description: The day it expires, as the registrar shows it. Set the next one once it has renewed.
+  renewal:
+    type: string
+    title: Renewal
+    description: Automatic where the registrar renews it by itself, by hand where a person must.
+    enum: [automatic, by-hand]
+  applications:
+    type: array
+    title: Leads to
+    description: The applications its names lead to.
+    items:
+      type: string
+      x-kind: application
+  notes:
+    type: string
+    title: Notes
+    description: Why it is held, where it leads to nothing, and anything to know before it is let go.
+    x-studio:
+      long: true

@@ -1,0 +1,5 @@
+title: Applications by status
+kind: application
+view: { type: board, group: status, card: [owner, tier] }
+home: true
+rank: n
