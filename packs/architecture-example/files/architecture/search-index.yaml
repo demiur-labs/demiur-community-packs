@@ -1,0 +1,9 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: Search index
+type: container
+status: planned
+technology: A search engine
+team: ../teams/catalogue.yaml
+description: >-
+  A store kept for search alone, which the catalogue writes each change of a book to. Aimed at, not there yet. Made up for the
+  example.

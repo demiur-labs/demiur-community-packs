@@ -1,0 +1,9 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: Search answers at the sales peak
+quality: performance
+happens: On the first day of the winter sale, ten times the usual number of people search the catalogue for two hours.
+must: Answer each search, with no page left waiting.
+measure: 95 searches in 100 answer within 300 ms, read on the catalogue's chart of search times.
+components:
+  - ../catalogue.yaml
+  - ../search-index.yaml

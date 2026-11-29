@@ -1,0 +1,11 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: Database search
+type: component
+status: retiring
+technology: SQL full-text search
+team: ../teams/catalogue.yaml
+uses:
+  - book-database.yaml
+description: >-
+  The search the catalogue runs in its own database today. It goes once the search index answers every search. Made up for the
+  example.

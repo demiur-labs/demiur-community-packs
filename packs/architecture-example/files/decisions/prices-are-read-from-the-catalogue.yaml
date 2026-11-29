@@ -1,0 +1,8 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+title: Prices are read from the catalogue
+status: proposed
+owner: ../teams/checkout.yaml
+context: >-
+  The basket copies a book's price when it is added. A price that changes before the person pays is then paid at the old one.
+decision: >-
+  The basket reads each price from the catalogue when a person pays, and keeps none.

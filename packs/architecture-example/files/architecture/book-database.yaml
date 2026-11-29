@@ -1,0 +1,7 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: Book database
+type: container
+status: live
+technology: PostgreSQL, two nodes
+team: ../teams/catalogue.yaml
+description: Where the catalogue keeps its books. Made up for the example.

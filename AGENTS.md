@@ -16,10 +16,14 @@ packs/<id>/kinds/*.yaml      kinds that come with this pack alone
 packs/<id>/views/*.yaml      the views it saves
 packs/<id>/files/**          what it starts a space with: records, and pages of Markdown
 packs/<id>/plugins/<name>/   one agent plugin at most: its plugin.json, a README, and skills/<skill>/SKILL.md
+packs/<id>-example/          a pack's made-up example, which needs it: its pack.yaml, its README.md and files/ alone
+previews/<id>/*.png          screenshots of a pack's views, drawn with its example: shown in its README, never in a space
 library.json                 written by the Studio's check: never edit it
 ```
 
 [`packs/architecture/`](packs/architecture/) holds each of these, and is the example to follow.
+[`packs/architecture-example/`](packs/architecture-example/) is the one to follow for an example. Previews are taken with the
+Studio, as [Previews](CONTRIBUTING.md#previews) says: without it, leave them as they are, and say so in the pull request.
 
 ## Rules that do not bend
 

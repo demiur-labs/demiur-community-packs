@@ -1,0 +1,11 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: Web shop
+type: container
+status: live
+technology: TypeScript, pages drawn on the server
+team: ../teams/storefront.yaml
+uses:
+  - catalogue.yaml
+  - basket.yaml
+  - sign-in.yaml
+description: The pages where a person finds a book, fills a basket and pays. Made up for the example.

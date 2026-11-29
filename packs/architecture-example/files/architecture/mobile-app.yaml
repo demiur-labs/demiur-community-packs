@@ -1,0 +1,13 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: Mobile app
+type: container
+status: planned
+technology: Kotlin and Swift
+team: ../teams/storefront.yaml
+uses:
+  - catalogue.yaml
+  - basket.yaml
+  - sign-in.yaml
+description: >-
+  An app to find a book, fill a basket and follow an order, on the APIs the web shop uses. Aimed at, not there yet. Made up for
+  the example.
