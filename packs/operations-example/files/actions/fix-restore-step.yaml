@@ -1,0 +1,7 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+title: Fix restore step
+status: open
+owner: ../teams/hosting.yaml
+due_on: 2026-12-12
+details: >-
+  Step 4 of Restore orders names a copy that no longer exists. Write where the copies are now.

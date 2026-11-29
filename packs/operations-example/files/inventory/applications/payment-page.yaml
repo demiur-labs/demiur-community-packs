@@ -1,0 +1,7 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+name: Payment page
+summary: The payment provider's page, where a person types their card number, and the refunds. Made up for the example.
+status: live
+tier: critical
+owner: ../../teams/shop.yaml
+supplier: ../../suppliers/payment-provider.yaml

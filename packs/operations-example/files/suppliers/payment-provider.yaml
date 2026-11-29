@@ -1,0 +1,6 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+name: Payment provider
+provides: Card payments and refunds, on its own page.
+website: https://payments.example.com
+owner: ../teams/shop.yaml
+contract_ends: 2027-09-30

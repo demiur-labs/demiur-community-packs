@@ -1,0 +1,7 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+title: Disks grow alone
+status: open
+owner: ../teams/hosting.yaml
+due_on: 2027-01-15
+details: >-
+  Let the database service grow its disks by itself, up to a limit the team sets.

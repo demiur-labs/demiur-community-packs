@@ -1,0 +1,9 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+name: Shop website
+summary: The pages where a person fills a basket, pays and picks a delivery slot. Made up for the example.
+status: live
+tier: critical
+owner: ../../teams/shop.yaml
+depends_on:
+  - order-service.yaml
+  - payment-page.yaml

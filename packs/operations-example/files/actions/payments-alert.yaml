@@ -1,0 +1,7 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+title: Payments alert
+status: open
+owner: ../teams/shop.yaml
+due_on: 2026-12-18
+details: >-
+  Warn the team when more than 1 payment in 50 fails over ten minutes.

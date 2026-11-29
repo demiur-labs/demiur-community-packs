@@ -1,0 +1,7 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+title: Paper pick lists
+status: open
+owner: ../teams/picking.yaml
+due_on: 2027-01-08
+details: >-
+  Print the pick lists of a slot when the picking app is down, from the order service.

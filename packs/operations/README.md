@@ -39,6 +39,39 @@ as every other of its kind, so that a reader who did not write it finds what the
   action past its day, a runbook or a continuity plan never tried or due for a try, a change whose window has passed with no word
   of how it went, and changes nothing. The Studio runs none of them.
 
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../operations-example/), an online grocer that no organisation
+runs. Adding that example to a space adds this pack with it, for a demonstration.
+
+The space's home, with the incidents not closed:
+
+![The space's home, with the incidents not closed, by severity](../../previews/operations/home.png)
+
+The incidents not closed, by severity. A board keeps a last column for an incident with no severity:
+
+![The incidents not closed, as a board by severity](../../previews/operations/incidents-not-closed.png)
+
+The post-mortems to publish, on a timeline of the days each is due. The first post-mortem, with no such day, is listed under it:
+
+![The post-mortems to publish, on a timeline](../../previews/operations/postmortems-to-publish.png)
+
+The runbooks to try, on a timeline of their next try:
+
+![The runbooks to try, on a timeline](../../previews/operations/runbooks-to-try.png)
+
+The changes ahead, on a timeline of their days, with the risk and the window of each:
+
+![The changes ahead, on a timeline](../../previews/operations/changes-ahead.png)
+
+The continuity plans to try, on a timeline of their next try:
+
+![The continuity plans to try, on a timeline](../../previews/operations/continuity-plans-to-try.png)
+
+The actions to do, by team:
+
+![The actions to do, as a board by team](../../previews/operations/actions-to-do-by-team.png)
+
 ## What to do first
 
 1. Fill in the table of How an incident is run with whoever leads incidents: what each severity means here, who is told, and

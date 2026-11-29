@@ -1,0 +1,8 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+name: Order service
+summary: Takes each order, holds it until it is picked, and tells the person where it is. Made up for the example.
+status: live
+tier: critical
+owner: ../../teams/shop.yaml
+depends_on:
+  - orders-database.yaml

@@ -1,0 +1,8 @@
+title: Operations, a made-up example
+description: >-
+  A made-up online grocer drawn with the operations pack, for a demonstration or to see the pack filled before a team writes its
+  own: six incidents, four post-mortems, four runbooks, four exercises, five changes, three continuity plans and the actions they
+  give, with four teams, six applications and two suppliers. No such organisation, system or team exists. It needs the operations
+  pack, and comes with it.
+needs: [operations]
+kinds: [incident, postmortem, runbook, exercise, change, continuity-plan, action]

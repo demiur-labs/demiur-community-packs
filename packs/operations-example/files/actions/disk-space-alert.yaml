@@ -1,0 +1,7 @@
+# Made up for the operations-example pack: no such organisation, system or team exists.
+title: Disk space alert
+status: doing
+owner: ../teams/hosting.yaml
+due_on: 2026-12-04
+details: >-
+  Warn the team on call when a database disk is three quarters full. Done once the alert has fired in a test.
