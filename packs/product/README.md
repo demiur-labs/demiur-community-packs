@@ -10,7 +10,8 @@ A team that decides what a product does next, and whoever needs to read why: the
 ## What it adds
 
 - **Kinds:** Vision, Persona, Activity, Feature, Story and Release, with Risk, Decision and Question, which belong to no pack, and
-  the Team that owns a record.
+  the Team that owns a record. A feature added by its name starts as an idea, a story as a draft and a question as open, unless
+  another status is chosen with the name.
 - **Views, each on the space's home:** the vision as a canvas, the story map of features by activity and release, the matrix of
   risks, and the questions still open.
 - **Records to rename:** an empty vision, three activities and two releases.

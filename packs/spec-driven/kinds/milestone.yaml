@@ -18,7 +18,7 @@ x-studio:
     - type: table
     - { type: board, group: status, card: [outcome] }
 type: object
-required: [title]
+required: [title, status]
 properties:
   title:
     type: string

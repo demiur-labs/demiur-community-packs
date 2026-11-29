@@ -11,7 +11,7 @@ needs to know what a pull request is.
 ## What it adds
 
 - **Kinds of its own:** Policy, a page drawn as a board by status and on a timeline of reviews, and Exception, drawn on a
-  timeline.
+  timeline. A policy added by its name starts as a draft, unless another status is chosen with the name.
 - **A kind it shares:** the Team that answers for a policy.
 - **Views, both on the space's home:** the policies by status, and the next reviews of those in force.
 - **A record to rename:** a first policy, with the five parts of a policy to fill in.
@@ -37,6 +37,8 @@ space's health page lists it with what it lacks, and the board shows it apart fr
 
 - It holds no policy: the rules are the organisation's to write. It carries no text of a law or a standard, and says nothing of
   what either asks.
+- It writes no page for a new policy: one added by its name starts empty, and the five parts of the first policy are there to
+  copy.
 - It names no approver: whoever approves the proposal that changes a policy agrees to it, as the space's own rules of approval
   say.
 - It tells nobody that a review is late: the timeline shows each date beside today's, and the skill lists those that have passed.

@@ -11,7 +11,8 @@ for the work, whoever builds it, and whoever reviews it.
 
 ## What it adds
 
-- **Kinds of its own:** Requirement, a page drawn as a map by milestone and as a board by status, and Milestone.
+- **Kinds of its own:** Requirement, a page drawn as a map by milestone and as a board by status, and Milestone. A requirement
+  added by its name starts as proposed and a milestone as planned, unless another status is chosen with the name.
 - **Kinds it shares:** Decision and Question, with the Team that owns a record.
 - **Views:** on the space's home, the requirements by milestone and the requirements by status; in the library alone, those
   still proposed.

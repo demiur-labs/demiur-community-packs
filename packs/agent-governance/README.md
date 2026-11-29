@@ -12,7 +12,8 @@ a manager, a customer, an insurer or an auditor who asks what the agents do and 
 ## What it adds
 
 - **Kinds of its own:** Agent, a page drawn as a matrix by level of autonomy and class of risk; Guardrail, drawn as a board by
-  mode; and Incident, a page drawn as a board by status.
+  mode; and Incident, a page drawn as a board by status. An incident added by its name starts as open, unless another status
+  is chosen with the name.
 - **Kinds it shares:** Decision, with the Person who owns a record and the Team they belong to.
 - **Views:** on the space's home, the agents by autonomy and risk and their next reviews on a timeline; in the library alone,
   the incidents still open.
