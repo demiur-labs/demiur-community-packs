@@ -1,0 +1,5 @@
+title: Meetings, by date
+kind: meeting
+view: { type: timeline, start: held_on, card: [group, status] }
+home: true
+rank: g
