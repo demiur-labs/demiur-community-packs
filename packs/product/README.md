@@ -75,7 +75,8 @@ action, and its five parts start with what became of the last ones.
 
 Each kind lists its parts, and a record added by its name starts with them below its properties, each with a line in italics that
 says what it holds, for a person to replace. Changing the parts of a kind changes the pages added after, never one already
-written. A page that lacks a part is not told apart from one that has it: what makes a record ready reads its properties alone.
+written. An experiment is ready only once What we believe and What we do on each result are written; a retrospective, once What
+got in the way and What we try next are. A part that holds nothing but its hint is not written.
 
 ## What it does not do
 

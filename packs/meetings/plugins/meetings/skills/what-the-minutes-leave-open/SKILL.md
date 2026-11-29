@@ -17,7 +17,8 @@ that a file of `.demiur/kinds/` describes: `meeting.yaml`, `decision.yaml`, `act
 2. Leave out the meetings that are `cancelled`, and the actions that are `done` or `dropped`, unless someone asks about them.
    Where someone asks about one group, keep its meetings alone.
 3. Hold what is left to the questions below. Ask for today's date where you do not have it.
-   - **Not ready.** A meeting that is `held` or `approved` misses what its kind expects of a ready one: a field with no value.
+   - **Not ready.** A meeting that is `held` or `approved` misses what its kind expects of a ready one: a field with no value,
+     or a part of its minutes, which `written` names, that holds nothing but its hint.
    - **Minutes not approved.** A meeting that is `held`, where the same group has met again since.
    - **Decided without its quorum.** A meeting whose `quorum` is `not-reached` and that names decisions.
    - **Decision still proposed.** A decision named by a meeting that is `approved`, whose status is still `proposed`.

@@ -25,6 +25,8 @@ x-studio:
     - filled: owner
     - filled: applies_to
     - filled: next_review
+    - written: Why it exists
+    - written: The rule
   views:
     - { type: board, group: status, card: [owner, next_review] }
     - { type: timeline, start: next_review, card: [owner] }

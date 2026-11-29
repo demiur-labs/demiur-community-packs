@@ -30,6 +30,9 @@ x-studio:
     - filled: used_when
     - filled: tried_on
     - filled: next_try
+    - written: Steps
+    - written: How to undo it
+    - written: When to stop
   views:
     - { type: board, group: status, card: [owner, next_try] }
     - type: table

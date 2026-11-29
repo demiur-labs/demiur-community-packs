@@ -34,6 +34,8 @@ x-studio:
     - filled: risk
     - filled: starts_on
     - filled: window
+    - written: Steps
+    - written: How we go back
   views:
     - { type: board, group: status, card: [risk, starts_on] }
     - type: table

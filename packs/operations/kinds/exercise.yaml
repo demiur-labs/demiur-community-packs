@@ -26,6 +26,8 @@ x-studio:
     - atLeast: { field: runbooks, count: 1 }
     - filled: owner
     - filled: held_on
+    - written: What happened
+    - written: What the runbooks missed
   views:
     - { type: timeline, start: held_on, card: [type, outcome] }
     - { type: board, group: outcome, card: [type, held_on] }

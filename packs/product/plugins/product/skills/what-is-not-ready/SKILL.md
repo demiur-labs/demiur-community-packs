@@ -15,19 +15,23 @@ Read each kind file first: what it says wins over this page, and a kind that say
 - `filled: <field>`: the record gives that field a value. Empty text, an empty list and an empty group are no value.
 - `atLeast: { field: <field>, count: <n> }`: that field is a list of at least so many items.
 - `pointedBy: { kind: <kind>, field: <field> }`: at least one record of that kind names this one in that field.
+- `written: <part>`: the page has a heading of level 2 with that part's title, and something written under it before the next
+  heading of level 1 or 2. The part's hint, as the kind writes it under `x-studio.parts`, and headings below level 2 are not
+  something written.
 
 ## Steps
 
 1. List the kinds of `.demiur/kinds/` that say `ready`, each with the folder it keeps its records in.
 2. Read the records of each: the files directly in its folder, and any other file that says `kind:` with its id. The fields of a
-   page are the properties at its top.
+   page are the properties at its top, and its parts are the headings of its body.
 3. Hold each record to each expectation of its kind. For `pointedBy`, read the records of the other kind: each writes the path
    of the record it names, from its own folder.
 4. Where someone asks about one release, keep the features that name it, the stories of those features, and the risks it lists.
 
 ## What to say
 
-One short list a kind. Each item is a record's title, its file, and what it misses, in the title its kind gives the field:
-"Size", not `size`. Then what you could not tell: a file that does not read as its kind, or a path that leads to no file.
+One short list a kind. Each item is a record's title, its file, and what it misses, in the title its kind gives the field: "Size",
+not `size`, or the part by its title. Then what you could not tell: a file that does not read as its kind, or a path that leads to
+no file.
 
 Say what is filled, what is linked and what is missing. Never say that a release may start, or that a product is on time.

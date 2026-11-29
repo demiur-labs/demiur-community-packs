@@ -55,8 +55,9 @@ or without minutes to approve:
 
 Minutes are worth their parts: the same six headings each time, from who took part to the next meeting. The kind lists them, and a
 record added by its name starts with them below its properties, each with a line in italics that says what it holds, for a person
-to replace. Changing the parts of the kind changes the meetings added after, never minutes already written. A page that lacks a
-part is not told apart from one that has it: what makes a record ready reads its properties alone.
+to replace. Changing the parts of the kind changes the meetings added after, never minutes already written. Minutes are ready only
+once Who took part and What was decided are written, as well as the group, the day and the quorum. A part that holds nothing but
+its hint is not written: where a meeting decided nothing, its minutes say so there.
 
 ## Beside other packs
 
