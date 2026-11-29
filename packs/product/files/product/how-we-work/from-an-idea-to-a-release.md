@@ -16,6 +16,8 @@ its file, saved in a draft and proposed like any other change, so that who moved
 - [ ] Once it has been in use, write on its page what was measured, or name the experiment that measured it, and set its status
       to "measured".
 - [ ] Where nobody needs it any more, set its status to "retired". Its file stays: it says what was tried.
+- [ ] At the end of an iteration, or once a release is out, look back on it with the team, and choose what to try next:
+      [How a retrospective is held](how-a-retrospective-is-held.md) says how.
 
 What makes a record ready is said by its kind, in the kind's own file. Change it there where the team's rule differs, and change
 this page with it.
