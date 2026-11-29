@@ -1,0 +1,8 @@
+title: Service catalogue, a made-up example
+description: >-
+  A made-up group of hotels drawn with the service-catalogue pack, for a demonstration or to see the pack filled before a team
+  writes its own: five shared services in each status, seven levels across three tiers, seven agreements, the three applications
+  that deliver the services and six teams. No such organisation, system or team exists. It needs the service-catalogue pack, and
+  comes with it.
+needs: [service-catalogue]
+kinds: [offering, service-level, service-agreement]

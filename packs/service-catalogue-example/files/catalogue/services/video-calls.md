@@ -1,0 +1,19 @@
+---
+kind: offering
+title: Video calls
+rank: e
+status: planned
+owner: ../../teams/service-desk.yaml
+audience: internal
+how_to_ask: Not yet, until the service desk says it may be asked for
+---
+
+# Video calls
+
+Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+
+A room in each hotel set up for calls with the other hotels, and someone to call when it does not work.
+
+## What it does not give
+
+Calls with guests.

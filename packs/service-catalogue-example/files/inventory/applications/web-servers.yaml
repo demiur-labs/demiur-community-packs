@@ -1,0 +1,6 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+name: Web servers
+summary: The machines that serve the hotels' sites. Made up for the example.
+status: live
+tier: critical
+owner: ../../teams/infrastructure.yaml

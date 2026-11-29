@@ -1,0 +1,7 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+title: Reservations site
+level: ../levels/web-hosting-standard.yaml
+holder_team: ../../teams/reservations.yaml
+status: active
+starts_on: 2025-04-01
+review_by: 2027-02-15

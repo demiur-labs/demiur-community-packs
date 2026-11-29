@@ -24,6 +24,33 @@ teams that hold its levels; and whoever asks what was promised to whom: a manage
   on lists the applications each service rests on, who holds each level and the teams to tell before it changes, and what does
   not hold together, and changes nothing. The Studio runs neither.
 
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../service-catalogue-example/), the shared services of a group of
+hotels that no organisation runs. Adding that example to a space adds this pack with it, for a demonstration.
+
+The space's home, with the catalogue:
+
+![The space's home, with the catalogue drawn as a map of levels](../../previews/service-catalogue/home.png)
+
+The catalogue, the levels offered or closed to new holders, with the services across and the tiers down. A service with no such
+level keeps its column, and a last row, No value, holds the levels with no tier:
+
+![The catalogue: the levels, with the services across and the tiers down](../../previews/service-catalogue/the-catalogue.png)
+
+The services by status:
+
+![The services, as a board by status](../../previews/service-catalogue/services-by-status.png)
+
+Who holds which level, the agreements requested, active or ending, with a column for each level, in the order of their names.
+A level that nobody holds has an empty column, past the four shown:
+
+![Who holds which level: the agreements, as a board by level](../../previews/service-catalogue/who-holds-which-level.png)
+
+The agreements to review, active or ending, on a timeline of the days to review them by:
+
+![The agreements to review, on a timeline](../../previews/service-catalogue/agreements-to-review.png)
+
 ## What to do first
 
 1. Fill in What each tier promises: the words the organisation gives its tiers or its plans, and what each target means.
