@@ -1,6 +1,7 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Feature
-description: Something the product does for its people, under an activity of the story map and in a release. Its page says what and why.
+description: >-
+  Something the product does for its people, under an activity of the story map and in a release. Its page says what and why.
 x-studio:
   plural: Features
   icon: box
