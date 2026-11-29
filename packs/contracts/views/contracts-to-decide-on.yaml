@@ -1,0 +1,6 @@
+title: Contracts to decide on
+kind: contract
+view: { type: timeline, start: decide_by, card: [counterparty, owner] }
+filter: { status: [in-force] }
+home: true
+rank: g

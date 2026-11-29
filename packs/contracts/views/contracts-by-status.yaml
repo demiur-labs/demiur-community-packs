@@ -1,0 +1,5 @@
+title: Contracts by status
+kind: contract
+view: { type: board, group: status, card: [counterparty, decide_by] }
+home: true
+rank: n

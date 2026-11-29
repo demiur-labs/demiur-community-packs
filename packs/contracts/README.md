@@ -1,0 +1,48 @@
+# Contracts
+
+What the organisation signed, kept as pages anyone may read: each contract with whom it is with, the team that answers for it,
+what it amounts to in a year, when it ends and the date by which to decide whether it goes on, with the suppliers it buys from.
+
+## Who it is for
+
+Whoever signs for an organisation or answers for what it buys, the teams that use what is bought, and whoever asks what the
+organisation is bound by: a manager, an accountant, an auditor, a buyer. None of them needs to know what a pull request is.
+
+## What it adds
+
+- **A kind of its own:** Contract, a page drawn as a board by status and on a timeline of terms, from the day each starts to
+  the day it ends.
+- **Kinds it shares:** the Supplier the organisation buys from, with the Person to call there, and the Team that answers for a
+  contract.
+- **Views:** on the space's home, the contracts by status, and the dates to decide by of those in force, on a timeline; in the
+  library alone, a board by team that adds up what the contracts the organisation pays for cost a year.
+- **A record to rename:** a first contract, with four parts to fill in.
+- **A page:** How a contract is followed, a checklist to follow or to change.
+- **An agent plugin, `contracts`:** two skills a coding agent of the organisation may follow. Record a contract writes one
+  contract with the status draft, from what a person says or from a copy they give, and asks for what is missing. What is due
+  for a decision lists the dates to decide by that are late or near and the ends that have passed, and changes nothing. The
+  Studio runs neither.
+
+## What to do first
+
+1. Rename the first contract to one the organisation already has, the one whose end is nearest, and write its four parts.
+2. Give it who it is with, the team that answers for it, its status and the date to decide by: its page lists what it still
+   lacks to be ready.
+3. Read How a contract is followed with whoever may sign for the organisation, and change it to how the organisation works.
+
+## Suppliers the space already holds
+
+The kind Supplier has a date of its own, "Contract ends", for a space that keeps suppliers and no contracts. With this pack a
+contract holds the dates: leave that field empty, or take it out of the space's kind.
+
+## What it does not do
+
+- It holds no contract and no clause, and says nothing of what one means: a page says what a person wrote of a contract, in
+  their own words.
+- It is no place for a contract with an employee or with a private person: the history of a space keeps what was once written
+  there.
+- It works out no date. The date to decide by is the one a person recorded, and is theirs to set again once it has passed.
+- It tells nobody that a date is near: the timeline shows each date beside today's, and the skill lists those that have passed.
+- It adds the amounts as numbers: it knows no currency and no tax, and a contract with no amount adds nothing.
+- Nothing signs, renews or ends a contract: a status is what someone set.
+- It says what is filled, what is linked and what is missing, never that a contract is valid, in order or followed.

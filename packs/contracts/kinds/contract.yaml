@@ -1,0 +1,107 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Contract
+description: >-
+  Something the organisation signed with another, as a page anyone may read: with whom, who answers for it here, what it amounts
+  to in a year, when it ends and the date by which to decide whether it goes on. Its page says what it covers, in the team's
+  own words.
+x-studio:
+  plural: Contracts
+  icon: document
+  folder: contracts
+  title: title
+  columns: [counterparty, type, status, decide_by, owner]
+  page: true
+  ready:
+    - filled: counterparty
+    - filled: status
+    - filled: owner
+    - filled: decide_by
+  views:
+    - { type: board, group: status, card: [counterparty, decide_by] }
+    - { type: timeline, start: starts_on, end: ends_on, card: [counterparty, renewal] }
+    - type: table
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  type:
+    type: string
+    title: Type
+    description: >-
+      What it is for the organisation, which buys, sells, rents, is insured, keeps something secret or works with another.
+    enum: [purchase, sale, lease, insurance, confidentiality, partnership, other]
+  status:
+    type: string
+    title: Status
+    description: >-
+      Draft until it is signed, in force while it binds, ending once one side has said it will not go on, ended once it binds no
+      longer.
+    enum: [draft, in-force, ending, ended]
+  counterparty:
+    type: string
+    title: With
+    description: The other side, as the contract names it.
+  supplier:
+    type: string
+    title: Supplier
+    description: The supplier's record, where the organisation buys under this contract.
+    x-kind: supplier
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it here, and that decides whether it goes on.
+    x-kind: team
+  signed_on:
+    type: string
+    format: date
+    title: Signed on
+  starts_on:
+    type: string
+    format: date
+    title: Starts on
+  ends_on:
+    type: string
+    format: date
+    title: Ends on
+    description: The last day of its term as it stands. Empty where it has no end.
+  renewal:
+    type: string
+    title: Renewal
+    description: >-
+      What happens at the end of its term: nothing, it goes on where both sides agree, or it goes on by itself unless one side
+      says no.
+    enum: [none, by-agreement, automatic]
+  notice:
+    type: string
+    title: Notice
+    description: How long before the end a side must say it will not go on, and in what form, as the contract says it.
+  decide_by:
+    type: string
+    format: date
+    title: Decide by
+    description: >-
+      The last day to decide whether it goes on, changes or ends: the last day to give notice where it goes on by itself, a day
+      to read it again where it has no end. A person works it out, and sets the next one once it has passed.
+  yearly_amount:
+    type: number
+    title: Amount a year
+    description: >-
+      What it costs or brings in a year, as a number in the organisation's own currency. A board adds these numbers as they are
+      written: it knows no currency and no tax.
+    minimum: 0
+  signed_copy:
+    type: string
+    title: Signed copy
+    description: The signed copy, where the space holds it as a PDF.
+    x-link: pdf
+  kept_at:
+    type: string
+    title: Kept at
+    description: Where the signed copy is kept, where the space does not hold it.
+  replaces:
+    type: string
+    title: Replaces
+    description: The contract this one takes the place of.
+    x-kind: contract
