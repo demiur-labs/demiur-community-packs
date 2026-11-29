@@ -1,0 +1,72 @@
+# Service catalogue
+
+The services the organisation offers, kept as pages its people may read: each with who answers for it, who it is for, how to ask
+for it, where it is in its life and the applications that deliver it; its levels side by side, as tiers or plans, with what each
+promises and costs; and who holds which level, until when.
+
+## Who it is for
+
+A team that offers services to the rest of the organisation, as an IT team, a platform team or a team of shared services; the
+teams that hold its levels; and whoever asks what was promised to whom: a manager, a new team, an auditor.
+
+## What it adds
+
+- **Kinds of its own:** Offering, one service as a page, drawn on a timeline of its reviews; Service level, one level of one
+  service, drawn as a board by service; Service agreement, who holds a level, drawn as a board by status.
+- **Kinds it shares:** the Team that owns a service or holds a level, and the Application that delivers a service, which brings
+  the Server it runs on and its Supplier, with the Person to call there and the Location of a server.
+- **Views:** on the space's home, the catalogue, a map of the levels with the services across and the tiers down, and the services
+  by status; in the library alone, who holds which level, and the agreements to review, on a timeline.
+- **Pages:** What each tier promises, to fill in, and How a service is offered, changed and withdrawn, a checklist to follow or to
+  change.
+- **An agent plugin, `service-catalogue`:** two skills a coding agent of the organisation may follow. Describe a service writes
+  one service and its levels, with the status planned, from what a person says, and asks for what is missing. What a level rests
+  on lists the applications each service rests on, who holds each level and the teams to tell before it changes, and what does
+  not hold together, and changes nothing. The Studio runs neither.
+
+## What to do first
+
+1. Fill in What each tier promises: the words the organisation gives its tiers or its plans, and what each target means.
+2. Record the service most teams use, and its levels, each with its tier and its targets.
+3. Record who holds each of its levels, as service agreements, each with the day to review it by.
+
+A service's page lists its levels, and a level's page the agreements that hold it: each adds one with the service or the level
+already chosen. A service or a level added by its name starts as planned, and an agreement as requested, unless another status is
+chosen with the name. A level's tier starts empty: it is a person's to choose.
+
+## Tiers or plans
+
+A level belongs to one service, and states its own targets and its own price. Its tier lines it up with the levels of the other
+services, in rows on the catalogue's map. The map keeps the levels offered or closed to new holders; each service has its column,
+even before one of its levels is offered, and a level with no tier is in a row of its own.
+
+- Where every service offers the same tiers, the page What each tier promises says once what each promises, and each level says
+  what it promises for its service. The skill What a level rests on lists the levels of one tier that promise differently.
+- Where each service has plans of its own, rename the three tiers of the kind Service level to the words the plans share, as
+  free, team and company, and give each plan its own name.
+
+## Who reads it
+
+A person reads the space as the forge lets them read its repository: to share the catalogue, give read access to the
+repository. They read each service as a page, and the catalogue on the space's home, without knowing what Git is. The Studio
+publishes no site, and has no page for someone who cannot read the repository.
+
+Whoever reads the space reads all of it: every service, every price, and every agreement with who holds it. This pack is made for
+a catalogue the organisation's own people read. An agreement with an organisation outside names that organisation, and never a
+private person.
+
+## Beside other packs
+
+- **Inventory:** an offering names the applications that deliver it, as records of the shared kind Application. With the
+  inventory pack, the skill What a level rests on reads what those applications depend on and run on.
+- **Contracts:** an agreement signed with an organisation outside is a contract too. The agreement says which level it holds;
+  the contract, where the space holds that pack, says what was signed.
+
+## What it does not do
+
+- It measures nothing: a target is what was promised, and nothing says whether it was met.
+- It bills nothing: a price is a number as it was written, in no currency, and a board adds such numbers as they are.
+- It takes no request: How to ask for it says where a request goes.
+- It tells nobody that a day is near: a timeline shows each day beside today's, and the skill lists those that have passed.
+- It follows no published framework for keeping services, and uses none of their words.
+- It says what is filled, what is linked and what is missing, never that a level can be kept or that a promise was met.

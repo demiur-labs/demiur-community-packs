@@ -1,0 +1,4 @@
+title: Who holds which level
+kind: service-agreement
+view: { type: board, group: level, card: [holder_team, holder, review_by] }
+filter: { status: [requested, active, ending] }

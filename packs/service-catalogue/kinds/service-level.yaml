@@ -1,0 +1,86 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Service level
+description: >-
+  One level of one offering, as a tier or a plan: what it promises, as targets a person can read against what happened, what it
+  costs, and whether it may still be chosen. Who holds it is said by a service agreement.
+x-studio:
+  plural: Service levels
+  icon: tag
+  folder: catalogue/levels
+  title: name
+  rank: rank
+  columns: [service, tier, status, availability, support_hours, first_response_hours, price]
+  ready:
+    - filled: tier
+    - filled: availability
+    - filled: support_hours
+    - filled: first_response_hours
+  views:
+    - { type: board, group: service, card: [tier, availability, price] }
+    - type: table
+type: object
+required: [name, service, status]
+properties:
+  name:
+    type: string
+    title: Name
+    description: The level as people ask for it, with its service's name, as "Managed database, premium".
+  rank:
+    type: string
+    title: Place
+  service:
+    type: string
+    title: Service
+    x-kind: offering
+  tier:
+    type: string
+    title: Tier
+    description: >-
+      Where it stands among the organisation's tiers or plans. Rename the choices in this kind's file to the organisation's own
+      words, and say what each means on the page of tiers.
+    enum: [basic, standard, premium]
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned until it may be chosen, offered while it may, closed once those who hold it keep it but nobody new may choose it,
+      withdrawn once nobody holds it.
+    enum: [planned, offered, closed, withdrawn]
+  availability:
+    type: number
+    title: Availability (%)
+    description: The share of the time it is promised to work, as 99.9, over the period the page of tiers names.
+    minimum: 0
+    maximum: 100
+  support_hours:
+    type: string
+    title: Support hours
+    description: When someone answers. The page of tiers says what each means for the organisation.
+    enum: [business-hours, extended-hours, at-any-hour]
+  first_response_hours:
+    type: number
+    title: First response (hours)
+    description: How long, at most, before someone answers a request or a failure, in hours counted within the support hours.
+    minimum: 0
+  restore_hours:
+    type: number
+    title: Restore within (hours)
+    description: How long, at most, before it works again after a failure, in hours counted within the support hours.
+    minimum: 0
+  price:
+    type: number
+    title: Price
+    description: >-
+      What it costs for one period, as a number in the organisation's own currency or unit. A board adds these numbers as they
+      are written: it knows no currency and no tax.
+    minimum: 0
+  price_period:
+    type: string
+    title: Per
+    enum: [month, year, once]
+  includes:
+    type: string
+    title: What it adds
+    description: What it gives beyond the level below it, in a few lines.
+    x-studio:
+      long: true

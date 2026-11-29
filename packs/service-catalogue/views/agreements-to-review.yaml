@@ -1,0 +1,4 @@
+title: Agreements to review
+kind: service-agreement
+view: { type: timeline, start: review_by, card: [level, holder_team, holder] }
+filter: { status: [active, ending] }
