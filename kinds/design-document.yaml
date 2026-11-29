@@ -35,6 +35,9 @@ x-studio:
     - filled: owner
     - atLeast: { field: reviewers, count: 1 }
     - filled: decide_by
+    - written: The problem
+    - written: Options
+    - written: What we would do
   views:
     - { type: board, group: status, card: [owner, decide_by] }
     - type: table

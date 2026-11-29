@@ -25,6 +25,8 @@ x-studio:
     - filled: counterparty
     - filled: owner
     - filled: decide_by
+    - written: What it asks of us
+    - written: How it ends
   views:
     - { type: board, group: status, card: [counterparty, decide_by] }
     - { type: timeline, start: starts_on, end: ends_on, card: [counterparty, renewal] }

@@ -33,6 +33,8 @@ x-studio:
     - filled: measure
     - filled: wrong_if
     - filled: ends_on
+    - written: What we believe
+    - written: What we do on each result
   views:
     - { type: board, group: status, card: [owner, outcome] }
     - type: table

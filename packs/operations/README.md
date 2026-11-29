@@ -85,8 +85,11 @@ The actions to do, by team:
 A post-mortem, a runbook, an exercise, a change or a continuity plan is worth its parts: the same headings in every page of its
 kind. Each kind lists its parts, and a record added by its name starts with them below its properties, each with a line in italics
 that says what it holds, for a person to replace. An incident starts with its three, with no such line. Changing the parts of a
-kind changes the pages added after, never a page already written. A page that lacks a part is not told apart from one that has it:
-what makes a record ready reads its properties alone.
+kind changes the pages added after, never a page already written. A page is ready only once the parts its kind asks for are
+written, as well as its properties: a post-mortem's Timeline and What made it possible; a runbook's Steps, How to undo it and When
+to stop; an exercise's What happened and What the runbooks missed; a change's Steps and How we go back; a continuity plan's Who
+decides, and who is told, and How we get back. A part that holds nothing but its hint is not written. An incident asks for none:
+its page is written while it runs.
 
 ## Beside other packs
 

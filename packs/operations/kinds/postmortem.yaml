@@ -34,6 +34,8 @@ x-studio:
     - filled: owner
     - filled: held_on
     - atLeast: { field: actions, count: 1 }
+    - written: Timeline
+    - written: What made it possible
   views:
     - { type: board, group: status, card: [owner, held_on] }
     - type: table

@@ -19,7 +19,7 @@ files; it changes nothing.
    - **Review that is late.** A policy's `next_review` is before today.
    - **Review that is near.** A policy's `next_review` is within the next thirty days, or within what the person asked.
    - **In force, and not ready.** A policy whose `status` is `in-force` misses what its kind expects of a ready one: a field
-     with no value.
+     with no value, or a part of its page, which `written` names, that holds nothing but its hint.
    - **Exception past its date.** An exception whose `expires_on` is before today, with the policy it names.
    - **Exception to a policy that is gone.** An exception that names a policy whose `status` is `retired`, or a path that leads
      to no page.
