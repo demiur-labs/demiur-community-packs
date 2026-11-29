@@ -1,0 +1,8 @@
+title: Governance of AI agents, a made-up example
+description: >-
+  A made-up chain of bicycle shops drawn with the agent-governance pack, for a demonstration or to see the pack filled before an
+  organisation writes its own: nine agents from N0 to N4, the ten guardrails that apply to them, five agent incidents and three
+  decisions, with the five people who answer for them, named by their role, and their four teams. No such organisation, agent or
+  person exists. It needs the agent-governance pack, and comes with it.
+needs: [agent-governance]
+kinds: [agent, guardrail, agent-incident, decision]

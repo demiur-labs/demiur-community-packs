@@ -1,0 +1,10 @@
+# Made up for the agent-governance-example pack: no such organisation, agent or person exists.
+name: Log every order
+rule: >-
+  Each order to a supplier is logged with what led to it, for the weekly sample.
+layer: log
+mode: observing
+owner: ../../people/head-of-stock.yaml
+tests: >-
+  Each of twenty test orders is in the log with its reason.
+tested_on: 2026-08-20

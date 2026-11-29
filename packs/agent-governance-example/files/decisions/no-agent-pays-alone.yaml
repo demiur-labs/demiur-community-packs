@@ -1,0 +1,9 @@
+# Made up for the agent-governance-example pack: no such organisation, agent or person exists.
+title: No agent pays
+status: accepted
+decided_on: 2026-09-02
+owner: ../teams/finance-desk.yaml
+context: >-
+  The refund helper could have sent refunds alone.
+decision: >-
+  No agent sends money alone: a person of finance says yes to each payment and each refund.

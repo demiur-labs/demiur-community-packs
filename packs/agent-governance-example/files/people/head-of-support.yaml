@@ -1,0 +1,5 @@
+# Made up for the agent-governance-example pack: no such organisation, agent or person exists.
+name: Head of support
+role: Leads the support team, by chat, phone and email
+team: ../teams/support.yaml
+email: head-of-support@example.com

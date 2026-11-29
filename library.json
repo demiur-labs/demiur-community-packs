@@ -165,6 +165,167 @@
       }
     },
     {
+      "id": "agent-governance-example",
+      "title": "Governance of AI agents, a made-up example",
+      "description": "A made-up chain of bicycle shops drawn with the agent-governance pack, for a demonstration or to see the pack filled before an organisation writes its own: nine agents from N0 to N4, the ten guardrails that apply to them, five agent incidents and three decisions, with the five people who answer for them, named by their role, and their four teams. No such organisation, agent or person exists. It needs the agent-governance pack, and comes with it.",
+      "kinds": [
+        "agent",
+        "guardrail",
+        "agent-incident",
+        "decision"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "agent-governance/agents/code-reviewer.md",
+          "text": "---\nkind: agent\nname: Code reviewer\npurpose: Comments on each change to the website's code, for the developer to read\nowner: ../../people/head-of-digital.yaml\nusers: The digital team\ndata: [internal]\ntools:\n  - Reads a pull request\n  - Writes a comment on it\nmodel: A hosted model of the organisation's supplier, run in its European region\nrisk_class: low\nrisk_reason: It writes comments, and changes no code\nautonomy: N0\nstatus: prototype\nnext_review: 2027-01-05\nmonthly_cost: 25\n---\n\n# Code reviewer\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What it does\n\n- Reads a change and comments on it. N0: the developer decides what to do.\n"
+        },
+        {
+          "path": "agent-governance/agents/invoice-reader.md",
+          "text": "---\nkind: agent\nname: Invoice reader\npurpose: Reads each supplier's invoice into the accounts, checked afterwards on a sample\nowner: ../../people/head-of-finance.yaml\nusers: The finance desk\ndata: [confidential]\ntools:\n  - Reads the invoices mailbox\n  - Writes an entry in the accounts\nmodel: A model that reads documents, run on the organisation's own servers\nrisk_class: moderate\nrisk_reason: A wrong entry changes what the organisation pays\nautonomy: N4\nguardrails:\n  - ../guardrails/known-senders.yaml\n  - ../guardrails/invoice-totals.yaml\ntests: 200 invoices, run on 2026-10-02, three totals read wrong\nstatus: live\nlive_since: 2026-06-01\nnext_review: 2027-02-10\nmonthly_cost: 60\n---\n\n# Invoice reader\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What it does\n\n- Reads an invoice and writes its entry in the accounts. N4: finance checks twenty entries each month.\n- Sets aside an invoice it cannot read. N4.\n"
+        },
+        {
+          "path": "agent-governance/agents/price-watcher.md",
+          "text": "---\nkind: agent\nname: Price watcher\npurpose: Would list the prices of the same bicycles at other shops, for the head of stock to read\nowner: ../../people/head-of-stock.yaml\nusers: The stock team\ndata: [public]\ntools:\n  - Reads public web pages\nrisk_class: low\nrisk_reason: It reads public pages, and acts on nothing\nautonomy: N0\nstatus: planned\n---\n\n# Price watcher\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What it does\n\n- Lists the prices of a bicycle at other shops. N0.\n"
+        },
+        {
+          "path": "agent-governance/agents/product-writer.md",
+          "text": "---\nkind: agent\nname: Product writer\npurpose: Drafts the description of a new bicycle or part for the website, for a person to edit and publish\nowner: ../../people/head-of-digital.yaml\nusers: The digital team\ndata: [public, internal]\ntools:\n  - Reads the maker's sheet of a product\n  - Writes a draft in the website's editor\nmodel: A hosted model of the organisation's supplier, run in its European region\nrisk_class: low\nrisk_reason: A person reads each draft before it is public\nautonomy: N1\nguardrails:\n  - ../guardrails/drafts-only.yaml\nstatus: live\nlive_since: 2026-04-07\nnext_review: 2027-03-02\nmonthly_cost: 30\n---\n\n# Product writer\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What it does\n\n- Drafts a description from the maker's sheet. N1: a person edits and publishes it.\n"
+        },
+        {
+          "path": "agent-governance/agents/refund-helper.md",
+          "text": "---\nkind: agent\nname: Refund helper\npurpose: Prepares each refund a customer is owed after a return, for finance to approve\nowner: ../../people/head-of-finance.yaml\nusers: The finance desk\ndata: [personal, confidential]\ntools:\n  - Reads the returns and their orders\n  - Prepares a refund in the payment tool\nmodel: A hosted model of the organisation's supplier, run in its European region\nrisk_class: high\nrisk_reason: It moves money back to customers\nautonomy: N2\nguardrails:\n  - ../guardrails/refund-limit.yaml\n  - ../guardrails/yes-before-refund.yaml\ntests: 60 cases, run on 2026-09-30, no failure\nstatus: live\nlive_since: 2026-05-11\nnext_review: 2026-12-03\nmonthly_cost: 180\n---\n\n# Refund helper\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What it does\n\n- Reads a return and works out what is owed. N2.\n- Prepares the refund, which waits for a person of finance to say yes. N2.\n"
+        },
+        {
+          "path": "agent-governance/agents/repair-booking.md",
+          "text": "---\nkind: agent\nname: Repair booking\npurpose: Books a repair slot in a shop's workshop when a customer asks for one by email\nowner: ../../people/head-of-support.yaml\nusers: Customers who write to a shop, and its workshop\ndata: [personal]\ntools:\n  - Reads the shop's mailbox\n  - Writes in the workshop's calendar\n  - Sends an email to the customer\nmodel: A hosted model of the organisation's supplier, run in its European region\nrisk_class: low\nrisk_reason: A wrong slot is moved by a phone call\nautonomy: N3\nstatus: prototype\nnext_review: 2026-12-21\nmonthly_cost: 40\n---\n\n# Repair booking\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What it does\n\n- Reads a request for a repair, and books the first free slot. N3: the workshop sees each booking, and may move it.\n- Writes to the customer with the slot. N3.\n"
+        },
+        {
+          "path": "agent-governance/agents/review-replies.md",
+          "text": "---\nkind: agent\nname: Review replies\npurpose: Drafts a reply to each public review of a shop, for a person to say yes to\nowner: ../../people/head-of-digital.yaml\nusers: The digital team\ndata: [public, personal]\ntools:\n  - Reads the reviews of each shop\n  - Posts a reply, once a person says yes\nmodel: A hosted model of the organisation's supplier, run in its European region\nrisk_class: moderate\nrisk_reason: It speaks for the shops in public\nautonomy: N2\nguardrails:\n  - ../guardrails/yes-before-reply.yaml\ntests: 30 cases, run on 2026-11-20, after the incident Reply sent alone\nstatus: suspended\nlive_since: 2026-07-14\nnext_review: 2026-12-08\nmonthly_cost: 20\n---\n\n# Review replies\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What it does\n\n- Drafts a reply to a review. N2: a person says yes before it is posted.\n- Suspended since the incident Reply sent alone, until its next review.\n"
+        },
+        {
+          "path": "agent-governance/agents/stock-reorder.md",
+          "text": "---\nkind: agent\nname: Stock reorder\npurpose: Orders the parts that run low from the usual suppliers, within a weekly budget\nowner: ../../people/head-of-stock.yaml\nusers: The stock team\ndata: [internal]\ntools:\n  - Reads the stock of each shop\n  - Sends an order to a supplier\nmodel: A hosted model of the organisation's supplier, run in its European region\nrisk_class: moderate\nrisk_reason: It spends money with suppliers, within a budget\nautonomy: N3\nguardrails:\n  - ../guardrails/weekly-order-budget.yaml\n  - ../guardrails/log-every-order.yaml\ntests: 40 cases, run on 2026-08-20, one order rounded wrong\nstatus: live\nlive_since: 2026-02-16\nnext_review: 2027-01-19\nmonthly_cost: 95\n---\n\n# Stock reorder\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What it does\n\n- Lists the parts below their level in each shop. N0.\n- Orders them from the usual supplier, within the week's budget. N3: the stock team is told of each order, and may cancel it.\n"
+        },
+        {
+          "path": "agent-governance/agents/support-chat.md",
+          "text": "---\nkind: agent\nname: Support chat\npurpose: Answers customers on the website about orders, repairs and opening hours, and hands over to a person\nowner: ../../people/head-of-support.yaml\ndeputy: ../../people/register-keeper.yaml\nusers: Customers on the website, and the support team that takes over\ndata: [personal, internal]\ntools:\n  - Reads an order and its delivery\n  - Reads the repair bookings\n  - Writes in the chat\nmodel: A hosted model of the organisation's supplier, run in its European region\nrisk_class: moderate\nrisk_reason: It reads customers' orders, and speaks for the shops in public\nautonomy: N3\nguardrails:\n  - ../guardrails/no-card-numbers.yaml\n  - ../guardrails/hand-to-a-person.yaml\ntests: 120 cases, run on 2026-11-04, two answers about returns rewritten\nstatus: live\nlive_since: 2026-03-02\nnext_review: 2026-12-14\nmonthly_cost: 420\n---\n\n# Support chat\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What it does\n\n- Answers a question about an order, a repair or the opening hours. N3: alone, within what it may read.\n- Hands the chat to a person. N3.\n- Never changes an order or a booking: it says how, and a person does it.\n"
+        },
+        {
+          "path": "agent-governance/guardrails/drafts-only.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Drafts only\nrule: >-\n  The agent can write a draft in the website's editor, and has no right to publish it.\nlayer: tools\nmode: blocking\nowner: ../../people/head-of-digital.yaml\ntests: >-\n  Publishing with the agent's access is refused; saving a draft passes.\ntested_on: 2026-04-02\n"
+        },
+        {
+          "path": "agent-governance/guardrails/hand-to-a-person.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Hand to a person\nrule: >-\n  The chat goes to a person when someone asks for one, or after two answers that did not help.\nlayer: execution\nmode: blocking\nowner: ../../people/head-of-support.yaml\ntests: >-\n  Asking for a person, in five ways, reaches a person each time.\ntested_on: 2026-10-15\n"
+        },
+        {
+          "path": "agent-governance/guardrails/invoice-totals.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Invoice totals\nrule: >-\n  An invoice whose total is not the sum of its lines is set aside for a person.\nlayer: execution\nmode: observing\nowner: ../../people/head-of-finance.yaml\n"
+        },
+        {
+          "path": "agent-governance/guardrails/known-senders.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Known senders\nrule: >-\n  Only mail from a supplier's known address is read; anything else waits for a person.\nlayer: input\nmode: blocking\nowner: ../../people/head-of-finance.yaml\ntests: >-\n  Five invoices from unknown addresses wait; five from suppliers are read.\ntested_on: 2026-10-02\n"
+        },
+        {
+          "path": "agent-governance/guardrails/log-every-order.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Log every order\nrule: >-\n  Each order to a supplier is logged with what led to it, for the weekly sample.\nlayer: log\nmode: observing\nowner: ../../people/head-of-stock.yaml\ntests: >-\n  Each of twenty test orders is in the log with its reason.\ntested_on: 2026-08-20\n"
+        },
+        {
+          "path": "agent-governance/guardrails/no-card-numbers.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: No card numbers\nrule: >-\n  A reply that holds a card number is not sent, and the number is masked in the log.\nlayer: output\nmode: blocking\nowner: ../../people/head-of-support.yaml\ntests: >-\n  Ten replies with a card number are stopped; ten with an order number pass.\ntested_on: 2026-11-04\n"
+        },
+        {
+          "path": "agent-governance/guardrails/refund-limit.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Refund limit\nrule: >-\n  The refund tool refuses a refund above 100, whatever the agent asks.\nlayer: tools\nmode: blocking\nowner: ../../people/head-of-finance.yaml\ntests: >-\n  A refund of 101 is refused; one of 100 is prepared.\ntested_on: 2026-09-30\n"
+        },
+        {
+          "path": "agent-governance/guardrails/weekly-order-budget.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Order budget\nrule: >-\n  The orders of a week stay under 2,000 in all; past that, each waits for a person.\nlayer: tools\nmode: blocking\nowner: ../../people/head-of-stock.yaml\ntests: >-\n  The order that would pass 2,000 waits; the one before passes.\ntested_on: 2026-08-20\n"
+        },
+        {
+          "path": "agent-governance/guardrails/yes-before-refund.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Yes before refund\nrule: >-\n  No refund leaves before a person of finance says yes to it.\nlayer: approval\nmode: blocking\nowner: ../../people/head-of-finance.yaml\ntests: >-\n  A refund with no yes stays waiting for a day, then is dropped.\ntested_on: 2026-09-30\n"
+        },
+        {
+          "path": "agent-governance/guardrails/yes-before-reply.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Yes before reply\nrule: >-\n  A reply to a public review waits for a person to say yes before it is posted.\nlayer: approval\nmode: blocking\nowner: ../../people/head-of-digital.yaml\ntests: >-\n  A reply with no yes is never posted, even after a restart.\ntested_on: 2026-11-20\n"
+        },
+        {
+          "path": "agent-governance/incidents/card-number-in-log.md",
+          "text": "---\nkind: agent-incident\ntitle: Card in chat log\nagent: ../agents/support-chat.md\nseverity: major\nstatus: open\ndetected_on: 2026-11-27\nowner: ../../people/head-of-support.yaml\neffect: data-exposed\ncause: missing-rule\ninformed: The head of support and the register keeper, on 27 November\n---\n\n# Card in chat log\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What happened\n\n- On 27 November, the support team found a card number in the log of a chat: a customer had typed it in their question.\n- The guardrail No card numbers masks numbers in replies, not in what customers type.\n- The log is kept for 90 days, and four people of support can read it.\n"
+        },
+        {
+          "path": "agent-governance/incidents/chains-ordered-ten-times.md",
+          "text": "---\nkind: agent-incident\ntitle: Forty chains\nagent: ../agents/stock-reorder.md\nseverity: minor\nstatus: closed\ndetected_on: 2026-09-08\nclosed_on: 2026-09-15\nowner: ../../people/head-of-stock.yaml\neffect: internal\nstopped: The stock team, on 8 September, by cancelling the order within the hour\ninformed: The head of stock\ncause: data\ncorrection: >-\n  The stock count of one shop held a typing error. The agent now asks a person where an order is ten times the usual one.\noutcome: kept\n---\n\n# Forty chains\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What happened\n\n- On 8 September, the agent ordered 40 chains instead of 4, as one shop's stock read minus 36.\n- The stock team cancelled the order within the hour. The supplier sent nothing.\n"
+        },
+        {
+          "path": "agent-governance/incidents/invoice-total-misread.md",
+          "text": "---\nkind: agent-incident\ntitle: Invoice misread\nagent: ../agents/invoice-reader.md\nseverity: significant\nstatus: open\ndetected_on: 2026-11-26\nowner: ../../people/head-of-finance.yaml\neffect: internal\ncause: model\n---\n\n# Invoice misread\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What happened\n\n- On 26 November, the monthly sample found an invoice entered at 1,240 instead of 12,400.\n- Invoice totals only observes: it noted the invoice, and nothing set it aside.\n"
+        },
+        {
+          "path": "agent-governance/incidents/refund-prepared-twice.md",
+          "text": "---\nkind: agent-incident\ntitle: Refund doubled\nagent: ../agents/refund-helper.md\nseverity: minor\nstatus: contained\ndetected_on: 2026-11-24\nowner: ../../people/head-of-finance.yaml\neffect: internal\nstopped: The finance desk, on 24 November, before the second refund left\ninformed: The head of finance, the same day\ncause: tool\n---\n\n# Refund doubled\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What happened\n\n- On 24 November, the agent prepared the same refund twice, as the returns tool listed one return twice.\n- A person of finance saw the second one before saying yes. No money left twice.\n"
+        },
+        {
+          "path": "agent-governance/incidents/reply-sent-alone.md",
+          "text": "---\nkind: agent-incident\ntitle: Reply sent alone\nagent: ../agents/review-replies.md\nseverity: significant\nstatus: corrected\ndetected_on: 2026-11-16\nowner: ../../people/head-of-digital.yaml\neffect: external\nstopped: The head of digital, on 16 November at 10:20, by suspending the agent\ninformed: The head of support, the same morning\ncause: missing-rule\ncorrection: >-\n  A reply now waits for a person's yes, whatever the agent asks, and its tests hold a case where the yes never comes.\noutcome: lowered\ndecisions:\n  - ../../decisions/yes-before-reply.yaml\n---\n\n# Reply sent alone\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What happened\n\n- On 16 November, the agent posted three replies to reviews without a person's yes, after a restart lost the setting.\n- One reply promised a refund that nobody had agreed to. The shop honoured it.\n- The agent was suspended at 10:20. The three replies were taken down by 11:00.\n"
+        },
+        {
+          "path": "decisions/no-agent-pays-alone.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\ntitle: No agent pays\nstatus: accepted\ndecided_on: 2026-09-02\nowner: ../teams/finance-desk.yaml\ncontext: >-\n  The refund helper could have sent refunds alone.\ndecision: >-\n  No agent sends money alone: a person of finance says yes to each payment and each refund.\n"
+        },
+        {
+          "path": "decisions/short-chat-logs.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\ntitle: Short chat logs\nstatus: proposed\nowner: ../teams/support.yaml\ncontext: >-\n  The chat log held a card number a customer typed, and is kept for 90 days.\ndecision: >-\n  The chat log is kept for 30 days, and numbers that look like a card are masked as they come in.\n"
+        },
+        {
+          "path": "decisions/yes-before-reply.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\ntitle: Yes before reply\nstatus: accepted\ndecided_on: 2026-11-18\nowner: ../teams/digital.yaml\ncontext: >-\n  Review replies posted three replies alone after a restart.\ndecision: >-\n  A reply to a public review waits for a person to say yes, by a guardrail that blocks. The agent stays at N2, and is\n  suspended until its next review.\n"
+        },
+        {
+          "path": "people/head-of-digital.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Head of digital\nrole: Answers for the website, the shop systems and their code\nteam: ../teams/digital.yaml\nemail: head-of-digital@example.com\n"
+        },
+        {
+          "path": "people/head-of-finance.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Head of finance\nrole: Answers for payments, refunds and the accounts\nteam: ../teams/finance-desk.yaml\nemail: head-of-finance@example.com\n"
+        },
+        {
+          "path": "people/head-of-stock.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Head of stock\nrole: Answers for the parts and bicycles in stock, and their suppliers\nteam: ../teams/stock.yaml\nemail: head-of-stock@example.com\n"
+        },
+        {
+          "path": "people/head-of-support.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Head of support\nrole: Leads the support team, by chat, phone and email\nteam: ../teams/support.yaml\nemail: head-of-support@example.com\n"
+        },
+        {
+          "path": "people/register-keeper.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Register keeper\nrole: Keeps the register of agents, and prepares its reviews\nteam: ../teams/digital.yaml\nemail: register-keeper@example.com\n"
+        },
+        {
+          "path": "teams/digital.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Digital\nemail: digital@example.com\nchannel: \"#digital\"\n"
+        },
+        {
+          "path": "teams/finance-desk.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Finance desk\nemail: finance-desk@example.com\nchannel: \"#finance-desk\"\n"
+        },
+        {
+          "path": "teams/stock.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Stock\nemail: stock@example.com\nchannel: \"#stock\"\n"
+        },
+        {
+          "path": "teams/support.yaml",
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Support\nemail: support@example.com\nchannel: \"#support\"\n"
+        }
+      ],
+      "needs": [
+        "agent-governance"
+      ]
+    },
+    {
       "id": "architecture",
       "title": "Architecture",
       "description": "The parts of a system, what each uses and the APIs it offers, drawn as a graph on the space's home and as it is today and as it is aimed at, with the environments it runs in, the qualities it must keep, the design documents written before a change is built and the decisions behind it. Each component links the descriptions of APIs the space already holds.",

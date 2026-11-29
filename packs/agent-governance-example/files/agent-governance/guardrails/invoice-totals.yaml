@@ -1,0 +1,7 @@
+# Made up for the agent-governance-example pack: no such organisation, agent or person exists.
+name: Invoice totals
+rule: >-
+  An invoice whose total is not the sum of its lines is set aside for a person.
+layer: execution
+mode: observing
+owner: ../../people/head-of-finance.yaml

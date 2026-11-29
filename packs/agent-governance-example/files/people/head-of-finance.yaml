@@ -1,0 +1,5 @@
+# Made up for the agent-governance-example pack: no such organisation, agent or person exists.
+name: Head of finance
+role: Answers for payments, refunds and the accounts
+team: ../teams/finance-desk.yaml
+email: head-of-finance@example.com
