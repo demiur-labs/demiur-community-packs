@@ -55,8 +55,8 @@ The certificates renewed by hand, on a timeline of the days they expire. One tha
 3. Record the domains the organisation holds, with the day each expires.
 
 An application added by its name starts as planned, unless another status is chosen with the name. The page that adds it offers
-the space's teams as its owner: one added without an owner reads as not conforming, and the health page lists it until it has
-one.
+the space's teams as its owner: one added without an owner lacks a field its kind asks for, and the health page lists it until
+it has one.
 
 ## Applications and servers the space already holds
 
@@ -89,6 +89,6 @@ they expire, and only those are on the timeline.
 - It holds no password, no key, no token, and no computer or phone given to a person.
 - It renews nothing and tells nobody that a day is near: a timeline shows each day beside today's.
 - The graph on the home draws 120 records at most, servers included, and says how many more there are.
-- It follows no published framework for keeping such a register, and uses none of their words.
+- It follows no published framework for keeping such a register, and copies none of their text.
 - It says what is filled, what is linked and what is missing, never that the inventory is complete or that stopping something is
   safe.
