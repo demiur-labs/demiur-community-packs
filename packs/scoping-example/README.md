@@ -4,7 +4,7 @@ The [scoping pack](../scoping/), filled with the scoping of a new product of a m
 begun, so that its views have something to draw. It is the bookshop the [architecture example](../architecture-example/) draws,
 and needs nothing of it. No such organisation, product, team or person exists.
 
-![Book buy-back's home, with the first draft of its vision drawn as a canvas](../../previews/scoping/home.png)
+![Book buy-back's home, with its workshops drawn as a board by status](../../previews/scoping/home.png)
 
 The scoping pack's README shows [each of its views](../scoping/README.md#what-it-looks-like) with these records.
 

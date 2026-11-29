@@ -12,8 +12,10 @@ what each decides is written here afterwards, as a draft those it concerns revie
 ## What it adds
 
 - **The packs it needs:** Product and Architecture, added with it where the space does not hold them yet.
-- **Kinds of its own:** Workshop, a page drawn as a board by status and on a timeline; Success criterion, scored from 1 to 10
-  now, in a year and in two; Role and Ritual; and Way of working, one record drawn as a canvas.
+- **Kinds of its own:** Workshop, a page drawn as a board by status and on a timeline, with three parts: who took part, what was
+  decided and what is still open; Success criterion, scored from 1 to 10 now, in a year and in two; Role and Ritual; and Way of
+  working, one record drawn as a canvas.
+- **Kinds it leans on:** Person, who leads a workshop and holds a role, and Team, which a person belongs to.
 - **Views, each on the space's home:** the workshops by status, the success criteria, and the way of working.
 - **Records to fill in:** nine workshops in order, Vision, Roles, Personas, Story map, Architecture, Risks, Roadmap, Way of
   working and Backlog, each with its goal, who to invite, what to bring and what it must leave, and no day yet; and an empty way
@@ -25,9 +27,10 @@ what each decides is written here afterwards, as a draft those it concerns revie
 Drawn by the Studio with the records of [its made-up example](../scoping-example/), the scoping of a product of a bookshop that
 no organisation runs, just begun. Adding that example to a space adds this pack with it, for a demonstration.
 
-The space's home. The product pack's vision comes first among its views, here the example's first draft:
+The space's home, which opens on the workshops: this pack's main view has the rank `f`, so it comes before the main views of
+the two packs it needs:
 
-![The space's home, with the vision drawn as a canvas](../../previews/scoping/home.png)
+![The space's home, with the workshops drawn as a board by status](../../previews/scoping/home.png)
 
 The workshops by status. The nine this pack writes are to plan; the example adds three of its own, held or planned before them:
 
@@ -45,6 +48,12 @@ before the one this pack writes, still empty:
 1. Give each workshop a day, a length and who leads it, in How a scoping runs.
 2. Hold the first, on the vision, and write what it decided into the vision and its success criteria, as a draft.
 3. Propose the draft, and set the workshop's status to published once it is merged.
+
+## The parts of a workshop's minutes
+
+A workshop's page holds its minutes under the same three headings in every one: who took part, what was decided and what is still
+open. The kind lists them, and a workshop added by its name starts with them, each with a line in italics that says what it
+holds, for a person to replace. What a workshop decides is written in the records it is about: its minutes say which.
 
 ## What it does not do
 
