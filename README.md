@@ -19,6 +19,7 @@ The packs here are drafts: no team other than their author has used one yet.
 | [`agent-governance`](packs/agent-governance/) | The register of the AI agents an organisation runs: who answers for each, how far it acts alone, its guardrails, incidents and reviews |
 | [`interfaces`](packs/interfaces/)             | The APIs, events and data models a space describes: who owns each, who uses it, where it is in its life and what replaces it           |
 | [`policies`](packs/policies/)                 | The rules people follow, as pages anyone may propose a change to: who answers for each, whether it is in force, when it is reviewed    |
+| [`contracts`](packs/contracts/)               | What the organisation signed, as pages: with whom, who answers for each, what it amounts to in a year and the date to decide by        |
 
 ## What the repository holds
 
