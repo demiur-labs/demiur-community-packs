@@ -1,0 +1,14 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: intranet-01
+hostname: intranet-01.example.com
+environment: production
+cores: 2
+memory_gb: 8
+virtual: false
+commissioned: 2019-05-06
+support_ends: 2027-03-31
+owner: ../../teams/it-desk.yaml
+location:
+  site: Head office
+  room: Cupboard B
+notes: Switched off once the old intranet has stopped. Made up for the example.

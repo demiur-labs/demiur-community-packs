@@ -1,0 +1,6 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Card processor
+provides: Takes card payments for the web shop, as a service.
+owner: ../teams/finance.yaml
+contract_ends: 2027-06-30
+notes: Made up for the example.

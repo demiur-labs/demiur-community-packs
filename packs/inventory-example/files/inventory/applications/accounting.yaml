@@ -1,0 +1,12 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Accounting
+summary: >-
+  The ledgers, the invoices and what the card processor pays out. Its vendor stops it at the end of 2027, and Finance is
+  choosing the one that follows. Made up for the example.
+status: retiring
+tier: standard
+owner: ../../teams/finance.yaml
+supplier: ../../suppliers/accounts-vendor.yaml
+depends_on:
+  - card-payments.yaml
+retires_on: 2027-12-31

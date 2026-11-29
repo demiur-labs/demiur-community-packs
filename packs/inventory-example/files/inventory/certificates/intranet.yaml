@@ -1,0 +1,11 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Intranet
+hosts:
+  - intranet.example.com
+domain: ../domains/example-com.yaml
+issuer: A made-up authority
+renewal: by-hand
+expires_on: 2026-12-18
+owner: ../../teams/it-desk.yaml
+applications:
+  - ../applications/old-intranet.yaml

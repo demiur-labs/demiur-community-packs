@@ -1,0 +1,12 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: example.com
+registrar: ../../suppliers/domain-registrar.yaml
+zone_served_by: ../../suppliers/hosting-company.yaml
+owner: ../../teams/it-desk.yaml
+expires_on: 2027-08-14
+renewal: automatic
+applications:
+  - ../applications/web-shop.yaml
+  - ../applications/email.yaml
+  - ../applications/old-intranet.yaml
+notes: The one domain of the example, reserved for documentation. Made up for the example.

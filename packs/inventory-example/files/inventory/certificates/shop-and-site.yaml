@@ -1,0 +1,12 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Shop and site
+hosts:
+  - www.example.com
+  - shop.example.com
+domain: ../domains/example-com.yaml
+issuer: A made-up authority
+renewal: automatic
+renewed_by: The hosting company's tool
+owner: ../../teams/online.yaml
+applications:
+  - ../applications/web-shop.yaml

@@ -1,0 +1,12 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: staging-01
+hostname: staging-01.example.com
+environment: staging
+cores: 4
+memory_gb: 16
+virtual: true
+commissioned: 2024-03-04
+support_ends: 2028-03-31
+owner: ../../teams/online.yaml
+supplier: ../../suppliers/hosting-company.yaml
+notes: Where the web shop is tried before it goes out. Made up for the example.

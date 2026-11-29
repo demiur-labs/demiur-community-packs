@@ -1,0 +1,9 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Warehouse VPN
+hosts:
+  - vpn.example.com
+domain: ../domains/example-com.yaml
+issuer: A made-up authority
+renewal: by-hand
+expires_on: 2027-02-26
+owner: ../../teams/it-desk.yaml

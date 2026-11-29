@@ -1,0 +1,5 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Domain registrar
+provides: Holds the registration of example.com.
+owner: ../teams/it-desk.yaml
+notes: Made up for the example.

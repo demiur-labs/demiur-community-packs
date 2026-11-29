@@ -1,0 +1,11 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Web shop
+summary: The pages where a person chooses a bicycle and pays for it. Made up for the example.
+status: live
+tier: critical
+owner: ../../teams/online.yaml
+depends_on:
+  - stock.yaml
+  - card-payments.yaml
+runs_on:
+  - ../servers/web-01.yaml

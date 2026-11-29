@@ -1,0 +1,11 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Stock API
+hosts:
+  - stock.example.com
+domain: ../domains/example-com.yaml
+issuer: A made-up authority
+renewal: by-hand
+expires_on: 2027-04-16
+owner: ../../teams/warehouse.yaml
+applications:
+  - ../applications/stock.yaml

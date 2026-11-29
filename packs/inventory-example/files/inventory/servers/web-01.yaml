@@ -1,0 +1,11 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: web-01
+hostname: web-01.example.com
+environment: production
+cores: 4
+memory_gb: 16
+virtual: true
+commissioned: 2024-03-04
+support_ends: 2028-03-31
+owner: ../../teams/it-desk.yaml
+supplier: ../../suppliers/hosting-company.yaml

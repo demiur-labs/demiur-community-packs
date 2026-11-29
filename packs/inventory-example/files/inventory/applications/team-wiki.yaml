@@ -1,0 +1,10 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Team wiki
+summary: The pages each team keeps, once the old intranet has stopped. Made up for the example.
+status: planned
+tier: internal
+owner: ../../teams/it-desk.yaml
+depends_on:
+  - email.yaml
+runs_on:
+  - ../servers/web-01.yaml
