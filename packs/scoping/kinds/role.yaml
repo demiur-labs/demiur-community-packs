@@ -1,0 +1,48 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Role
+description: >-
+  A part someone plays in the team: what it is for, what it does, what it may decide on its own, what it owes the others, and
+  the people who hold it. One person may hold several roles, and a role several people.
+x-studio:
+  plural: Roles
+  icon: person
+  folder: scoping/roles
+  title: name
+  rank: rank
+  columns: [purpose, people]
+  ready:
+    - atLeast: { field: people, count: 1 }
+  views:
+    - { type: gallery, summary: purpose, card: [people] }
+    - { type: canvas, areas: [purpose, does, decides, owes, people], grid: 3 }
+    - type: table
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+  rank:
+    type: string
+    title: Place
+  purpose:
+    type: string
+    title: What it is for
+  does:
+    type: array
+    title: What it does
+    items: { type: string }
+  decides:
+    type: array
+    title: What it decides
+    items: { type: string }
+  owes:
+    type: array
+    title: What it owes the others
+    items: { type: string }
+  people:
+    type: array
+    title: Held by
+    items:
+      type: string
+      x-kind: person

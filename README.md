@@ -24,6 +24,7 @@ The packs here are drafts: no team other than their author has used one yet.
 | [`service-catalogue`](packs/service-catalogue/) | The services the organisation offers its people: who answers for each, its levels as tiers or plans, and who holds which level         |
 | [`operations`](packs/operations/)               | Incidents, the post-mortems that follow and their actions, runbooks and the exercises that try them, each page with its parts          |
 | [`meetings`](packs/meetings/)                   | The minutes of the groups that decide: when each met, whether it had its quorum, what it decided and what it asked of whom             |
+| [`scoping`](packs/scoping/)                     | Nine workshops from a vision to the first stories, success criteria scored now and later, roles, rituals and a way of working          |
 
 ## What the repository holds
 

@@ -1,0 +1,66 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Workshop
+description: >-
+  A working session of a scoping: what it is about, its goal, who leads it and who is invited, what to bring and what it must
+  leave. Its page holds its minutes. What it decides is written in the records it is about, as a draft its people propose.
+x-studio:
+  plural: Workshops
+  icon: team
+  folder: scoping/workshops
+  title: title
+  rank: rank
+  columns: [status, held_on, leader, about]
+  page: true
+  ready:
+    - filled: held_on
+    - filled: leader
+  views:
+    - { type: board, group: status, card: [goal, invited, leaves] }
+    - { type: timeline, start: held_on, card: [status, leader] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  rank:
+    type: string
+    title: Place
+  status:
+    type: string
+    title: Status
+    description: >-
+      To plan until it has a day, planned once it has one, held once it has met, published once what it decided is in the
+      records it is about.
+    enum: [to-plan, planned, held, published]
+  about:
+    type: string
+    title: About
+  goal:
+    type: string
+    title: Goal
+  held_on:
+    type: string
+    format: date
+    title: Held on
+  length:
+    type: string
+    title: How long
+    description: As an hour, a morning or a day.
+  leader:
+    type: string
+    title: Led by
+    x-kind: person
+  invited:
+    type: string
+    title: Who is invited
+    description: The roles to bring together, in a few words.
+  bring:
+    type: string
+    title: What to bring
+    description: What those invited read or prepare before it.
+  leaves:
+    type: string
+    title: What it must leave
+    description: The records and pages that hold its outcome, once it is published.

@@ -1,0 +1,52 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Success criterion
+description: >-
+  What tells the team the product succeeds: what is measured and how, with a score from 1 to 10 as things stand now, the score
+  aimed at in a year and the one aimed at in two. Each belongs to the vision of its product.
+x-studio:
+  plural: Success criteria
+  icon: tag
+  folder: scoping/success-criteria
+  title: title
+  rank: rank
+  columns: [now, in_a_year, in_two_years, measure]
+  ready:
+    - filled: measure
+    - filled: now
+    - filled: in_a_year
+    - filled: in_two_years
+  views:
+    - type: table
+    - { type: matrix, x: in_a_year, y: now, card: [in_two_years] }
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+  rank:
+    type: string
+    title: Place
+  measure:
+    type: string
+    title: How it is measured
+  now:
+    type: integer
+    title: Now
+    description: From 1, far from it, to 10, there.
+    minimum: 1
+    maximum: 10
+  in_a_year:
+    type: integer
+    title: In a year
+    minimum: 1
+    maximum: 10
+  in_two_years:
+    type: integer
+    title: In two years
+    minimum: 1
+    maximum: 10
+  vision:
+    type: string
+    title: Vision
+    x-kind: vision
