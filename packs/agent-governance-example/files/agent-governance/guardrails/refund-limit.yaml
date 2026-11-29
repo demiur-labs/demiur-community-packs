@@ -1,0 +1,10 @@
+# Made up for the agent-governance-example pack: no such organisation, agent or person exists.
+name: Refund limit
+rule: >-
+  The refund tool refuses a refund above 100, whatever the agent asks.
+layer: tools
+mode: blocking
+owner: ../../people/head-of-finance.yaml
+tests: >-
+  A refund of 101 is refused; one of 100 is prepared.
+tested_on: 2026-09-30

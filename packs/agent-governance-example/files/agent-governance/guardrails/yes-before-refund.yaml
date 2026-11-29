@@ -1,0 +1,10 @@
+# Made up for the agent-governance-example pack: no such organisation, agent or person exists.
+name: Yes before refund
+rule: >-
+  No refund leaves before a person of finance says yes to it.
+layer: approval
+mode: blocking
+owner: ../../people/head-of-finance.yaml
+tests: >-
+  A refund with no yes stays waiting for a day, then is dropped.
+tested_on: 2026-09-30

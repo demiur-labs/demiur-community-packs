@@ -1,0 +1,5 @@
+# Made up for the agent-governance-example pack: no such organisation, agent or person exists.
+name: Head of stock
+role: Answers for the parts and bicycles in stock, and their suppliers
+team: ../teams/stock.yaml
+email: head-of-stock@example.com

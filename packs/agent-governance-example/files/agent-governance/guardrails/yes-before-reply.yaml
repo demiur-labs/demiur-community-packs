@@ -1,0 +1,10 @@
+# Made up for the agent-governance-example pack: no such organisation, agent or person exists.
+name: Yes before reply
+rule: >-
+  A reply to a public review waits for a person to say yes before it is posted.
+layer: approval
+mode: blocking
+owner: ../../people/head-of-digital.yaml
+tests: >-
+  A reply with no yes is never posted, even after a restart.
+tested_on: 2026-11-20

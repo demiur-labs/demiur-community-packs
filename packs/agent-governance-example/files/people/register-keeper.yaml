@@ -1,0 +1,5 @@
+# Made up for the agent-governance-example pack: no such organisation, agent or person exists.
+name: Register keeper
+role: Keeps the register of agents, and prepares its reviews
+team: ../teams/digital.yaml
+email: register-keeper@example.com

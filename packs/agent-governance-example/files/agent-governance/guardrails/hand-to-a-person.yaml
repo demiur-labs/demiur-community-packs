@@ -1,0 +1,10 @@
+# Made up for the agent-governance-example pack: no such organisation, agent or person exists.
+name: Hand to a person
+rule: >-
+  The chat goes to a person when someone asks for one, or after two answers that did not help.
+layer: execution
+mode: blocking
+owner: ../../people/head-of-support.yaml
+tests: >-
+  Asking for a person, in five ways, reaches a person each time.
+tested_on: 2026-10-15

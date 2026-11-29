@@ -1,0 +1,10 @@
+# Made up for the agent-governance-example pack: no such organisation, agent or person exists.
+name: No card numbers
+rule: >-
+  A reply that holds a card number is not sent, and the number is masked in the log.
+layer: output
+mode: blocking
+owner: ../../people/head-of-support.yaml
+tests: >-
+  Ten replies with a card number are stopped; ten with an order number pass.
+tested_on: 2026-11-04

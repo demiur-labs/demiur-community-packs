@@ -1,0 +1,8 @@
+# Made up for the agent-governance-example pack: no such organisation, agent or person exists.
+title: Short chat logs
+status: proposed
+owner: ../teams/support.yaml
+context: >-
+  The chat log held a card number a customer typed, and is kept for 90 days.
+decision: >-
+  The chat log is kept for 30 days, and numbers that look like a card are masked as they come in.

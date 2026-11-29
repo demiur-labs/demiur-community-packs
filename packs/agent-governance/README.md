@@ -23,6 +23,27 @@ a manager, a customer, an insurer or an auditor who asks what the agents do and 
   owner, a review that is late, a level above what its class allows and an incident still open, and changes nothing. The Studio
   runs neither.
 
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../agent-governance-example/), a chain of bicycle shops that no
+organisation runs. Adding that example to a space adds this pack with it, for a demonstration.
+
+The space's home, with the agents by autonomy and risk:
+
+![The space's home, with the agents by autonomy and risk](../../previews/agent-governance/home.png)
+
+The agents by level of autonomy, across, and class of risk, up. A cell is shaded by how far across and how far up it is:
+
+![The agents, as a matrix by level of autonomy and class of risk](../../previews/agent-governance/agents-by-autonomy-and-risk.png)
+
+The next reviews of the agents that are a prototype, live or suspended, on a timeline:
+
+![The next reviews of agents, on a timeline](../../previews/agent-governance/agent-reviews.png)
+
+The agent incidents still open, contained or corrected, by status:
+
+![The agent incidents not closed, as a board by status](../../previews/agent-governance/open-agent-incidents.png)
+
 ## What to do first
 
 1. Fill in Levels and classes with whoever answers for the organisation: how a class is told, and what each class asks.

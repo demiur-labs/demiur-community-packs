@@ -70,6 +70,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | [`service-catalogue`](packs/service-catalogue/) | [`service-catalogue-example`](packs/service-catalogue-example/) | [`previews/service-catalogue/`](previews/service-catalogue/) |
 | [`contracts`](packs/contracts/)                 | [`contracts-example`](packs/contracts-example/)                 | [`previews/contracts/`](previews/contracts/)                 |
 | [`operations`](packs/operations/)               | [`operations-example`](packs/operations-example/)               | [`previews/operations/`](previews/operations/)               |
+| [`agent-governance`](packs/agent-governance/)   | [`agent-governance-example`](packs/agent-governance-example/)   | [`previews/agent-governance/`](previews/agent-governance/)   |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 
