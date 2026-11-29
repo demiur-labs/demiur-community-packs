@@ -1,0 +1,6 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Booking API v2
+summary: Books a parcel for collection, returns its number and its label in one answer. Made up for the example.
+owner: ../../teams/parcels.yaml
+audience: partner
+status: published

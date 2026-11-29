@@ -1,0 +1,6 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Parcel events
+summary: An event each time a parcel is collected, scanned at a depot or delivered. Made up for the example.
+owner: ../../teams/tracking.yaml
+audience: internal
+status: published

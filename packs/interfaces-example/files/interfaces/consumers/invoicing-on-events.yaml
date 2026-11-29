@@ -1,0 +1,6 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Invoicing
+interface: ../catalogue/parcel-events.yaml
+team: ../../teams/billing.yaml
+status: active
+since: 2024-01-08

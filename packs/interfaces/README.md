@@ -23,6 +23,30 @@ who it reaches.
   the interfaces a change touches, the consumers that declared using them and the teams to tell, and changes nothing. The Studio
   runs neither.
 
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../interfaces-example/), a parcel carrier that no organisation
+runs. Adding that example to a space adds this pack with it, for a demonstration. The example holds no description of an API,
+events or a data model, as a pack starts a space with records and pages alone: its records link none, and no picture here shows
+the page of a description with the records that lead to it.
+
+The space's home, with the interfaces by status:
+
+![The space's home, with the interfaces by status](../../previews/interfaces/home.png)
+
+The interfaces by status. A last column, No value, holds those with no status: it is empty here, and cut at the right:
+
+![The interfaces, as a board by status](../../previews/interfaces/interfaces-by-status.png)
+
+Who uses what, the consumers that are planned, active or moving, with a column for each interface, in the order of their names.
+An interface no one declared using has an empty column, past the four shown:
+
+![Who uses what: the consumers, as a board by interface](../../previews/interfaces/who-uses-what.png)
+
+The interfaces on their way out, from the day each was deprecated to the day it retires:
+
+![The deprecated interfaces, on a timeline](../../previews/interfaces/interfaces-on-their-way-out.png)
+
 ## What to do first
 
 1. Record one interface for each description the space holds, with its owner, who it is for and its status.

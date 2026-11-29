@@ -1,0 +1,8 @@
+title: Interfaces, a made-up example
+description: >-
+  A made-up parcel carrier drawn with the interfaces pack, for a demonstration or to see the pack filled before a team writes its
+  own: nine interfaces in each status, those that use them, two waivers, a page on moving from a deprecated API and four teams.
+  It holds no description of an API, events or a data model, so its interfaces link none. No such organisation, system or team
+  exists. It needs the interfaces pack, and comes with it.
+needs: [interfaces]
+kinds: [interface, consumer, waiver]

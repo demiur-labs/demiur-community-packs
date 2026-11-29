@@ -1,0 +1,6 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Our web site
+interface: ../catalogue/tracking-api.yaml
+team: ../../teams/tracking.yaml
+status: active
+since: 2024-09-02

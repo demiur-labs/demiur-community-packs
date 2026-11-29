@@ -1,0 +1,10 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Booking API v1
+summary: Books a parcel for collection and returns its number. Made up for the example.
+owner: ../../teams/parcels.yaml
+audience: partner
+status: deprecated
+deprecated_on: 2026-10-01
+retires_on: 2027-03-31
+replaced_by: booking-api-v2.yaml
+migration: ../moving-on/from-booking-api-v1.md

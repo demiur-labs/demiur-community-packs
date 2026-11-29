@@ -1,0 +1,6 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Depot printers
+interface: ../catalogue/label-files.yaml
+team: ../../teams/parcels.yaml
+status: moving
+since: 2022-11-14

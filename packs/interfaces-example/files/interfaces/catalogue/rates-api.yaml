@@ -1,0 +1,6 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Rates API
+summary: Gives the price of sending a parcel, from its size, its weight and where it goes. Made up for the example.
+owner: ../../teams/billing.yaml
+audience: partner
+status: published

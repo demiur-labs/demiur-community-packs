@@ -1,0 +1,6 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Garden shop
+interface: ../catalogue/tracking-api.yaml
+team: ../../teams/partner-desk.yaml
+status: active
+since: 2025-03-17

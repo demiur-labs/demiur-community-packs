@@ -1,0 +1,6 @@
+# Made up for the interfaces-example pack: no such organisation, system or team exists.
+name: Pickup slots
+summary: Lets a partner choose the hour a courier collects its parcels. Made up for the example.
+owner: ../../teams/partner-desk.yaml
+audience: partner
+status: design
