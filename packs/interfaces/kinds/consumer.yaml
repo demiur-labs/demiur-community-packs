@@ -13,7 +13,6 @@ x-studio:
     - filled: interface
     - filled: team
   views:
-    - { type: board, group: interface, card: [team, status] }
     - { type: board, group: status, card: [interface, team] }
     - type: table
 type: object
