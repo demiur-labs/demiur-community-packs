@@ -31,7 +31,7 @@ The packs here are drafts: no team other than their author has used one yet.
 ```text
 kinds/<id>.yaml      # a kind, which several packs may share
 packs/<id>/
-  pack.yaml          # its title, its description, the kinds it adds, in the order the library shows them, and the packs it needs
+  pack.yaml          # its title, its area, its description, its kinds in the order the library shows them, the packs it needs
   README.md          # who it is for, what to do first, what it does not do: it stays here
   kinds/*.yaml       # kinds of its own, which come with it alone
   views/*.yaml       # saved views, each copied to the space's .demiur/views/
@@ -48,6 +48,11 @@ A pack may bring one agent plugin, in `plugins/<name>/`, named as its `plugin.js
 a README, and its skills. The Studio checks it as it checks any plugin, offers the pack only where it has no error, and lists each
 script, command and address its skills hold for a person to read before it comes to a space. It never holds an `mcp.json`, nor any
 other folder, where a client would keep hooks it runs by itself.
+
+A pack says, under `area:`, which area of work it is for: `product`, `architecture`, `operations` or `governance`. The Studio
+shows the packs of a library by area, in that order, and names each area in the languages it speaks. A pack with no area, or with
+another word, is shown after them, under "More packs". A pack of two trades takes the area of the people it is for, as `scoping`
+takes `product`. A made-up example takes none: it is shown on the card of the pack it shows.
 
 ## Examples and previews
 
