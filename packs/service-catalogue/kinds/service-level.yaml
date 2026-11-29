@@ -71,8 +71,8 @@ properties:
     type: number
     title: Price
     description: >-
-      What it costs for one period, as a number in the organisation's own currency or unit. A board adds these numbers as they
-      are written: it knows no currency and no tax.
+      What it costs for one period, as a number in the organisation's own currency or unit, as it is written: it knows no
+      currency and no tax.
     minimum: 0
   price_period:
     type: string

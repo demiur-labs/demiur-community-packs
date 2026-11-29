@@ -43,7 +43,7 @@ The services by status:
 ![The services, as a board by status](../../previews/service-catalogue/services-by-status.png)
 
 Who holds which level, the agreements requested, active or ending, with a column for each level, in the order of their names.
-A level that nobody holds has an empty column, past the four shown:
+Four columns fit; the others are past the right edge, among them those of the levels that nobody holds, which are empty:
 
 ![Who holds which level: the agreements, as a board by level](../../previews/service-catalogue/who-holds-which-level.png)
 
@@ -85,14 +85,15 @@ private person.
 ## Beside other packs
 
 - **Inventory:** an offering names the applications that deliver it, as records of the shared kind Application. With the
-  inventory pack, the skill What a level rests on reads what those applications depend on and run on.
+  inventory pack, the skill What a level rests on reads where each of those applications is in its life, and when the support
+  of the servers it runs on ends.
 - **Contracts:** an agreement signed with an organisation outside is a contract too. The agreement says which level it holds;
   the contract, where the space holds that pack, says what was signed.
 
 ## What it does not do
 
 - It measures nothing: a target is what was promised, and nothing says whether it was met.
-- It bills nothing: a price is a number as it was written, in no currency, and a board adds such numbers as they are.
+- It bills nothing: a price is a number as it was written, in no currency and for its own period, and no view adds prices up.
 - It takes no request: How to ask for it says where a request goes.
 - It tells nobody that a day is near: a timeline shows each day beside today's, and the skill lists those that have passed.
 - It follows no published framework for keeping services, and uses none of their words.

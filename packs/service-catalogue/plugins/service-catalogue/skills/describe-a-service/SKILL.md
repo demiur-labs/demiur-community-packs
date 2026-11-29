@@ -71,7 +71,8 @@ The example is made up: no such organisation or service exists.
   where their records are.
 - The status of the service and of each level is always `planned`: a person says when they are offered.
 - `next_review` is left out: a person sets it once the service is offered. Say that the service is not ready without it.
-- Write the page in the person's words or your own, short. Where a part was not given, leave its heading with nothing under it.
+- Write the page in the person's words or your own, short. Where what it does not give was not said, leave that heading with
+  nothing under it.
 
 ## What not to do
 
