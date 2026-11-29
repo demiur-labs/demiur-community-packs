@@ -6,9 +6,9 @@ description: Lists what the register of AI agents of a space misses, from the fi
 # What the register misses
 
 The register is the pages of `agent-governance/agents/`, with the guardrails and the incidents beside them. Each is a record of a
-kind that a file of `.demiur/kinds/` describes: `agent.yaml`, `guardrail.yaml`, `incident.yaml`. Read those files first: their
-folders, their fields, their titles and what each says under `x-studio.ready` are what the space expects, and they win over this
-page. This skill reads those files; it changes nothing.
+kind that a file of `.demiur/kinds/` describes: `agent.yaml`, `guardrail.yaml`, `agent-incident.yaml`. Read those files first:
+their folders, their fields, their titles and what each says under `x-studio.ready` are what the space expects, and they win over
+this page. This skill reads those files; it changes nothing.
 
 ## Steps
 
