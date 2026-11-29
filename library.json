@@ -917,6 +917,247 @@
       }
     },
     {
+      "id": "product-example",
+      "title": "Product, a made-up example",
+      "description": "The made-up mobile app of an online bookshop, drawn with the product pack, for a demonstration or to see the pack filled before a team writes its own: its vision, three personas, a story map of twelve features under four activities in three releases, stories and iterations, experiments, retrospectives, risks, decisions and questions. No such organisation, product or team exists. It needs the product pack, and comes with it.",
+      "kinds": [
+        "vision",
+        "persona",
+        "activity",
+        "feature",
+        "story",
+        "release",
+        "iteration",
+        "experiment",
+        "retrospective",
+        "risk",
+        "decision",
+        "question"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "actions/old-phone-tests.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Old phone tests\nstatus: open\nowner: ../teams/mobile.yaml\ndue_on: 2026-12-11\ndetails: Try each story on two phones at least four years old before it is called done, and say on the story which ones.\n"
+        },
+        {
+          "path": "actions/store-notes-early.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Store notes early\nstatus: doing\nowner: ../teams/mobile.yaml\ndue_on: 2026-12-04\ndetails: Write the notes of the next version for the stores on the first day of the iteration, and send them for review then.\n"
+        },
+        {
+          "path": "decisions/beta-by-invitation.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Beta by invitation\nstatus: accepted\ndecided_on: 2026-09-28\nowner: ../teams/mobile.yaml\ncontext: >-\n  An app in the stores is reviewed and rated by anyone who finds it. The beta cannot pay yet, and would be rated as an app that\n  cannot.\ndecision: >-\n  The beta is open to two hundred readers of the web shop, invited by email, and to nobody else until the launch.\n"
+        },
+        {
+          "path": "decisions/genres-at-sign-up.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Genres at sign-up\nstatus: accepted\ndecided_on: 2026-11-09\nowner: ../teams/mobile.yaml\ncontext: >-\n  Genres first found that readers asked to pick genres on the first start came back more often within seven days, 41 in 100\n  against 29.\ndecision: >-\n  Every reader is asked to pick genres on the first start, and may pick none. The team reads the number again at the launch.\n"
+        },
+        {
+          "path": "decisions/pay-with-saved-cards.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Pay with saved cards\nstatus: proposed\nowner: ../teams/mobile.yaml\ncontext: >-\n  Paying in the app means typing a card's number on a phone, which readers say they do not want to do on the train.\ndecision: >-\n  The app pays with a card the reader has saved with the payment provider on the web shop, and asks for a new one only where\n  there is none. The app never sees a card's number.\n"
+        },
+        {
+          "path": "product/activities/find-a-book.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Find a book\nrank: d\ndescription: How a reader finds the book they want, by name, by genre or holding it.\n"
+        },
+        {
+          "path": "product/activities/install-the-app.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Install the app\nrank: b\ndescription: How a reader hears of the app, and installs it.\n"
+        },
+        {
+          "path": "product/activities/order-it.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Order it\nrank: e\ndescription: From the basket to the book at the door.\n"
+        },
+        {
+          "path": "product/activities/sign-in.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Sign in\nrank: c\ndescription: The first start, until the app knows the reader and what they read.\n"
+        },
+        {
+          "path": "product/bookshop-app.md",
+          "text": "---\nkind: vision\nname: Bookshop app\nfor_whom: Readers who buy from the web shop on a phone\ntheir_need: To find a book and order it in a minute, wherever they are\nwe_offer: An app on the web shop's catalogue, basket and account\nhow_far: Up to the book's delivery, and no further than reading it\nusers:\n  - Commuters who read on the train\n  - People who buy books as gifts\n  - Hosts of a book club\nneeds:\n  - Find a book by author or title\n  - Keep a list of books to buy\n  - Know when a book arrives\nstakes:\n  - Half the web shop's visits are from a phone\n  - A basket on a phone is left twice as often\nvalue:\n  - A book found in a minute\n  - One basket on phone and computer\n  - One sign-in for both\nsuccess:\n  - Two orders in ten come from the app\n  - A basket on a phone is left no more often\nis:\n  - A way to buy books from a phone\n  - The web shop's catalogue and prices\nis_not:\n  - An e-book reader\n  - A second shop with prices of its own\n  - A place to chat about books\n---\n\n# Bookshop app\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThe mobile app of an online bookshop. People already buy from the web shop on their phones, and leave their baskets there more\noften than on a computer. The app gives them the same catalogue, basket and account, made for a small screen and a few minutes.\n"
+        },
+        {
+          "path": "product/experiments/banner-installs.md",
+          "text": "---\nkind: experiment\ntitle: Banner installs\nstatus: planned\nowner: ../../teams/marketing.yaml\nmeasure: The installs of the app from the web shop on a phone, per thousand visits, with and without the banner, over four weeks.\nwrong_if: The banner adds fewer than two installs per thousand visits.\nstarts_on: 2027-01-25\nends_on: 2027-02-19\nfeatures:\n  - ../features/web-shop-banner.md\n---\n\n# Banner installs\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\n## What we believe\n\n- A banner on the web shop's pages on a phone brings more installs than the store page alone. It bears on\n  [Web shop banner](../features/web-shop-banner.md).\n\n## Why we think so\n\n- Most readers who installed the beta did so from the invitation, not from the store page. Other shops show such a banner, and\n  the team has no number of its own.\n\n## How we will know\n\n- Half the visits to the web shop from a phone show the banner, at random, and half do not. We count the installs that follow\n  each half, per thousand visits, over four weeks after the winter sale.\n- The belief is wrong if the banner adds fewer than two installs per thousand visits.\n\n## What we do on each result\n\n- Where it keeps the belief: the banner stays on every page.\n- Where it says the belief is wrong: the banner goes, and Marketing writes a new store page.\n- Where it says neither: the banner stays on the book pages alone, and the team measures again in the spring.\n\n## What happened\n\n- _Once it has run._\n\n## What we decided\n\n- _Once the result is read._\n"
+        },
+        {
+          "path": "product/experiments/genres-first.md",
+          "text": "---\nkind: experiment\ntitle: Genres first\nstatus: done\nowner: ../../teams/mobile.yaml\nmeasure: >-\n  Of the readers who open the beta in its first three weeks, the share that opens it again within seven days, with and without\n  picking genres.\nwrong_if: Readers who pick genres come back no more often than those who do not, within two in a hundred.\nstarts_on: 2026-10-19\nends_on: 2026-11-06\noutcome: kept\nfeatures:\n  - ../features/pick-genres.md\ndecisions:\n  - ../../decisions/genres-at-sign-up.yaml\n---\n\n# Genres first\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\n## What we believe\n\n- Readers who pick the genres they read on the first start come back to the app more often. It bears on\n  [Pick genres](../features/pick-genres.md).\n\n## Why we think so\n\n- On the web shop, readers who follow a genre's page visit twice as often as the others. We do not know whether picking a genre\n  makes them come back, or whether readers who come back anyway pick one.\n\n## How we will know\n\n- Half the readers who open the beta for the first time are asked to pick genres, at random, and half are not. We count the share\n  of each half that opens the app again within seven days, over three weeks.\n- The belief is wrong if the first half comes back no more often than the second, within two in a hundred.\n\n## What we do on each result\n\n- Where it keeps the belief: every reader is asked for genres on the first start.\n- Where it says the belief is wrong: no reader is asked, and the first page shows what is new in all genres.\n- Where it says neither: every reader is asked, with a button to skip, and the team measures again at the launch.\n\n## What happened\n\n- 212 readers opened the beta in the three weeks. Of those asked to pick genres, 41 in 100 came back within seven days; of the\n  others, 29 in 100.\n- Nothing got in the way, but the halves are small: the team reads it again at the launch.\n\n## What we decided\n\n- Every reader is asked for genres on the first start: [Genres at sign-up](../../decisions/genres-at-sign-up.yaml).\n"
+        },
+        {
+          "path": "product/experiments/gift-reminders.md",
+          "text": "---\nkind: experiment\ntitle: Gift reminders\nstatus: planned\nowner: ../../teams/marketing.yaml\nmeasure: Of the readers who save a birthday in the app, the share that orders a book within the week before it.\nwrong_if: Fewer than one reader in twenty who saves a birthday orders a book in the week before it.\nstarts_on: 2027-02-22\nends_on: 2027-03-26\n---\n\n# Gift reminders\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\n## What we believe\n\n- A gift buyer who is reminded of a birthday a week before it orders a book for it. No feature of the story map bears on it yet.\n\n## Why we think so\n\n- The web shop sells a third more books in the week before the days people give presents. Nobody has asked readers whether they\n  would save a birthday in an app.\n\n## How we will know\n\n- The app offers to save a birthday, with a name and a day, and sends a reminder a week before it. We count the readers who save\n  one, and those of them who order a book in the week before it, over five weeks.\n- The belief is wrong if fewer than one reader in twenty who saves a birthday orders a book in the week before it.\n\n## What we do on each result\n\n- Where it keeps the belief: a feature, Gift reminders, goes under Use it every day, in the book clubs release.\n- Where it says the belief is wrong: the app stops offering it, and the saved birthdays are deleted.\n- Where it says neither: the offer stays for those who saved a birthday, and no feature is planned.\n\n## What happened\n\n- _Once it has run._\n\n## What we decided\n\n- _Once the result is read._\n"
+        },
+        {
+          "path": "product/experiments/scan-in-shops.md",
+          "text": "---\nkind: experiment\ntitle: Scan in shops\nstatus: running\nowner: ../../teams/mobile.yaml\nmeasure: Of the readers of the beta who see a button to scan a barcode, the share that presses it at least once, over four weeks.\nwrong_if: Fewer than one reader in ten presses the button in four weeks.\nstarts_on: 2026-11-16\nends_on: 2026-12-11\nfeatures:\n  - ../features/scan-a-barcode.md\n---\n\n# Scan in shops\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\n## What we believe\n\n- Readers want to check, in a shop or at a friend's, the price of a book they hold. It bears on\n  [Scan a barcode](../features/scan-a-barcode.md).\n\n## Why we think so\n\n- Six of the twelve readers the team met in October said they look up a book's price on their phone while in a shop. Nobody has\n  counted it.\n\n## How we will know\n\n- The beta's search page shows a button, Scan a barcode, which opens a page that says the feature is coming and asks the reader\n  whether they would use it. We count the readers who press it, and their answers, over four weeks.\n- The belief is wrong if fewer than one reader in ten presses the button in those four weeks.\n\n## What we do on each result\n\n- Where it keeps the belief: Scan a barcode stays in the launch, as should.\n- Where it says the belief is wrong: it goes to no release, and its status becomes idea again.\n- Where it says neither: it moves to the book clubs release, and the team asks again then.\n\n## What happened\n\n- Running until 11 December. After two weeks, 23 readers in 100 have pressed the button.\n\n## What we decided\n\n- _Once the result is read._\n"
+        },
+        {
+          "path": "product/features/club-lists.md",
+          "text": "---\nkind: feature\ntitle: Club lists\nrank: w\nactivity: ../activities/find-a-book.yaml\nrelease: ../releases/book-clubs.yaml\npriority: could\nsize: L\nstatus: idea\nowner: ../../teams/mobile.yaml\n---\n\n# Club lists\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nA club host keeps a list of books for the club, shares it with the members, and each member orders from it.\n"
+        },
+        {
+          "path": "product/features/import-wish-list.md",
+          "text": "---\nkind: feature\ntitle: Import wish list\nrank: t\nactivity: ../activities/sign-in.yaml\nrelease: ../releases/launch.yaml\npriority: could\nsize: M\nstatus: planned\nowner: ../../teams/mobile.yaml\n---\n\n# Import wish list\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThe app shows the wish list a reader keeps on the web shop, and keeps both the same.\n"
+        },
+        {
+          "path": "product/features/pay-in-the-app.md",
+          "text": "---\nkind: feature\ntitle: Pay in the app\nrank: n\nactivity: ../activities/order-it.yaml\nrelease: ../releases/launch.yaml\npriority: must\nsize: L\nstatus: planned\nowner: ../../teams/mobile.yaml\n---\n\n# Pay in the app\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nA reader pays for the basket without leaving the app, with a card the payment provider keeps. Until then, the app sends the reader\nto the web shop to pay.\n"
+        },
+        {
+          "path": "product/features/pay-on-the-web.md",
+          "text": "---\nkind: feature\ntitle: Pay on the web\nrank: g\nactivity: ../activities/order-it.yaml\nrelease: ../releases/beta.yaml\npriority: must\nsize: S\nstatus: shipped\nowner: ../../teams/mobile.yaml\n---\n\n# Pay on the web\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nUntil the launch, the app opens the web shop's payment page with the reader's basket, and the reader pays there.\n[Pay in the app](pay-in-the-app.md) takes its place.\n"
+        },
+        {
+          "path": "product/features/pick-genres.md",
+          "text": "---\nkind: feature\ntitle: Pick genres\nrank: n\nactivity: ../activities/sign-in.yaml\nrelease: ../releases/beta.yaml\npriority: should\nsize: S\nstatus: building\nowner: ../../teams/mobile.yaml\n---\n\n# Pick genres\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nOn the first start, a reader picks the genres they read, and the app's first page shows new books in them. [Genres\nfirst](../experiments/genres-first.md) found that readers who pick them come back more often.\n"
+        },
+        {
+          "path": "product/features/scan-a-barcode.md",
+          "text": "---\nkind: feature\ntitle: Scan a barcode\nrank: k\nactivity: ../activities/find-a-book.yaml\nrelease: ../releases/launch.yaml\npriority: should\nsize: M\nstatus: planned\nowner: ../../teams/mobile.yaml\n---\n\n# Scan a barcode\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nA reader points the phone at a book's barcode, in a shop or at a friend's, and sees the book in the catalogue with its price.\n[Scan in shops](../experiments/scan-in-shops.md) tests whether readers would use it.\n"
+        },
+        {
+          "path": "product/features/search-books.md",
+          "text": "---\nkind: feature\ntitle: Search books\nrank: g\nactivity: ../activities/find-a-book.yaml\nrelease: ../releases/beta.yaml\npriority: must\nsize: L\nstatus: building\nowner: ../../teams/mobile.yaml\n---\n\n# Search books\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nA reader searches the catalogue by author, title or subject, and sees the books that match as they type.\n"
+        },
+        {
+          "path": "product/features/share-a-book.md",
+          "text": "---\nkind: feature\ntitle: Share a book\nrank: t\nactivity: ../activities/install-the-app.yaml\nrelease: ../releases/book-clubs.yaml\npriority: could\nsize: M\nstatus: idea\nowner: ../../teams/mobile.yaml\n---\n\n# Share a book\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nA link to a book that a reader sends to a friend, which opens the book in the app or on the web shop.\n"
+        },
+        {
+          "path": "product/features/sign-in-once.md",
+          "text": "---\nkind: feature\ntitle: Sign in once\nrank: g\nactivity: ../activities/sign-in.yaml\nrelease: ../releases/beta.yaml\npriority: must\nsize: M\nstatus: measured\nowner: ../../teams/mobile.yaml\n---\n\n# Sign in once\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nA reader signs in with the account they have on the web shop, once, and stays signed in until they sign out. Since the beta\nstarted, nine readers in ten who install the app sign in.\n"
+        },
+        {
+          "path": "product/features/store-page.md",
+          "text": "---\nkind: feature\ntitle: Store page\nrank: g\nactivity: ../activities/install-the-app.yaml\nrelease: ../releases/beta.yaml\npriority: must\nsize: S\nstatus: shipped\nowner: ../../teams/marketing.yaml\n---\n\n# Store page\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThe app's page in each app store: what it does, five pictures of it, and a link from the web shop's help pages. People find the\napp there before they install it.\n"
+        },
+        {
+          "path": "product/features/track-an-order.md",
+          "text": "---\nkind: feature\ntitle: Track an order\nrank: t\nactivity: ../activities/order-it.yaml\nrelease: ../releases/launch.yaml\npriority: should\nsize: M\nstatus: planned\nowner: ../../teams/mobile.yaml\n---\n\n# Track an order\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nA reader sees where an order is, from paid to delivered, and is told when it is on its way.\n"
+        },
+        {
+          "path": "product/features/web-shop-banner.md",
+          "text": "---\nkind: feature\ntitle: Web shop banner\nrank: n\nactivity: ../activities/install-the-app.yaml\nrelease: ../releases/launch.yaml\npriority: should\nsize: S\nstatus: planned\nowner: ../../teams/marketing.yaml\n---\n\n# Web shop banner\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nA banner at the top of the web shop's pages on a phone, that opens the app where it is installed and its store page where it is\nnot. [Banner installs](../experiments/banner-installs.md) tests whether it is worth it.\n"
+        },
+        {
+          "path": "product/iterations/iteration-4.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Iteration 4\nrank: d\nstarts: 2026-11-16\nends: 2026-11-27\ngoal: A reader finds a book by its title, and stays signed in.\ncapacity: 10\nwin: Search by title, shown on a phone to the whole bookshop\n"
+        },
+        {
+          "path": "product/iterations/iteration-5.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Iteration 5\nrank: e\nstarts: 2026-11-30\nends: 2026-12-11\ngoal: A reader finds a book by its author, and picks the genres the first page shows.\ncapacity: 10\n"
+        },
+        {
+          "path": "product/personas/book-club-host.md",
+          "text": "---\nkind: persona\nname: Book club host\nsegment: Group buyer\njob: Chooses a book each month for a club of eight\ncontext: On a phone and a computer, the week before the club meets.\nuses:\n  - Keeping the club's list of books\n  - Telling the club which book comes next\ngoals:\n  - Every member has the book a week before the club meets\nfrustrations:\n  - Sending the same link eight times\n  - Members who order the wrong edition\ninfluences:\n  - What the members propose\n  - Prizes and their lists\nquote: One list, one link, and everyone has the right book.\n---\n\n# Book club host\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThey run a club of eight readers that meets once a month. They keep the list of books the club has read and will read, and tell\nthe members which one comes next. Each member orders it on their own.\n"
+        },
+        {
+          "path": "product/personas/commuter-reader.md",
+          "text": "---\nkind: persona\nname: Commuter reader\nsegment: Regular buyer\njob: Reads on the train, twice a day\ncontext: On a phone, standing in a train, with one hand free and ten minutes.\nuses:\n  - Finding an author's next book\n  - Keeping a list of books to buy\ngoals:\n  - Order the next book before the last one ends\nfrustrations:\n  - The web shop is slow on a phone\n  - The basket is lost between phone and computer\ninfluences:\n  - What friends are reading\n  - Reviews on the web shop\nquote: I know what I want. Let me order it before my stop.\n---\n\n# Commuter reader\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThey read on the train to work and back. They buy a book or two a month, mostly by authors they know, and find out about a new\none from a friend or a review. They start an order on the phone and often finish it at home, if they remember.\n"
+        },
+        {
+          "path": "product/personas/gift-buyer.md",
+          "text": "---\nkind: persona\nname: Gift buyer\nsegment: Occasional buyer\njob: Buys books as gifts, a few times a year\ncontext: On a phone, in a bookshop or a café, a few days before a birthday.\nuses:\n  - Checking a price seen in a shop\n  - Having a book sent to someone else\ngoals:\n  - Find a book the other person will like\n  - Have it arrive before the day\nfrustrations:\n  - Not knowing which books the other person has\n  - Typing a delivery address on a phone\ninfluences:\n  - The shelves of a bookshop\n  - Lists of the books of the month\nquote: I saw it in a shop. Can it be at my sister's by Friday?\n---\n\n# Gift buyer\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThey buy books for others more than for themselves, three or four times a year. They browse in a shop, then check the price on\ntheir phone. What matters is the day the book arrives, and that it arrives at someone else's door.\n"
+        },
+        {
+          "path": "product/releases/beta.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Beta\nrank: b\nhorizon: now\nstarts: 2026-10-05\nends: 2026-12-18\ngoal: Two hundred readers of the web shop, invited, find a book and sign in from their phones, and say what is missing.\nwin: The two hundredth reader signs in\nwatch:\n  - Each app store reviews each version before it is out, which takes from one day to a week.\nrisks:\n  - ../../risks/store-review-late.yaml\n  - ../../risks/old-phones-slow.yaml\n"
+        },
+        {
+          "path": "product/releases/book-clubs.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Book clubs\nrank: d\nhorizon: later\nstarts: 2027-04-12\nends: 2027-06-25\ngoal: A club host shares a list of books with the club, and its members order from it.\nwin: A club orders its book of the month in the app\n"
+        },
+        {
+          "path": "product/releases/launch.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Launch\nrank: c\nhorizon: next\nstarts: 2027-01-11\nends: 2027-03-26\ngoal: Anyone may install the app, find a book, pay for it and follow its delivery.\nwin: The first order paid in the app\nwatch:\n  - The web shop changes nothing during its winter sale, until 22 January.\nrisks:\n  - ../../risks/few-installs.yaml\n  - ../../risks/one-payments-dev.yaml\n  - ../../risks/card-step-fails.yaml\n"
+        },
+        {
+          "path": "product/retrospectives/after-iteration-4.md",
+          "text": "---\nkind: retrospective\ntitle: After iteration 4\nstatus: held\nteam: ../../teams/mobile.yaml\nheld_on: 2026-11-27\niteration: ../iterations/iteration-4.yaml\nactions:\n  - ../../actions/old-phone-tests.yaml\n  - ../../actions/store-notes-early.yaml\n---\n\n# After iteration 4\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\n## What became of what we tried\n\n- Each story is shown on a phone before it is called done: done, and kept. Two stories went back to doing after it.\n\n## What we set out to do\n\n- A reader finds a book by its title, and stays signed in: [Iteration 4](../iterations/iteration-4.yaml).\n\n## What went well\n\n- Both stories are done, and the bookshop saw search by title on a phone at the end of the iteration.\n- Answers from the catalogue's team came within a day.\n\n## What got in the way\n\n- A version waited four days for a store's review, and the beta's readers had the fix late.\n- Search was tried on new phones alone, and was slow on an older one a reader wrote about.\n\n## What we try next\n\n- Try each story on two older phones before it is done: [Old phone tests](../../actions/old-phone-tests.yaml).\n- Write a version's notes for the stores on the first day of the iteration, not the last:\n  [Store notes early](../../actions/store-notes-early.yaml).\n"
+        },
+        {
+          "path": "product/retrospectives/after-iteration-5.md",
+          "text": "---\nkind: retrospective\ntitle: After iteration 5\nstatus: planned\nteam: ../../teams/mobile.yaml\nheld_on: 2026-12-11\niteration: ../iterations/iteration-5.yaml\nprevious: after-iteration-4.md\n---\n\n# After iteration 5\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\n## What became of what we tried\n\n- _[Old phone tests](../../actions/old-phone-tests.yaml) and [Store notes early](../../actions/store-notes-early.yaml), from\n  [After iteration 4](after-iteration-4.md)._\n\n## What we set out to do\n\n- A reader finds a book by its author, and picks the genres the first page shows: [Iteration 5](../iterations/iteration-5.yaml).\n\n## What went well\n\n## What got in the way\n\n## What we try next\n"
+        },
+        {
+          "path": "product/stories/choose-genres.md",
+          "text": "---\nkind: story\ntitle: Choose genres\nrank: n\nfeature: ../features/pick-genres.md\npersona: ../personas/commuter-reader.md\niteration: ../iterations/iteration-5.yaml\nwant: to pick the genres I read the first time I open the app\nso_that: its first page shows new books I might want\nacceptance:\n  - A reader picks from twelve genres, or none.\n  - The first page shows new books of the genres picked, and of all genres where none is.\npoints: 3\nstatus: ready\n---\n\n# Choose genres\n\nMade up for the product-example pack: no such organisation, product or team exists.\n"
+        },
+        {
+          "path": "product/stories/scan-in-a-shop.md",
+          "text": "---\nkind: story\ntitle: Scan in a shop\nrank: g\nfeature: ../features/scan-a-barcode.md\npersona: ../personas/gift-buyer.md\nwant: to point my phone at a book's barcode and see its price in the catalogue\nso_that: I know whether to buy it here or have it sent\nacceptance:\n  - The book shows within two seconds of the barcode being in view.\n  - A barcode the catalogue does not hold says so, and offers to search by title.\npoints: 8\nstatus: draft\n---\n\n# Scan in a shop\n\nMade up for the product-example pack: no such organisation, product or team exists.\n"
+        },
+        {
+          "path": "product/stories/search-by-author.md",
+          "text": "---\nkind: story\ntitle: Search by author\nrank: k\nfeature: ../features/search-books.md\npersona: ../personas/commuter-reader.md\niteration: ../iterations/iteration-5.yaml\nwant: to type an author's name and see their books, the newest first\nso_that: I order their next book before I finish the last one\nacceptance:\n  - The books of an author show newest first, with the ones not out yet marked.\n  - An author with a name spelled two ways is found by either.\npoints: 5\nstatus: doing\n---\n\n# Search by author\n\nMade up for the product-example pack: no such organisation, product or team exists.\n"
+        },
+        {
+          "path": "product/stories/search-by-title.md",
+          "text": "---\nkind: story\ntitle: Search by title\nrank: g\nfeature: ../features/search-books.md\npersona: ../personas/commuter-reader.md\niteration: ../iterations/iteration-4.yaml\nwant: to type a few words of a book's title and see the books that match\nso_that: I find a book a friend told me about before I forget it\nacceptance:\n  - The first books show after three letters, in less than a second on the train.\n  - A title typed with a mistake still finds the book.\npoints: 5\nstatus: done\n---\n\n# Search by title\n\nMade up for the product-example pack: no such organisation, product or team exists.\n"
+        },
+        {
+          "path": "product/stories/send-as-a-gift.md",
+          "text": "---\nkind: story\ntitle: Send as a gift\nrank: g\nfeature: ../features/pay-in-the-app.md\npersona: ../personas/gift-buyer.md\nwant: to have a book sent to someone else's address, with a note\nso_that: it arrives at their door on the day\nstatus: draft\n---\n\n# Send as a gift\n\nMade up for the product-example pack: no such organisation, product or team exists.\n"
+        },
+        {
+          "path": "product/stories/share-the-club-list.md",
+          "text": "---\nkind: story\ntitle: Share the list\nrank: g\nfeature: ../features/club-lists.md\npersona: ../personas/book-club-host.md\nwant: to send one link to the club's list of books\nso_that: every member orders the right edition of the next book\nstatus: draft\n---\n\n# Share the list\n\nMade up for the product-example pack: no such organisation, product or team exists.\n"
+        },
+        {
+          "path": "product/stories/stay-signed-in.md",
+          "text": "---\nkind: story\ntitle: Stay signed in\nrank: g\nfeature: ../features/sign-in-once.md\npersona: ../personas/commuter-reader.md\niteration: ../iterations/iteration-4.yaml\nwant: to sign in with my web shop account once, and stay signed in\nso_that: my basket is the same on my phone and my computer\nacceptance:\n  - A reader signs in with the account they have on the web shop.\n  - They stay signed in until they sign out, or for ninety days without opening the app.\npoints: 3\nstatus: done\n---\n\n# Stay signed in\n\nMade up for the product-example pack: no such organisation, product or team exists.\n"
+        },
+        {
+          "path": "questions/free-delivery-in-the-app.md",
+          "text": "---\nkind: question\ntitle: Free delivery too?\nstatus: open\nowner: ../teams/marketing.yaml\ndue: 2027-01-08\n---\n\n# Free delivery too?\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThe web shop delivers for free above an amount. Marketing wants to know whether a lower amount in the app would bring more\nreaders to install it, and what it would cost the bookshop. Banner installs may answer part of it.\n"
+        },
+        {
+          "path": "questions/lists-without-a-network.md",
+          "text": "---\nkind: question\ntitle: Lists offline?\nstatus: open\nowner: ../teams/mobile.yaml\ndue: 2027-02-12\n---\n\n# Lists offline?\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nCommuter readers lose the network in tunnels. Nobody knows yet whether they open their list of books to buy there.\n"
+        },
+        {
+          "path": "questions/which-phones-first.md",
+          "text": "---\nkind: question\ntitle: Which phones first?\nstatus: open\nowner: ../teams/mobile.yaml\ndue: 2026-12-10\n---\n\n# Which phones first?\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThe beta runs on phones of the last four years. Old phone tests will say how the app does on older ones; the team then says which\nphones the launch supports, and the store pages say so.\n"
+        },
+        {
+          "path": "questions/who-pays-the-store-fee.md",
+          "text": "---\nkind: question\ntitle: Who pays the store fee?\nstatus: answered\nowner: ../teams/marketing.yaml\ndue: 2026-11-20\nanswer: >-\n  The stores take no share of a physical book paid in the app. The app's prices are the web shop's.\n---\n\n# Who pays the store fee?\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nAsked when the beta started.\n"
+        },
+        {
+          "path": "risks/card-step-fails.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Card step fails\nrank: t\ntype: technical\nlikelihood: 2\nimpact: 5\nroam: mitigated\nowner: ../teams/mobile.yaml\ndue: 2027-03-12\ndescription: >-\n  The payment provider's page for a card does not open in the app on some phones, and the reader cannot pay.\nresponse: >-\n  Where the page does not open, the app sends the reader to the web shop to pay, with the same basket.\n"
+        },
+        {
+          "path": "risks/few-installs.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Few installs\nrank: n\ntype: business\nlikelihood: 3\nimpact: 5\nroam: owned\nowner: ../teams/marketing.yaml\ndue: 2027-03-26\ndescription: >-\n  Readers keep buying on the web shop from their phones and never install the app, so the launch changes nothing.\nresponse: >-\n  Banner installs tests the banner before the launch. The store page is written again if it says the banner brings nothing.\n"
+        },
+        {
+          "path": "risks/old-phones-slow.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Old phones slow\nrank: k\ntype: technical\nlikelihood: 3\nimpact: 4\nroam: mitigated\nowner: ../teams/mobile.yaml\ndue: 2026-12-18\ndescription: >-\n  Search is slow on phones older than four years, which a third of the web shop's readers on a phone use.\nresponse: >-\n  Each story is tried on two older phones before it is done, and search keeps its results on the phone for a minute.\n"
+        },
+        {
+          "path": "risks/one-payments-dev.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: One payments dev\nrank: r\ntype: people\nlikelihood: 2\nimpact: 4\nroam: accepted\nowner: ../teams/mobile.yaml\ndue: 2027-02-01\ndescription: >-\n  One developer of the team knows how the payment provider is called. Where they are away, paying in the app waits.\nresponse: >-\n  Accepted for the launch: the payment step is written in pairs, and its page says how it is called.\n"
+        },
+        {
+          "path": "risks/store-review-late.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Store review late\nrank: g\ntype: schedule\nlikelihood: 4\nimpact: 3\nroam: owned\nowner: ../teams/mobile.yaml\ndue: 2027-01-08\ndescription: >-\n  Each app store reviews each version before it is out. A review that takes a week holds a fix, or the launch, for a week.\nresponse: >-\n  Send each version for review on a Tuesday, never the week of a date, and keep the version before it ready to send again.\n"
+        },
+        {
+          "path": "teams/marketing.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\nname: Marketing\nemail: marketing@example.com\nchannel: \"#marketing\"\n"
+        },
+        {
+          "path": "teams/mobile.yaml",
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\nname: Mobile\nemail: mobile@example.com\nchannel: \"#mobile\"\n"
+        }
+      ],
+      "needs": [
+        "product"
+      ]
+    },
+    {
       "id": "scoping",
       "title": "Scoping",
       "description": "A scoping kept as files, beside the product and the architecture it shapes: nine workshops in order, from the vision to the first stories, each with its goal, who to invite and what it must leave; the success criteria, scored now and later; the roles and the rituals of the team; and the way it works. It needs the product and the architecture packs, and comes with them.",
