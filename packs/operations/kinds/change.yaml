@@ -1,0 +1,90 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Change
+description: >-
+  A planned change to something the organisation runs, written before it is made, for those who must agree to it and those it
+  may reach: what changes and why, when, how much could go wrong, the steps with how to check each, and how it goes back. Use it
+  where a change is made by hand, or by a tool the team does not yet trust to undo it. Its page has the same parts every time,
+  so that whoever makes it at night finds the way back.
+x-studio:
+  plural: Changes
+  icon: gear
+  folder: changes
+  title: title
+  columns: [status, risk, starts_on, window, owner]
+  page: true
+  ready:
+    - atLeast: { field: applications, count: 1 }
+    - filled: owner
+    - filled: risk
+    - filled: starts_on
+    - filled: window
+  views:
+    - { type: board, group: status, card: [risk, starts_on] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned until those who must agree to it have, approved once they have, done once it is made and checked, rolled back where
+      it was undone, cancelled where it was not made.
+    enum: [planned, approved, done, rolled-back, cancelled]
+  risk:
+    type: string
+    title: Risk
+    description: How much could go wrong, and how hard it is to undo, as the space's page on changes says each level means.
+    enum: [low, medium, high]
+  applications:
+    type: array
+    title: Applications
+    description: What it changes, each an application of the space.
+    items:
+      type: string
+      x-kind: application
+  owner:
+    type: string
+    title: Owner
+    description: The team that makes it, and that takes it back where it goes wrong.
+    x-kind: team
+  starts_on:
+    type: string
+    format: date
+    title: Starts on
+  ends_on:
+    type: string
+    format: date
+    title: Ends on
+    description: The last day of its window, where it lasts more than a day.
+  window:
+    type: string
+    title: Window
+    description: >-
+      The hours it is made in, with their time zone, and the latest time it is done or taken back, as agreed before it starts.
+  approved_by:
+    type: string
+    title: Approved by
+    description: The team that agreed to it, where its risk asks for one, as the space's page on changes says.
+    x-kind: team
+  approved_on:
+    type: string
+    format: date
+    title: Approved on
+  runbooks:
+    type: array
+    title: Runbooks
+    description: The runbooks it follows, or the one that takes it back.
+    items:
+      type: string
+      x-kind: runbook
+  incidents:
+    type: array
+    title: Incidents
+    description: Any incident it caused, or that it answers.
+    items:
+      type: string
+      x-kind: incident
