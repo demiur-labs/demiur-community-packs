@@ -23,9 +23,9 @@ a team keeps: its records would sit among the team's own.
 - **Four teams,** Shops, Kitchen, Office and Deliveries, that answer for the contracts. What contracts cost a year has a column
   for each.
 
-Each contract says that it is made up under its title, and each other record on its first line. The pack's own first contract
-and its page stay as the pack writes them: the first contract is a tenth draft on the board. The space's library lists the kinds
-this example fills a second time, under its own title, beside the contracts pack.
+Each contract says that it is made up under its title, and each other record on its first line. The pack's own first contract and
+its page stay as the pack writes them: the first contract is a third draft on the board, beside the example's two. The space's
+library lists the kinds this example fills a second time, under its own title, beside the contracts pack.
 
 ## What it lacks
 

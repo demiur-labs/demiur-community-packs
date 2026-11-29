@@ -1,6 +1,6 @@
 ---
 name: what-is-due-for-a-decision
-description: Lists the contracts of a space whose date to decide is late or near, those in force that miss an owner or that date, those whose end has passed, and what those in force amount to in a year for each team, from the files the space holds. Use when someone asks which contracts renew, end or need a decision, or what the contracts cost.
+description: Lists the contracts of a space whose date to decide is late or near, those in force that miss an owner or that date, those whose end has passed, and what those in force or ending cost in a year for each team, from the files the space holds. Use when someone asks which contracts renew, end or need a decision, or what the contracts cost.
 ---
 
 # What is due for a decision
@@ -23,9 +23,10 @@ they win over this page. This skill reads those files; it changes nothing.
    - **End that has passed.** A contract's `ends_on` is before today and its `status` is `in-force` or `ending`: it ended, it
      went on, or its page is late. A person says which.
    - **Supplier that is gone.** A contract names a supplier by a path that leads to no record.
-4. Where someone asks what the contracts amount to, add the `yearly_amount` of those whose `status` is `in-force` or `ending`,
-   for each owner, and keep apart those whose `type` is `sale`: they bring in what the others cost. Say which contracts carry
-   no amount. The sum is of the numbers as they are written: it knows no currency and no tax.
+4. Where someone asks what the contracts cost, add the `yearly_amount` of those whose `status` is `in-force` or `ending` and
+   whose `type` is `purchase`, `lease` or `insurance`, for each owner, as the view What contracts cost a year does. Give apart
+   what those whose `type` is `sale` bring in, and name the contracts of another type that carry an amount. Say which contracts
+   carry no amount. The sum is of the numbers as they are written: it knows no currency and no tax.
 
 ## What to say
 
