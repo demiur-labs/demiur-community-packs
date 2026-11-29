@@ -20,7 +20,7 @@ x-studio:
     - { type: timeline, start: detected_on, end: closed_on, card: [agent, severity] }
     - type: table
 type: object
-required: [title]
+required: [title, status]
 properties:
   title:
     type: string
