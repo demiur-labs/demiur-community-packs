@@ -20,6 +20,23 @@ needs to know what a pull request is.
   with the status draft, in the person's own words, and asks for what is missing. What is due for review lists the reviews that
   are late or near and the exceptions past their date, and changes nothing. The Studio runs neither.
 
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../policies-example/), a furniture workshop that no organisation
+runs. Adding that example to a space adds this pack with it, for a demonstration.
+
+The space's home, with the policies by status:
+
+![The space's home, with the policies by status](../../previews/policies/home.png)
+
+The policies by status, with the team that answers for each and its next review. The first policy is among the drafts:
+
+![The policies, as a board by status](../../previews/policies/policies-by-status.png)
+
+The next reviews of the policies in force, on a timeline. One is past:
+
+![The next reviews of policies, on a timeline](../../previews/policies/policy-reviews.png)
+
 ## What to do first
 
 1. Rename the first policy to a rule the organisation already follows, and write it in its five parts.

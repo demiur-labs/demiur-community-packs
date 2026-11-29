@@ -1,0 +1,9 @@
+# Made up for the policies-example pack: no such organisation, team or person exists.
+title: Two apprentices
+policy: ../workshop-safety.md
+for_whom: The two apprentices who started in September
+reason: >-
+  Their training at the large saw was on 30 September. They worked beside a trained colleague until then.
+owner: ../../teams/workshop.yaml
+starts_on: 2026-09-01
+expires_on: 2026-09-30
