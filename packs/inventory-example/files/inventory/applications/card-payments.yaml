@@ -1,0 +1,7 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Card payments
+summary: Takes a card payment for an order, bought as a service. Made up for the example.
+status: live
+tier: critical
+owner: ../../teams/finance.yaml
+supplier: ../../suppliers/card-processor.yaml

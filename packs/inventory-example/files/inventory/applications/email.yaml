@@ -1,0 +1,7 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Email
+summary: Mail and calendars for every person, bought as a service. Made up for the example.
+status: live
+tier: standard
+owner: ../../teams/it-desk.yaml
+supplier: ../../suppliers/mail-provider.yaml

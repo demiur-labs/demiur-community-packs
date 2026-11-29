@@ -1,0 +1,7 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Old web shop
+summary: The shop before the present one. It stopped once every order had moved. Made up for the example.
+status: retired
+tier: standard
+owner: ../../teams/online.yaml
+retires_on: 2026-06-30

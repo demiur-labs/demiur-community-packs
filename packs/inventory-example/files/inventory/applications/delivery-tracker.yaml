@@ -1,0 +1,11 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Delivery tracker
+summary: Tells a customer where their bicycle is, from the warehouse to their door. Made up for the example.
+status: planned
+tier: standard
+owner: ../../teams/warehouse.yaml
+depends_on:
+  - stock.yaml
+  - email.yaml
+runs_on:
+  - ../servers/web-01.yaml

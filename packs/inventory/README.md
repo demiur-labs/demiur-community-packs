@@ -25,6 +25,28 @@ when one part stops; the teams that own those parts; and whoever asks for that l
   reaches lists the applications that depend on one record, those that depend on them in turn, and the teams to tell, and changes
   nothing. The Studio runs neither.
 
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../inventory-example/), a maker of bicycles that no organisation
+runs. Adding that example to a space adds this pack with it, for a demonstration.
+
+The space's home, with what depends on what:
+
+![The space's home, with what depends on what drawn as a graph](../../previews/inventory/home.png)
+
+What depends on what, the applications that are not retired with what each depends on and the servers it runs on. A server has
+no status, so the view leaves it out and draws it dashed where an application it keeps runs on it:
+
+![What depends on what, as a graph of applications and servers](../../previews/inventory/what-depends-on-what.png)
+
+The applications by status:
+
+![The applications, as a board by status](../../previews/inventory/applications-by-status.png)
+
+The certificates renewed by hand, on a timeline of the days they expire. One that a tool renews is not on it:
+
+![The certificates renewed by hand, on a timeline](../../previews/inventory/certificates-renewed-by-hand.png)
+
 ## What to do first
 
 1. Fill in What the inventory keeps: what is recorded here, what is left to other tools, and what each tier means.

@@ -1,0 +1,42 @@
+# Inventory, a made-up example
+
+The [inventory pack](../inventory/), filled with a made-up maker of bicycles, so that its views have something to draw. No such
+organisation, system or team exists.
+
+![The bicycle maker's home, with what depends on what drawn as a graph](../../previews/inventory/home.png)
+
+The inventory pack's README shows [each of its views](../inventory/README.md#what-it-looks-like) with these records.
+
+## Who it is for
+
+Whoever shows the Studio, and a team that wants to see the inventory pack filled before it writes its own. It is not for a space
+a team keeps: its records would sit among the team's own.
+
+## What it adds
+
+- **The inventory pack,** which it needs, where the space does not hold it yet.
+- **Nine applications,** in each status: a web shop, the stock, card payments and email, live; accounting and an old intranet,
+  retiring; a team wiki and a delivery tracker, planned; and an old web shop, retired. What depends on what draws all but the
+  retired one, with what each depends on and the servers it runs on.
+- **Four servers:** a web server and a staging server at a hosting company, and a database server and the old intranet's
+  machine in the organisation's own rooms.
+- **One domain,** `example.com`, which a registrar renews by itself.
+- **Four certificates:** one a tool renews, and three a person renews, on the timeline of the certificates renewed by hand.
+- **Five suppliers,** behind the applications bought as a service, the servers and the domain.
+- **Four teams,** Online, Warehouse, Finance and IT desk, that own the records.
+
+Each record says that it is made up, on its first line. The two pages of the inventory pack stay as that pack writes them. The
+space's library lists the kinds this example fills a second time, under its own title, beside the inventory pack.
+
+## Taking it out
+
+Delete the files it wrote, which its folder [`files/`](files/) lists at the same paths, and
+`.demiur/packs/inventory-example.yaml`. The inventory pack stays. Change first any record of the team's own that names one of its
+teams or suppliers.
+
+## What it does not do
+
+- It holds no record of a real organisation, system or person. Its hosts are in `example.com`, which is kept for examples.
+- It holds no key, no password and nothing of a certificate itself, as the inventory pack never does.
+- It brings no kind, view, page or plugin of its own: they are the inventory pack's.
+- Its dates were chosen in November 2026. A day a certificate expires is then in the past for whoever reads it later.

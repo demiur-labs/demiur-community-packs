@@ -1,0 +1,8 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Stock
+summary: What the warehouse holds, part by part, and what is reserved for an order. Made up for the example.
+status: live
+tier: critical
+owner: ../../teams/warehouse.yaml
+runs_on:
+  - ../servers/db-01.yaml

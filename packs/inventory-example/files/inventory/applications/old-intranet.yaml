@@ -1,0 +1,9 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Old intranet
+summary: The pages each team kept on a machine in the office. The team wiki replaces it. Made up for the example.
+status: retiring
+tier: internal
+owner: ../../teams/it-desk.yaml
+runs_on:
+  - ../servers/intranet-01.yaml
+retires_on: 2027-03-31
