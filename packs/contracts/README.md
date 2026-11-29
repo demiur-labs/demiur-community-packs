@@ -53,10 +53,26 @@ last column, No value, holds those with no team: it is empty here, and cut at th
    ready. Set its status to where the contract is today.
 3. Read How a contract is followed with whoever may sign for the organisation, and change it to how the organisation works.
 
+## The parts of a contract
+
+A contract's page is worth its parts: the same four headings in every one, from what it covers to who to ask. The kind lists
+them, and a contract added by its name starts with them below its properties, each with a line in italics that says what it
+holds, for a person to replace. Changing the parts of the kind changes the contracts added after, never one already written. A
+contract is ready only once What it asks of us and How it ends are written, as well as who it is with, its owner and its date
+to decide by. A part that holds nothing but its hint is not written.
+
 ## Suppliers the space already holds
 
 The kind Supplier has a date of its own, "Contract ends", for a space that keeps suppliers and no contracts. With this pack a
 contract holds the dates: leave that field empty, or take it out of the space's kind.
+
+## Beside other packs
+
+- **Inventory:** an application or a server names its supplier, a record of the same shared kind Supplier a contract names.
+  With the inventory pack, its skill What stopping it reaches lists the contracts of a supplier too.
+- **Service catalogue:** an agreement with an organisation outside holds a level of a service; its contract here says what was
+  signed. Neither kind names the other: the agreement's Agreed in may link the contract's page.
+- **Operations:** where an incident came from a supplier, its page may link the contract that covers what was bought.
 
 ## What it does not do
 
