@@ -1,0 +1,11 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: Catalogue
+type: container
+status: live
+technology: Go
+team: ../teams/catalogue.yaml
+uses:
+  - book-database.yaml
+  - database-search.yaml
+  - search-index.yaml
+description: Every book the shop sells, its price and whether it is in stock, and the search across them. Made up for the example.

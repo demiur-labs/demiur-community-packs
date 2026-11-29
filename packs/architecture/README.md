@@ -26,6 +26,30 @@ A team that builds or integrates a system, and whoever reviews what a change to 
   and its seven parts, from what a person says of a change, and leaves the choice to them. What a proposal touches lists the
   components, APIs, quality scenarios and decisions a change touches, and changes nothing. The Studio runs none of them.
 
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../architecture-example/), a bookshop that no organisation runs.
+Adding that example to a space adds this pack with it, for a demonstration.
+
+The space's home, with the graph of components:
+
+![The space's home, with the graph of components](../../previews/architecture/home.png)
+
+Today, what is live or retiring, and the Target, what is live or planned. A component a view leaves out is drawn dashed where
+one it keeps uses it:
+
+![Today: the components that are live or retiring](../../previews/architecture/today.png)
+
+![Target: the components that are live or planned](../../previews/architecture/target.png)
+
+The quality scenarios, by quality:
+
+![The quality scenarios, as a board by quality](../../previews/architecture/quality-scenarios.png)
+
+The design documents to decide on, on a timeline of the days to decide by. One with no such day is listed under it:
+
+![The design documents to decide on, on a timeline](../../previews/architecture/design-documents-to-decide-on.png)
+
 ## What to do first
 
 1. Fill in Context and scope: it says which components are yours and which are outside.

@@ -272,6 +272,119 @@
       }
     },
     {
+      "id": "architecture-example",
+      "title": "Architecture, a made-up example",
+      "description": "A made-up online bookshop drawn with the architecture pack, for a demonstration or to see the pack filled before a team writes its own: ten components as they are today and as they are aimed at, four teams, quality scenarios, design documents and decisions. No such organisation, system or team exists. It needs the architecture pack, and comes with it.",
+      "kinds": [
+        "component",
+        "quality-scenario",
+        "design-document",
+        "decision"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "architecture/basket.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Basket\ntype: container\nstatus: live\ntechnology: Java\nteam: ../teams/checkout.yaml\nuses:\n  - orders-database.yaml\n  - payment-provider.yaml\ndescription: What a person is about to buy, and the orders once they have paid. Made up for the example.\n"
+        },
+        {
+          "path": "architecture/book-database.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Book database\ntype: container\nstatus: live\ntechnology: PostgreSQL, two nodes\nteam: ../teams/catalogue.yaml\ndescription: Where the catalogue keeps its books. Made up for the example.\n"
+        },
+        {
+          "path": "architecture/catalogue.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Catalogue\ntype: container\nstatus: live\ntechnology: Go\nteam: ../teams/catalogue.yaml\nuses:\n  - book-database.yaml\n  - database-search.yaml\n  - search-index.yaml\ndescription: Every book the shop sells, its price and whether it is in stock, and the search across them. Made up for the example.\n"
+        },
+        {
+          "path": "architecture/database-search.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Database search\ntype: component\nstatus: retiring\ntechnology: SQL full-text search\nteam: ../teams/catalogue.yaml\nuses:\n  - book-database.yaml\ndescription: >-\n  The search the catalogue runs in its own database today. It goes once the search index answers every search. Made up for the\n  example.\n"
+        },
+        {
+          "path": "architecture/mobile-app.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Mobile app\ntype: container\nstatus: planned\ntechnology: Kotlin and Swift\nteam: ../teams/storefront.yaml\nuses:\n  - catalogue.yaml\n  - basket.yaml\n  - sign-in.yaml\ndescription: >-\n  An app to find a book, fill a basket and follow an order, on the APIs the web shop uses. Aimed at, not there yet. Made up for\n  the example.\n"
+        },
+        {
+          "path": "architecture/orders-database.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Orders database\ntype: container\nstatus: live\ntechnology: PostgreSQL\nteam: ../teams/checkout.yaml\ndescription: Where the basket keeps orders. Made up for the example.\n"
+        },
+        {
+          "path": "architecture/payment-provider.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Card payments\ntype: external\nstatus: live\ntechnology: A payment service outside, reached at pay.example.com\nteam: ../teams/checkout.yaml\ndescription: Takes the card and says whether the payment went through. The checkout team speaks to it. Made up for the example.\n"
+        },
+        {
+          "path": "architecture/quality-scenarios/a-database-node-stops.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: The catalogue answers when a database node stops\nquality: availability\nhappens: One node of the book database stops during opening hours, about once a quarter.\nmust: Go on answering from the other node, and tell the catalogue team.\nmeasure: Fewer than 1 search in 100 fails in the five minutes after a node stops, read on the catalogue's chart of errors.\ncomponents:\n  - ../catalogue.yaml\n  - ../book-database.yaml\n"
+        },
+        {
+          "path": "architecture/quality-scenarios/no-card-number-in-our-logs.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: No card number reaches our logs\nquality: security\nhappens: A person pays for a basket, and an error is written to the logs on the way.\nmust: Keep the card number with the payment provider alone. Nothing of ours receives it or writes it.\nmeasure: No card number found by the weekly search of the logs, read in the checkout team's report.\ncomponents:\n  - ../basket.yaml\n  - ../payment-provider.yaml\n"
+        },
+        {
+          "path": "architecture/quality-scenarios/paying-with-the-keyboard-alone.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: A person pays with the keyboard alone\nquality: usability\nhappens: A person who uses no mouse fills a basket on the web shop and pays for it.\nmust: Reach every field and button of the basket and of the payment, in the order they are read.\nmeasure: Every step of paying done with the keyboard alone, tried by the storefront team before each release.\ncomponents:\n  - ../web-shop.yaml\n  - ../basket.yaml\n"
+        },
+        {
+          "path": "architecture/quality-scenarios/search-at-the-sales-peak.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Search answers at the sales peak\nquality: performance\nhappens: On the first day of the winter sale, ten times the usual number of people search the catalogue for two hours.\nmust: Answer each search, with no page left waiting.\nmeasure: 95 searches in 100 answer within 300 ms, read on the catalogue's chart of search times.\ncomponents:\n  - ../catalogue.yaml\n  - ../search-index.yaml\n"
+        },
+        {
+          "path": "architecture/search-index.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Search index\ntype: container\nstatus: planned\ntechnology: A search engine\nteam: ../teams/catalogue.yaml\ndescription: >-\n  A store kept for search alone, which the catalogue writes each change of a book to. Aimed at, not there yet. Made up for the\n  example.\n"
+        },
+        {
+          "path": "architecture/sign-in.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Sign-in\ntype: external\nstatus: live\ntechnology: An identity provider outside, reached at id.example.com\nteam: ../teams/platform.yaml\ndescription: Where a person signs in. The web shop keeps no password. Made up for the example.\n"
+        },
+        {
+          "path": "architecture/web-shop.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Web shop\ntype: container\nstatus: live\ntechnology: TypeScript, pages drawn on the server\nteam: ../teams/storefront.yaml\nuses:\n  - catalogue.yaml\n  - basket.yaml\n  - sign-in.yaml\ndescription: The pages where a person finds a book, fills a basket and pays. Made up for the example.\n"
+        },
+        {
+          "path": "decisions/card-numbers-stay-with-the-payment-provider.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\ntitle: Card numbers stay with the payment provider\nstatus: accepted\ndecided_on: 2026-06-12\nowner: ../teams/checkout.yaml\ncontext: >-\n  Taking cards on our own pages would bring card numbers into the basket, and into its logs.\ndecision: >-\n  A person types their card number on the payment provider's page alone. The basket receives whether the payment went through,\n  and a reference.\n"
+        },
+        {
+          "path": "decisions/prices-are-read-from-the-catalogue.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\ntitle: Prices are read from the catalogue\nstatus: proposed\nowner: ../teams/checkout.yaml\ncontext: >-\n  The basket copies a book's price when it is added. A price that changes before the person pays is then paid at the old one.\ndecision: >-\n  The basket reads each price from the catalogue when a person pays, and keeps none.\n"
+        },
+        {
+          "path": "decisions/sign-in-goes-to-an-identity-provider.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\ntitle: Sign-in goes to an identity provider\nstatus: accepted\ndecided_on: 2026-09-30\nowner: ../teams/platform.yaml\ncontext: >-\n  The web shop kept its own passwords. The mobile app would need them too, and a second way to reset them.\ndecision: >-\n  People sign in with an identity provider outside. The web shop and the mobile app keep no password.\n"
+        },
+        {
+          "path": "designs/a-mobile-app-on-the-same-apis.md",
+          "text": "---\nkind: design-document\ntitle: A mobile app on the same APIs\nstatus: draft\nowner: ../teams/storefront.yaml\nreviewers:\n  - ../teams/checkout.yaml\n  - ../teams/platform.yaml\ndecide_by: 2027-01-15\n---\n\n# A mobile app on the same APIs\n\nMade up for the architecture-example pack: no such organisation, system or team exists.\n\n## The problem\n\nPeople ask for an app on their phone, to follow an order and to hear when a book is back in stock. The web shop is the one way in\ntoday.\n\n## What we want, and what we do not\n\nAn app that finds a book, fills a basket and follows an order. Paying in the app is left out: it opens the payment provider's\npage, as the web shop does.\n\n## Options\n\n### An app on the APIs the web shop uses\n\nNothing new to run. The catalogue and the basket keep each version of their APIs for as long as an old app calls it.\n\n### An API of the app's own\n\nOne API shaped for the app, in front of the others. It costs a component more, and a second place to change when the catalogue\nchanges.\n\n## What we would do\n\n## What it touches and what could go wrong\n\n- The new [Mobile app](../architecture/mobile-app.yaml), the [Catalogue](../architecture/catalogue.yaml),\n  [Basket](../architecture/basket.yaml) and [Sign-in](../architecture/sign-in.yaml).\n- An app that is never updated keeps calling an old version of an API.\n\n## How it rolls out, and back\n\n## Open questions\n\n- How long an old version of an API is kept for the app. The catalogue and checkout teams answer.\n"
+        },
+        {
+          "path": "designs/move-search-to-a-search-index.md",
+          "text": "---\nkind: design-document\ntitle: Move search to a search index\nstatus: in-review\nowner: ../teams/catalogue.yaml\nreviewers:\n  - ../teams/storefront.yaml\n  - ../teams/platform.yaml\ndecide_by: 2026-12-11\n---\n\n# Move search to a search index\n\nMade up for the architecture-example pack: no such organisation, system or team exists.\n\n## The problem\n\nThe catalogue searches its own database. At the last winter sale, a search took four seconds at the peak, and people left the\nweb shop before they found a book.\n\n## What we want, and what we do not\n\nEvery search answers within 300 ms at the sales peak, as\n[Search answers at the sales peak](../architecture/quality-scenarios/search-at-the-sales-peak.yaml) says, by author, title and\nsubject. Suggestions while a person types are left out.\n\n## Options\n\n### A search index beside the book database\n\nThe catalogue writes each change of a book to a search index, and searches there. It costs one more store to run, and a few\nseconds before a new book can be found.\n\n### A larger book database\n\nNothing changes in the code. It costs twice the database each month, and the last sale says it would not be enough.\n\n### Doing nothing\n\nSearch stays slow at each sale, and fast the rest of the year.\n\n## What we would do\n\nThe search index: it answers the problem at the peak, and the delay before a new book is found is one people do not see.\n\n## What it touches and what could go wrong\n\n- [Catalogue](../architecture/catalogue.yaml), [Database search](../architecture/database-search.yaml) and the new\n  [Search index](../architecture/search-index.yaml).\n- [Search answers at the sales peak](../architecture/quality-scenarios/search-at-the-sales-peak.yaml).\n- The index could fall behind the database. The catalogue's chart of that delay would show it.\n\n## How it rolls out, and back\n\n1. Fill the index from the database, and keep both up to date.\n2. Send one search in ten to the index, then every search. Going back is one setting.\n3. Once the sale has passed, retire the database search.\n\n## Open questions\n\n- Who looks after the index at night, the platform team or the catalogue team. The platform team answers.\n"
+        },
+        {
+          "path": "designs/sign-in-through-an-identity-provider.md",
+          "text": "---\nkind: design-document\ntitle: Sign in through an identity provider\nstatus: accepted\nowner: ../teams/platform.yaml\nreviewers:\n  - ../teams/storefront.yaml\n  - ../teams/checkout.yaml\ndecide_by: 2026-09-25\ndecided_on: 2026-09-30\ndecisions:\n  - ../decisions/sign-in-goes-to-an-identity-provider.yaml\n---\n\n# Sign in through an identity provider\n\nMade up for the architecture-example pack: no such organisation, system or team exists.\n\n## The problem\n\nThe web shop keeps its own passwords, and its own way to reset them. The mobile app would need the same, a second time.\n\n## What we want, and what we do not\n\nOne place where a person signs in, for the web shop and the app. Moving the accounts of people who have not signed in for two\nyears is left out.\n\n## Options\n\n### An identity provider outside\n\nThe web shop and the app send a person there, and keep no password. It costs a service to pay for each month.\n\n### A sign-in service of our own\n\nOne service the platform team builds and runs. It costs a team's quarter, and the passwords stay ours to keep.\n\n## What we would do\n\nThe identity provider: no password is kept here, and the platform team runs nothing new.\n\n## What it touches and what could go wrong\n\n- The [Web shop](../architecture/web-shop.yaml), the planned [Mobile app](../architecture/mobile-app.yaml) and\n  [Sign-in](../architecture/sign-in.yaml).\n- If the provider stops, nobody signs in. People already signed in go on shopping.\n\n## How it rolls out, and back\n\n1. Offer the new sign-in beside the old one, for a month.\n2. Send everyone to the new one. The old one stays, switched off, for another month.\n\n## Open questions\n"
+        },
+        {
+          "path": "teams/catalogue.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Catalogue\nemail: catalogue@example.com\nchannel: \"#catalogue\"\n"
+        },
+        {
+          "path": "teams/checkout.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Checkout\nemail: checkout@example.com\nchannel: \"#checkout\"\n"
+        },
+        {
+          "path": "teams/platform.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Platform\nemail: platform@example.com\nchannel: \"#platform\"\n"
+        },
+        {
+          "path": "teams/storefront.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Storefront\nemail: storefront@example.com\nchannel: \"#storefront\"\n"
+        }
+      ],
+      "needs": [
+        "architecture"
+      ]
+    },
+    {
       "id": "contracts",
       "title": "Contracts",
       "description": "What the organisation signed, kept as pages anyone may read: each contract with whom it is with, the team that answers for it, what it amounts to in a year, when it ends and the date by which to decide whether it goes on, with the suppliers it buys from. It starts with one contract to rename and a page on how a contract is followed.",

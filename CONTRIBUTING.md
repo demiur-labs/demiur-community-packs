@@ -38,6 +38,34 @@ Add a folder to `packs/`, named after the pack:
 
 A pack names, or leans on, every kind it holds. [`packs/architecture/`](packs/architecture/) holds each of these.
 
+## Proposing an example
+
+An example is a pack of its own, `packs/<id>-example/`, beside the pack it shows.
+[`packs/architecture-example/`](packs/architecture-example/) is the one to follow. It holds three things:
+
+- `pack.yaml`: a title that says it is made up, a description that says what it holds, `needs: [<id>]`, and under `kinds:` each
+  kind it gives records of. The check reads a file of `files/` as a record of the kinds the pack itself names, or that those lean
+  on, and not of the kinds of the pack it needs.
+- `README.md`: what it adds, how to take it out of a space, and what it does not do.
+- `files/`: made-up records of the pack's kinds, at the paths the pack's kinds keep them, and never at a path the pack itself
+  writes. Each says it is made up: a YAML record in a comment on its first line, a page in a line under its title.
+
+It holds no kind, view or plugin. Fill each saved view of the pack, so that none draws empty, and each status a view filters on.
+Keep a record's title short enough for a card or a node of a graph, about sixteen characters, or the Studio cuts it.
+
+## Previews
+
+`previews/<id>/` holds a PNG of each saved view of a pack, named after the view's file, and `home.png` for the space's home. The
+pack's README shows them under "What it looks like". They are taken with the Studio, which the maintainer runs: a contributor who
+cannot leaves them out, and says so in the pull request.
+
+- Take them in demo mode, in English, light, at 1440 by 900 pixels, with the window's own scale.
+- Draw them from a space that holds the pack and the records of its example alone. Leave out the example's file in
+  `.demiur/packs/`, so that the library lists the pack once, as a team's space does.
+- Take no picture of a screen that shows a word the library never uses, such as the Studio's badge for a record that has every
+  field its kind asks for.
+- Take them again when a view, a kind or the example changes what they show.
+
 ## Changing a kind or a pack
 
 A change here never reaches a space that has already added the kind or the pack: the space keeps its own copy. Change what a team

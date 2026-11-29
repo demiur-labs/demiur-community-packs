@@ -1,0 +1,9 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: The catalogue answers when a database node stops
+quality: availability
+happens: One node of the book database stops during opening hours, about once a quarter.
+must: Go on answering from the other node, and tell the catalogue team.
+measure: Fewer than 1 search in 100 fails in the five minutes after a node stops, read on the catalogue's chart of errors.
+components:
+  - ../catalogue.yaml
+  - ../book-database.yaml

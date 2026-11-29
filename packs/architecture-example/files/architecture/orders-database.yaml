@@ -1,0 +1,7 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: Orders database
+type: container
+status: live
+technology: PostgreSQL
+team: ../teams/checkout.yaml
+description: Where the basket keeps orders. Made up for the example.

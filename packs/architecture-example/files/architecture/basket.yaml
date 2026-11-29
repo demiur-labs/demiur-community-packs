@@ -1,0 +1,10 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: Basket
+type: container
+status: live
+technology: Java
+team: ../teams/checkout.yaml
+uses:
+  - orders-database.yaml
+  - payment-provider.yaml
+description: What a person is about to buy, and the orders once they have paid. Made up for the example.

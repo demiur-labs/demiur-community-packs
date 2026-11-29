@@ -37,6 +37,8 @@ packs/<id>/
   views/*.yaml       # saved views, each copied to the space's .demiur/views/
   files/**           # what it starts a space with, at the same paths in the space: records, and pages of Markdown
   plugins/<name>/    # one agent plugin at most: its plugin.json, files at its top, and its skills
+packs/<id>-example/  # a pack's made-up example: its pack.yaml, its README.md and its files/, records of the pack's kinds
+previews/<id>/       # screenshots of a pack's views, drawn with its example: shown in its README, never in a space
 library.json         # generated from the files above: the one file the Studio reads of a library
 CONTRIBUTING.md      # how to propose a kind or a pack, and how it is read
 AGENTS.md            # the same, for a coding agent that works here
@@ -46,6 +48,22 @@ A pack may bring one agent plugin, in `plugins/<name>/`, named as its `plugin.js
 a README, and its skills. The Studio checks it as it checks any plugin, offers the pack only where it has no error, and lists each
 script, command and address its skills hold for a person to read before it comes to a space. It never holds an `mcp.json`, nor any
 other folder, where a client would keep hooks it runs by itself.
+
+## Examples and previews
+
+A pack may have a made-up example beside it, `packs/<id>-example/`: a pack that needs it and brings records of its kinds, so that
+its views have something to draw. Adding the example adds the pack with it, in one draft, for a demonstration or to see a pack
+filled before a team writes its own. Its records are fictional and say so. It brings no kind, view or plugin of its own, and is
+not for a space a team keeps.
+
+`previews/<id>/` holds screenshots of a pack's views, drawn by the Studio with the records of its example, and the pack's README
+shows them. Nothing of `previews/` comes to a space, and the Studio neither reads it nor keeps a copy of it.
+
+| Pack                                  | Its example                                           | Its previews                                       |
+| ------------------------------------- | ----------------------------------------------------- | -------------------------------------------------- |
+| [`architecture`](packs/architecture/) | [`architecture-example`](packs/architecture-example/) | [`previews/architecture/`](previews/architecture/) |
+
+A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 
 ## What a kind file holds
 

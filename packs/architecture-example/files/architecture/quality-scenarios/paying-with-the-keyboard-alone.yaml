@@ -1,0 +1,9 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: A person pays with the keyboard alone
+quality: usability
+happens: A person who uses no mouse fills a basket on the web shop and pays for it.
+must: Reach every field and button of the basket and of the payment, in the order they are read.
+measure: Every step of paying done with the keyboard alone, tried by the storefront team before each release.
+components:
+  - ../web-shop.yaml
+  - ../basket.yaml

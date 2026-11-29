@@ -1,0 +1,9 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: No card number reaches our logs
+quality: security
+happens: A person pays for a basket, and an error is written to the logs on the way.
+must: Keep the card number with the payment provider alone. Nothing of ours receives it or writes it.
+measure: No card number found by the weekly search of the logs, read in the checkout team's report.
+components:
+  - ../basket.yaml
+  - ../payment-provider.yaml

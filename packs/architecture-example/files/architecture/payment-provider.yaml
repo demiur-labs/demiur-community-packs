@@ -1,0 +1,7 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: Card payments
+type: external
+status: live
+technology: A payment service outside, reached at pay.example.com
+team: ../teams/checkout.yaml
+description: Takes the card and says whether the payment went through. The checkout team speaks to it. Made up for the example.
