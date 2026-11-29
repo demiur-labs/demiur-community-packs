@@ -506,6 +506,142 @@
       }
     },
     {
+      "id": "interfaces-example",
+      "title": "Interfaces, a made-up example",
+      "description": "A made-up parcel carrier drawn with the interfaces pack, for a demonstration or to see the pack filled before a team writes its own: nine interfaces in each status, those that use them, two waivers, a page on moving from a deprecated API and four teams. It holds no description of an API, events or a data model, so its interfaces link none. No such organisation, system or team exists. It needs the interfaces pack, and comes with it.",
+      "kinds": [
+        "interface",
+        "consumer",
+        "waiver"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "interfaces/catalogue/booking-api-v1.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Booking API v1\nsummary: Books a parcel for collection and returns its number. Made up for the example.\nowner: ../../teams/parcels.yaml\naudience: partner\nstatus: deprecated\ndeprecated_on: 2026-10-01\nretires_on: 2027-03-31\nreplaced_by: booking-api-v2.yaml\nmigration: ../moving-on/from-booking-api-v1.md\n"
+        },
+        {
+          "path": "interfaces/catalogue/booking-api-v2.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Booking API v2\nsummary: Books a parcel for collection, returns its number and its label in one answer. Made up for the example.\nowner: ../../teams/parcels.yaml\naudience: partner\nstatus: published\n"
+        },
+        {
+          "path": "interfaces/catalogue/invoice-export.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Invoice export\nsummary: The month's invoices of a partner, as one file its accounts can read. Made up for the example.\nowner: ../../teams/billing.yaml\naudience: partner\nstatus: design\n"
+        },
+        {
+          "path": "interfaces/catalogue/label-files.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Label files\nsummary: >-\n  A folder where a depot's printers fetch each label as a file. Booking API v2 returns the label instead. Made up for the\n  example.\nowner: ../../teams/parcels.yaml\naudience: internal\nstatus: deprecated\ndeprecated_on: 2026-11-02\nretires_on: 2027-02-26\nreplaced_by: booking-api-v2.yaml\n"
+        },
+        {
+          "path": "interfaces/catalogue/parcel-events.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Parcel events\nsummary: An event each time a parcel is collected, scanned at a depot or delivered. Made up for the example.\nowner: ../../teams/tracking.yaml\naudience: internal\nstatus: published\n"
+        },
+        {
+          "path": "interfaces/catalogue/pickup-slots.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Pickup slots\nsummary: Lets a partner choose the hour a courier collects its parcels. Made up for the example.\nowner: ../../teams/partner-desk.yaml\naudience: partner\nstatus: design\n"
+        },
+        {
+          "path": "interfaces/catalogue/rates-api.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Rates API\nsummary: Gives the price of sending a parcel, from its size, its weight and where it goes. Made up for the example.\nowner: ../../teams/billing.yaml\naudience: partner\nstatus: published\n"
+        },
+        {
+          "path": "interfaces/catalogue/rates-sheet.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Rates sheet\nsummary: The prices, sent to partners as a spreadsheet each quarter. The Rates API replaced it. Made up for the example.\nowner: ../../teams/billing.yaml\naudience: partner\nstatus: retired\ndeprecated_on: 2025-10-01\nretires_on: 2026-03-31\nreplaced_by: rates-api.yaml\n"
+        },
+        {
+          "path": "interfaces/catalogue/tracking-api.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Tracking API\nsummary: Says where a parcel is, from its number, to anyone who holds it. Made up for the example.\nowner: ../../teams/tracking.yaml\naudience: public\nstatus: published\n"
+        },
+        {
+          "path": "interfaces/consumers/book-seller-on-invoices.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Book seller\ninterface: ../catalogue/invoice-export.yaml\nteam: ../../teams/partner-desk.yaml\nstatus: planned\n"
+        },
+        {
+          "path": "interfaces/consumers/book-seller-on-v1.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Book seller\ninterface: ../catalogue/booking-api-v1.yaml\nteam: ../../teams/partner-desk.yaml\nstatus: active\nsince: 2024-02-12\n"
+        },
+        {
+          "path": "interfaces/consumers/courier-app-on-v2.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Courier app\ninterface: ../catalogue/booking-api-v2.yaml\nteam: ../../teams/parcels.yaml\nstatus: active\nsince: 2026-08-03\n"
+        },
+        {
+          "path": "interfaces/consumers/customer-emails-on-events.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Customer emails\ninterface: ../catalogue/parcel-events.yaml\nteam: ../../teams/tracking.yaml\nstatus: planned\n"
+        },
+        {
+          "path": "interfaces/consumers/depot-printers-on-labels.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Depot printers\ninterface: ../catalogue/label-files.yaml\nteam: ../../teams/parcels.yaml\nstatus: moving\nsince: 2022-11-14\n"
+        },
+        {
+          "path": "interfaces/consumers/garden-shop-on-tracking.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Garden shop\ninterface: ../catalogue/tracking-api.yaml\nteam: ../../teams/partner-desk.yaml\nstatus: active\nsince: 2025-03-17\n"
+        },
+        {
+          "path": "interfaces/consumers/garden-shop-on-v1.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Garden shop\ninterface: ../catalogue/booking-api-v1.yaml\nteam: ../../teams/partner-desk.yaml\nstatus: moving\nsince: 2023-05-02\n"
+        },
+        {
+          "path": "interfaces/consumers/garden-shop-on-v2.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Garden shop\ninterface: ../catalogue/booking-api-v2.yaml\nteam: ../../teams/partner-desk.yaml\nstatus: planned\n"
+        },
+        {
+          "path": "interfaces/consumers/invoicing-on-events.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Invoicing\ninterface: ../catalogue/parcel-events.yaml\nteam: ../../teams/billing.yaml\nstatus: active\nsince: 2024-01-08\n"
+        },
+        {
+          "path": "interfaces/consumers/mobile-app-on-tracking.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Mobile app\ninterface: ../catalogue/tracking-api.yaml\nteam: ../../teams/tracking.yaml\nstatus: active\nsince: 2025-11-10\n"
+        },
+        {
+          "path": "interfaces/consumers/old-courier-app-on-events.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Old courier app\ninterface: ../catalogue/parcel-events.yaml\nteam: ../../teams/parcels.yaml\nstatus: stopped\nsince: 2023-02-06\n"
+        },
+        {
+          "path": "interfaces/consumers/our-web-site-on-tracking.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Our web site\ninterface: ../catalogue/tracking-api.yaml\nteam: ../../teams/tracking.yaml\nstatus: active\nsince: 2024-09-02\n"
+        },
+        {
+          "path": "interfaces/consumers/our-web-site-on-v2.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Our web site\ninterface: ../catalogue/booking-api-v2.yaml\nteam: ../../teams/parcels.yaml\nstatus: active\nsince: 2026-06-15\n"
+        },
+        {
+          "path": "interfaces/consumers/tracking-on-events.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Tracking store\ninterface: ../catalogue/parcel-events.yaml\nteam: ../../teams/tracking.yaml\nstatus: active\nsince: 2024-01-08\n"
+        },
+        {
+          "path": "interfaces/moving-on/from-booking-api-v1.md",
+          "text": "# Moving from Booking API v1\n\nMade up for the interfaces-example pack: no such organisation, system or team exists.\n\nBooking API v1 retires on 31 March 2027. Booking API v2 does what it does, and returns the parcel's label in the same answer.\n\n## What changes\n\n- A booking returns the label with the parcel's number: there is no second call to fetch it.\n- A parcel's size is given in centimetres, not as a letter.\n- The address is one field per line, not one block of text.\n\n## How to move\n\n1. Ask the partner desk for access to v2 on the test host, `test.example.com`.\n2. Book ten parcels there, and print their labels.\n3. Tell the partner desk the day you switch. Both versions answer until v1 retires.\n\n## Who to ask\n\nThe partner desk, at partner-desk@example.com.\n"
+        },
+        {
+          "path": "interfaces/waivers/booking-v1-has-no-examples.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\ntitle: v1 keeps no examples\ninterface: ../catalogue/booking-api-v1.yaml\nrule: Every operation has an example\nreason: >-\n  Booking API v1 retires at the end of March, and its partners are moving to v2. Examples are written for v2 alone. The waiver\n  ends with v1. Made up for the example.\nowner: ../../teams/parcels.yaml\nstarts_on: 2026-10-01\nexpires_on: 2027-03-31\n"
+        },
+        {
+          "path": "interfaces/waivers/tracking-errors.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\ntitle: Two error forms\ninterface: ../catalogue/tracking-api.yaml\nrule: Errors have one form\nreason: >-\n  Two operations of the Tracking API still answer an error in the old form, which the mobile app reads. The new form comes once\n  the app's next version is out. Made up for the example.\nowner: ../../teams/tracking.yaml\nstarts_on: 2026-11-02\nexpires_on: 2027-02-26\n"
+        },
+        {
+          "path": "teams/billing.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Billing\nemail: billing@example.com\nchannel: \"#billing\"\n"
+        },
+        {
+          "path": "teams/parcels.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Parcels\nemail: parcels@example.com\nchannel: \"#parcels\"\n"
+        },
+        {
+          "path": "teams/partner-desk.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Partner desk\nemail: partner-desk@example.com\nchannel: \"#partner-desk\"\n"
+        },
+        {
+          "path": "teams/tracking.yaml",
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Tracking\nemail: tracking@example.com\nchannel: \"#tracking\"\n"
+        }
+      ],
+      "needs": [
+        "interfaces"
+      ]
+    },
+    {
       "id": "inventory",
       "title": "Inventory",
       "description": "What the organisation runs and uses, kept as files: each application, its own or bought as a service, with who owns it, where it is in its life, what it depends on and the servers it runs on, drawn as a graph on the space's home, with the suppliers behind them, the domains the organisation holds and its certificates, each with the day it expires where a person renews it. It starts with two pages: what the inventory keeps, and how something comes and goes.",
