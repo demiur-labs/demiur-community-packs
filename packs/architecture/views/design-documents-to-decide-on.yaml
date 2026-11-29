@@ -1,0 +1,6 @@
+title: Design documents to decide on
+kind: design-document
+view: { type: timeline, start: decide_by, card: [owner, status] }
+filter: { status: [draft, in-review] }
+home: true
+rank: n
