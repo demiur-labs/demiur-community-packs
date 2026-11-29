@@ -1,0 +1,13 @@
+# Made up for the scoping-example pack: no such organisation, product, team or person exists.
+name: Scoping lead
+rank: f
+purpose: Runs the workshops, and writes up what each decides
+does:
+  - Plans each workshop, and invites those it needs
+  - Writes its minutes, and proposes what it decided
+decides:
+  - The order and the length of the workshops
+owes:
+  - Minutes within two days of a workshop
+people:
+  - ../../people/noor.yaml

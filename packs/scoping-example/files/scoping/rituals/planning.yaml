@@ -1,0 +1,10 @@
+# Made up for the scoping-example pack: no such organisation, product, team or person exists.
+name: Planning
+rank: f
+purpose: Choose the stories of the next iteration, and size them
+rhythm: each-iteration
+length: 1 hour
+leader: ../roles/product-owner.yaml
+attends:
+  - ../roles/developer.yaml
+  - ../roles/designer.yaml

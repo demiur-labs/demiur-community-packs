@@ -1,0 +1,15 @@
+# Made up for the scoping-example pack: no such organisation, product, team or person exists.
+name: Product owner
+rank: d
+purpose: Says what the product does next, and why
+does:
+  - Keeps the story map and the backlog in order
+  - Meets the people the product is for
+decides:
+  - What goes in each release
+  - When a story is ready
+owes:
+  - Answers to the team on the day
+  - A backlog ready a week ahead
+people:
+  - ../../people/sam.yaml

@@ -1,0 +1,8 @@
+# Made up for the scoping-example pack: no such organisation, product, team or person exists.
+title: Sold in three months
+rank: h
+measure: The share of used books sold within three months of being online.
+now: 1
+in_a_year: 5
+in_two_years: 7
+vision: ../../product/book-buy-back.md

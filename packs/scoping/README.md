@@ -20,6 +20,26 @@ what each decides is written here afterwards, as a draft those it concerns revie
   of working.
 - **A page:** How a scoping runs, a checklist from the first workshop to a team ready to start.
 
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../scoping-example/), the scoping of a product of a bookshop that
+no organisation runs, just begun. Adding that example to a space adds this pack with it, for a demonstration.
+
+The space's home. The product pack's vision comes first among its views, here the example's first draft:
+
+![The space's home, with the vision drawn as a canvas](../../previews/scoping/home.png)
+
+The workshops by status. The nine this pack writes are to plan; the example adds three of its own, held or planned before them:
+
+![The workshops, as a board by status](../../previews/scoping/workshops.png)
+
+The success criteria, each scored now, in a year and in two, and the way of working. The example's way of working is drawn
+before the one this pack writes, still empty:
+
+![The success criteria, as a table](../../previews/scoping/success-criteria.png)
+
+![The way of working, as a canvas](../../previews/scoping/way-of-working.png)
+
 ## What to do first
 
 1. Give each workshop a day, a length and who leads it, in How a scoping runs.

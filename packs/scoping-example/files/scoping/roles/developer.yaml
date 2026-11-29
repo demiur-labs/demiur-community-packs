@@ -1,0 +1,13 @@
+# Made up for the scoping-example pack: no such organisation, product, team or person exists.
+name: Developer
+rank: h
+purpose: Builds the product, and says what it costs
+does:
+  - Sizes the stories
+  - Draws the components with the architecture workshop
+decides:
+  - How a story is built, and when it is done
+owes:
+  - A size for each story before the planning
+people:
+  - ../../people/kim.yaml
