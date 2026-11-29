@@ -1,6 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Supplier
-description: A company you buy from, with who to call and when the contract ends.
+description: >-
+  A company you buy from, with who to call, and when its contract ends where the space keeps no contracts: with the contracts
+  pack, each contract holds its own dates.
 x-studio:
   plural: Suppliers
   icon: tag
@@ -32,6 +34,9 @@ properties:
     type: string
     format: date
     title: Contract ends
+    description: >-
+      For a space that keeps no contracts. Where it keeps them, leave it empty: each contract says when it ends, and the date to
+      decide by.
   notes:
     type: string
     title: Notes
