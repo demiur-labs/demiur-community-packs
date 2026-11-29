@@ -13,7 +13,7 @@ x-studio:
   ready:
     - atLeast: { field: people, count: 1 }
   views:
-    - { type: gallery, summary: purpose, card: [people] }
+    - { type: gallery, summary: purpose }
     - { type: canvas, areas: [purpose, does, decides, owes, people], grid: 3 }
     - type: table
 type: object
