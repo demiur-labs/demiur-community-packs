@@ -1,7 +1,8 @@
 # Product
 
 A product kept as files: what it is for and for whom, a story map of what people do with it, the stories behind each feature, the
-releases that carry them, and what the team risks, decides and does not know yet.
+releases that carry them, the experiments that test what the team believes, and what the team risks, decides and does not know
+yet.
 
 ## Who it is for
 
@@ -9,16 +10,18 @@ A team that decides what a product does next, and whoever needs to read why: the
 
 ## What it adds
 
-- **Kinds:** Vision, Persona, Activity, Feature, Story and Release, with Risk, Decision and Question, which belong to no pack, and
-  the Team that owns a record. A feature added by its name starts as an idea, a story as a draft and a question as open, unless
-  another status is chosen with the name.
-- **Views, each on the space's home:** the vision as a canvas, the story map of features by activity and release, the matrix of
-  risks, and the questions still open.
-- **Records to rename:** an empty vision, three activities and two releases.
-- **A page:** From an idea to a release, a checklist to follow or to change.
-- **An agent plugin, `product`:** two skills a coding agent of the team may follow. Draft a story writes one story for a feature
-  and a persona, with the status draft. What is not ready lists the records that miss what their kind expects, and changes
-  nothing. The Studio runs neither.
+- **Kinds:** Vision, Persona, Activity, Feature, Story, Release, Iteration and Experiment, with Risk, Decision and Question,
+  which belong to no pack, and the Team that owns a record. A feature added by its name starts as an idea, a story as a draft,
+  an experiment as planned and a question as open, unless another status is chosen with the name.
+- **Views, each on the space's home:** the vision as a canvas, the story map of features by activity and release, the releases
+  on a roadmap, the matrix of risks, the experiments planned or running on a timeline, and the questions still open.
+- **Records to rename:** an empty vision, three activities, two releases, and a first experiment with the six parts every
+  experiment has.
+- **Pages:** From an idea to a release and How an experiment is run, each a checklist to follow or to change.
+- **An agent plugin, `product`:** three skills a coding agent of the team may follow. Draft a story writes one story for a
+  feature and a persona, with the status draft. Draft an experiment writes one experiment with the status planned and its six
+  parts, from a belief a person wants to test, and leaves its result to them. What is not ready lists the records that miss what
+  their kind expects, and changes nothing. The Studio runs none of them.
 
 ## What to do first
 
@@ -26,9 +29,19 @@ A team that decides what a product does next, and whoever needs to read why: the
 2. Rename the three activities to what people do with the product, from left to right, and the two releases.
 3. Record one persona, then three features under the activities, each with a priority, a size and a release.
 
+## The parts of an experiment
+
+An experiment is worth what was settled before it ran: what is measured, the result that would say the belief is wrong, and
+what the team does on each result. The first two are properties, and an experiment is not ready without them. The rest is in
+its six parts, the same in every experiment. A record added by its name starts with an empty page, as the Studio writes it
+today: the parts are in the first experiment, in How an experiment is run, and in the skill Draft an experiment. Copy them from
+there.
+
 ## What it does not do
 
 - It draws what the records say: it reads no code, no issue and no running product, and a status is what a person set.
 - It sizes nothing: a feature's size and a story's points are the team's to give.
+- It runs no experiment and reads no analytics: a result is what someone wrote, as numbers across people, never what one
+  person did.
 - It says what is filled, what is linked and what is missing, never that a product is good or a release on time.
 - Its skills accept nothing on the team's behalf: a story stays a draft until a person says it is ready.
