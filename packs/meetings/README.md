@@ -1,0 +1,56 @@
+# Meetings
+
+The minutes of the groups that decide for the organisation, such as a board, a committee or a steering group, kept as pages
+anyone allowed may read: when each group met, whether enough of its members took part, what it decided and what it asked of
+whom.
+
+## Who it is for
+
+Whoever keeps the minutes of a group that decides, the members of that group, and whoever asks later what was decided and
+when: a new member, a manager, an auditor, an investor. Each set of minutes has the same parts, so that a decision is found again
+without reading every meeting.
+
+## What it adds
+
+- **Kinds it shares, made for it:** Meeting, a page drawn as a board by status. A meeting added by its name starts as planned,
+  unless another status is chosen with the name; its quorum starts empty, and the meeting is not ready without it.
+- **Kinds it shares:** the Decision a meeting takes, which starts as proposed, and the Action it asks of a team, which starts as
+  open, with the Team each group is.
+- **Views, each on the space's home:** the meetings by date, on a timeline, and the minutes still to approve, by group.
+- **A record to rename:** a first meeting, with the six parts every set of minutes has.
+- **A page:** How a meeting is minuted, with a table of the groups that decide here, the rules minutes keep to, and a checklist
+  from the agenda to approved minutes.
+- **An agent plugin, `meetings`:** two skills a coding agent of the organisation may follow. Write up the minutes writes one
+  meeting with its six parts from the agenda and a person's notes, and proposes each decision and each thing asked as records;
+  it never writes the minutes as approved. What the minutes leave open lists minutes not approved, a meeting without its quorum
+  that names decisions, a decision of approved minutes still proposed, an action past its day and a next meeting that did not
+  come, and changes nothing. The Studio runs neither.
+
+## What to do first
+
+1. Record each group that decides as a team of the space, and fill in the table of How a meeting is minuted: what each decides,
+   who sits on it by role, how often it meets, how it decides and its quorum.
+2. Rename the first meeting to the next meeting of the group that decides the most, and write its agenda.
+3. After it, write up its minutes, and propose them to its members.
+
+## The parts of the minutes
+
+Minutes are worth their parts: the same six headings each time, from who took part to the next meeting. A record added by its
+name starts with an empty page, as the Studio writes it today: the parts do not come with it. They are in the first meeting, in
+How a meeting is minuted, and in the skill Write up the minutes. Copy them from there. A page that lacks a part is not told
+apart from one that has it: what makes a record ready reads its properties alone.
+
+## Beside other packs
+
+- **Operations:** a post-mortem and an exercise name actions too. Its view of the actions to do, by team, lists those of the
+  meetings as well, where a space holds both.
+- **Product and Architecture:** a decision of a meeting is a decision of the space, as one a design document or a team takes:
+  each is found in the same folder.
+
+## What it does not do
+
+- It schedules nothing, invites nobody and sends no minutes: a meeting is what someone recorded.
+- It counts no vote and works out no quorum: whether the quorum was reached is what someone wrote.
+- It does not say what a law or the organisation's statutes ask of its minutes, nor whether a decision binds the organisation.
+- It is no place for minutes not everyone who reads the space may read: the history of a space keeps what was once written.
+- It says what is filled, what is linked and what is missing, never that the minutes are complete or a meeting valid.
