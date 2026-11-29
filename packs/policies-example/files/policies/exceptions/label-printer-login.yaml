@@ -1,0 +1,9 @@
+# Made up for the policies-example pack: no such organisation, team or person exists.
+title: Shared login
+policy: ../password-manager.md
+for_whom: The workshop's label printer
+reason: >-
+  The label printer takes one password, shared by the workshop. It is replaced in January.
+owner: ../../teams/workshop.yaml
+starts_on: 2026-10-01
+expires_on: 2027-01-31

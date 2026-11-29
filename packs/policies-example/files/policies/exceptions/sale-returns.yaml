@@ -1,0 +1,9 @@
+# Made up for the policies-example pack: no such organisation, team or person exists.
+title: Sale returns
+policy: ../returns.md
+for_whom: Orders of the November sale
+reason: >-
+  Many of these are gifts. They may be returned within 60 days of delivery, not 30.
+owner: ../../teams/sales.yaml
+starts_on: 2026-11-20
+expires_on: 2027-01-31
