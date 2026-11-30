@@ -51,7 +51,8 @@ run a command, reach an address or change something outside this repository, say
 
 1. Keep a pull request to one kind, one pack, or one change across the library.
 2. Follow the files you change: the profile of [What a kind file holds](README.md#what-a-kind-file-holds) for a kind, an existing
-   pack for a pack. Give each kind a `title`, a `description` that says when to use it, and a `title` for each field.
+   pack for a pack. Give each kind a `title`, a `description` that says when to use it, and a `title` for each field. Name a
+   field as [Naming a kind's fields](CONTRIBUTING.md#naming-a-kinds-fields) says.
 3. Write as the files here are written: English, plain words, short sentences, the present tense, no word that sells. Prose is
    wrapped at 130 characters; YAML is indented by two spaces. [`.editorconfig`](.editorconfig) holds both.
 4. Run the commands of [Before you open a pull request](CONTRIBUTING.md#before-you-open-a-pull-request). They catch what breaks a

@@ -20,6 +20,28 @@ the kinds of `packs/*/kinds/` included.
 A kind of `kinds/` may be added to a space alone, and any pack may name it. A kind that one pack alone needs goes in that pack's
 own `kinds/` folder instead.
 
+## Naming a kind's fields
+
+A field's name is what a skill reads, and what a person meets again on every kind. Give an idea the name the library already
+gives it, so that one idea has one name:
+
+- `title` names a record that is a document or an event, `name` a record that is a thing.
+- `owner` is the team that answers for a record, as a relation to a Team. A team in another role is named after that role:
+  `reviewers`, `approved_by`, `holder_team`. Where a kind must name the person who answers for it, as Agent does, the field's
+  description says so.
+- `status` is a choice, required, in the order a record lives: before it is in use, in use, leaving, gone. Its first choice is
+  where a record added by its name starts. A kind whose first choice would claim what nobody said leaves it optional, as Agent,
+  Component, Consumer and Interface do.
+- A date says what it is by its ending: `_on` for the day something happens or happened (`held_on`, `starts_on`, `expires_on`),
+  `_by` for the day by which something must be done (`decide_by`, `review_by`), `_since` for the day a state began
+  (`in_force_since`), and `next_` before an activity that comes back (`next_review`, `next_try`).
+- `replaces` is on the new record, and names the record it replaces. The old record's page lists what replaces it.
+
+Some older kinds still differ: Release's and Iteration's `starts` and `ends`, Question's and Risk's `due`, Server's
+`commissioned`, `decommissioned` and `support_ends`, Supplier's `contract_ends`, Consumer's `since`, Component's `team`, and
+Interface's and Policy's `replaced_by`. A change to one of them renames the field in its kind, its views and its pack's files and
+skills together, and says in its pull request what a space that has it already would change by hand.
+
 ## Proposing a pack
 
 Add a folder to `packs/`, named after the pack:
