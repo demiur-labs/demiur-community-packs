@@ -19,10 +19,10 @@ x-studio:
     - filled: next_review
   views:
     - { type: matrix, x: autonomy, y: risk_class, levels: [10, 15], card: [owner] }
-    - { type: board, group: autonomy, card: [owner, risk_class] }
-    - { type: board, group: risk_class, card: [owner, autonomy] }
+    - { type: board, title: By autonomy, group: autonomy, card: [owner, risk_class] }
+    - { type: board, title: By risk class, group: risk_class, card: [owner, autonomy] }
     - { type: timeline, start: next_review, card: [owner, risk_class] }
-    - { type: board, group: status, sum: monthly_cost, card: [owner] }
+    - { type: board, title: Cost by status, group: status, sum: monthly_cost, card: [owner] }
     - type: table
 type: object
 required: [name]

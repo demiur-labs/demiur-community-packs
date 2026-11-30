@@ -16,8 +16,8 @@ x-studio:
     - filled: tested_on
     - pointedBy: { kind: agent, field: guardrails }
   views:
-    - { type: board, group: mode, card: [layer, owner] }
-    - { type: board, group: layer, card: [mode] }
+    - { type: board, title: By mode, group: mode, card: [layer, owner] }
+    - { type: board, title: By layer, group: layer, card: [mode] }
     - type: table
 type: object
 required: [name]
