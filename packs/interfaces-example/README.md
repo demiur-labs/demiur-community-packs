@@ -24,8 +24,8 @@ a team keeps: its records would sit among the team's own.
 - **A page,** Moving from Booking API v1, which the deprecated API links as how to move.
 - **Four teams,** Parcels, Tracking, Partner desk and Billing, that own the interfaces and are told before one changes.
 
-Each record says that it is made up, on its first line, and the page under its title. The two pages of the interfaces pack stay
-as that pack writes them. The space's library lists the kinds this example fills a second time, under its own title, beside the
+Each record says that it is made up, on its first line, and the page under its title. The pages of the interfaces pack stay as
+that pack writes them. The space's library lists the kinds this example fills a second time, under its own title, beside the
 interfaces pack.
 
 ## What it lacks

@@ -18,6 +18,8 @@ who it reaches.
   way out.
 - **Pages:** How an interface changes, a checklist to follow or to change, and What we ask of an interface, the team's own rules,
   to fill in.
+- **A page to start with:** Start with the interfaces, at `start-here/interfaces.md`: the steps of What to do first, below, as a
+  checklist with links, and how an interface lives, drawn as a diagram.
 - **An agent plugin, `interfaces`:** two skills a coding agent of the team may follow. Catalogue an interface drafts a record
   from a description the space holds, and leaves its owner, its audience and its status to a person. Who a change reaches lists
   the interfaces a change touches, the consumers that declared using them and the teams to tell, and changes nothing. The Studio

@@ -59,7 +59,10 @@ Add a folder to `packs/`, named after the pack:
   ranked next. A space that holds several packs names every view on its home; a pack's other views stay in its section of the
   space's library, a click away.
 - `files/`: what it starts a space with, at the same paths in the space. Each file is a record of one of the pack's kinds, which
-  reads with no problem, or a page of Markdown.
+  reads with no problem, or a page of Markdown. Among them, `start-here/<id>.md`, named after the pack: the steps of its README's
+  What to do first, as a task list that links the records and pages they name, and how its main kind moves through its statuses,
+  as a Mermaid state diagram. A page that sits directly in the folder of a kind of pages is read as a record of that kind: keep
+  the pack's other pages in a folder of their own, such as `how-we-work/`.
 - `plugins/<name>/`, one at most: an agent plugin, with its `plugin.json`, files at its top such as a README, and its skills.
 
 A pack names, or leans on, every kind it holds. [`packs/architecture/`](packs/architecture/) holds each of these.

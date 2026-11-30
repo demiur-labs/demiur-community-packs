@@ -19,6 +19,8 @@ for the work, whoever builds it, and whoever reviews it.
 - **Records to rename:** two milestones.
 - **Pages:** From a requirement to the published version, a checklist to follow or to change, and What done means, the team's
   own list.
+- **A page to start with:** Start with spec-driven development, at `start-here/spec-driven.md`: the steps of What to do first,
+  below, as a checklist with links, and how a requirement lives, drawn as a diagram.
 - **An agent plugin, `spec-driven`:** two skills a coding agent of the team may follow. Implement a requirement builds one
   requirement in a change of its own, test first, lists the files that prove it, and leaves it doing for a person to set done.
   What is not proven lists the requirements that say done with nothing that proves them, and changes nothing. The Studio runs

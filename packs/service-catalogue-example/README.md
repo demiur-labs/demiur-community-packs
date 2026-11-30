@@ -26,9 +26,9 @@ a space a team keeps: its records would sit among the team's own.
 - **Six teams:** Infrastructure, Data team and Service desk, which own the services; Reservations, Restaurants and Finance office,
   which hold their levels.
 
-Each record says that it is made up, on its first line, and each service under its title. The two pages of the service-catalogue
-pack stay as that pack writes them. The space's library lists the kinds this example fills a second time, under its own title,
-beside the service-catalogue pack.
+Each record says that it is made up, on its first line, and each service under its title. The pages of the service-catalogue pack
+stay as that pack writes them. The space's library lists the kinds this example fills a second time, under its own title, beside
+the service-catalogue pack.
 
 ## Taking it out
 

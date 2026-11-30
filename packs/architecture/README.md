@@ -21,6 +21,8 @@ A team that builds or integrates a system, and whoever reviews what a change to 
   Development, Test and Production, in that order.
 - **Pages:** Context and scope, Constraints, How a decision is taken, How a design is reviewed, and How the code is built and
   tested, each to fill in or to change.
+- **A page to start with:** Start with the architecture, at `start-here/architecture.md`: the steps of What to do first, below, as
+  a checklist with links, and how a design document lives, drawn as a diagram.
 - **An agent plugin, `architecture`:** three skills a coding agent of the team may follow. Draft a decision writes a record of a
   decision with the status proposed, from a question and its options. Draft a design document writes one with the status draft
   and its seven parts, from what a person says of a change, and leaves the choice to them. What a proposal touches lists the

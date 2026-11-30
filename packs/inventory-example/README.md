@@ -25,8 +25,8 @@ a team keeps: its records would sit among the team's own.
 - **Five suppliers,** behind the applications bought as a service, the servers and the domain.
 - **Four teams,** Online, Warehouse, Finance and IT desk, that own the records.
 
-Each record says that it is made up, on its first line. The two pages of the inventory pack stay as that pack writes them. The
-space's library lists the kinds this example fills a second time, under its own title, beside the inventory pack.
+Each record says that it is made up, on its first line. The pages of the inventory pack stay as that pack writes them. The space's
+library lists the kinds this example fills a second time, under its own title, beside the inventory pack.
 
 ## Taking it out
 
