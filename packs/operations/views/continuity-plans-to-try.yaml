@@ -2,5 +2,4 @@ title: Continuity plans to try
 kind: continuity-plan
 view: { type: timeline, start: next_try, card: [owner, longest_wait] }
 filter: { status: [draft, in-force] }
-home: true
 rank: s

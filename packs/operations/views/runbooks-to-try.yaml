@@ -2,5 +2,4 @@ title: Runbooks to try
 kind: runbook
 view: { type: timeline, start: next_try, card: [owner, status] }
 filter: { status: [draft, in-use] }
-home: true
 rank: p

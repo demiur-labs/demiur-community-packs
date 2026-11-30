@@ -23,9 +23,9 @@ as every other of its kind, so that a reader who did not write it finds what the
 - **Kinds it shares:** the Application an incident stops or a runbook acts on, with the kinds an application names: the Server
   it runs on, with its Location, and the Supplier it is bought from, with the Person to call there; and the Team that owns each
   record. A space that has the inventory has them already.
-- **Views:** on the space's home, the incidents not closed, by severity; the post-mortems to publish, on a timeline of the days
-  each is due; the runbooks to try, on a timeline of their next try; the changes ahead, on a timeline of their days; the
-  continuity plans to try, on a timeline of their next try; and the actions to do, by team.
+- **Views:** on the space's home, the incidents not closed, by severity, and the post-mortems to publish, on a timeline of the
+  days each is due; in the library alone, the runbooks to try, on a timeline of their next try; the changes ahead, on a timeline
+  of their days; the continuity plans to try, on a timeline of their next try; and the actions to do, by team.
 - **Records to rename:** a first runbook, post-mortem, exercise, change and continuity plan, each with the parts every page of its
   kind has, to fill in.
 - **Pages:** How an incident is run, How a post-mortem is held, What a runbook holds, How a change is made and How continuity is

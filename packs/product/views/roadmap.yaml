@@ -7,5 +7,4 @@ view:
   card: [horizon, win]
   under: { kind: feature, field: release }
   bands: { kind: iteration, start: starts, end: ends }
-home: true
 rank: k
