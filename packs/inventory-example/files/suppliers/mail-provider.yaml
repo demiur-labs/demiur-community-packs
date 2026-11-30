@@ -1,5 +1,6 @@
 # Made up for the inventory-example pack: no such organisation, system or team exists.
 name: Mail provider
+status: current
 provides: Email and calendars for every person, as a service.
 owner: ../teams/it-desk.yaml
 contract_ends: 2027-01-31

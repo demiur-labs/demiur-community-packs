@@ -1,5 +1,6 @@
 # Made up for the operations-example pack: no such organisation, system or team exists.
 name: Cloud host
+status: current
 provides: The machines and the database service that the shop, the orders and the picking app run on.
 website: https://cloud.example.com
 owner: ../teams/hosting.yaml

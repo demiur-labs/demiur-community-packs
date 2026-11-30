@@ -1,5 +1,6 @@
 # Made up for the contracts-example pack: no such organisation, system or team exists.
 name: Till maker
+status: current
 provides: The software of the shops' tills.
 owner: ../teams/shops.yaml
 notes: Made up for the example.

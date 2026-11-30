@@ -1,5 +1,6 @@
 # Made up for the inventory-example pack: no such organisation, system or team exists.
 name: Accounts vendor
+status: current
 provides: The accounting software, as a service.
 owner: ../teams/finance.yaml
 contract_ends: 2027-12-31

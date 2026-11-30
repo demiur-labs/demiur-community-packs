@@ -6,7 +6,8 @@ a draft and proposed like any other change, so that who asked, who agreed, and w
 
 ## Before it goes live
 
-- [ ] Record it as an application with the status "planned", the team that owns it and what it does.
+- [ ] Record it with the status "planned": an application with the team that owns it and what it does, a server with the team
+      that answers for it and its environment.
 - [ ] Give it its tier, the applications it depends on, and the servers it runs on or the supplier it is bought from.
 - [ ] Record the domains and the certificates it needs, each with the team that renews it.
 
@@ -31,7 +32,8 @@ a draft and proposed like any other change, so that who asked, who agreed, and w
 ## Once it has stopped
 
 - [ ] Set its status to "retired". Its record stays: it says what ran, and what it depended on.
-- [ ] For a server, set the day it was decommissioned.
+- [ ] For a server, set the day it was decommissioned, beside its status.
+- [ ] Where a supplier now provides nothing the organisation uses, set its status to "former".
 - [ ] Let go of the domains it alone led to, or say in their records why they are kept.
 
 What makes a record ready is said by its kind, in the kind's own file. Change it there where the organisation's rule differs, and

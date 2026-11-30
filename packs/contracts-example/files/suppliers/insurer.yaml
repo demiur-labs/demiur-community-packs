@@ -1,5 +1,6 @@
 # Made up for the contracts-example pack: no such organisation, system or team exists.
 name: Insurer
+status: current
 provides: The insurance of the four shops and the kitchen.
 owner: ../teams/office.yaml
 notes: Made up for the example.

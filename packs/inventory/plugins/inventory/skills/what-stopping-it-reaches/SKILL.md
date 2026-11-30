@@ -25,7 +25,8 @@ changes nothing.
      `registrar` or `zone_served_by`.
 3. From each application found, go on: the applications that list it under `depends_on`, and so on, until none is left. Count
    each record once, and keep how it was reached: "depends on it", or "depends on" what was reached before.
-4. Leave out the applications whose `status` is `retired`, and go no further from them. Say how many you left out.
+4. Leave out the applications and the servers whose `status` is `retired`, and go no further from them. Say how many you left
+   out.
 5. Read the other files of `.demiur/kinds/` for a field that relates to one of these kinds, as a contract that names a supplier,
    and list the records that name what you found.
 
@@ -35,8 +36,8 @@ First the record asked about: its name, its file and its owner. Then each record
 status, its tier and its owner, and the field that links it. Then the teams to tell, each once, those that own a critical
 application first.
 
-Then what you could not tell: a relation that leads to no file, a record with no owner, an application that is live and depends
-on one that is retiring or retired. A dependency nobody recorded is not in the inventory: say that the list holds only what was
-recorded.
+Then what you could not tell: a relation that leads to no file, a record with no owner, an application that is live and depends on
+one that is retiring or retired, runs on a server that is, or is bought from a supplier that is leaving or former. A dependency
+nobody recorded is not in the inventory: say that the list holds only what was recorded.
 
 Say what the records say depends on it. Never say that stopping it is safe, or that nothing else depends on it: a person decides.
