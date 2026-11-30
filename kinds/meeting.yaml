@@ -94,3 +94,4 @@ properties:
     type: string
     format: date
     title: Next meeting
+    description: The day of the next meeting, once it is set.

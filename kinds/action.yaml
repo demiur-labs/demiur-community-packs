@@ -39,10 +39,12 @@ properties:
     type: string
     format: date
     title: Due on
+    description: The day the team said it would be done by.
   done_on:
     type: string
     format: date
     title: Done on
+    description: The day it was done, or dropped.
   details:
     type: string
     title: Details

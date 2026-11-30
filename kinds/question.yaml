@@ -24,17 +24,21 @@ properties:
   status:
     type: string
     title: Status
+    description: Open until it is answered, answered once the team knows, dropped once it no longer needs an answer.
     enum: [open, answered, dropped]
   owner:
     type: string
     title: Owner
+    description: The team that finds the answer.
     x-kind: team
   due:
     type: string
     format: date
     title: Due
+    description: The day by which the team needs to know.
   answer:
     type: string
     title: Answer
+    description: What the team found, in a sentence or two, once it is answered.
     x-studio:
       long: true

@@ -30,9 +30,11 @@ properties:
   segment:
     type: string
     title: Segment
+    description: The group of people they stand for.
   job:
     type: string
     title: What they do
+    description: Their work, or the part of their day the product serves.
   context:
     type: string
     title: Their context
@@ -42,14 +44,17 @@ properties:
   uses:
     type: array
     title: What they use it for
+    description: What they would use the product for, one use a line.
     items: { type: string }
   goals:
     type: array
     title: Goals
+    description: What they want to get done, one goal a line.
     items: { type: string }
   frustrations:
     type: array
     title: Frustrations
+    description: What gets in their way today, one a line.
     items: { type: string }
   influences:
     type: array

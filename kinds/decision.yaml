@@ -20,28 +20,35 @@ properties:
   status:
     type: string
     title: Status
+    description: Proposed until it is decided, accepted or rejected once it is, replaced once a later decision takes its place.
     enum: [proposed, accepted, rejected, replaced]
   decided_on:
     type: string
     format: date
     title: Decided on
+    description: The day it was accepted or rejected.
   owner:
     type: string
     title: Owner
+    description: The team that took it, and that would take it again.
     x-kind: team
   context:
     type: string
     title: Context
+    description: >-
+      Why a decision was needed: the problem, what limited the choice, and the options that were weighed.
     x-studio:
       long: true
   decision:
     type: string
     title: What was decided
+    description: What was decided, in a sentence or two, and what follows from it.
     x-studio:
       long: true
   replaces:
     type: array
     title: Replaces
+    description: The earlier decisions this one takes the place of. Set each of them to replaced.
     items:
       type: string
       x-kind: decision

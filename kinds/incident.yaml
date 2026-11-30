@@ -55,6 +55,7 @@ properties:
     type: string
     format: date
     title: Resolved on
+    description: The day what stopped or did less worked as before.
   owner:
     type: string
     title: Owner

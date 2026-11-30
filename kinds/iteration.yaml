@@ -31,13 +31,16 @@ properties:
     type: string
     format: date
     title: Starts
+    description: Its first day.
   ends:
     type: string
     format: date
     title: Ends
+    description: Its last day, when the team shows what it made.
   goal:
     type: string
     title: Goal
+    description: What the team means to have done by its end, in one sentence.
     x-studio:
       long: true
   capacity:

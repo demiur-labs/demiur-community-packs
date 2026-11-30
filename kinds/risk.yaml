@@ -37,11 +37,13 @@ properties:
   likelihood:
     type: integer
     title: Likelihood
+    description: How likely it is to happen, from 1, hardly ever, to 5, almost certainly.
     minimum: 1
     maximum: 5
   impact:
     type: integer
     title: Impact
+    description: How bad it would be, from 1, barely felt, to 5, the work stops.
     minimum: 1
     maximum: 5
   roam:
@@ -52,18 +54,22 @@ properties:
   owner:
     type: string
     title: Owner
+    description: The team that watches it and acts on it.
     x-kind: team
   due:
     type: string
     format: date
     title: Due
+    description: The day by which the response is in place, or the risk is read again.
   description:
     type: string
     title: Description
+    description: What could happen, and what would follow.
     x-studio:
       long: true
   response:
     type: string
     title: Response
+    description: What the team does about it, and what it leaves as it is.
     x-studio:
       long: true

@@ -16,11 +16,14 @@ properties:
   role:
     type: string
     title: Role
+    description: What they do, as the organisation names it.
   team:
     type: string
     title: Team
+    description: The team they belong to.
     x-kind: team
   email:
     type: string
     format: email
     title: Email
+    description: Their work address. Never a private one.

@@ -6,9 +6,12 @@ properties:
   site:
     type: string
     title: Site
+    description: The building or the data centre, by its name.
   room:
     type: string
     title: Room or rack
+    description: The room, or the rack in it.
   country:
     type: string
     title: Country
+    description: The country the site is in.
