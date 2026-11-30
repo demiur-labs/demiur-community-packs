@@ -7,6 +7,10 @@ x-studio:
   folder: decisions
   title: title
   columns: [status, decided_on, owner]
+  ready:
+    - filled: owner
+    - filled: context
+    - filled: decision
   views:
     - type: table
     - { type: timeline, start: decided_on, card: [status] }

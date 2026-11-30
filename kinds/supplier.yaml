@@ -9,6 +9,9 @@ x-studio:
   folder: suppliers
   title: name
   columns: [provides, contract_ends, owner]
+  ready:
+    - filled: owner
+    - filled: provides
 type: object
 required: [name]
 properties:
