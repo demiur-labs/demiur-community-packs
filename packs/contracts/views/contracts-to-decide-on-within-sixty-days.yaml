@@ -1,0 +1,6 @@
+title: Contracts to decide on within sixty days
+kind: contract
+view: { type: table }
+filter:
+  status: [in-force]
+  decide_by: { within: P60D }
