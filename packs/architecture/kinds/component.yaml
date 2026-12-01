@@ -25,14 +25,22 @@ properties:
   type:
     type: string
     title: Type
-    enum: [system, container, component, external]
+    oneOf:
+      - { const: system, title: System }
+      - { const: container, title: Container }
+      - { const: component, title: Component }
+      - { const: external, title: External }
   status:
     type: string
     title: Status
     description: >-
       Planned while it is aimed at and not there yet, live while it is there, retiring once it has a day to go, retired once it
       has gone. Today is what is live or retiring; the target is what is live or planned.
-    enum: [planned, live, retiring, retired]
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: live, title: Live }
+      - { const: retiring, title: Retiring }
+      - { const: retired, title: Retired }
   technology:
     type: string
     title: Technology

@@ -33,16 +33,26 @@ properties:
     type: string
     title: Type
     description: Functional for something the product does, quality for how well it must do it.
-    enum: [functional, quality]
+    oneOf:
+      - { const: functional, title: Functional }
+      - { const: quality, title: Quality }
   priority:
     type: string
     title: Priority
-    enum: [must, should, could]
+    oneOf:
+      - { const: must, title: Must }
+      - { const: should, title: Should }
+      - { const: could, title: Could }
   status:
     type: string
     title: Status
     description: Proposed until the team agrees to build it, then planned, doing, and done once what proves it is listed.
-    enum: [proposed, planned, doing, done, dropped]
+    oneOf:
+      - { const: proposed, title: Proposed }
+      - { const: planned, title: Planned }
+      - { const: doing, title: Doing }
+      - { const: done, title: Done }
+      - { const: dropped, title: Dropped }
   milestone:
     type: string
     title: Milestone

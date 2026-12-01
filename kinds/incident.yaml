@@ -35,12 +35,20 @@ properties:
     description: >-
       Open while it goes on, mitigated once its effect is stopped or worked around, resolved once what made it happen is repaired,
       closed once what follows from it is recorded.
-    enum: [open, mitigated, resolved, closed]
+    oneOf:
+      - { const: open, title: Open }
+      - { const: mitigated, title: Mitigated }
+      - { const: resolved, title: Resolved }
+      - { const: closed, title: Closed }
   severity:
     type: string
     title: Severity
     description: How much it hurt, or could have, as the space's own page on incidents says each level means.
-    enum: [minor, significant, major, critical]
+    oneOf:
+      - { const: minor, title: Minor }
+      - { const: significant, title: Significant }
+      - { const: major, title: Major }
+      - { const: critical, title: Critical }
   started_on:
     type: string
     format: date
@@ -72,4 +80,7 @@ properties:
     type: string
     title: Reached
     description: Whether it stayed inside the organisation, reached customers or others outside, or exposed data.
-    enum: [internal, external, data-exposed]
+    oneOf:
+      - { const: internal, title: Internal }
+      - { const: external, title: External }
+      - { const: data-exposed, title: Data exposed }

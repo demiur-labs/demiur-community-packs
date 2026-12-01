@@ -48,7 +48,9 @@ properties:
     type: string
     title: Renewal
     description: Automatic where the registrar renews it by itself, by hand where a person must.
-    enum: [automatic, by-hand]
+    oneOf:
+      - { const: automatic, title: Automatic }
+      - { const: by-hand, title: By hand }
   applications:
     type: array
     title: Leads to

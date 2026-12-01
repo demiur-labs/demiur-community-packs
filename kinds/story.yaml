@@ -65,4 +65,8 @@ properties:
     title: Status
     description: >-
       A draft until the team understands it, ready once it can be started, then doing, and done once each line of Done when holds.
-    enum: [draft, ready, doing, done]
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: ready, title: Ready }
+      - { const: doing, title: Doing }
+      - { const: done, title: Done }

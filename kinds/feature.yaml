@@ -43,7 +43,10 @@ properties:
     description: >-
       How much its release needs it. Must for what the release cannot do without, should for what it is poorer without, could for
       what can wait.
-    enum: [must, should, could]
+    oneOf:
+      - { const: must, title: Must }
+      - { const: should, title: Should }
+      - { const: could, title: Could }
   size:
     type: string
     title: Size
@@ -55,7 +58,13 @@ properties:
     description: >-
       An idea until it is planned, then building, shipped once people can use it, measured once the team knows what it changed,
       retired once it is taken out.
-    enum: [idea, planned, building, shipped, measured, retired]
+    oneOf:
+      - { const: idea, title: Idea }
+      - { const: planned, title: Planned }
+      - { const: building, title: Building }
+      - { const: shipped, title: Shipped }
+      - { const: measured, title: Measured }
+      - { const: retired, title: Retired }
   owner:
     type: string
     title: Owner

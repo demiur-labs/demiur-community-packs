@@ -50,7 +50,11 @@ properties:
     description: >-
       Planned until it starts, running while it collects its result, done once the result is read, stopped where it ends before
       its day and the page says why.
-    enum: [planned, running, done, stopped]
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: running, title: Running }
+      - { const: done, title: Done }
+      - { const: stopped, title: Stopped }
   owner:
     type: string
     title: Owner
@@ -80,7 +84,10 @@ properties:
     title: Outcome
     description: >-
       Whether the result kept the belief, said it was wrong, or said neither. Empty until it is done.
-    enum: [kept, wrong, inconclusive]
+    oneOf:
+      - { const: kept, title: Kept }
+      - { const: wrong, title: Wrong }
+      - { const: inconclusive, title: Inconclusive }
   features:
     type: array
     title: Features

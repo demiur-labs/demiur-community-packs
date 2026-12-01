@@ -36,6 +36,9 @@ gives it, so that one idea has one name:
   `_by` for the day by which something must be done (`decide_by`, `review_by`), `_since` for the day a state began
   (`in_force_since`), and `next_` before an activity that comes back (`next_review`, `next_try`).
 - `replaces` is on the new record, and names the record it replaces. The old record's page lists what replaces it.
+- A choice's `const` is what a record, a view's filter and a skill keep: lowercase words joined by hyphens, as `in-force`. Its
+  `title` is what a person reads: the same words, the first capitalised, as `In force`. A field whose values are codes already
+  read as words, as sizes `S`, `M` and `L`, keeps its `enum`.
 
 Some older kinds still differ: Release's and Iteration's `starts` and `ends`, Question's and Risk's `due`, Server's
 `commissioned`, `decommissioned` and `support_ends`, Supplier's `contract_ends`, Consumer's `since`, Component's `team`, and

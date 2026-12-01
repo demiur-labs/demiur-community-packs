@@ -37,7 +37,10 @@ properties:
     description: >-
       Proposed until the team that answers for it agrees to its meaning, agreed while that meaning holds, retired once the
       organisation no longer uses it.
-    enum: [proposed, agreed, retired]
+    oneOf:
+      - { const: proposed, title: Proposed }
+      - { const: agreed, title: Agreed }
+      - { const: retired, title: Retired }
   owner:
     type: string
     title: Owner

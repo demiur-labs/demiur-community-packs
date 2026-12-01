@@ -59,13 +59,20 @@ properties:
     type: string
     title: Audience
     description: Internal for the organisation alone, partner for those it has an agreement with, public for anyone.
-    enum: [internal, partner, public]
+    oneOf:
+      - { const: internal, title: Internal }
+      - { const: partner, title: Partner }
+      - { const: public, title: Public }
   status:
     type: string
     title: Status
     description: >-
       Design until others may rely on it, then published. Deprecated once it has a date to end, and retired once it has ended.
-    enum: [design, published, deprecated, retired]
+    oneOf:
+      - { const: design, title: Design }
+      - { const: published, title: Published }
+      - { const: deprecated, title: Deprecated }
+      - { const: retired, title: Retired }
   deprecated_on:
     type: string
     format: date

@@ -32,11 +32,19 @@ properties:
   severity:
     type: string
     title: Severity
-    enum: [minor, significant, major, critical]
+    oneOf:
+      - { const: minor, title: Minor }
+      - { const: significant, title: Significant }
+      - { const: major, title: Major }
+      - { const: critical, title: Critical }
   status:
     type: string
     title: Status
-    enum: [open, contained, corrected, closed]
+    oneOf:
+      - { const: open, title: Open }
+      - { const: contained, title: Contained }
+      - { const: corrected, title: Corrected }
+      - { const: closed, title: Closed }
   detected_on:
     type: string
     format: date
@@ -54,7 +62,10 @@ properties:
     type: string
     title: Effect
     description: Whether it stayed inside the organisation, reached someone outside, or exposed data.
-    enum: [internal, external, data-exposed]
+    oneOf:
+      - { const: internal, title: Internal }
+      - { const: external, title: External }
+      - { const: data-exposed, title: Data exposed }
   stopped:
     type: string
     title: Stopped by
@@ -66,7 +77,13 @@ properties:
   cause:
     type: string
     title: Cause
-    enum: [instructions, tool, data, missing-rule, model, misuse]
+    oneOf:
+      - { const: instructions, title: Instructions }
+      - { const: tool, title: Tool }
+      - { const: data, title: Data }
+      - { const: missing-rule, title: Missing rule }
+      - { const: model, title: Model }
+      - { const: misuse, title: Misuse }
   correction:
     type: string
     title: What changed
@@ -77,7 +94,10 @@ properties:
     type: string
     title: What became of the agent
     description: Its level of autonomy kept, its level lowered, or the agent retired.
-    enum: [kept, lowered, retired]
+    oneOf:
+      - { const: kept, title: Kept }
+      - { const: lowered, title: Lowered }
+      - { const: retired, title: Retired }
   decisions:
     type: array
     title: Decisions

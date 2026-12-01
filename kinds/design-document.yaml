@@ -53,7 +53,13 @@ properties:
     description: >-
       Draft while it is written, in review while those who must agree read it, accepted or declined once they have said, withdrawn
       where the team stops it first, replaced once a later one takes its place.
-    enum: [draft, in-review, accepted, declined, withdrawn, replaced]
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: in-review, title: In review }
+      - { const: accepted, title: Accepted }
+      - { const: declined, title: Declined }
+      - { const: withdrawn, title: Withdrawn }
+      - { const: replaced, title: Replaced }
   owner:
     type: string
     title: Owner

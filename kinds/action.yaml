@@ -29,7 +29,11 @@ properties:
     description: >-
       Open until someone starts it, doing while they work on it, done once it is, dropped where the team decides it will not be
       done, and says why.
-    enum: [open, doing, done, dropped]
+    oneOf:
+      - { const: open, title: Open }
+      - { const: doing, title: Doing }
+      - { const: done, title: Done }
+      - { const: dropped, title: Dropped }
   owner:
     type: string
     title: Owner

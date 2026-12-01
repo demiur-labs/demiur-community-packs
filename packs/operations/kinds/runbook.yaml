@@ -48,7 +48,10 @@ properties:
     description: >-
       Draft until someone has followed it from start to end and it worked, in use while people may follow it, retired once it no
       longer applies.
-    enum: [draft, in-use, retired]
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: in-use, title: In use }
+      - { const: retired, title: Retired }
   applications:
     type: array
     title: Applications

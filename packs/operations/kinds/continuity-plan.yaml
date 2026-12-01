@@ -52,7 +52,10 @@ properties:
     description: >-
       Draft until those who answer for the organisation agree to it, in force while it would be followed, retired once what it
       covers is gone.
-    enum: [draft, in-force, retired]
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: in-force, title: In force }
+      - { const: retired, title: Retired }
   if_we_lose:
     type: string
     title: If we lose

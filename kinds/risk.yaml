@@ -33,7 +33,11 @@ properties:
     description: >-
       Where it comes from. Business for the market and the money, people for the team and those it depends on, technical for what
       is built and run, schedule for dates.
-    enum: [business, people, technical, schedule]
+    oneOf:
+      - { const: business, title: Business }
+      - { const: people, title: People }
+      - { const: technical, title: Technical }
+      - { const: schedule, title: Schedule }
   likelihood:
     type: integer
     title: Likelihood
@@ -50,7 +54,11 @@ properties:
     type: string
     title: ROAM
     description: Resolved, owned, accepted or mitigated.
-    enum: [resolved, owned, accepted, mitigated]
+    oneOf:
+      - { const: resolved, title: Resolved }
+      - { const: owned, title: Owned }
+      - { const: accepted, title: Accepted }
+      - { const: mitigated, title: Mitigated }
   owner:
     type: string
     title: Owner

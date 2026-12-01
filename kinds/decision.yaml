@@ -25,7 +25,11 @@ properties:
     type: string
     title: Status
     description: Proposed until it is decided, accepted or rejected once it is, replaced once a later decision takes its place.
-    enum: [proposed, accepted, rejected, replaced]
+    oneOf:
+      - { const: proposed, title: Proposed }
+      - { const: accepted, title: Accepted }
+      - { const: rejected, title: Rejected }
+      - { const: replaced, title: Replaced }
   decided_on:
     type: string
     format: date

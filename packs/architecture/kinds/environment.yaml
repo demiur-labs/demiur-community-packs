@@ -45,7 +45,11 @@ properties:
   updated:
     type: string
     title: How often it is updated
-    enum: [each change, each day, each release, by hand]
+    oneOf:
+      - { const: each change, title: Each change }
+      - { const: each day, title: Each day }
+      - { const: each release, title: Each release }
+      - { const: by hand, title: By hand }
   components:
     type: array
     title: What runs there
