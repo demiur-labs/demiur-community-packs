@@ -5,7 +5,7 @@ description: >-
   and the day it expires where a person renews it. Its record holds no key, and none of the certificate itself.
 x-studio:
   plural: Certificates
-  icon: document
+  icon: key
   folder: inventory/certificates
   title: name
   columns: [renewal, expires_on, owner]

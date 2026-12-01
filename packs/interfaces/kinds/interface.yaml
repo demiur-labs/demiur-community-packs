@@ -5,7 +5,7 @@ description: >-
   replaces it. It links the descriptions the space holds of it.
 x-studio:
   plural: Interfaces
-  icon: server
+  icon: link
   folder: interfaces/catalogue
   title: name
   columns: [owner, audience, status, retires_on]

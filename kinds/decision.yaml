@@ -3,7 +3,7 @@ title: Decision
 description: Something decided, by whom and why, so that nobody decides it again without knowing.
 x-studio:
   plural: Decisions
-  icon: document
+  icon: scales
   folder: decisions
   title: title
   columns: [status, decided_on, owner]

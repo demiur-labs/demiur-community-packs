@@ -5,7 +5,7 @@ description: >-
   one who accepted the proposal that added it. No check reads it: it says what was agreed.
 x-studio:
   plural: Waivers
-  icon: document
+  icon: clock
   folder: interfaces/waivers
   title: title
   columns: [interface, rule, expires_on]

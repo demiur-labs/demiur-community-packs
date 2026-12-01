@@ -6,7 +6,7 @@ description: >-
   happened and what the runbooks missed.
 x-studio:
   plural: Exercises
-  icon: record
+  icon: calendar
   folder: exercises
   title: title
   columns: [type, status, held_on, outcome]

@@ -5,7 +5,7 @@ description: >-
   whether it is in force and when it is next reviewed. Its page is the policy itself.
 x-studio:
   plural: Policies
-  icon: document
+  icon: book
   folder: policies
   title: title
   columns: [owner, status, next_review]

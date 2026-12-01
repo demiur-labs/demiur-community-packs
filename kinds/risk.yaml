@@ -3,7 +3,7 @@ title: Risk
 description: What could go wrong, how likely and how bad, and what the team does about it.
 x-studio:
   plural: Risks
-  icon: events
+  icon: alert
   folder: risks
   title: title
   rank: rank

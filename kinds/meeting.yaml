@@ -6,7 +6,7 @@ description: >-
   each time, so that a decision is found again and the next meeting starts from what the last one asked.
 x-studio:
   plural: Meetings
-  icon: document
+  icon: calendar
   folder: meetings
   title: title
   columns: [group, held_on, status, quorum]
