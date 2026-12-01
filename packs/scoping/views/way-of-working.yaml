@@ -1,5 +1,4 @@
 title: Way of working
 kind: way-of-working
 view: { type: canvas, areas: [method, iteration_length, sizing, columns, ready, done, measures, shown], grid: 4 }
-home: true
 rank: w

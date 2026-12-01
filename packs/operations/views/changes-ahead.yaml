@@ -2,5 +2,4 @@ title: Changes ahead
 kind: change
 view: { type: timeline, start: starts_on, end: ends_on, card: [risk, window] }
 filter: { status: [planned, approved] }
-home: true
 rank: r

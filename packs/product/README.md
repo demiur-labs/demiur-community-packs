@@ -14,9 +14,9 @@ A team that decides what a product does next, and whoever needs to read why: the
   Question and the Action a retrospective gives, which belong to no pack, and the Team that owns a record. A feature added by its
   name starts as an idea, a story as a draft, an experiment and a retrospective as planned, and a question and an action as
   open, unless another status is chosen with the name.
-- **Views, each on the space's home:** the vision as a canvas, the story map of features by activity and release, the releases
-  on a roadmap with their features under them and the iterations behind, the matrix of risks, the experiments planned or running
-  on a timeline, and the questions still open.
+- **Views:** on the space's home, the story map of features by activity and release, and the vision as a canvas; in the library
+  alone, the releases on a roadmap with their features under them and the iterations behind, the matrix of risks, the experiments
+  planned or running on a timeline, and the questions still open.
 - **Records to rename:** an empty vision, three activities, two releases, a first experiment with the six parts every
   experiment has, and a first retrospective with the five parts every retrospective has.
 - **Pages:** From an idea to a release, How an experiment is run and How a retrospective is held, each a checklist to follow or

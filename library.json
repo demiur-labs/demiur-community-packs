@@ -1304,15 +1304,15 @@
       "views": [
         {
           "name": "actions-to-do-by-team",
-          "text": "title: Actions to do, by team\nkind: action\nview: { type: board, group: owner, card: [due_on, status] }\nfilter: { status: [open, doing] }\nhome: true\nrank: t\n"
+          "text": "title: Actions to do, by team\nkind: action\nview: { type: board, group: owner, card: [due_on, status] }\nfilter: { status: [open, doing] }\nrank: t\n"
         },
         {
           "name": "changes-ahead",
-          "text": "title: Changes ahead\nkind: change\nview: { type: timeline, start: starts_on, end: ends_on, card: [risk, window] }\nfilter: { status: [planned, approved] }\nhome: true\nrank: r\n"
+          "text": "title: Changes ahead\nkind: change\nview: { type: timeline, start: starts_on, end: ends_on, card: [risk, window] }\nfilter: { status: [planned, approved] }\nrank: r\n"
         },
         {
           "name": "continuity-plans-to-try",
-          "text": "title: Continuity plans to try\nkind: continuity-plan\nview: { type: timeline, start: next_try, card: [owner, longest_wait] }\nfilter: { status: [draft, in-force] }\nhome: true\nrank: s\n"
+          "text": "title: Continuity plans to try\nkind: continuity-plan\nview: { type: timeline, start: next_try, card: [owner, longest_wait] }\nfilter: { status: [draft, in-force] }\nrank: s\n"
         },
         {
           "name": "incidents-not-closed",
@@ -1324,7 +1324,7 @@
         },
         {
           "name": "runbooks-to-try",
-          "text": "title: Runbooks to try\nkind: runbook\nview: { type: timeline, start: next_try, card: [owner, status] }\nfilter: { status: [draft, in-use] }\nhome: true\nrank: p\n"
+          "text": "title: Runbooks to try\nkind: runbook\nview: { type: timeline, start: next_try, card: [owner, status] }\nfilter: { status: [draft, in-use] }\nrank: p\n"
         }
       ],
       "files": [
@@ -1791,19 +1791,19 @@
       "views": [
         {
           "name": "experiments-under-way",
-          "text": "title: Experiments under way\nkind: experiment\nview: { type: timeline, start: starts_on, end: ends_on, card: [owner, status] }\nfilter: { status: [planned, running] }\nhome: true\nrank: p\n"
+          "text": "title: Experiments under way\nkind: experiment\nview: { type: timeline, start: starts_on, end: ends_on, card: [owner, status] }\nfilter: { status: [planned, running] }\nrank: p\n"
         },
         {
           "name": "open-questions",
-          "text": "title: Open questions\nkind: question\nview: { type: table }\nfilter: { status: [open] }\nhome: true\nrank: t\n"
+          "text": "title: Open questions\nkind: question\nview: { type: table }\nfilter: { status: [open] }\nrank: t\n"
         },
         {
           "name": "risks",
-          "text": "title: Risks\nkind: risk\nview: { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner] }\nhome: true\nrank: n\n"
+          "text": "title: Risks\nkind: risk\nview: { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner] }\nrank: n\n"
         },
         {
           "name": "roadmap",
-          "text": "title: Roadmap\nkind: release\nview:\n  type: timeline\n  start: starts\n  end: ends\n  card: [horizon, win]\n  under: { kind: feature, field: release }\n  bands: { kind: iteration, start: starts, end: ends }\nhome: true\nrank: k\n"
+          "text": "title: Roadmap\nkind: release\nview:\n  type: timeline\n  start: starts\n  end: ends\n  card: [horizon, win]\n  under: { kind: feature, field: release }\n  bands: { kind: iteration, start: starts, end: ends }\nrank: k\n"
         },
         {
           "name": "story-map",
@@ -2146,7 +2146,7 @@
         },
         {
           "name": "way-of-working",
-          "text": "title: Way of working\nkind: way-of-working\nview: { type: canvas, areas: [method, iteration_length, sizing, columns, ready, done, measures, shown], grid: 4 }\nhome: true\nrank: w\n"
+          "text": "title: Way of working\nkind: way-of-working\nview: { type: canvas, areas: [method, iteration_length, sizing, columns, ready, done, measures, shown], grid: 4 }\nrank: w\n"
         },
         {
           "name": "workshops",
