@@ -35,6 +35,9 @@ gives it, so that one idea has one name:
 - A date says what it is by its ending: `_on` for the day something happens or happened (`held_on`, `starts_on`, `expires_on`),
   `_by` for the day by which something must be done (`decide_by`, `review_by`), `_since` for the day a state began
   (`in_force_since`), and `next_` before an activity that comes back (`next_review`, `next_try`).
+- A date by which something is to be done, `_by`, `next_` or an expiry, says so in the kind's readiness with `due`, and with
+  `when` the statuses for which it counts: `- due: next_review` and `when: { status: [in-force] }`. A record past it reads
+  overdue, and the space's agenda lists it.
 - `replaces` is on the new record, and names the record it replaces. The old record's page lists what replaces it.
 - A choice's `const` is what a record, a view's filter and a skill keep: lowercase words joined by hyphens, as `in-force`. Its
   `title` is what a person reads: the same words, the first capitalised, as `In force`. A field whose values are codes already

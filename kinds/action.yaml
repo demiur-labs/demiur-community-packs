@@ -13,6 +13,8 @@ x-studio:
   ready:
     - filled: owner
     - filled: due_on
+    - due: due_on
+      when: { status: [open, doing] }
   views:
     - { type: board, group: status, card: [owner, due_on] }
     - { type: timeline, start: due_on, card: [owner, status] }

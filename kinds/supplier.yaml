@@ -12,6 +12,8 @@ x-studio:
   ready:
     - filled: owner
     - filled: provides
+    - due: contract_ends
+      when: { status: [current] }
 type: object
 required: [name, status]
 properties:

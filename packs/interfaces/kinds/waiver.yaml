@@ -14,6 +14,7 @@ x-studio:
     - filled: rule
     - filled: reason
     - filled: expires_on
+    - due: expires_on
   views:
     - { type: timeline, start: starts_on, end: expires_on, card: [interface, rule] }
     - type: table

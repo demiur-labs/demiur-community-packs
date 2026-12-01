@@ -17,6 +17,8 @@ x-studio:
     - filled: autonomy
     - atLeast: { field: guardrails, count: 1 }
     - filled: next_review
+    - due: next_review
+      when: { status: [prototype, live] }
   views:
     - { type: matrix, x: autonomy, y: risk_class, levels: [10, 15], card: [owner] }
     - { type: board, title: By autonomy, group: autonomy, card: [owner, risk_class] }

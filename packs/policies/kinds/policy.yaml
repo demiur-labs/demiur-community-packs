@@ -27,6 +27,8 @@ x-studio:
     - filled: next_review
     - written: Why it exists
     - written: The rule
+    - due: next_review
+      when: { status: [in-force] }
   views:
     - { type: board, group: status, card: [owner, next_review] }
     - { type: timeline, start: next_review, card: [owner] }

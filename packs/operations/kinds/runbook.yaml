@@ -33,6 +33,8 @@ x-studio:
     - written: Steps
     - written: How to undo it
     - written: When to stop
+    - due: next_try
+      when: { status: [in-use] }
   views:
     - { type: board, group: status, card: [owner, next_try] }
     - type: table

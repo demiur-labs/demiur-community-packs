@@ -27,6 +27,8 @@ x-studio:
     - filled: decide_by
     - written: What it asks of us
     - written: How it ends
+    - due: decide_by
+      when: { status: [in-force, ending] }
   views:
     - { type: board, group: status, card: [counterparty, decide_by] }
     - { type: timeline, start: starts_on, end: ends_on, card: [counterparty, renewal] }

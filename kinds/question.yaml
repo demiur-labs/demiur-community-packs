@@ -12,6 +12,8 @@ x-studio:
   ready:
     - filled: owner
     - filled: due
+    - due: due
+      when: { status: [open] }
   views:
     - { type: board, group: status, card: [owner, due] }
     - type: table
