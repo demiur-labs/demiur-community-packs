@@ -17,7 +17,7 @@ a space a team keeps: its records would sit among the team's own.
 
 - **The service-catalogue pack,** which it needs, where the space does not hold it yet.
 - **Five services,** each a page, in each status: web hosting and a database, offered; file backups, withdrawing; video calls,
-  planned; and a fax line, withdrawn. Each has its column on the catalogue.
+  planned; and a fax line, withdrawn. Each has its column on the catalogue but the fax line, which it leaves out.
 - **Seven levels** across the three tiers: five offered or closed, which the catalogue draws, and two planned, which it leaves
   out.
 - **Seven agreements:** three requested, one of them by a franchised hotel outside the group; two active and one ending, on the
