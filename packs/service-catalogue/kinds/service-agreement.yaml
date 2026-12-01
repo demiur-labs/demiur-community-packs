@@ -12,6 +12,8 @@ x-studio:
   ready:
     - filled: starts_on
     - filled: review_by
+    - due: review_by
+      when: { status: [active] }
   views:
     - { type: board, group: status, card: [level, review_by] }
     - type: table

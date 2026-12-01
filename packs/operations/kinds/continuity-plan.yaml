@@ -37,6 +37,8 @@ x-studio:
     - filled: next_try
     - written: Who decides, and who is told
     - written: How we get back
+    - due: next_try
+      when: { status: [in-force] }
   views:
     - { type: board, group: status, card: [owner, longest_wait] }
     - type: table

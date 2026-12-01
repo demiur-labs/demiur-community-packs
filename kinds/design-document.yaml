@@ -38,6 +38,8 @@ x-studio:
     - written: The problem
     - written: Options
     - written: What we would do
+    - due: decide_by
+      when: { status: [draft, in-review] }
   views:
     - { type: board, group: status, card: [owner, decide_by] }
     - type: table

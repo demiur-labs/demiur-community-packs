@@ -36,6 +36,8 @@ x-studio:
     - atLeast: { field: actions, count: 1 }
     - written: Timeline
     - written: What made it possible
+    - due: due_on
+      when: { status: [draft, in-review] }
   views:
     - { type: board, group: status, card: [owner, held_on] }
     - type: table
