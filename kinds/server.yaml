@@ -8,17 +8,24 @@ x-studio:
   icon: server
   folder: inventory/servers
   title: name
-  columns: [environment, cores, memory_gb, owner, support_ends]
+  columns: [status, environment, cores, memory_gb, owner, support_ends]
   views:
     - type: table
     - { type: board, group: environment, sum: cores, card: [owner, cores] }
     - { type: timeline, start: commissioned, end: support_ends, card: [owner, environment] }
 type: object
-required: [name, environment]
+required: [name, status, environment]
 properties:
   name:
     type: string
     title: Name
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned until it is put to use, live while it serves, retiring once a day to switch it off is set, retired once it is
+      switched off for good.
+    enum: [planned, live, retiring, retired]
   hostname:
     type: string
     title: Host name

@@ -1,5 +1,6 @@
 # Made up for the inventory-example pack: no such organisation, system or team exists.
 name: Hosting company
+status: current
 provides: Hosts the virtual machines of the web shop, and serves the zone of example.com.
 owner: ../teams/it-desk.yaml
 contract_ends: 2028-03-31

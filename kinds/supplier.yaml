@@ -8,16 +8,23 @@ x-studio:
   icon: tag
   folder: suppliers
   title: name
-  columns: [provides, contract_ends, owner]
+  columns: [status, provides, contract_ends, owner]
   ready:
     - filled: owner
     - filled: provides
 type: object
-required: [name]
+required: [name, status]
 properties:
   name:
     type: string
     title: Name
+  status:
+    type: string
+    title: Status
+    description: >-
+      Current while the organisation buys from it, leaving once it has decided to stop, former once it buys nothing from it
+      any more.
+    enum: [current, leaving, former]
   provides:
     type: string
     title: What they provide

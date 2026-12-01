@@ -1,5 +1,6 @@
 # Made up for the inventory-example pack: no such organisation, system or team exists.
 name: web-01
+status: live
 hostname: web-01.example.com
 environment: production
 cores: 4

@@ -1,5 +1,6 @@
 # Made up for the contracts-example pack: no such organisation, system or team exists.
 name: Van hire firm
+status: current
 provides: The two delivery vans, with their servicing.
 owner: ../teams/deliveries.yaml
 notes: Made up for the example.

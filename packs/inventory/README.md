@@ -54,16 +54,17 @@ The certificates renewed by hand, on a timeline of the days they expire. One tha
    the organisation keeps, record the server; where it is bought as a service, name its supplier.
 3. Record the domains the organisation holds, with the day each expires.
 
-An application added by its name starts as planned, unless another status is chosen with the name. The page that adds it offers
-the space's teams as its owner: one added without an owner lacks a field its kind asks for, and the health page lists it until
-it has one.
+An application or a server added by its name starts as planned, and a supplier as current, unless another status is chosen with
+the name. The page that adds an application offers the space's teams as its owner: one added without an owner lacks a field its
+kind asks for, and the health page lists it until it has one.
 
 ## Applications and servers the space already holds
 
 A space that already has the kinds Application or Server keeps its own: the pack leaves them as they are. The two views on the
-home need an application's Status and Depends on. Where the space's own Application lacks them, the health page lists both
-views, the board by status is not drawn, and the graph draws every application with only the servers each runs on. Copy the
-fields the space lacks from the library's Application and Server into the space's own kinds, then fill them in.
+home need an application's Status and Depends on. Where the space's own Application lacks them, the health page lists both views,
+the board by status is not drawn, and the graph draws every application with only the servers each runs on. Copy the fields the
+space lacks from the library's Application and Server into the space's own kinds, then fill them in. A Server or a Supplier the
+space had before keeps no status: copy the field too, to tell what has stopped from what runs.
 
 ## Certificates
 

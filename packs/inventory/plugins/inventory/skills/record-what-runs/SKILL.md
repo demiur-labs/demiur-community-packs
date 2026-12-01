@@ -13,8 +13,8 @@ it says under `x-studio.ready` are what the space expects, and they win over thi
 
 - **An application:** its name, what it does, its status, the team that owns it, its tier, the applications it depends on, and
   the servers it runs on or the supplier it is bought from.
-- **A server:** its name, its environment, the team that answers for it, who hosts it where another does, and the day its
-  support ends.
+- **A server:** its name, its status, its environment, the team that answers for it, who hosts it where another does, and the day
+  its support ends.
 - **A domain:** its name, who it is registered with, the team that answers for it, the day it expires and whether it renews by
   itself.
 - **A certificate:** the names it proves, the team that answers for it, and whether it renews by itself. Where a person renews
@@ -45,8 +45,8 @@ The example is made up: no such organisation or application exists.
 
 - A relation is the path of the record it names, from the new record's own folder. Read the space's kinds Team and Supplier for
   where their records are.
-- An application's `status` is the one the person gives: `planned` before people use it, `live` once they do. Do not set
-  `retiring` or `retired`: a person decides when something stops.
+- An application's or a server's `status` is the one the person gives: `planned` before it is in use, `live` once it is. Do not
+  set `retiring` or `retired`: a person decides when something stops.
 - A certificate that renews by itself has no `expires_on`, or its record would change each time it renews: write `renewed_by`
   instead.
 - Names and hosts are those the person gives. In an example of your own, use `example.com`.
@@ -58,5 +58,5 @@ The example is made up: no such organisation or application exists.
 - Do not record a computer or a phone given to a person.
 - Do not change another record in the same change, nor a page of `inventory/`. Where another application depends on the new
   one, say which record to change, and leave it to a person to ask.
-- Do not set a server decommissioned, nor an application retiring or retired: a person decides each.
+- Do not set an application or a server retiring or retired, nor the day a server was decommissioned: a person decides each.
 - Say what was asked, what was written, and what is missing. Never say that the inventory is complete.
