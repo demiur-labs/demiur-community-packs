@@ -1,0 +1,6 @@
+title: Reviews within thirty days
+kind: policy
+view: { type: table }
+filter:
+  status: [in-force]
+  next_review: { within: P30D }

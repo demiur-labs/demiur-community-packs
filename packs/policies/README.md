@@ -13,7 +13,8 @@ needs to know what a pull request is.
 - **Kinds of its own:** Policy, a page drawn as a board by status and on a timeline of reviews, and Exception, drawn on a
   timeline. A policy added by its name starts as a draft, unless another status is chosen with the name.
 - **A kind it shares:** the Team that answers for a policy.
-- **Views, both on the space's home:** the policies by status, and the next reviews of those in force.
+- **Views:** on the space's home, the policies by status, and the next reviews of those in force; in the library alone, a table of
+  the reviews within thirty days.
 - **A record to rename:** a first policy, with the five parts of a policy to fill in.
 - **A page:** How a policy changes, a checklist to follow or to change.
 - **A page to start with:** Start with the policies, at `start-here/policies.md`: the steps of What to do first, below, as a

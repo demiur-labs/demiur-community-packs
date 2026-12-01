@@ -1,0 +1,6 @@
+title: Continuity plans to try within thirty days
+kind: continuity-plan
+view: { type: table }
+filter:
+  status: [in-force]
+  next_try: { within: P30D }

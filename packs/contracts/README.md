@@ -15,7 +15,8 @@ organisation is bound by: a manager, an accountant, an auditor, a buyer. None of
 - **Kinds it shares:** the Supplier the organisation buys from, with the Person to call there, and the Team that answers for a
   contract.
 - **Views:** on the space's home, the contracts by status, and the dates to decide by of those in force, on a timeline; in the
-  library alone, a board by team that adds up what the contracts the organisation pays for cost a year.
+  library alone, a board by team that adds up what the contracts the organisation pays for cost a year, and a table of the
+  contracts in force to decide on within sixty days.
 - **A record to rename:** a first contract, with four parts to fill in.
 - **A page:** How a contract is followed, a checklist to follow or to change.
 - **A page to start with:** Start with the contracts, at `start-here/contracts.md`: the steps of What to do first, below, as a
