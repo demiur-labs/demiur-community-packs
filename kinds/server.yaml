@@ -22,25 +22,33 @@ properties:
   hostname:
     type: string
     title: Host name
+    description: Its name on the network.
   environment:
     type: string
     title: Environment
+    description: >-
+      What it serves. Production for the people who use the organisation's systems, staging for trying a change before it reaches
+      them, development for building it.
     enum: [production, staging, development]
   cores:
     type: integer
     title: Cores
+    description: How many processor cores it has.
     minimum: 1
   memory_gb:
     type: number
     title: Memory (GB)
+    description: Its memory, in gigabytes.
     minimum: 0
   virtual:
     type: boolean
     title: Virtual machine
+    description: Yes for a virtual machine, no for a machine of its own.
   commissioned:
     type: string
     format: date
     title: Commissioned
+    description: The day it was put to use.
   support_ends:
     type: string
     format: date
@@ -56,6 +64,7 @@ properties:
   owner:
     type: string
     title: Owner
+    description: The team that answers for it.
     x-kind: team
   supplier:
     type: string
@@ -68,6 +77,7 @@ properties:
   disks:
     type: array
     title: Disks
+    description: Its disks, each with where it is mounted and its size.
     items:
       type: object
       required: [mount]
@@ -81,5 +91,6 @@ properties:
   notes:
     type: string
     title: Notes
+    description: What someone needs to know before changing it.
     x-studio:
       long: true

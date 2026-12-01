@@ -75,6 +75,7 @@ properties:
     type: string
     format: date
     title: Decided on
+    description: The day it was accepted or declined.
   decisions:
     type: array
     title: Decisions

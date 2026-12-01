@@ -43,28 +43,35 @@ properties:
   users:
     type: array
     title: For whom
+    description: Who the product is for, one group a line.
     items: { type: string }
   needs:
     type: array
     title: Their needs
+    description: What they need, one need a line.
     items: { type: string }
   stakes:
     type: array
     title: What is at stake
+    description: What is at stake, for them and for the organisation, one a line.
     items: { type: string }
   value:
     type: array
     title: What it brings them
+    description: What the product brings them, one a line.
     items: { type: string }
   success:
     type: array
     title: Success looks like
+    description: What will show that the product works, one sign a line.
     items: { type: string }
   is:
     type: array
     title: It is
+    description: What the product is, one trait a line.
     items: { type: string }
   is_not:
     type: array
     title: It is not
+    description: What it is not, and will not become, one a line.
     items: { type: string }

@@ -30,26 +30,36 @@ properties:
   activity:
     type: string
     title: Activity
+    description: The step of the story map it serves, which is its column on the map.
     x-kind: activity
   release:
     type: string
     title: Release
+    description: The release it is planned for, which is its row on the map. Empty until it is planned.
     x-kind: release
   priority:
     type: string
     title: Priority
+    description: >-
+      How much its release needs it. Must for what the release cannot do without, should for what it is poorer without, could for
+      what can wait.
     enum: [must, should, could]
   size:
     type: string
     title: Size
+    description: How much work it is, from S to XXL, compared with the features the team has built before.
     enum: [S, M, L, XL, XXL]
   status:
     type: string
     title: Status
+    description: >-
+      An idea until it is planned, then building, shipped once people can use it, measured once the team knows what it changed,
+      retired once it is taken out.
     enum: [idea, planned, building, shipped, measured, retired]
   owner:
     type: string
     title: Owner
+    description: The team that builds it and answers for it.
     x-kind: team
   operations:
     type: array

@@ -29,10 +29,12 @@ properties:
   feature:
     type: string
     title: Feature
+    description: The feature it is part of.
     x-kind: feature
   persona:
     type: string
     title: As
+    description: Who wants it, as one of the product's personas.
     x-kind: persona
   iteration:
     type: string
@@ -42,19 +44,25 @@ properties:
   want:
     type: string
     title: I want
+    description: What they want, in their own words.
   so_that:
     type: string
     title: So that
+    description: Why they want it, or what it lets them do.
   acceptance:
     type: array
     title: Done when
+    description: What must hold for it to be done, one test a line.
     items: { type: string }
   points:
     type: integer
     title: Points
+    description: How much work it is, as the team counts it, compared with the stories it has done before.
     minimum: 0
     maximum: 100
   status:
     type: string
     title: Status
+    description: >-
+      A draft until the team understands it, ready once it can be started, then doing, and done once each line of Done when holds.
     enum: [draft, ready, doing, done]

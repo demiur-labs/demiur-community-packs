@@ -18,17 +18,21 @@ properties:
   provides:
     type: string
     title: What they provide
+    description: What the organisation buys from it, in a few words.
   website:
     type: string
     format: uri
     title: Website
+    description: Its own site.
   contact:
     type: string
     title: Contact
+    description: Who to call there, as a person the space keeps.
     x-kind: person
   owner:
     type: string
     title: Owner on our side
+    description: The team that deals with it on the organisation's side.
     x-kind: team
   contract_ends:
     type: string
@@ -40,5 +44,6 @@ properties:
   notes:
     type: string
     title: Notes
+    description: What someone needs to know before calling it.
     x-studio:
       long: true

@@ -69,6 +69,7 @@ properties:
     type: string
     format: date
     title: Starts on
+    description: The day it starts collecting.
   ends_on:
     type: string
     format: date

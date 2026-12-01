@@ -22,5 +22,6 @@ properties:
   description:
     type: string
     title: Description
+    description: What people do in this step, in a sentence.
     x-studio:
       long: true

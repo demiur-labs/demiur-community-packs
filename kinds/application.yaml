@@ -25,6 +25,7 @@ properties:
   summary:
     type: string
     title: What it does
+    description: What it does, and for whom, in one sentence.
     x-studio:
       long: true
   status:
@@ -41,6 +42,7 @@ properties:
   owner:
     type: string
     title: Owner
+    description: The team that answers for it, and that agrees to a change to it.
     x-kind: team
   supplier:
     type: string
@@ -57,6 +59,7 @@ properties:
   runs_on:
     type: array
     title: Runs on
+    description: The servers it runs on, where the space keeps them. Software bought as a service names none.
     items:
       type: string
       x-kind: server
@@ -69,3 +72,4 @@ properties:
     type: string
     format: uri
     title: Repository
+    description: The address where its code is kept. Empty for software the organisation does not build.

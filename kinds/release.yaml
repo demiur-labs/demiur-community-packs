@@ -36,13 +36,16 @@ properties:
     type: string
     format: date
     title: Starts
+    description: The day work towards it begins.
   ends:
     type: string
     format: date
     title: Ends
+    description: The day it is out.
   goal:
     type: string
     title: Goal
+    description: What it brings, and the win the team celebrates then, in one sentence.
     x-studio:
       long: true
   win:

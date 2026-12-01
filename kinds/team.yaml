@@ -21,6 +21,8 @@ properties:
     type: string
     format: email
     title: Email
+    description: An address that reaches the team, rather than one person.
   channel:
     type: string
     title: Chat channel
+    description: Where to write to the team, as the chat names it.
