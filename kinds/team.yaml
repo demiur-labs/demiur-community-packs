@@ -6,7 +6,9 @@ x-studio:
   icon: team
   folder: teams
   title: name
-  columns: [lead, email]
+  columns: [email, channel, lead]
+  ready:
+    - filled: email
 type: object
 required: [name]
 properties:
