@@ -21,6 +21,8 @@ A team that decides what a product does next, and whoever needs to read why: the
   experiment has, and a first retrospective with the five parts every retrospective has.
 - **Pages:** From an idea to a release, How an experiment is run and How a retrospective is held, each a checklist to follow or
   to change.
+- **A page to start with:** Start with the product, at `start-here/product.md`: the steps of What to do first, below, as a
+  checklist with links, and how a feature lives, drawn as a diagram.
 - **An agent plugin, `product`:** four skills a coding agent of the team may follow. Draft a story writes one story for a
   feature and a persona, with the status draft. Draft an experiment writes one experiment with the status planned and its six
   parts, from a belief a person wants to test, and leaves its result to them. Write up a retrospective writes one with its five

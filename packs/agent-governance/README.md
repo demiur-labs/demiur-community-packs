@@ -18,6 +18,8 @@ a manager, a customer, an insurer or an auditor who asks what the agents do and 
 - **Views:** on the space's home, the agents by autonomy and risk and their next reviews on a timeline; in the library alone,
   the agent incidents still open.
 - **Pages, each to fill in:** Charter of use, Levels and classes, The life of an agent, and When an agent goes wrong.
+- **A page to start with:** Start with the governance of AI agents, at `start-here/agent-governance.md`: the steps of What to do
+  first, below, as a checklist with links, and how an agent lives, drawn as a diagram.
 - **An agent plugin, `agent-governance`:** two skills a coding agent of the organisation may follow. Register an agent writes one
   line of the register with the status planned, and asks for what is missing. What the register misses lists an agent with no
   owner, a review that is late, a level above what its class allows and an incident still open, and changes nothing. The Studio

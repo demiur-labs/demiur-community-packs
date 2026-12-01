@@ -19,6 +19,8 @@ teams that hold its levels; and whoever asks what was promised to whom: a manage
   by status; in the library alone, who holds which level, and the agreements to review, on a timeline.
 - **Pages:** What each tier promises, to fill in, and How a service is offered, changed and withdrawn, a checklist to follow or to
   change.
+- **A page to start with:** Start with the service catalogue, at `start-here/service-catalogue.md`: the steps of What to do first,
+  below, as a checklist with links, and how a service lives, drawn as a diagram.
 - **An agent plugin, `service-catalogue`:** two skills a coding agent of the organisation may follow. Describe a service writes
   one service and its levels, with the status planned, from what a person says, and asks for what is missing. What a level rests
   on lists the applications each service rests on, who holds each level and the teams to tell before it changes, and what does

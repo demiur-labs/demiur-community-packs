@@ -20,6 +20,8 @@ without reading every meeting.
 - **A record to rename:** a first meeting, with the six parts every set of minutes has.
 - **A page:** How a meeting is minuted, with a table of the groups that decide here, the rules minutes keep to, and a checklist
   from the agenda to approved minutes.
+- **A page to start with:** Start with the meetings, at `start-here/meetings.md`: the steps of What to do first, below, as a
+  checklist with links, and how a meeting lives, drawn as a diagram.
 - **An agent plugin, `meetings`:** two skills a coding agent of the organisation may follow. Write up the minutes writes one
   meeting with its six parts from the agenda and a person's notes, and proposes each decision and each thing asked as records;
   it never writes the minutes as approved. What the minutes leave open lists minutes not approved, a meeting without its quorum

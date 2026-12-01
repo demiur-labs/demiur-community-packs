@@ -21,6 +21,8 @@ what each decides is written here afterwards, as a draft those it concerns revie
   working and Backlog, each with its goal, who to invite, what to bring and what it must leave, and no day yet; and an empty way
   of working.
 - **A page:** How a scoping runs, a checklist from the first workshop to a team ready to start.
+- **A page to start with:** Start with the scoping, at `start-here/scoping.md`: the steps of What to do first, below, as a
+  checklist with links, and how a workshop lives, drawn as a diagram.
 
 ## What it looks like
 

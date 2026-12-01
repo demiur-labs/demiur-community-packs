@@ -16,6 +16,8 @@ needs to know what a pull request is.
 - **Views, both on the space's home:** the policies by status, and the next reviews of those in force.
 - **A record to rename:** a first policy, with the five parts of a policy to fill in.
 - **A page:** How a policy changes, a checklist to follow or to change.
+- **A page to start with:** Start with the policies, at `start-here/policies.md`: the steps of What to do first, below, as a
+  checklist with links, and how a policy lives, drawn as a diagram.
 - **An agent plugin, `policies`:** two skills a coding agent of the organisation may follow. Draft a policy writes one policy
   with the status draft, in the person's own words, and asks for what is missing. What is due for review lists the reviews that
   are late or near and the exceptions past their date, and changes nothing. The Studio runs neither.

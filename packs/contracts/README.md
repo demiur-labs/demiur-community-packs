@@ -18,6 +18,8 @@ organisation is bound by: a manager, an accountant, an auditor, a buyer. None of
   library alone, a board by team that adds up what the contracts the organisation pays for cost a year.
 - **A record to rename:** a first contract, with four parts to fill in.
 - **A page:** How a contract is followed, a checklist to follow or to change.
+- **A page to start with:** Start with the contracts, at `start-here/contracts.md`: the steps of What to do first, below, as a
+  checklist with links, and how a contract lives, drawn as a diagram.
 - **An agent plugin, `contracts`:** two skills a coding agent of the organisation may follow. Record a contract writes one
   contract with the status draft, from what a person says or from a copy they give, and asks for what is missing. What is due
   for a decision lists the dates to decide by that are late or near and the ends that have passed, and changes nothing. The
