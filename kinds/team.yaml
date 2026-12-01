@@ -1,6 +1,7 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Team
-description: A group of people who own things together. Use it wherever a record needs an owner.
+description: >-
+  A group of people who own things together, and may be part of a larger one. Use it wherever a record needs an owner.
 x-studio:
   plural: Teams
   icon: team
@@ -9,6 +10,9 @@ x-studio:
   columns: [email, channel, lead]
   ready:
     - filled: email
+  views:
+    - { type: tree, parent: part_of, card: [email, channel] }
+    - type: table
 type: object
 required: [name]
 properties:
@@ -28,3 +32,8 @@ properties:
     type: string
     title: Chat channel
     description: Where to write to the team, as the chat names it.
+  part_of:
+    type: string
+    title: Part of
+    description: The larger team it belongs to, where there is one. Leave it empty for a team that belongs to none.
+    x-kind: team
