@@ -50,7 +50,10 @@ properties:
     title: Status
     description: >-
       Draft while it is written, in review while those who took part read it, published once they agree it says what happened.
-    enum: [draft, in-review, published]
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: in-review, title: In review }
+      - { const: published, title: Published }
   incidents:
     type: array
     title: Incidents

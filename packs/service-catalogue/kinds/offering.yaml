@@ -44,7 +44,11 @@ properties:
     title: Status
     description: >-
       Planned until it may be asked for, offered while it may, withdrawing once it has a day to end, withdrawn once it has ended.
-    enum: [planned, offered, withdrawing, withdrawn]
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: offered, title: Offered }
+      - { const: withdrawing, title: Withdrawing }
+      - { const: withdrawn, title: Withdrawn }
   owner:
     type: string
     title: Owner
@@ -54,7 +58,10 @@ properties:
     type: string
     title: For
     description: The organisation's own people, its customers, or the partners it has an agreement with.
-    enum: [internal, customers, partners]
+    oneOf:
+      - { const: internal, title: Internal }
+      - { const: customers, title: Customers }
+      - { const: partners, title: Partners }
   how_to_ask:
     type: string
     title: How to ask for it

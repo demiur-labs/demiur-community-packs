@@ -42,7 +42,10 @@ properties:
     type: string
     title: Status
     description: Planned until the team meets, held once it has, cancelled where it will not.
-    enum: [planned, held, cancelled]
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: held, title: Held }
+      - { const: cancelled, title: Cancelled }
   team:
     type: string
     title: Team

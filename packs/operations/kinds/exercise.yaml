@@ -42,14 +42,20 @@ properties:
     type: string
     title: Status
     description: Planned until it is held, held once it is, cancelled where it will not be.
-    enum: [planned, held, cancelled]
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: held, title: Held }
+      - { const: cancelled, title: Cancelled }
   type:
     type: string
     title: Type
     description: >-
       A drill follows the steps on a system, a restore brings data back from a copy, a tabletop walks through a made-up incident
       by talking.
-    enum: [drill, restore, tabletop]
+    oneOf:
+      - { const: drill, title: Drill }
+      - { const: restore, title: Restore }
+      - { const: tabletop, title: Tabletop }
   held_on:
     type: string
     format: date
@@ -80,7 +86,10 @@ properties:
     description: >-
       Whether the runbooks worked as they were written, worked once someone did something they do not say, or did not work. Empty
       until it is held.
-    enum: [worked, worked-with-gaps, failed]
+    oneOf:
+      - { const: worked, title: Worked }
+      - { const: worked-with-gaps, title: Worked with gaps }
+      - { const: failed, title: Failed }
   actions:
     type: array
     title: Actions

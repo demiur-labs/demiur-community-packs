@@ -37,12 +37,20 @@ properties:
     description: >-
       On what comes in, on the tools and reach the agent has, on an action as it runs, at a person's yes, on what goes out, or
       in what is logged.
-    enum: [input, tools, execution, approval, output, log]
+    oneOf:
+      - { const: input, title: Input }
+      - { const: tools, title: Tools }
+      - { const: execution, title: Execution }
+      - { const: approval, title: Approval }
+      - { const: output, title: Output }
+      - { const: log, title: Log }
   mode:
     type: string
     title: Mode
     description: Observing reports what it would have stopped. Blocking stops it.
-    enum: [observing, blocking]
+    oneOf:
+      - { const: observing, title: Observing }
+      - { const: blocking, title: Blocking }
   owner:
     type: string
     title: Owner

@@ -29,7 +29,10 @@ properties:
   status:
     type: string
     title: Status
-    enum: [planned, current, closed]
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: current, title: Current }
+      - { const: closed, title: Closed }
   outcome:
     type: string
     title: Outcome

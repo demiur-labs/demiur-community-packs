@@ -27,7 +27,13 @@ properties:
   quality:
     type: string
     title: Quality
-    enum: [availability, performance, security, usability, maintainability, operability]
+    oneOf:
+      - { const: availability, title: Availability }
+      - { const: performance, title: Performance }
+      - { const: security, title: Security }
+      - { const: usability, title: Usability }
+      - { const: maintainability, title: Maintainability }
+      - { const: operability, title: Operability }
   happens:
     type: string
     title: What happens

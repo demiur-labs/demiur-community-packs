@@ -51,12 +51,20 @@ properties:
     description: >-
       Planned until those who must agree to it have, approved once they have, done once it is made and checked, rolled back where
       it was undone, cancelled where it was not made.
-    enum: [planned, approved, done, rolled-back, cancelled]
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: approved, title: Approved }
+      - { const: done, title: Done }
+      - { const: rolled-back, title: Rolled back }
+      - { const: cancelled, title: Cancelled }
   risk:
     type: string
     title: Risk
     description: How much could go wrong, and how hard it is to undo, as the space's page on changes says each level means.
-    enum: [low, medium, high]
+    oneOf:
+      - { const: low, title: Low }
+      - { const: medium, title: Medium }
+      - { const: high, title: High }
   applications:
     type: array
     title: Applications

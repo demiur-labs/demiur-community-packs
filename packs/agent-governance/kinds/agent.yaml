@@ -54,7 +54,12 @@ properties:
     description: The categories of data it reads or writes.
     items:
       type: string
-      enum: [public, internal, confidential, personal, sensitive]
+      oneOf:
+        - { const: public, title: Public }
+        - { const: internal, title: Internal }
+        - { const: confidential, title: Confidential }
+        - { const: personal, title: Personal }
+        - { const: sensitive, title: Sensitive }
   tools:
     type: array
     title: Tools
@@ -68,7 +73,11 @@ properties:
     type: string
     title: Class of risk
     description: What could go wrong, told as the page of levels and classes says.
-    enum: [low, moderate, high, critical]
+    oneOf:
+      - { const: low, title: Low }
+      - { const: moderate, title: Moderate }
+      - { const: high, title: High }
+      - { const: critical, title: Critical }
   risk_reason:
     type: string
     title: Why this class
@@ -93,7 +102,12 @@ properties:
   status:
     type: string
     title: Status
-    enum: [planned, prototype, live, suspended, retired]
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: prototype, title: Prototype }
+      - { const: live, title: Live }
+      - { const: suspended, title: Suspended }
+      - { const: retired, title: Retired }
   live_since:
     type: string
     format: date

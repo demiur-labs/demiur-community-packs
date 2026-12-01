@@ -33,12 +33,19 @@ properties:
     title: Status
     description: >-
       Planned until people use it, live while they do, retiring once it has a day to stop, retired once it has stopped.
-    enum: [planned, live, retiring, retired]
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: live, title: Live }
+      - { const: retiring, title: Retiring }
+      - { const: retired, title: Retired }
   tier:
     type: string
     title: Tier
     description: How much it matters when it stops.
-    enum: [critical, standard, internal]
+    oneOf:
+      - { const: critical, title: Critical }
+      - { const: standard, title: Standard }
+      - { const: internal, title: Internal }
   owner:
     type: string
     title: Owner

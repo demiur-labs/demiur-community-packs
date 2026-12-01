@@ -57,7 +57,11 @@ properties:
     title: Status
     description: >-
       Planned before it starts, active while it uses the interface, moving on its way to another, stopped once it has left.
-    enum: [planned, active, moving, stopped]
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: active, title: Active }
+      - { const: moving, title: Moving }
+      - { const: stopped, title: Stopped }
   since:
     type: string
     format: date

@@ -31,7 +31,12 @@ properties:
   rhythm:
     type: string
     title: How often
-    enum: [daily, weekly, each-iteration, monthly, quarterly]
+    oneOf:
+      - { const: daily, title: Daily }
+      - { const: weekly, title: Weekly }
+      - { const: each-iteration, title: Each iteration }
+      - { const: monthly, title: Monthly }
+      - { const: quarterly, title: Quarterly }
   length:
     type: string
     title: How long

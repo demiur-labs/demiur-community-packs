@@ -42,7 +42,9 @@ properties:
     type: string
     title: Renewal
     description: Automatic where a tool or a service renews it by itself, by hand where a person must.
-    enum: [automatic, by-hand]
+    oneOf:
+      - { const: automatic, title: Automatic }
+      - { const: by-hand, title: By hand }
   renewed_by:
     type: string
     title: Renewed by

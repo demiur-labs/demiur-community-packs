@@ -42,14 +42,25 @@ properties:
     title: Type
     description: >-
       What it is for the organisation, which buys, sells, rents, is insured, keeps something secret or works with another.
-    enum: [purchase, sale, lease, insurance, confidentiality, partnership, other]
+    oneOf:
+      - { const: purchase, title: Purchase }
+      - { const: sale, title: Sale }
+      - { const: lease, title: Lease }
+      - { const: insurance, title: Insurance }
+      - { const: confidentiality, title: Confidentiality }
+      - { const: partnership, title: Partnership }
+      - { const: other, title: Other }
   status:
     type: string
     title: Status
     description: >-
       Draft until it is signed, in force while it binds, ending once one side has said it will not go on, ended once it binds no
       longer.
-    enum: [draft, in-force, ending, ended]
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: in-force, title: In force }
+      - { const: ending, title: Ending }
+      - { const: ended, title: Ended }
   counterparty:
     type: string
     title: With
@@ -83,7 +94,10 @@ properties:
     description: >-
       What happens at the end of its term: nothing, it goes on where both sides agree, or it goes on by itself unless one side
       says no.
-    enum: [none, by-agreement, automatic]
+    oneOf:
+      - { const: none, title: None }
+      - { const: by-agreement, title: By agreement }
+      - { const: automatic, title: Automatic }
   notice:
     type: string
     title: Notice

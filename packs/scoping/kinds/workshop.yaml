@@ -40,7 +40,11 @@ properties:
     description: >-
       To plan until it has a day, planned once it has one, held once it has met, published once what it decided is in the
       records it is about.
-    enum: [to-plan, planned, held, published]
+    oneOf:
+      - { const: to-plan, title: To plan }
+      - { const: planned, title: Planned }
+      - { const: held, title: Held }
+      - { const: published, title: Published }
   about:
     type: string
     title: About

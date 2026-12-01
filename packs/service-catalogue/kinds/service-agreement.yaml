@@ -40,7 +40,11 @@ properties:
     title: Status
     description: >-
       Requested until it is agreed, active while it binds, ending once it has a day to end, ended once it binds no longer.
-    enum: [requested, active, ending, ended]
+    oneOf:
+      - { const: requested, title: Requested }
+      - { const: active, title: Active }
+      - { const: ending, title: Ending }
+      - { const: ended, title: Ended }
   starts_on:
     type: string
     format: date

@@ -25,7 +25,11 @@ properties:
     description: >-
       Planned until it is put to use, live while it serves, retiring once a day to switch it off is set, retired once it is
       switched off for good.
-    enum: [planned, live, retiring, retired]
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: live, title: Live }
+      - { const: retiring, title: Retiring }
+      - { const: retired, title: Retired }
   hostname:
     type: string
     title: Host name
@@ -36,7 +40,10 @@ properties:
     description: >-
       What it serves. Production for the people who use the organisation's systems, staging for trying a change before it reaches
       them, development for building it.
-    enum: [production, staging, development]
+    oneOf:
+      - { const: production, title: Production }
+      - { const: staging, title: Staging }
+      - { const: development, title: Development }
   cores:
     type: integer
     title: Cores

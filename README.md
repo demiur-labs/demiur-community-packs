@@ -110,9 +110,11 @@ properties:
 ```
 
 A field is text, a number, a yes or no, a date, a choice among a few, a relation to a record of another kind, a list of those, or
-a group of fields. A kind may relate to, or nest, another kind of this library, which then comes with it. Its views are a table, a
-board, a gallery, a matrix, a timeline, a tree, a map, a canvas or a graph, each named by the fields it is drawn by. A field may
-also link a file of the space, or a place in one such as an operation of an API, with `x-link`.
+a group of fields. A choice gives each of its values the words a person reads, as `oneOf` of `const` and `title`: a record keeps
+the `const`, and the Studio shows the `title` on records, tables, boards and forms. A kind may relate to, or nest, another kind of
+this library, which then comes with it. Its views are a table, a board, a gallery, a matrix, a timeline, a tree, a map, a canvas
+or a graph, each named by the fields it is drawn by. A field may also link a file of the space, or a place in one such as an
+operation of an API, with `x-link`.
 
 A kind of pages may list its parts, at most twelve, in order: a title each, of at most 80 characters, and a hint, one line of at
 most 240 that says what the part holds. A page added by its name starts with them below its properties, each title a heading and

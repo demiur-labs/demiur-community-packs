@@ -48,7 +48,11 @@ properties:
     description: >-
       Planned until the group meets, held once it has, approved once the group agrees that its minutes say what happened,
       cancelled where it does not meet.
-    enum: [planned, held, approved, cancelled]
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: held, title: Held }
+      - { const: approved, title: Approved }
+      - { const: cancelled, title: Cancelled }
   group:
     type: string
     title: Group
@@ -65,7 +69,9 @@ properties:
     description: >-
       Whether enough of the group's members took part for it to decide, as its own rules say. A meeting that did not reach it may
       still meet, and decides nothing.
-    enum: [reached, not-reached]
+    oneOf:
+      - { const: reached, title: Reached }
+      - { const: not-reached, title: Not reached }
   approved_on:
     type: string
     format: date

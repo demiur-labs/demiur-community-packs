@@ -24,7 +24,10 @@ properties:
     description: >-
       Current while the organisation buys from it, leaving once it has decided to stop, former once it buys nothing from it
       any more.
-    enum: [current, leaving, former]
+    oneOf:
+      - { const: current, title: Current }
+      - { const: leaving, title: Leaving }
+      - { const: former, title: Former }
   provides:
     type: string
     title: What they provide

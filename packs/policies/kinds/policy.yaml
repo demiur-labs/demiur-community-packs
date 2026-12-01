@@ -41,7 +41,10 @@ properties:
     type: string
     title: Status
     description: Draft until it applies, in force while people must follow it, retired once they no longer do.
-    enum: [draft, in-force, retired]
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: in-force, title: In force }
+      - { const: retired, title: Retired }
   owner:
     type: string
     title: Owner
@@ -55,7 +58,9 @@ properties:
     type: string
     title: Audience
     description: Internal for the organisation alone, public where customers or anyone may read it.
-    enum: [internal, public]
+    oneOf:
+      - { const: internal, title: Internal }
+      - { const: public, title: Public }
   in_force_since:
     type: string
     format: date

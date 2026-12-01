@@ -31,7 +31,10 @@ properties:
     type: string
     title: Horizon
     description: Now for what the team works on, next for what follows, later for what is not planned yet.
-    enum: [now, next, later]
+    oneOf:
+      - { const: now, title: Now }
+      - { const: next, title: Next }
+      - { const: later, title: Later }
   starts:
     type: string
     format: date
