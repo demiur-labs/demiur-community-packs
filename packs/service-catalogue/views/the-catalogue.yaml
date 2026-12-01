@@ -1,6 +1,12 @@
 title: The catalogue
 kind: service-level
-view: { type: map, columns: service, lanes: [tier], card: [availability, support_hours, price] }
+view:
+  type: map
+  columns: service
+  lanes: [tier]
+  card: [availability, support_hours, price]
+  # A service withdrawn has no column: its levels are not drawn, and the map says how many.
+  columnFilter: { status: [planned, offered, withdrawing] }
 filter: { status: [offered, closed] }
 home: true
 rank: g

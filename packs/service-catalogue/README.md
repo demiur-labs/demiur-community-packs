@@ -36,7 +36,7 @@ The space's home, with the catalogue:
 ![The space's home, with the catalogue drawn as a map of levels](../../previews/service-catalogue/home.png)
 
 The catalogue, the levels offered or closed to new holders, with the services across and the tiers down. A service with no such
-level keeps its column, and a last row, No value, holds the levels with no tier:
+level keeps its column until it is withdrawn, and a last row, No value, holds the levels with no tier:
 
 ![The catalogue: the levels, with the services across and the tiers down](../../previews/service-catalogue/the-catalogue.png)
 
@@ -74,8 +74,9 @@ it is for, how to ask for it and its next review. A part that holds nothing but 
 ## Tiers or plans
 
 A level belongs to one service, and states its own targets and its own price. Its tier lines it up with the levels of the other
-services, in rows on the catalogue's map. The map keeps the levels offered or closed to new holders; each service has its column,
-even before one of its levels is offered, and a level with no tier is in a row of its own.
+services, in rows on the catalogue's map. The map keeps the levels offered or closed to new holders; each service planned, offered
+or withdrawing has its column, even before one of its levels is offered, and a level with no tier is in a row of its own. A
+service withdrawn has no column, and the map says how many of its levels it leaves out with it.
 
 - Where every service offers the same tiers, the page What each tier promises says once what each promises, and each level says
   what it promises for its service. The skill What a level rests on lists the levels of one tier that promise differently.
