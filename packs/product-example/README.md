@@ -4,7 +4,7 @@ The [product pack](../product/), filled with the mobile app of a made-up online 
 draw. It is the bookshop the [architecture example](../architecture-example/) draws, and needs nothing of it. No such
 organisation, product or team exists.
 
-![The bookshop app's home, with its vision drawn as a canvas](../../previews/product/home.png)
+![The bookshop app's home, with its story map](../../previews/product/home.png)
 
 The product pack's README shows [each of its views](../product/README.md#what-it-looks-like) with these records.
 
