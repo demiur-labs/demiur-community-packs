@@ -5,7 +5,7 @@ description: >-
   and a roadmap on a timeline.
 x-studio:
   plural: Releases
-  icon: tag
+  icon: flag
   folder: product/releases
   title: title
   rank: rank

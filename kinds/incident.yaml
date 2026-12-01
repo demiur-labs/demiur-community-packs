@@ -6,7 +6,7 @@ description: >-
   was done, with the time of each, as facts.
 x-studio:
   plural: Incidents
-  icon: events
+  icon: alert
   folder: incidents
   title: title
   columns: [severity, status, started_on, owner]

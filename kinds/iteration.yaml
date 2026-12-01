@@ -5,7 +5,7 @@ description: >-
   the stories of each are a column of a board.
 x-studio:
   plural: Iterations
-  icon: tag
+  icon: calendar
   folder: product/iterations
   title: title
   rank: rank

@@ -5,7 +5,7 @@ description: >-
   aimed at in a year and the one aimed at in two. Each belongs to the vision of its product.
 x-studio:
   plural: Success criteria
-  icon: tag
+  icon: chart
   folder: scoping/success-criteria
   title: title
   rank: rank

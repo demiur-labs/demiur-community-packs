@@ -5,7 +5,7 @@ description: >-
   accepted the proposal that added it. Nothing enforces it: it says what was agreed.
 x-studio:
   plural: Exceptions
-  icon: document
+  icon: clock
   folder: policies/exceptions
   title: title
   columns: [policy, for_whom, expires_on]

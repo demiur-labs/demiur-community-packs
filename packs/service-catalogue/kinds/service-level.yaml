@@ -5,7 +5,7 @@ description: >-
   costs, and whether it may still be chosen. Who holds it is said by a service agreement.
 x-studio:
   plural: Service levels
-  icon: tag
+  icon: coin
   folder: catalogue/levels
   title: name
   rank: rank

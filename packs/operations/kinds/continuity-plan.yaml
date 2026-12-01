@@ -7,7 +7,7 @@ description: >-
   exercise, and when it is tried next.
 x-studio:
   plural: Continuity plans
-  icon: document
+  icon: shield
   folder: continuity
   title: title
   columns: [status, owner, longest_wait, next_try]

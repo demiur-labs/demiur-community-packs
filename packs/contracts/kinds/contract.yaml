@@ -6,7 +6,7 @@ description: >-
   own words.
 x-studio:
   plural: Contracts
-  icon: document
+  icon: coin
   folder: contracts
   title: title
   columns: [counterparty, type, status, decide_by, owner]

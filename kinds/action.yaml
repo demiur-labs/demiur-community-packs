@@ -6,7 +6,7 @@ description: >-
   it.
 x-studio:
   plural: Actions
-  icon: record
+  icon: check
   folder: actions
   title: title
   columns: [status, owner, due_on]

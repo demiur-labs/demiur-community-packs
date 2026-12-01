@@ -6,7 +6,7 @@ description: >-
   help. Its page holds the steps. Its properties say when it was last tried and when it is tried next.
 x-studio:
   plural: Runbooks
-  icon: gear
+  icon: book
   folder: runbooks
   title: title
   columns: [status, owner, tried_on, next_try]

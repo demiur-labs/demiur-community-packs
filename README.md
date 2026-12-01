@@ -91,7 +91,8 @@ title: Server # what one record is called
 description: A machine we run.
 x-studio:
   plural: Servers # what their group is called in the library of a space
-  icon: server # one of the Studio's icons
+  icon: server # one of the Studio's 27: record, server, box, team, person, place, tag, document, folder, gear, model, api,
+  # events, diagram, image, calendar, flag, shield, scales, alert, check, clock, book, coin, link, chart or key
   folder: inventory/servers # where its records are kept
   title: name # the field that names a record
   columns: [environment, owner]

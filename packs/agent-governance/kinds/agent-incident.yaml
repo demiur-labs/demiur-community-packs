@@ -5,7 +5,7 @@ description: >-
   that was avoided is recorded too. Its page tells what happened, as facts.
 x-studio:
   plural: Agent incidents
-  icon: events
+  icon: alert
   folder: agent-governance/incidents
   title: title
   columns: [agent, severity, status, detected_on]

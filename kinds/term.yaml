@@ -6,7 +6,7 @@ description: >-
   that its reader finds the meaning where the word is.
 x-studio:
   plural: Terms
-  icon: tag
+  icon: book
   folder: glossary
   title: title
   columns: [status, owner, also_called]

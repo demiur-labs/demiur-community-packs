@@ -6,7 +6,7 @@ description: >-
   holds it and what happened. Use it before building what the team is not sure is worth it.
 x-studio:
   plural: Experiments
-  icon: record
+  icon: chart
   folder: product/experiments
   title: title
   columns: [status, owner, ends_on, outcome]

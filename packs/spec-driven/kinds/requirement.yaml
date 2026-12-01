@@ -5,7 +5,7 @@ description: >-
   files that prove it. Its page says why it is asked.
 x-studio:
   plural: Requirements
-  icon: document
+  icon: check
   folder: spec/requirements
   title: title
   rank: rank

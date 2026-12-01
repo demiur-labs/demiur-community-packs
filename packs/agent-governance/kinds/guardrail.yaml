@@ -5,7 +5,7 @@ description: >-
   Asking the model not to do something is not one.
 x-studio:
   plural: Guardrails
-  icon: document
+  icon: shield
   folder: agent-governance/guardrails
   title: name
   columns: [layer, mode, owner]
