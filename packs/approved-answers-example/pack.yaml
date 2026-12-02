@@ -1,0 +1,8 @@
+title: Approved answers, a made-up example
+description: >-
+  A made-up maker of software that books meeting rooms, drawn with the approved answers pack, for a demonstration or to see the
+  pack filled before a team writes its own: twelve answers on security, privacy, continuity and the company, approved, draft and
+  withdrawn, each with its four parts, and five questionnaires answered from them, with the four teams that answer for them. No
+  such organisation, team or person exists. It needs the approved-answers pack, and comes with it.
+needs: [approved-answers]
+kinds: [answer, questionnaire]
