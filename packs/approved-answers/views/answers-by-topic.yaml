@@ -1,0 +1,6 @@
+title: Answers by topic
+kind: answer
+view: { type: board, group: topic, card: [audience, owner] }
+filter: { status: [draft, approved] }
+home: true
+rank: g

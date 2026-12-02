@@ -1,0 +1,6 @@
+title: Answers to review within thirty days
+kind: answer
+view: { type: table }
+filter:
+  status: [approved]
+  next_review: { within: P30D }

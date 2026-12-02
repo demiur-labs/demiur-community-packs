@@ -1,0 +1,97 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Answer
+description: >-
+  What the organisation says, the same each time, to a question it is asked again and again: in a customer's security review, an
+  auditor's list, a call for tenders or support. Its page holds the question and the answer, written once, owned by a team,
+  approved through a proposal and read again on a date. Use it for an answer sent outside more than once.
+x-studio:
+  plural: Answers
+  icon: check
+  folder: answers
+  title: title
+  columns: [topic, status, audience, owner, next_review]
+  page: true
+  parts:
+    - title: The question
+      hint: The question as people ask it, and the other ways it comes.
+    - title: The answer
+      hint: What we say, in the words we send, short enough to paste into a form.
+    - title: What it does not say
+      hint: What this answer must not be used to claim, and the questions near it that it does not answer.
+    - title: What it rests on
+      hint: The pages that make it true, such as a policy, a contract or a service, each as a link.
+  ready:
+    - filled: topic
+    - filled: owner
+    - filled: audience
+    - filled: next_review
+      when: { status: [draft, approved] }
+    - written: The question
+    - written: The answer
+    - written: What it rests on
+    - due: next_review
+      when: { status: [approved] }
+  views:
+    - { type: board, group: topic, card: [audience, owner] }
+    - { type: board, group: status, card: [topic, next_review] }
+    - { type: board, group: audience, card: [topic, owner] }
+    - { type: timeline, start: next_review, card: [owner] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: Draft until it is approved, approved while it may be sent, withdrawn once it may no longer be.
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: approved, title: Approved }
+      - { const: withdrawn, title: Withdrawn }
+  topic:
+    type: string
+    title: Topic
+    description: >-
+      What the question is about, which the board of answers groups them by. Change the choices to the organisation's own.
+    oneOf:
+      - { const: security, title: Security }
+      - { const: privacy, title: Privacy }
+      - { const: continuity, title: Continuity }
+      - { const: company, title: Company }
+  audience:
+    type: string
+    title: Audience
+    description: >-
+      Who may receive it: anyone; a customer, or someone about to become one; only someone who signed a confidentiality agreement
+      first; or the organisation's own people alone.
+    oneOf:
+      - { const: public, title: Public }
+      - { const: customers, title: Customers }
+      - { const: under-agreement, title: Under agreement }
+      - { const: internal, title: Internal }
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it, and that reads it again.
+    x-kind: team
+  approved_on:
+    type: string
+    format: date
+    title: Approved on
+    description: The day its present words were approved. A review that changes no word leaves it as it is.
+  reviewed_on:
+    type: string
+    format: date
+    title: Last reviewed on
+  next_review:
+    type: string
+    format: date
+    title: Next review
+  replaces:
+    type: string
+    title: Replaces
+    description: The answer this one takes the place of, which is then withdrawn.
+    x-kind: answer

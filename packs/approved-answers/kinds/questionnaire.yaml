@@ -1,0 +1,80 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Questionnaire
+description: >-
+  A set of questions someone outside sent, to be answered by a date: a customer's security review, an auditor's list or a call for
+  tenders. Who asked, the team that answers, by when, the approved answers it was filled from, and the questions no answer
+  covered. Its page keeps what was asked and what was sent.
+x-studio:
+  plural: Questionnaires
+  icon: document
+  folder: answers/questionnaires
+  title: title
+  columns: [requester, status, owner, reply_by]
+  page: true
+  parts:
+    - title: What they asked for
+      hint: The questions, or where they are, such as a form or a file, and anything asked beside them.
+    - title: Questions no answer covered
+      hint: Each question no approved answer covers, the nearest answer if there is one, and the team asked to write one.
+    - title: What we sent
+      hint: The day it was sent, to whom, and anything said apart from the approved answers.
+  ready:
+    - filled: requester
+    - filled: owner
+    - filled: reply_by
+    - filled: sent_on
+      when: { status: [sent] }
+    - written: What we sent
+      when: { status: [sent] }
+    - due: reply_by
+      when: { status: [received, answering] }
+  views:
+    - { type: board, group: status, card: [requester, reply_by] }
+    - { type: timeline, start: received_on, end: reply_by, card: [requester, owner] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Received once it comes in, answering while the team fills it, sent once it has gone, declined where the organisation chose
+      not to answer it.
+    oneOf:
+      - { const: received, title: Received }
+      - { const: answering, title: Answering }
+      - { const: sent, title: Sent }
+      - { const: declined, title: Declined }
+  requester:
+    type: string
+    title: Asked by
+    description: Who sent it, by the name the organisation knows them by, such as a customer, an auditor or a buyer.
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers it, and sends it.
+    x-kind: team
+  received_on:
+    type: string
+    format: date
+    title: Received on
+  reply_by:
+    type: string
+    format: date
+    title: Reply by
+    description: The day by which they expect the answers.
+  sent_on:
+    type: string
+    format: date
+    title: Sent on
+  answers_used:
+    type: array
+    title: Answers used
+    description: The approved answers it was filled from.
+    items:
+      type: string
+      x-kind: answer
