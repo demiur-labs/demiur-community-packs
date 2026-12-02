@@ -1,13 +1,14 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Team
 description: >-
-  A group of people who own things together, and may be part of a larger one. Use it wherever a record needs an owner.
+  A group of people who own things together, and may be part of a larger one. Use it wherever a record needs an owner. A team
+  renamed keeps its record; a team split or merged ends, and the teams that take its place say they replace it.
 x-studio:
   plural: Teams
   icon: team
   folder: teams
   title: name
-  columns: [email, channel, lead]
+  columns: [status, email, channel, lead]
   ready:
     - filled: email
   views:
@@ -37,3 +38,27 @@ properties:
     title: Part of
     description: The larger team it belongs to, where there is one. Leave it empty for a team that belongs to none.
     x-kind: team
+  status:
+    type: string
+    title: Status
+    description: >-
+      Active while the team works, ended once a split or a merge has put other teams in its place. Its record stays, so that what
+      it led and owned in the past still names it. Leave it empty for a team that is active.
+    oneOf:
+      - { const: active, title: Active }
+      - { const: ended, title: Ended }
+  replaces:
+    type: array
+    title: Replaces
+    description: >-
+      The teams this one takes the place of, where a split or a merge made it. Set each of them to ended. A team that is only
+      renamed keeps its record, and changes its name.
+    items:
+      type: string
+      x-kind: team
+  forge_team:
+    type: string
+    title: Team on the forge
+    description: >-
+      The team as the forge that keeps the organisation's repositories names it, and as CODEOWNERS writes it: @organisation/team.
+      It is written here alone, so that a team the forge renames is changed in one place.

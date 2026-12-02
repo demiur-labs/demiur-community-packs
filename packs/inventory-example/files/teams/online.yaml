@@ -2,3 +2,6 @@
 name: Online
 email: online@example.com
 channel: "#online"
+status: active
+replaces: [web.yaml]
+forge_team: "@example/online"

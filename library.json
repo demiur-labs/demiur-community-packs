@@ -82,7 +82,7 @@
     },
     {
       "id": "team",
-      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Team\ndescription: >-\n  A group of people who own things together, and may be part of a larger one. Use it wherever a record needs an owner.\nx-studio:\n  plural: Teams\n  icon: team\n  folder: teams\n  title: name\n  columns: [email, channel, lead]\n  ready:\n    - filled: email\n  views:\n    - { type: tree, parent: part_of, card: [email, channel] }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  lead:\n    type: string\n    title: Lead\n    description: Who to ask first.\n  email:\n    type: string\n    format: email\n    title: Email\n    description: An address that reaches the team, rather than one person.\n  channel:\n    type: string\n    title: Chat channel\n    description: Where to write to the team, as the chat names it.\n  part_of:\n    type: string\n    title: Part of\n    description: The larger team it belongs to, where there is one. Leave it empty for a team that belongs to none.\n    x-kind: team\n"
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Team\ndescription: >-\n  A group of people who own things together, and may be part of a larger one. Use it wherever a record needs an owner. A team\n  renamed keeps its record; a team split or merged ends, and the teams that take its place say they replace it.\nx-studio:\n  plural: Teams\n  icon: team\n  folder: teams\n  title: name\n  columns: [status, email, channel, lead]\n  ready:\n    - filled: email\n  views:\n    - { type: tree, parent: part_of, card: [email, channel] }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n  lead:\n    type: string\n    title: Lead\n    description: Who to ask first.\n  email:\n    type: string\n    format: email\n    title: Email\n    description: An address that reaches the team, rather than one person.\n  channel:\n    type: string\n    title: Chat channel\n    description: Where to write to the team, as the chat names it.\n  part_of:\n    type: string\n    title: Part of\n    description: The larger team it belongs to, where there is one. Leave it empty for a team that belongs to none.\n    x-kind: team\n  status:\n    type: string\n    title: Status\n    description: >-\n      Active while the team works, ended once a split or a merge has put other teams in its place. Its record stays, so that what\n      it led and owned in the past still names it. Leave it empty for a team that is active.\n    oneOf:\n      - { const: active, title: Active }\n      - { const: ended, title: Ended }\n  replaces:\n    type: array\n    title: Replaces\n    description: >-\n      The teams this one takes the place of, where a split or a merge made it. Set each of them to ended. A team that is only\n      renamed keeps its record, and changes its name.\n    items:\n      type: string\n      x-kind: team\n  forge_team:\n    type: string\n    title: Team on the forge\n    description: >-\n      The team as the forge that keeps the organisation's repositories names it, and as CODEOWNERS writes it: @organisation/team.\n      It is written here alone, so that a team the forge renames is changed in one place.\n"
     },
     {
       "id": "term",
@@ -1084,7 +1084,7 @@
     {
       "id": "inventory",
       "title": "Inventory",
-      "description": "What the organisation runs and uses, kept as files: each application, its own or bought as a service, with who owns it, where it is in its life, what it depends on and the servers it runs on, drawn as a graph on the space's home, with the suppliers behind them, the domains the organisation holds and its certificates, each with the day it expires where a person renews it. It starts with two pages: what the inventory keeps, and how something comes and goes.",
+      "description": "What the organisation runs and uses, kept as files: each application, its own or bought as a service, with who owns it, where it is in its life, what it depends on and the servers it runs on, drawn as a graph on the space's home, with the suppliers behind them, the domains the organisation holds and its certificates, each with the day it expires where a person renews it. It starts with three pages: what the inventory keeps, how something comes and goes, and how it outlives a reorganisation.",
       "area": "operations",
       "kinds": [
         "application",
@@ -1111,6 +1111,10 @@
         {
           "path": "inventory/how-we-work/how-something-comes-and-goes.md",
           "text": "# How something comes and goes\n\nSomething the organisation runs or uses is planned, goes live, changes, and stops. Each step is a change to its record, saved in\na draft and proposed like any other change, so that who asked, who agreed, and when, is the history of that record.\n[What the inventory keeps](../what-the-inventory-keeps.md) says what is recorded at all.\n\n## Before it goes live\n\n- [ ] Record it with the status \"planned\": an application with the team that owns it and what it does, a server with the team\n      that answers for it and its environment.\n- [ ] Give it its tier, the applications it depends on, and the servers it runs on or the supplier it is bought from.\n- [ ] Record the domains and the certificates it needs, each with the team that renews it.\n\n## Once it is live\n\n- [ ] Set its status to \"live\".\n- [ ] When it comes to depend on something, or stops depending on it, change its record in the same proposal as the change.\n\n## Before a day comes\n\n- [ ] Read the domains, and the certificates renewed by hand, whose day is near, on their timelines. Renew each, then set its\n      next day.\n- [ ] Read the servers whose support ends soon, and decide what takes their place.\n\n## Before it stops\n\n- [ ] Read what depends on it: the applications that name it, and the domains and the certificates that lead to it. Tell the\n      team that owns each.\n- [ ] Set its status to \"retiring\", with the day it is to stop.\n- [ ] Where something takes its place, change the records that depend on it to name what replaces it.\n\n## Once it has stopped\n\n- [ ] Set its status to \"retired\". Its record stays: it says what ran, and what it depended on.\n- [ ] For a server, set the day it was decommissioned, beside its status.\n- [ ] Where a supplier now provides nothing the organisation uses, set its status to \"former\".\n- [ ] Let go of the domains it alone led to, or say in their records why they are kept.\n\nWhat makes a record ready is said by its kind, in the kind's own file. Change it there where the organisation's rule differs, and\nchange this page with it.\n"
+        },
+        {
+          "path": "inventory/how-we-work/how-the-inventory-outlives-a-reorganisation.md",
+          "text": "# How the inventory outlives a reorganisation\n\nTeams are renamed, split and merged, often once a year. The inventory is kept so that none of that moves a file: where a record\nis says what it is, and who owns it is a field of the record. [How something comes and goes](how-something-comes-and-goes.md)\nsays how a record lives; this page says how the teams that own records change.\n\n## How it is laid out\n\n- No team in the name of a folder or of a repository. Records are kept by kind, as `inventory/applications/`, and each file is\n  named after the thing itself, as `web-shop.yaml`. A domain or a part of the business is a field too, not a folder: those are\n  cut again as well, only less often.\n- A record's owner is its field Owner, which names a team's record. Where `CODEOWNERS` says who approves a change to each record,\n  its lines follow the owners, and change in the same proposal.\n- A team's name on the forge is written once, in its record's field Team on the forge.\n- What only some people may read is kept in a repository of its own, named after what it holds, never after a team: a forge hides\n  a repository, never a folder.\n- Another repository that names a record of this one writes its file's name, as `web-shop`, which no reorganisation changes.\n\n## When a team is renamed\n\n- [ ] Change its name in its record. Its file keeps its name, so everything that names it still leads to it.\n- [ ] Where the forge renamed its team as well, change Team on the forge, and the lines of `CODEOWNERS` that name it.\n\n## When a team is split or merged\n\n- [ ] Add a record for each team that takes its place, each saying the teams it replaces.\n- [ ] Set the status of each team that stopped to \"ended\". Its record stays: what it led and owned in the past still names it.\n- [ ] Give each record it owns that is not retired to the team that takes it on: change its owner, and the lines of `CODEOWNERS`\n      that name it, in the same proposal.\n- [ ] Read the records whose owner has ended, in the table of each kind filtered by owner, and give each to a team, or say in it\n      why it stays.\n\n## What stays as it was\n\n- No file moves, no folder or repository is renamed, and no link breaks.\n- An incident, a decision or a retired application keeps the team it named at the time.\n"
         },
         {
           "path": "inventory/what-the-inventory-keeps.md",
@@ -1152,7 +1156,7 @@
     {
       "id": "inventory-example",
       "title": "Inventory, a made-up example",
-      "description": "A made-up maker of bicycles drawn with the inventory pack, for a demonstration or to see the pack filled before a team writes its own: nine applications in each status, what each depends on, four servers, one domain, four certificates, five suppliers and four teams. No such organisation, system or team exists. It needs the inventory pack, and comes with it.",
+      "description": "A made-up maker of bicycles drawn with the inventory pack, for a demonstration or to see the pack filled before a team writes its own: nine applications in each status, what each depends on, four servers, one domain, four certificates, five suppliers and five teams, one of which has ended. No such organisation, system or team exists. It needs the inventory pack, and comes with it.",
       "kinds": [
         "application",
         "server",
@@ -1256,19 +1260,23 @@
         },
         {
           "path": "teams/finance.yaml",
-          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Finance\nemail: finance@example.com\nchannel: \"#finance\"\n"
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Finance\nemail: finance@example.com\nchannel: \"#finance\"\nstatus: active\nforge_team: \"@example/finance\"\n"
         },
         {
           "path": "teams/it-desk.yaml",
-          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: IT desk\nemail: it-desk@example.com\nchannel: \"#it-desk\"\n"
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: IT desk\nemail: it-desk@example.com\nchannel: \"#it-desk\"\nstatus: active\nforge_team: \"@example/it-desk\"\n"
         },
         {
           "path": "teams/online.yaml",
-          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Online\nemail: online@example.com\nchannel: \"#online\"\n"
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Online\nemail: online@example.com\nchannel: \"#online\"\nstatus: active\nreplaces: [web.yaml]\nforge_team: \"@example/online\"\n"
         },
         {
           "path": "teams/warehouse.yaml",
-          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Warehouse\nemail: warehouse@example.com\nchannel: \"#warehouse\"\n"
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Warehouse\nemail: warehouse@example.com\nchannel: \"#warehouse\"\nstatus: active\nforge_team: \"@example/warehouse\"\n"
+        },
+        {
+          "path": "teams/web.yaml",
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Web\nstatus: ended\nemail: web@example.com\nchannel: \"#web\"\nforge_team: \"@example/web\"\n"
         }
       ],
       "needs": [

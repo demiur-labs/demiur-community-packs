@@ -2,3 +2,5 @@
 name: Finance
 email: finance@example.com
 channel: "#finance"
+status: active
+forge_team: "@example/finance"
