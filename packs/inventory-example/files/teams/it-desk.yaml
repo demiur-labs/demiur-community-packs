@@ -2,3 +2,5 @@
 name: IT desk
 email: it-desk@example.com
 channel: "#it-desk"
+status: active
+forge_team: "@example/it-desk"

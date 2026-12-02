@@ -2,3 +2,5 @@
 name: Warehouse
 email: warehouse@example.com
 channel: "#warehouse"
+status: active
+forge_team: "@example/warehouse"

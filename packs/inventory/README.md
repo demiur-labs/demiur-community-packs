@@ -19,7 +19,8 @@ when one part stops; the teams that own those parts; and whoever asks for that l
 - **Views:** on the space's home, what depends on what, as a graph of the applications that are not retired with the servers they
   run on, and the applications by status; in the library alone, the certificates renewed by hand, on a timeline of the days they
   expire.
-- **Pages:** What the inventory keeps, to fill in, and How something comes and goes, a checklist to follow or to change.
+- **Pages:** What the inventory keeps, to fill in; How something comes and goes, a checklist to follow or to change; and How
+  the inventory outlives a reorganisation, how it is laid out so that a team renamed, split or merged moves no file.
 - **A page to start with:** Start with the inventory, at `start-here/inventory.md`: the steps of What to do first, below, as a
   checklist with links, and how an application lives, drawn as a diagram.
 - **An agent plugin, `inventory`:** two skills a coding agent of the organisation may follow. Record what runs writes one
