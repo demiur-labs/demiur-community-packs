@@ -14,7 +14,7 @@ x-studio:
   views:
     - type: table
     - { type: timeline, start: decided_on, card: [status] }
-    - { type: board, group: status, card: [owner] }
+    - { type: board, group: status, since: true, card: [owner] }
 type: object
 required: [title, status]
 properties:

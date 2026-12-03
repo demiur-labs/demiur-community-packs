@@ -20,7 +20,7 @@ x-studio:
     - filled: started_on
     - filled: owner
   views:
-    - { type: board, group: status, card: [severity, owner] }
+    - { type: board, group: status, since: true, card: [severity, owner] }
     - { type: timeline, start: started_on, end: resolved_on, card: [severity, owner] }
     - type: table
 type: object

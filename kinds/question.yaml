@@ -15,7 +15,7 @@ x-studio:
     - due: due
       when: { status: [open] }
   views:
-    - { type: board, group: status, card: [owner, due] }
+    - { type: board, group: status, since: true, card: [owner, due] }
     - type: table
 type: object
 required: [title, status]

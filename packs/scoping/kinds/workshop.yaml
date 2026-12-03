@@ -22,7 +22,7 @@ x-studio:
     - filled: held_on
     - filled: leader
   views:
-    - { type: board, group: status, card: [goal, invited, leaves] }
+    - { type: board, group: status, since: true, card: [goal, invited, leaves] }
     - { type: timeline, start: held_on, card: [status, leader] }
     - type: table
 type: object

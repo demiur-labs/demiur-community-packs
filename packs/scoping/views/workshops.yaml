@@ -1,5 +1,5 @@
 title: Workshops
 kind: workshop
-view: { type: board, group: status, card: [goal, invited, leaves] }
+view: { type: board, group: status, since: true, card: [goal, invited, leaves] }
 home: true
 rank: f

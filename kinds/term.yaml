@@ -22,7 +22,7 @@ x-studio:
     - filled: owner
     - written: What it means
   views:
-    - { type: board, group: status, card: [owner] }
+    - { type: board, group: status, since: true, card: [owner] }
     - { type: graph, edges: [related] }
     - type: table
 type: object

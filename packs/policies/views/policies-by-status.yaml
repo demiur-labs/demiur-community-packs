@@ -1,5 +1,5 @@
 title: Policies by status
 kind: policy
-view: { type: board, group: status, card: [owner, next_review] }
+view: { type: board, group: status, since: true, card: [owner, next_review] }
 home: true
 rank: g

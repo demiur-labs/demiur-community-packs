@@ -40,7 +40,7 @@ x-studio:
     - due: next_try
       when: { status: [in-force] }
   views:
-    - { type: board, group: status, card: [owner, longest_wait] }
+    - { type: board, group: status, since: true, card: [owner, longest_wait] }
     - type: table
 type: object
 required: [title, status]

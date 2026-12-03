@@ -14,7 +14,7 @@ x-studio:
     - atLeast: { field: acceptance, count: 1 }
     - filled: points
   views:
-    - { type: board, group: status, sum: points, card: [feature, points] }
+    - { type: board, group: status, since: true, sum: points, card: [feature, points] }
     - { type: board, title: By iteration, group: iteration, sum: points, card: [feature, points, status] }
     - type: table
 type: object

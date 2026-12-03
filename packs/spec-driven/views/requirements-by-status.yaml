@@ -1,5 +1,5 @@
 title: Requirements by status
 kind: requirement
-view: { type: board, group: status, card: [milestone, priority] }
+view: { type: board, group: status, since: true, card: [milestone, priority] }
 home: true
 rank: n

@@ -30,7 +30,7 @@ x-studio:
     - due: next_review
       when: { status: [in-force] }
   views:
-    - { type: board, group: status, card: [owner, next_review] }
+    - { type: board, group: status, since: true, card: [owner, next_review] }
     - { type: timeline, start: next_review, card: [owner] }
     - type: table
 type: object

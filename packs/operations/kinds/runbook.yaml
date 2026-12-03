@@ -36,7 +36,7 @@ x-studio:
     - due: next_try
       when: { status: [in-use] }
   views:
-    - { type: board, group: status, card: [owner, next_try] }
+    - { type: board, group: status, since: true, card: [owner, next_try] }
     - type: table
 type: object
 required: [title, status]
