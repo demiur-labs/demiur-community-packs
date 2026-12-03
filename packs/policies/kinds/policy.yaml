@@ -29,6 +29,10 @@ x-studio:
     - written: The rule
     - due: next_review
       when: { status: [in-force] }
+    - fresh: P30D
+      when: { status: [draft] }
+    - fresh: P12M
+      when: { status: [in-force] }
   views:
     - { type: board, group: status, since: true, card: [owner, next_review] }
     - { type: timeline, start: next_review, card: [owner] }

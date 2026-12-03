@@ -35,6 +35,10 @@ x-studio:
     - written: When to stop
     - due: next_try
       when: { status: [in-use] }
+    - fresh: P30D
+      when: { status: [draft] }
+    - fresh: P12M
+      when: { status: [in-use] }
   views:
     - { type: board, group: status, since: true, card: [owner, next_try] }
     - type: table

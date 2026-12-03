@@ -55,6 +55,10 @@ person to replace. Changing the parts of the kind changes the policies added aft
 only once Why it exists and The rule are written, as well as its owner, who it applies to and its next review. A part that holds
 nothing but its hint is not written.
 
+A policy is also to change now and then: a draft within thirty days of its last change, a policy in force within a year, whatever
+its next review says. Past that, it reads overdue on its page, its card and its row, and the space's agenda lists it, as a review
+that is late does.
+
 ## Pages the space already holds
 
 A page becomes a policy once the properties at its top say `kind: policy`, wherever it is kept. It is then held to the kind: it

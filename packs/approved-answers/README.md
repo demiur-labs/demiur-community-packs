@@ -69,7 +69,8 @@ after, never one already written. An answer is ready only once The question, The
 well as its topic, its owner, its audience and its next review. A part that holds nothing but its hint is not written.
 
 An approved answer past its next review reads overdue, on its page, its card and its row, and the space's agenda lists it. A
-questionnaire still to answer past the day it is due reads overdue the same way.
+questionnaire still to answer past the day it is due reads overdue the same way. So does an answer nobody changed for too long: a
+draft thirty days after its last change, an approved answer a year after, whatever its next review says.
 
 ## Who approves, and who may receive
 
