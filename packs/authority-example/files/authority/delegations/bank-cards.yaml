@@ -1,0 +1,8 @@
+# Made up for the authority-example pack: no such museum, group or person exists.
+title: Bank cards
+status: in-force
+scope: Payments with the desk's bank card, for small purchases.
+up_to: 500
+holder_team: ../../teams/visitor-services.yaml
+holder_role: Desk manager
+starts_on: 2026-03-01

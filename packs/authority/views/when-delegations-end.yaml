@@ -1,0 +1,4 @@
+title: When delegations end
+kind: delegation
+view: { type: timeline, start: ends_on, card: [holder_team, given_by] }
+filter: { status: [in-force] }

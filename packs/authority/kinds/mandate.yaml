@@ -1,0 +1,92 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Mandate
+description: >-
+  The rules of a group that decides for the organisation, such as a board, a committee or a steering group, as a page anyone may
+  read: what it may decide, who sits on it by role, how often it meets, its quorum, how it decides and whom it answers to. The
+  group is a team of the space, and its meetings and decisions name that team. Use it where a group decides more than one of its
+  teams may alone.
+x-studio:
+  plural: Mandates
+  icon: book
+  folder: authority/mandates
+  title: title
+  columns: [group, answers_to, status, next_review]
+  page: true
+  parts:
+    - title: What it may decide
+      hint: >-
+        Each matter it decides, and up to how much; each it only proposes to the group it answers to. What it gives on to a team
+        is a delegation of the space.
+    - title: Who sits on it
+      hint: Each member by role, never by name; who chairs it, who keeps its minutes, and who may take part without a vote.
+    - title: How often it meets
+      hint: How often it meets, and who may call a meeting between.
+    - title: Quorum
+      hint: How many members, or which roles, must take part for it to decide. Its meetings are read against this.
+    - title: How it decides
+      hint: >-
+        By agreement or by a vote; the majority a vote needs; who has the last word on a tie; whether it may decide in writing
+        between meetings; what a member with an interest in the matter does.
+    - title: Whom it answers to
+      hint: The group named under Answers to, what this one reports to it and how often. Empty for the group at the top.
+  ready:
+    - filled: group
+    - filled: next_review
+    - written: What it may decide
+    - written: Who sits on it
+    - written: Quorum
+    - written: How it decides
+    - due: next_review
+      when: { status: [in-force] }
+  views:
+    - { type: board, group: status, since: true, card: [group, next_review] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Draft until the group it answers to adopts it, in force while the group works by it, retired once the group ends or a later
+      mandate takes its place.
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: in-force, title: In force }
+      - { const: retired, title: Retired }
+  group:
+    type: string
+    title: Group
+    description: The group these rules are for, as a team of the space. Its meetings name the same team.
+    x-kind: team
+  answers_to:
+    type: string
+    title: Answers to
+    description: >-
+      The mandate of the group this one answers to, such as the board's for one of its committees. Empty for the group at the top
+      of the space, which answers to no group the space holds.
+    x-kind: mandate
+  decision:
+    type: string
+    title: Adopted by
+    description: The decision that adopted these rules, where the group that adopted them recorded one.
+    x-kind: decision
+  in_force_since:
+    type: string
+    format: date
+    title: In force since
+  next_review:
+    type: string
+    format: date
+    title: Next review
+    description: The day the group, and the group it answers to, read these rules again.
+  replaces:
+    type: array
+    title: Replaces
+    description: The mandates this one takes the place of. Set each of them to retired.
+    items:
+      type: string
+      x-kind: mandate

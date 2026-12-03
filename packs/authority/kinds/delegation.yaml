@@ -1,0 +1,131 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Delegation
+description: >-
+  An authority given to a team, or to a role in it: what it may decide, sign or spend, up to how much, which group or team gave
+  it, from when and until when. Use it for each line of what the organisation calls its delegations, its signing rights or its
+  spending limits. Nothing enforces it: it says what was given, and who gave it.
+x-studio:
+  plural: Delegations
+  icon: key
+  folder: authority/delegations
+  title: title
+  columns: [type, holder_team, up_to, given_by, status, ends_on]
+  ready:
+    - filled: type
+    - filled: scope
+    - filled: holder_team
+    - filled: given_by
+    - filled: starts_on
+    - filled: next_review
+    - due: ends_on
+      when: { status: [in-force] }
+    - due: next_review
+      when: { status: [in-force] }
+  views:
+    - { type: board, group: status, since: true, card: [holder_team, ends_on] }
+    - { type: tree, parent: passed_on_from, card: [holder_team, up_to] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Draft until whoever gives it agrees, in force while it may be used, withdrawn once whoever gave it takes it back before its
+      end, ended once its end has come or a later delegation takes its place.
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: in-force, title: In force }
+      - { const: withdrawn, title: Withdrawn }
+      - { const: ended, title: Ended }
+  type:
+    type: string
+    title: Type
+    description: Whether it allows a team to decide, to sign for the organisation, or to spend its money.
+    oneOf:
+      - { const: decide, title: Decide }
+      - { const: sign, title: Sign }
+      - { const: spend, title: Spend }
+  scope:
+    type: string
+    title: Scope
+    description: >-
+      What may be decided, signed or spent, in a sentence: purchases of parts for the workshop, leases of the shops, the hiring of
+      seasonal staff.
+  up_to:
+    type: number
+    title: Up to
+    description: >-
+      The most each decision, signature or payment it allows may amount to, as a number in the organisation's own currency. Empty
+      where it sets no amount. It knows no currency and no tax.
+    minimum: 0
+  holder_team:
+    type: string
+    title: Held by
+    description: The team that holds it, or whose member holds it in the role below.
+    x-kind: team
+  holder_role:
+    type: string
+    title: Role
+    description: >-
+      The role in that team that holds it, where it is one person's rather than the whole team's: the head of the workshop, the
+      treasurer. Named by role, never by name.
+  given_by:
+    type: string
+    title: Given by
+    description: >-
+      The group or team that gave it, which holds the authority it gives: a group by its mandate, a team by a delegation of its
+      own.
+    x-kind: team
+  decision:
+    type: string
+    title: Decision
+    description: The decision that gave it, where the group or team that gave it recorded one.
+    x-kind: decision
+  passed_on_from:
+    type: string
+    title: Passed on from
+    description: >-
+      The delegation of the team that gave this one, where that team passes on part of its own. This one then asks no more, and
+      lasts no longer, than that one.
+    x-kind: delegation
+  may_pass_on:
+    type: boolean
+    title: May be passed on
+    description: Whether the team that holds it may pass part of it on to another team, as a delegation of its own.
+  conditions:
+    type: string
+    title: Conditions
+    description: >-
+      What it asks of whoever uses it: a second signature above an amount, a report to whoever gave it, what it may not be used
+      for.
+    x-studio:
+      long: true
+  starts_on:
+    type: string
+    format: date
+    title: Starts on
+    description: The first day it may be used.
+  ends_on:
+    type: string
+    format: date
+    title: Ends on
+    description: >-
+      The last day it may be used. Empty where it holds until it is withdrawn. Once it is withdrawn, the day it was taken back.
+  next_review:
+    type: string
+    format: date
+    title: Next review
+    description: >-
+      The day whoever gave it reads it again, to keep it, change it or end it. For one that ends sooner, its last day.
+  replaces:
+    type: array
+    title: Replaces
+    description: The delegations this one takes the place of, such as one with a lower amount. Set each of them to ended.
+    items:
+      type: string
+      x-kind: delegation

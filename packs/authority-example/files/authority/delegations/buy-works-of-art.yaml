@@ -1,0 +1,13 @@
+# Made up for the authority-example pack: no such museum, group or person exists.
+title: Buy works of art
+status: in-force
+type: decide
+scope: Works of art bought for the collection, one at a time.
+up_to: 120000
+holder_team: ../../teams/acquisitions.yaml
+given_by: ../../teams/trustees.yaml
+decision: ../../decisions/acquisitions-limit.yaml
+starts_on: 2025-07-01
+next_review: 2027-06-30
+conditions: >-
+  Above 120000, the committee proposes the purchase to the trustees. Each purchase is reported at the trustees' next meeting.

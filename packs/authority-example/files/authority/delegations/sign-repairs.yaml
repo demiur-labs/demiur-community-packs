@@ -1,0 +1,15 @@
+# Made up for the authority-example pack: no such museum, group or person exists.
+title: Sign repairs
+status: in-force
+type: sign
+scope: Contracts for repairs of the building, its lifts and its climate control.
+up_to: 40000
+holder_team: ../../teams/facilities.yaml
+holder_role: Head of facilities
+given_by: ../../teams/executive-team.yaml
+decision: ../../decisions/passing-on-2026.yaml
+passed_on_from: sign-contracts.yaml
+may_pass_on: false
+starts_on: 2026-02-04
+ends_on: 2027-01-31
+next_review: 2027-01-31

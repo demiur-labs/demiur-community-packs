@@ -1,0 +1,15 @@
+# Made up for the authority-example pack: no such museum, group or person exists.
+title: Repairs
+status: in-force
+type: spend
+scope: Payments for repairs of the building.
+up_to: 15000
+holder_team: ../../teams/facilities.yaml
+holder_role: Head of facilities
+given_by: ../../teams/executive-team.yaml
+decision: ../../decisions/passing-on-2026.yaml
+passed_on_from: spend-the-budget.yaml
+may_pass_on: false
+starts_on: 2026-02-04
+ends_on: 2026-11-30
+next_review: 2026-11-30

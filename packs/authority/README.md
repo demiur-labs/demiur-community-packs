@@ -1,0 +1,104 @@
+# Authority
+
+Who may decide what for the organisation, kept as files anyone allowed may read: the mandate of each group that decides, such as a
+board, a committee or a steering group, and each authority given to a team or a role, to decide, sign or spend up to an amount,
+by which group or team, until when, with the decision that gave it.
+
+## Who it is for
+
+Whoever keeps the rules of the groups that decide, such as the secretary of a board, the members of those groups, and the teams
+that hold an authority, to decide, to sign for the organisation or to spend its money. Whoever asks later who could decide a
+matter, and who gave them the right, such as a new member, an auditor or a bank, reads the same files.
+
+## What it adds
+
+- **Its own kinds:** Mandate, the rules of a group as a page with six parts, drawn as a board by status; and Delegation, an
+  authority given, drawn as a board by status and as a tree of the delegations each is passed on from. A mandate or a delegation
+  added by its name starts as a draft.
+- **Kinds it shares:** the Decision that adopts a mandate or gives a delegation, which starts as proposed, and the Team each group
+  is, and that holds or gives each delegation.
+- **Views:** on the space's home, who answers to whom, as a tree of the mandates, and what may be decided, signed or spent, as a
+  board of the delegations in force by type; in the library alone, when delegations end, on a timeline, and the delegations not
+  ready, as a table.
+- **Two records to rename:** a first mandate, with the six parts every mandate has, and a first delegation.
+- **A page:** How an authority is given and withdrawn, where an authority comes from, and a checklist from giving one to taking
+  it back.
+- **A page to start with:** Start with authority, at `start-here/authority.md`: the steps of What to do first, below, as a
+  checklist with links, and how a delegation lives, drawn as a diagram.
+- **An agent plugin, `authority`:** two skills a coding agent of the organisation may follow. Write up a delegation records one
+  delegation from a person's words, as a draft that names who gives it, says what the giver's mandate or own delegation holds of
+  it, and never sets it in force. What authority leaves open lists delegations past their end or their review, groups that give
+  an authority or meet with no mandate in force, delegations passed on beyond the one they come from, and decisions of a team no
+  delegation or mandate names, and changes nothing. The Studio runs neither.
+
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../authority-example/), a museum of a city that no organisation
+runs. Adding that example to a space adds this pack with it, for a demonstration.
+
+The space's home, with who answers to whom:
+
+![The space's home, with who answers to whom](../../previews/authority/home.png)
+
+Who answers to whom: the mandates, each under the mandate of the group it answers to, with its status and its next review. The
+first mandate, not ready yet, and the trustees are at the top; the audit committee's mandate is past its review:
+
+![Who answers to whom, as a tree of the mandates](../../previews/authority/who-answers-to-whom.png)
+
+What may be decided, signed or spent: the delegations in force, by type, with the team that holds each and up to how much. The
+fourth column holds the one that says no type:
+
+![What may be decided, signed or spent, as a board by type](../../previews/authority/what-may-be-decided-signed-or-spent.png)
+
+When the delegations in force end, on a timeline, with the team that holds each and who gave it. One is past its end:
+
+![When delegations end, on a timeline](../../previews/authority/when-delegations-end.png)
+
+The delegations not ready: the first delegation, one past its end, and one that says neither its type nor who gave it:
+
+![The delegations not ready, as a table](../../previews/authority/delegations-not-ready.png)
+
+## What to do first
+
+1. Record each group that decides as a team of the space, where it is not one yet: the board, each committee, each steering
+   group.
+2. Rename the first mandate to the group at the top, such as the board, name that group, and fill in its six parts with it. Add a
+   mandate for each group that answers to it.
+3. Rename the first delegation to an authority a team holds here, from where the organisation writes it today, and say who gave
+   it, up to how much and until when: its page lists what it still lacks to be ready.
+4. Read How an authority is given and withdrawn with the group at the top, and change it to how the organisation works.
+
+## What makes a mandate or a delegation ready
+
+A mandate is ready once it names its group and its next review, and says what the group may decide, who sits on it, its quorum
+and how it decides. A delegation is ready once it says its type, its scope, the team that holds it, the group or team that gave
+it, the day it starts and its next review. While either is in force, a next review that has passed, or a delegation's end, makes
+it read overdue on its page, its card and its row, and the space's agenda lists it.
+
+A delegation names the decision that gave it, where one was recorded, and the skill What authority leaves open lists a group that
+gives one with no mandate. The kind asks for neither, as a team may pass on part of its own authority with no decision of a group.
+A space that wants the Studio to say it adds, under `x-studio.ready` in its own copy of the kind:
+
+```yaml
+- filled: decision
+  when: { status: [in-force] }
+```
+
+## Beside other packs
+
+- **Meetings:** a group's meetings name the same team as its mandate, and the quorum of each meeting is read against the mandate's
+  part Quorum. What a group decides is a decision, the same kind in both packs, and a delegation it gives names it.
+- **Contracts:** whoever signs a contract signs under a delegation of type Sign. The contract does not name it: where the
+  organisation wants it found, the contract's page says under which delegation it was signed.
+- **Risks:** a risk is accepted by whoever How much risk we take names. A mandate or a delegation says who that may be.
+- **Policies:** a policy may say who approves an exception to it. Where that is an authority given, it is a delegation here too.
+
+## What it does not do
+
+- It holds no authority: the mandates and the delegations are the organisation's to write. It carries no text of a law, of a
+  standard or of a founding document, and no list of the matters a board must keep.
+- It checks no signature, no payment and no vote: a delegation says what was given, never what was done with it.
+- It adds no amounts and knows no currency: Up to is a number as a person wrote it.
+- It tells nobody that a delegation ends: the timeline shows each end beside today, and the skill lists those that have passed.
+- It says what is filled, what is linked and what is missing, never that an authority binds the organisation or that a decision
+  was taken within one.

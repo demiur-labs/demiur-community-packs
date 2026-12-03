@@ -1,0 +1,14 @@
+# Made up for the authority-example pack: no such museum, group or person exists.
+title: Seasonal staff
+status: in-force
+type: decide
+scope: The hiring of seasonal staff for the galleries and the desk, for six months at most.
+holder_team: ../../teams/visitor-services.yaml
+holder_role: Head of visitor services
+given_by: ../../teams/executive-team.yaml
+decision: ../../decisions/passing-on-2026.yaml
+passed_on_from: hire-staff.yaml
+may_pass_on: false
+starts_on: 2026-02-04
+ends_on: 2027-02-28
+next_review: 2027-02-28

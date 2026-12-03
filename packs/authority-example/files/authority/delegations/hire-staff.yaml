@@ -1,0 +1,12 @@
+# Made up for the authority-example pack: no such museum, group or person exists.
+title: Hire staff
+status: in-force
+type: decide
+scope: The hiring of the museum's staff, within the posts of the budget.
+holder_team: ../../teams/executive-team.yaml
+holder_role: Director
+given_by: ../../teams/trustees.yaml
+decision: ../../decisions/delegations-2026.yaml
+may_pass_on: true
+starts_on: 2026-01-21
+next_review: 2027-01-31

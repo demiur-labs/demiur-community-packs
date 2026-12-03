@@ -1,0 +1,15 @@
+# Made up for the authority-example pack: no such museum, group or person exists.
+title: Sign contracts
+status: in-force
+type: sign
+scope: Contracts of the museum with its suppliers, lenders and partners.
+up_to: 250000
+holder_team: ../../teams/executive-team.yaml
+holder_role: Director
+given_by: ../../teams/trustees.yaml
+decision: ../../decisions/delegations-2026.yaml
+may_pass_on: true
+starts_on: 2026-01-21
+next_review: 2027-01-31
+conditions: >-
+  A second signature from the treasurer of the trustees above 100000.
