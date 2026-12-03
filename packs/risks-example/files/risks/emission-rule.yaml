@@ -1,0 +1,13 @@
+# Made up for the risks-example pack: no such organisation, team or person exists.
+title: Emission rule
+rank: f
+type: legal
+likelihood: 3
+impact: 3
+roam: owned
+owner: ../teams/fleet.yaml
+due: 2027-05-31
+description: >-
+  A stricter rule on the engines of boats on the lake asks for new engines on the small ferry sooner than planned.
+response: >-
+  The fleet team follows the draft rule, and has two engines priced for the small ferry.

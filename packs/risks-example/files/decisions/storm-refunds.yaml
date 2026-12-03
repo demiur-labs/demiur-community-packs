@@ -1,0 +1,9 @@
+# Made up for the risks-example pack: no such organisation, team or person exists.
+title: Storm refunds
+status: proposed
+owner: ../teams/management.yaml
+context: >-
+  The risk of storm crossings, scored 8. Customers ask for a refund of a crossing cancelled for a storm, and the season has held
+  up to ten such days.
+decision: >-
+  A crossing cancelled for a storm is refunded in full, and the budget of each season holds twelve such days.

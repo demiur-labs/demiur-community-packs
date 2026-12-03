@@ -1,0 +1,5 @@
+title: Risks by impact and likelihood
+kind: risk
+view: { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner, roam] }
+home: true
+rank: g

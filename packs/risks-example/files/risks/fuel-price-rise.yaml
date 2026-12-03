@@ -1,0 +1,15 @@
+# Made up for the risks-example pack: no such organisation, team or person exists.
+title: Fuel price rise
+rank: d
+type: business
+likelihood: 4
+impact: 3
+roam: accepted
+owner: ../teams/accounts.yaml
+due: 2027-04-30
+description: >-
+  The price of fuel rises by a third over a season. Fares are set for the year, so the crossings cost more than they bring.
+response: >-
+  Accepted until the fares are set again in the spring, from the price of fuel then.
+decisions:
+  - ../decisions/no-fuel-contract.yaml

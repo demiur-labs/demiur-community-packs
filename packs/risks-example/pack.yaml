@@ -1,0 +1,8 @@
+title: Risks, a made-up example
+description: >-
+  A made-up ferry company on a lake, drawn with the risks pack, for a demonstration or to see the pack filled before an
+  organisation writes its own register: eleven risks of each type, scored or not yet, in each ROAM or in none, four decisions that
+  accept a risk or choose its response, five actions, and the five teams that answer for them. No such organisation, team or
+  person exists. It needs the risks pack, and comes with it.
+needs: [risks]
+kinds: [risk, decision, action]

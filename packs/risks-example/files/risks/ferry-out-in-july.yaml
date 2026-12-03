@@ -1,0 +1,15 @@
+# Made up for the risks-example pack: no such organisation, team or person exists.
+title: Ferry out in July
+rank: c
+type: technical
+likelihood: 2
+impact: 5
+roam: mitigated
+owner: ../teams/fleet.yaml
+due: 2027-04-15
+description: >-
+  The large ferry is out of service for a week in high season, and half the crossings of that week are lost.
+response: >-
+  The engine parts that wear first are kept on the quay, and the yearly check of the large ferry moves to March.
+actions:
+  - ../actions/spare-engine-parts.yaml

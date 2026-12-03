@@ -1,0 +1,7 @@
+# Made up for the risks-example pack: no such organisation, team or person exists.
+title: Supplier access
+status: open
+owner: ../teams/ticketing.yaml
+due_on: 2027-01-15
+details: >-
+  Ask the supplier of the booking site who of its own staff may read the bookings, and how it knows.

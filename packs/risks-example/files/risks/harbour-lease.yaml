@@ -1,0 +1,9 @@
+# Made up for the risks-example pack: no such organisation, team or person exists.
+title: Harbour lease
+rank: k
+type: legal
+likelihood: 2
+impact: 4
+owner: ../teams/accounts.yaml
+description: >-
+  The lease of the harbour office ends in 2028, and says nothing of a renewal.

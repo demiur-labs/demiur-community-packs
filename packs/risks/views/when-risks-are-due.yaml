@@ -1,0 +1,4 @@
+title: When risks are due
+kind: risk
+view: { type: timeline, start: due, card: [owner, roam] }
+filter: { roam: [owned, accepted, mitigated] }
