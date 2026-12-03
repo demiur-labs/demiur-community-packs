@@ -1,6 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Risk
-description: What could go wrong, how likely and how bad, and what the team does about it.
+description: >-
+  What could go wrong, how likely and how bad, who watches it and what is done about it. Use it for a risk of a product, a team or
+  the whole organisation, and name it wherever it is carried.
 x-studio:
   plural: Risks
   icon: alert
@@ -34,12 +36,15 @@ properties:
     title: Type
     description: >-
       Where it comes from. Business for the market and the money, people for the team and those it depends on, technical for what
-      is built and run, schedule for dates.
+      is built and run, schedule for dates, legal for what a law, a contract or a promise asks, security for information and who
+      may reach it.
     oneOf:
       - { const: business, title: Business }
       - { const: people, title: People }
       - { const: technical, title: Technical }
       - { const: schedule, title: Schedule }
+      - { const: legal, title: Legal }
+      - { const: security, title: Security }
   likelihood:
     type: integer
     title: Likelihood
@@ -55,7 +60,9 @@ properties:
   roam:
     type: string
     title: ROAM
-    description: Resolved, owned, accepted or mitigated.
+    description: >-
+      What is done about it. Owned while a team works on a response, mitigated once a response makes it less likely or less bad,
+      accepted where it is lived with as it is, resolved once it can no longer happen. Empty until someone takes it in hand.
     oneOf:
       - { const: resolved, title: Resolved }
       - { const: owned, title: Owned }
@@ -80,6 +87,20 @@ properties:
   response:
     type: string
     title: Response
-    description: What the team does about it, and what it leaves as it is.
+    description: What is done about it, and what is left as it is.
     x-studio:
       long: true
+  decisions:
+    type: array
+    title: Decisions
+    description: What was decided about it, to accept it as it is or to choose its response, each a decision of the space.
+    items:
+      type: string
+      x-kind: decision
+  actions:
+    type: array
+    title: Actions
+    description: What its response asks of a team, each an action of the space.
+    items:
+      type: string
+      x-kind: action

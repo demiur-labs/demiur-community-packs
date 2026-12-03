@@ -1,0 +1,17 @@
+# Made up for the risks-example pack: no such organisation, team or person exists.
+title: Booking breach
+rank: e
+type: security
+likelihood: 2
+impact: 4
+roam: owned
+owner: ../teams/ticketing.yaml
+due: 2026-11-20
+description: >-
+  Someone reads the bookings held by the booking site: the names, emails and crossings of customers.
+response: >-
+  The staff sign in to the booking site in two steps, and the supplier of the site is asked who of its own staff may read the
+  bookings.
+actions:
+  - ../actions/two-step-sign-in.yaml
+  - ../actions/supplier-access.yaml

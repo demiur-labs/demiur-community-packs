@@ -1,0 +1,15 @@
+# Made up for the risks-example pack: no such organisation, team or person exists.
+title: Dock works late
+rank: g
+type: schedule
+likelihood: 3
+impact: 2
+roam: accepted
+owner: ../teams/fleet.yaml
+due: 2027-02-15
+description: >-
+  The new dock at the south quay is not ready for the start of the season.
+response: >-
+  Accepted: the ferries sail from the old dock until the new one is ready, with one crossing fewer each morning.
+decisions:
+  - ../decisions/old-dock-until-may.yaml

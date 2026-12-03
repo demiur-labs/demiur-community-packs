@@ -1,0 +1,18 @@
+# Made up for the risks-example pack: no such organisation, team or person exists.
+title: Few captains
+rank: b
+type: people
+likelihood: 4
+impact: 4
+roam: owned
+owner: ../teams/crewing.yaml
+due: 2027-03-31
+description: >-
+  Two captains hold the licence for the large ferry. Where one of them is ill in summer, the other cannot sail every crossing,
+  and crossings are cancelled.
+response: >-
+  Two mates train for the licence this winter. Until they pass, the small ferry takes the first crossing of each day.
+decisions:
+  - ../decisions/hire-a-captain.yaml
+actions:
+  - ../actions/train-two-mates.yaml

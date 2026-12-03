@@ -1,0 +1,15 @@
+# Made up for the risks-example pack: no such organisation, team or person exists.
+title: Storm crossings
+rank: i
+type: business
+likelihood: 4
+impact: 2
+roam: accepted
+owner: ../teams/management.yaml
+due: 2027-01-31
+description: >-
+  Storms cancel crossings on more days than a season usually has, and their fares are refunded.
+response: >-
+  A crossing cancelled for a storm is refunded in full, and the budget of the season holds twelve such days.
+decisions:
+  - ../decisions/storm-refunds.yaml

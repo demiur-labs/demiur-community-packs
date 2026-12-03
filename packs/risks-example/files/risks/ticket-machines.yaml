@@ -1,0 +1,15 @@
+# Made up for the risks-example pack: no such organisation, team or person exists.
+title: Ticket machines
+rank: h
+type: people
+likelihood: 2
+impact: 3
+roam: mitigated
+owner: ../teams/ticketing.yaml
+due: 2027-03-01
+description: >-
+  The one supplier of the ticket machines on the quays stops trading, and a machine that breaks is not mended.
+response: >-
+  A second supplier has quoted for the machines, and tickets are also sold on the booking site and on board.
+actions:
+  - ../actions/second-quote.yaml

@@ -1,0 +1,12 @@
+# Made up for the risks-example pack: no such organisation, team or person exists.
+title: Card fees up
+rank: j
+type: business
+likelihood: 2
+impact: 1
+roam: resolved
+owner: ../teams/accounts.yaml
+description: >-
+  The bank raises its fee on the card payments of the booking site and the quays.
+response: >-
+  Resolved: the new contract with the bank sets its fee for three years.
