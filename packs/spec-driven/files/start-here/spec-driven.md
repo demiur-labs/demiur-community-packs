@@ -7,6 +7,8 @@ the team works, and delete it once it has served.
 
 - [ ] Rename the two milestones, [First milestone](../spec/milestones/first.yaml) and [Next
       milestone](../spec/milestones/next.yaml), and say for the first what it brings and how the team knows it is reached.
+- [ ] Rename [A first principle](../spec/principles/a-first-principle.md) to a rule every change keeps, write its parts and how
+      a change is checked against it, and set it in force once the team agrees.
 - [ ] Write three requirements, each one sentence someone could check, with a priority, a milestone and at least one line under
       "Done when".
 - [ ] Read [What done means](../spec/how-we-work/what-done-means.md) with the team, and change it to what the team holds a change

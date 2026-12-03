@@ -7,6 +7,8 @@ met.
 
 - [ ] Each line under "Done when" has a file under "Proved by" that proves it.
 - [ ] The project's own checks pass on the change.
+- [ ] The change keeps each principle in force where it goes, as the principle's "Checked by" says, or the requirement's page
+      says which one it sets aside, and who agreed.
 - [ ] Someone other than whoever built it has read the change.
 - [ ] The pages that describe what changed say what is true now.
 - [ ] Each choice that is hard to undo is recorded as a decision, and a person has accepted it.

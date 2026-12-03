@@ -2,6 +2,7 @@ title: Spec-driven development
 area: product
 description: >-
   What a product must do, kept as files a person and a coding agent both read: requirements, each with what makes it done and
-  the files that prove it, the milestones they belong to, and the decisions and questions behind them. It starts with two
-  milestones, for the team to rename.
-kinds: [requirement, milestone, decision, question]
+  the files that prove it, the milestones they belong to, the principles every change keeps, the design documents written before
+  a build, and the decisions and questions behind them. It starts with two milestones and a first principle, for the team to
+  rename.
+kinds: [requirement, milestone, principle, design-document, decision, question]

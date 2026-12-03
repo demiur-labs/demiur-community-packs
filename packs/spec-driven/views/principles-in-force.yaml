@@ -1,0 +1,4 @@
+title: Principles in force
+kind: principle
+view: { type: table }
+filter: { status: [in-force] }

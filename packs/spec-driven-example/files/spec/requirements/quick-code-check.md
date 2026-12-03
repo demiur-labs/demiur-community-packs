@@ -7,6 +7,7 @@ priority: must
 status: planned
 milestone: ../milestones/spend-a-card.yaml
 owner: ../../teams/gift-cards.yaml
+design: ../../designs/a-quick-code-lookup.md
 acceptance:
   - A code typed on the payment page is accepted or refused within one second, for 95 people in 100, on the busiest day of the
     sale.
