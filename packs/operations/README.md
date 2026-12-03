@@ -21,8 +21,8 @@ as every other of its kind, so that a reader who did not write it finds what the
   a continuity plan as a draft, an exercise and a change as planned, an action as open. Its other fields start empty: a new
   incident is in the column with no severity until someone gives it one, and a new action in the column with no team.
 - **Kinds it shares:** the Application an incident stops or a runbook acts on, with the kinds an application names: the Server
-  it runs on, with its Location, and the Supplier it is bought from, with the Person to call there; and the Team that owns each
-  record. A space that has the inventory has them already.
+  and the Cluster it runs on, with the Location of a server, and the Supplier it is bought from, with the Person to call there;
+  and the Team that owns each record. A space that has the inventory has them already.
 - **Views:** on the space's home, the incidents not closed, by severity, and the post-mortems to publish, on a timeline of the
   days each is due; in the library alone, the runbooks to try, on a timeline of their next try, and a table of those to try within
   thirty days; the changes ahead, on a timeline of their days; the continuity plans to try, on a timeline of their next try, and a

@@ -1,8 +1,8 @@
 # Inventory
 
 What the organisation runs and uses, kept as files: each application, its own or bought as a service, with who owns it, where it
-is in its life, what it depends on and the servers it runs on, with the suppliers behind them, the domains the organisation holds
-and its certificates. Some teams call such a register a CMDB.
+is in its life, what it depends on and the servers and the clusters it runs on, with the suppliers behind them, the domains the
+organisation holds and its certificates. Some teams call such a register a CMDB.
 
 ## Who it is for
 
@@ -12,7 +12,9 @@ when one part stops; the teams that own those parts; and whoever asks for that l
 ## What it adds
 
 - **Kinds it shares, made for it:** Application, drawn as a board by status and as a graph of what each depends on and runs on;
-  Server, drawn as a board by environment and on a timeline from the day it was commissioned to the day its support ends.
+  Server, drawn as a board by environment and on a timeline from the day it was commissioned to the day its support ends;
+  Cluster, servers that run one system together, as Kubernetes, Kafka or MongoDB, with its type, and its servers in its control
+  plane and among its worker nodes, as its type has them: drawn as a board by status and as a graph of its servers.
 - **Kinds of its own:** Domain, drawn on a timeline of the days each expires; Certificate, drawn as a board by how it renews.
 - **Kinds it shares:** the Supplier behind an application, a server or a domain, with the Person to call there, and the Team
   that owns each record.
@@ -24,9 +26,9 @@ when one part stops; the teams that own those parts; and whoever asks for that l
 - **A page to start with:** Start with the inventory, at `start-here/inventory.md`: the steps of What to do first, below, as a
   checklist with links, and how an application lives, drawn as a diagram.
 - **An agent plugin, `inventory`:** two skills a coding agent of the organisation may follow. Record what runs writes one
-  application, server, domain or certificate from what a person says of it, and asks for what is missing. What stopping it
-  reaches lists the applications that depend on one record, those that depend on them in turn, and the teams to tell, and changes
-  nothing. The Studio runs neither.
+  application, server, cluster, domain or certificate from what a person says of it, and asks for what is missing. What stopping
+  it reaches lists the applications that depend on one record, those that depend on them in turn, and the teams to tell, and
+  changes nothing. The Studio runs neither.
 
 ## What it looks like
 
@@ -37,8 +39,8 @@ The space's home, with what depends on what:
 
 ![The space's home, with what depends on what drawn as a graph](../../previews/inventory/home.png)
 
-What depends on what, the applications that are not retired with what each depends on and the servers it runs on. A server has
-no status, so the view leaves it out and draws it dashed where an application it keeps runs on it:
+What depends on what, the applications that are not retired with what each depends on and the servers and the clusters it runs
+on. The view keeps applications alone: it draws a server or a cluster dashed where an application it keeps runs on it:
 
 ![What depends on what, as a graph of applications and servers](../../previews/inventory/what-depends-on-what.png)
 
@@ -54,20 +56,36 @@ The certificates renewed by hand, on a timeline of the days they expire. One tha
 
 1. Fill in What the inventory keeps: what is recorded here, what is left to other tools, and what each tier means.
 2. Record the three applications that matter most, the team that owns each, and what each depends on. Where one runs on a server
-   the organisation keeps, record the server; where it is bought as a service, name its supplier.
+   the organisation keeps, record the server; on a cluster, record the cluster, its type and its servers; where it is bought as a
+   service, name its supplier.
 3. Record the domains the organisation holds, with the day each expires.
 
-An application or a server added by its name starts as planned, and a supplier as current, unless another status is chosen with
-the name. The page that adds an application offers the space's teams as its owner: one added without an owner lacks a field its
-kind asks for, and the health page lists it until it has one.
+An application, a server or a cluster added by its name starts as planned, and a supplier as current, unless another status is
+chosen with the name. The page that adds an application offers the space's teams as its owner: one added without an owner lacks a
+field its kind asks for, and the health page lists it until it has one. A cluster added by its name has no type and no owner: its
+card and its kind's page say it is not ready until both are filled.
 
 ## Applications and servers the space already holds
 
 A space that already has the kinds Application or Server keeps its own: the pack leaves them as they are. The two views on the
-home need an application's Status and Depends on. Where the space's own Application lacks them, the health page lists both views,
-the board by status is not drawn, and the graph draws every application with only the servers each runs on. Copy the fields the
-space lacks from the library's Application and Server into the space's own kinds, then fill them in. A Server or a Supplier the
-space had before keeps no status: copy the field too, to tell what has stopped from what runs.
+home need an application's Status and Depends on, and the graph its Runs on clusters too. Where the space's own Application
+lacks them, the health page lists both views, the board by status is not drawn, and the graph draws every application with only
+the servers each runs on. Copy the fields the space lacks from the library's Application and Server into the space's own kinds,
+then fill them in. A Server or a Supplier the space had before keeps no status: copy the field too, to tell what has stopped from
+what runs. Cluster is new: the pack adds it.
+
+## Clusters
+
+A cluster is servers that run one system together. Its type says which of its servers steer it, its control plane, and which do
+its work, its worker nodes: the control plane and the nodes of Kubernetes, the controllers and the brokers of Kafka, the config
+servers and the members of the replica sets of MongoDB. A type with no control plane, as a PostgreSQL primary with its replicas,
+names its worker nodes alone. A server may be in both, where the cluster is small. The kind offers both lists whatever the type:
+its description says which a type has, and a team that keeps other types adds them to its choices.
+
+An application names the clusters it runs on under Runs on clusters, and the servers it runs on outside a cluster under Runs on:
+it may name both. What depends on what draws the clusters an application runs on, and a cluster's own graph draws its servers. A
+cluster whose control plane a supplier runs, as a managed Kubernetes, names that supplier and no control plane. Where a service
+starts and stops its machines by itself, the cluster names none of them: the tool that starts them knows them.
 
 ## Certificates
 
@@ -88,11 +106,11 @@ they expire, and only those are on the timeline.
 
 - It reads no running system, no cloud account and no network: a record is what someone wrote, and what nobody recorded is not
   there.
-- It is no place for what comes and goes by itself, as a container or a machine a service starts and stops: the tool that makes
-  them knows them better.
+- It is no place for what comes and goes by itself, as a container, or a machine a service starts and stops in a cluster: the
+  tool that makes them knows them better.
 - It holds no password, no key, no token, and no computer or phone given to a person.
 - It renews nothing and tells nobody that a day is near: a timeline shows each day beside today's.
-- The graph on the home draws 120 records at most, servers included, and says how many more there are.
+- The graph on the home draws 120 records at most, servers and clusters included, and says how many more there are.
 - It follows no published framework for keeping such a register, and copies none of their text.
 - It says what is filled, what is linked and what is missing, never that the inventory is complete or that stopping something is
   safe.

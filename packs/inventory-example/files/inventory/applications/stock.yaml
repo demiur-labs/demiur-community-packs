@@ -4,5 +4,5 @@ summary: What the warehouse holds, part by part, and what is reserved for an ord
 status: live
 tier: critical
 owner: ../../teams/warehouse.yaml
-runs_on:
-  - ../servers/db-01.yaml
+clusters:
+  - ../clusters/stock-db.yaml

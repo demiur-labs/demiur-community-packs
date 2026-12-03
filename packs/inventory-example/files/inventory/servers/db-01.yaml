@@ -15,4 +15,4 @@ location:
 disks:
   - mount: /data
     size_gb: 2000
-notes: The stock's database. Made up for the example.
+notes: The primary of the stock's database, beside its replica on db-02. Made up for the example.

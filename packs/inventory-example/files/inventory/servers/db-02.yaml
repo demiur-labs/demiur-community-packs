@@ -1,0 +1,18 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: db-02
+status: live
+hostname: db-02.example.com
+environment: production
+cores: 8
+memory_gb: 64
+virtual: false
+commissioned: 2025-10-06
+support_ends: 2030-10-31
+owner: ../../teams/it-desk.yaml
+location:
+  site: Warehouse
+  room: Rack 2
+disks:
+  - mount: /data
+    size_gb: 2000
+notes: The replica of the stock's database, beside db-01. Made up for the example.

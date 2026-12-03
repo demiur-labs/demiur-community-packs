@@ -1,0 +1,14 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: apps
+type: kubernetes
+status: planned
+environment: production
+owner: ../../teams/it-desk.yaml
+control_plane:
+  - ../servers/k8s-01.yaml
+workers:
+  - ../servers/k8s-01.yaml
+  - ../servers/k8s-02.yaml
+notes: >-
+  Where the new applications go, from the spring. Its machines are at the hosting company, and IT desk runs it. k8s-01 is in its
+  control plane and among its worker nodes both, until a third machine comes. Made up for the example.

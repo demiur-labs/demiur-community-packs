@@ -1,0 +1,11 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: k8s-01
+status: planned
+hostname: k8s-01.example.com
+environment: production
+cores: 4
+memory_gb: 16
+virtual: true
+owner: ../../teams/it-desk.yaml
+supplier: ../../suppliers/hosting-company.yaml
+notes: Steers the apps cluster, and takes work too until a third machine comes. Made up for the example.

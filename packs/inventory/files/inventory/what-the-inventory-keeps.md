@@ -8,7 +8,7 @@ retired.
 ## What is kept
 
 - _The applications that count: the organisation's own, those it buys as a service, those one team alone uses._
-- _The servers that are recorded, and those left to the tool that starts them._
+- _The servers that are recorded, the clusters they make up, and the servers left to the tool that starts them._
 - _The domains the organisation holds, and the certificates it records._
 
 ## What is left to other tools

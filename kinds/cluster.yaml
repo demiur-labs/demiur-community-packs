@@ -1,0 +1,99 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Cluster
+description: >-
+  Servers that run one system together, as a Kubernetes, a Kafka or a MongoDB cluster: its type, who answers for it, who runs it
+  where another does, and its servers, in its control plane or among its worker nodes, as its type has them.
+x-studio:
+  plural: Clusters
+  icon: diagram
+  folder: inventory/clusters
+  title: name
+  columns: [type, status, environment, owner]
+  ready:
+    - filled: type
+    - filled: owner
+  views:
+    - { type: board, group: status, card: [type, owner] }
+    - { type: graph, edges: [control_plane, workers] }
+    - type: table
+type: object
+required: [name, status]
+properties:
+  name:
+    type: string
+    title: Name
+  type:
+    type: string
+    title: Type
+    description: >-
+      The system its servers run. It says which servers are its control plane and which are its worker nodes: Other where none of
+      these is the one, with its name in the notes.
+    oneOf:
+      - { const: kubernetes, title: Kubernetes }
+      - { const: kafka, title: Kafka }
+      - { const: mongodb, title: MongoDB }
+      - { const: postgresql, title: PostgreSQL }
+      - { const: mysql, title: MySQL }
+      - { const: redis, title: Redis }
+      - { const: elasticsearch, title: Elasticsearch }
+      - { const: opensearch, title: OpenSearch }
+      - { const: cassandra, title: Cassandra }
+      - { const: rabbitmq, title: RabbitMQ }
+      - { const: other, title: Other }
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned until it is put to use, live while it serves, retiring once a day to switch it off is set, retired once it is
+      switched off for good.
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: live, title: Live }
+      - { const: retiring, title: Retiring }
+      - { const: retired, title: Retired }
+  environment:
+    type: string
+    title: Environment
+    description: >-
+      What it serves, as a server says it: production, staging or development. Empty where it serves more than one.
+    oneOf:
+      - { const: production, title: Production }
+      - { const: staging, title: Staging }
+      - { const: development, title: Development }
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it.
+    x-kind: team
+  supplier:
+    type: string
+    title: Supplier
+    description: >-
+      Who hosts it or runs it, where that is not the organisation itself: a provider that runs its control plane, or all of it, as
+      a service.
+    x-kind: supplier
+  control_plane:
+    type: array
+    title: Control plane
+    description: >-
+      The servers that steer it, where its type has them and the organisation runs them: the control plane of Kubernetes, the
+      controllers of Kafka, the config servers of MongoDB. Empty for a type that has none, as a PostgreSQL primary with its
+      replicas, and where a supplier runs it. A server may be here and among its worker nodes both.
+    items:
+      type: string
+      x-kind: server
+  workers:
+    type: array
+    title: Worker nodes
+    description: >-
+      The servers that do its work: the nodes of Kubernetes that run what is deployed, the brokers of Kafka, the members of a
+      database's replica set. Where a service starts and stops them by itself, name none: the tool that starts them knows them.
+    items:
+      type: string
+      x-kind: server
+  notes:
+    type: string
+    title: Notes
+    description: What someone needs to know before changing it, as how it is upgraded and what it must keep running.
+    x-studio:
+      long: true
