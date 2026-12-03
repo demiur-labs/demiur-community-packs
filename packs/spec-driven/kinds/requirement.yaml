@@ -61,6 +61,13 @@ properties:
     type: string
     title: Owner
     x-kind: team
+  design:
+    type: string
+    title: Design
+    description: >-
+      The design document that says how it is built, where the build needs a choice others must agree to first. One design may
+      serve several requirements.
+    x-kind: design-document
   acceptance:
     type: array
     title: Done when

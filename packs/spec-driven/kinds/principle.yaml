@@ -1,0 +1,78 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Principle
+description: >-
+  A rule every change to the product keeps, whatever it builds, with how a change is checked against it. A requirement says what
+  one change must do; a principle holds for all of them. A person and a coding agent read the principles in force before they
+  build.
+x-studio:
+  plural: Principles
+  icon: scales
+  folder: spec/principles
+  title: title
+  rank: rank
+  columns: [status, owner, in_force_since]
+  page: true
+  parts:
+    - title: The rule
+      hint: What every change does, or never does, in one sentence someone could check against the code.
+    - title: Why
+      hint: What goes wrong in the product without it, in a sentence or two.
+    - title: What keeping it looks like
+      hint: One change that keeps it and one that does not, each in a sentence or two.
+    - title: When it may be set aside
+      hint: Where it does not hold, and who agrees before a change sets it aside.
+  ready:
+    - filled: owner
+    - atLeast: { field: checks, count: 1 }
+    - written: The rule
+    - written: Why
+  views:
+    - { type: board, group: status, since: true, card: [owner] }
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+    description: The rule, in a few words. Its page says it in a sentence.
+  rank:
+    type: string
+    title: Place
+  status:
+    type: string
+    title: Status
+    description: Proposed until the team agrees to it, in force while every change keeps it, retired once no change needs to.
+    oneOf:
+      - { const: proposed, title: Proposed }
+      - { const: in-force, title: In force }
+      - { const: retired, title: Retired }
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it, and that a change which cannot keep it asks first.
+    x-kind: team
+  in_force_since:
+    type: string
+    format: date
+    title: In force since
+    description: The day the team agreed to it. Code written before may not keep it yet.
+  applies_to:
+    type: array
+    title: Applies to
+    description: >-
+      The folders of the space it holds in, each from the root, such as web/ or app/. Left empty, it holds in the whole space.
+    items: { type: string }
+  checks:
+    type: array
+    title: Checked by
+    description: >-
+      Each way a change is checked against it: the path of a test or of a rule of the project's own checks, from the root of the
+      space, or a question whoever reads the change asks.
+    items: { type: string }
+  decisions:
+    type: array
+    title: Decisions
+    description: The decisions it rests on, each a decision of the space.
+    items:
+      type: string
+      x-kind: decision
