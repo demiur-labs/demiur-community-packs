@@ -2,7 +2,7 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Application
 description: >-
   Software the organisation runs or uses, its own or bought as a service: who owns it, how much it matters, where it is in its
-  life, what it needs to work and what it runs on.
+  life, what it needs to work, and the servers and the clusters it runs on.
 x-studio:
   plural: Applications
   icon: box
@@ -14,7 +14,7 @@ x-studio:
     - filled: summary
   views:
     - { type: board, group: status, since: true, card: [owner, tier] }
-    - { type: graph, edges: [depends_on, runs_on] }
+    - { type: graph, edges: [depends_on, runs_on, clusters] }
     - type: table
 type: object
 required: [name, owner, status]
@@ -66,10 +66,21 @@ properties:
   runs_on:
     type: array
     title: Runs on
-    description: The servers it runs on, where the space keeps them. Software bought as a service names none.
+    description: >-
+      The servers it runs on, where the space keeps them. One that runs on a cluster names the cluster, under Runs on clusters,
+      and not its servers. Software bought as a service names none.
     items:
       type: string
       x-kind: server
+  clusters:
+    type: array
+    title: Runs on clusters
+    description: >-
+      The clusters it runs on, where the space keeps them: a Kubernetes cluster that runs it, or a database or a Kafka cluster
+      that holds its data or its messages. It may run on servers as well, named under Runs on.
+    items:
+      type: string
+      x-kind: cluster
   retires_on:
     type: string
     format: date

@@ -7,5 +7,5 @@ owner: ../../teams/warehouse.yaml
 depends_on:
   - stock.yaml
   - email.yaml
-runs_on:
-  - ../servers/web-01.yaml
+clusters:
+  - ../clusters/apps.yaml

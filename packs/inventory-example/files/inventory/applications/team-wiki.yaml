@@ -6,5 +6,5 @@ tier: internal
 owner: ../../teams/it-desk.yaml
 depends_on:
   - email.yaml
-runs_on:
-  - ../servers/web-01.yaml
+clusters:
+  - ../clusters/apps.yaml

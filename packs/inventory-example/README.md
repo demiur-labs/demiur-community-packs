@@ -17,9 +17,12 @@ a team keeps: its records would sit among the team's own.
 - **The inventory pack,** which it needs, where the space does not hold it yet.
 - **Nine applications,** in each status: a web shop, the stock, card payments and email, live; accounting and an old intranet,
   retiring; a team wiki and a delivery tracker, planned; and an old web shop, retired. What depends on what draws all but the
-  retired one, with what each depends on and the servers it runs on.
-- **Four servers:** a web server and a staging server at a hosting company, and a database server and the old intranet's
-  machine in the organisation's own rooms.
+  retired one, with what each depends on and the servers and the clusters it runs on.
+- **Seven servers:** a web server, a staging server and the two machines of a planned cluster at a hosting company, and two
+  database servers and the old intranet's machine in the organisation's own rooms.
+- **Two clusters:** apps, a Kubernetes cluster that is planned, where one server is in the control plane and among the worker
+  nodes both, and where the team wiki and the delivery tracker are to run; and stock-db, a PostgreSQL primary and its replica,
+  worker nodes alone, that holds the stock.
 - **One domain,** `example.com`, which a registrar renews by itself.
 - **Four certificates:** one a tool renews, and three a person renews, on the timeline of the certificates renewed by hand.
 - **Five suppliers,** behind the applications bought as a service, the servers and the domain.

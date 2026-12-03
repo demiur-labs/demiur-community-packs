@@ -7,8 +7,9 @@ a draft and proposed like any other change, so that who asked, who agreed, and w
 ## Before it goes live
 
 - [ ] Record it with the status "planned": an application with the team that owns it and what it does, a server with the team
-      that answers for it and its environment.
-- [ ] Give it its tier, the applications it depends on, and the servers it runs on or the supplier it is bought from.
+      that answers for it and its environment, a cluster with its type and the team that answers for it.
+- [ ] Give it its tier, the applications it depends on, and the servers or the clusters it runs on, or the supplier it is bought
+      from. Give a cluster its servers: those of its control plane, where its type has one, and its worker nodes.
 - [ ] Record the domains and the certificates it needs, each with the team that renews it.
 
 ## Once it is live
@@ -24,15 +25,15 @@ a draft and proposed like any other change, so that who asked, who agreed, and w
 
 ## Before it stops
 
-- [ ] Read what depends on it: the applications that name it, and the domains and the certificates that lead to it. Tell the
-      team that owns each.
+- [ ] Read what depends on it: the applications that name it, the clusters a server is part of, and the domains and the
+      certificates that lead to it. Tell the team that owns each.
 - [ ] Set its status to "retiring", with the day it is to stop.
 - [ ] Where something takes its place, change the records that depend on it to name what replaces it.
 
 ## Once it has stopped
 
 - [ ] Set its status to "retired". Its record stays: it says what ran, and what it depended on.
-- [ ] For a server, set the day it was decommissioned, beside its status.
+- [ ] For a server, set the day it was decommissioned, beside its status, and take it out of the clusters that name it.
 - [ ] Where a supplier now provides nothing the organisation uses, set its status to "former".
 - [ ] Let go of the domains it alone led to, or say in their records why they are kept.
 

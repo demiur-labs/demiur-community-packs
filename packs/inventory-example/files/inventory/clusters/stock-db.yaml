@@ -1,0 +1,12 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: stock-db
+type: postgresql
+status: live
+environment: production
+owner: ../../teams/it-desk.yaml
+workers:
+  - ../servers/db-01.yaml
+  - ../servers/db-02.yaml
+notes: >-
+  The stock's database: its primary on db-01, its replica on db-02. A PostgreSQL primary and its replica have no control plane:
+  both are worker nodes. Made up for the example.

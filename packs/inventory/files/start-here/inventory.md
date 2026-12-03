@@ -8,7 +8,8 @@ and delete it once it has served.
 - [ ] Fill in [What the inventory keeps](../inventory/what-the-inventory-keeps.md): what is recorded here, what is left to other
       tools, and what each tier means.
 - [ ] Record the three applications that matter most, the team that owns each, and what each depends on. Where one runs on a
-      server the organisation keeps, record the server; where it is bought as a service, name its supplier.
+      server the organisation keeps, record the server; on a cluster, record the cluster, its type and its servers; where it is
+      bought as a service, name its supplier.
 - [ ] Record the domains the organisation holds, with the day each expires.
 
 ## How an application lives
