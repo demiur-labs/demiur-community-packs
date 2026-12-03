@@ -94,6 +94,10 @@ to stop; an exercise's What happened and What the runbooks missed; a change's St
 decides, and who is told, and How we get back. A part that holds nothing but its hint is not written. An incident asks for none:
 its page is written while it runs.
 
+A runbook is also to change now and then: a draft within thirty days of its last change, a runbook in use within a year, whatever
+its next try says. Past that, it reads overdue on its page, its card and its row, and the space's agenda lists it, as a try that
+is late does.
+
 ## Beside other packs
 
 - **Inventory:** an incident and a runbook name the applications of the space, which the inventory keeps. With it, its skill What

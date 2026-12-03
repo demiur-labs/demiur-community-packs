@@ -31,6 +31,10 @@ x-studio:
     - written: What it rests on
     - due: next_review
       when: { status: [approved] }
+    - fresh: P30D
+      when: { status: [draft] }
+    - fresh: P12M
+      when: { status: [approved] }
   views:
     - { type: board, group: topic, card: [audience, owner] }
     - { type: board, group: status, since: true, card: [topic, next_review] }
