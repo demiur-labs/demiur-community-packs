@@ -29,7 +29,7 @@ x-studio:
     - due: reply_by
       when: { status: [received, answering] }
   views:
-    - { type: board, group: status, card: [requester, reply_by] }
+    - { type: board, group: status, since: true, card: [requester, reply_by] }
     - { type: timeline, start: received_on, end: reply_by, card: [requester, owner] }
     - type: table
 type: object

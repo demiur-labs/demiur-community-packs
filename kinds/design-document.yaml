@@ -41,7 +41,7 @@ x-studio:
     - due: decide_by
       when: { status: [draft, in-review] }
   views:
-    - { type: board, group: status, card: [owner, decide_by] }
+    - { type: board, group: status, since: true, card: [owner, decide_by] }
     - type: table
 type: object
 required: [title, status]

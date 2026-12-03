@@ -16,7 +16,7 @@ x-studio:
     - pointedBy: { kind: requirement, field: milestone }
   views:
     - type: table
-    - { type: board, group: status, card: [outcome] }
+    - { type: board, group: status, since: true, card: [outcome] }
 type: object
 required: [title, status]
 properties:

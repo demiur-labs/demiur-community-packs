@@ -16,7 +16,7 @@ x-studio:
     - due: due_on
       when: { status: [open, doing] }
   views:
-    - { type: board, group: status, card: [owner, due_on] }
+    - { type: board, group: status, since: true, card: [owner, due_on] }
     - { type: timeline, start: due_on, card: [owner, status] }
     - type: table
 type: object

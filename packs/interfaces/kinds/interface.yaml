@@ -14,7 +14,7 @@ x-studio:
     - filled: audience
     - filled: status
   views:
-    - { type: board, group: status, card: [owner, audience] }
+    - { type: board, group: status, since: true, card: [owner, audience] }
     - { type: graph, edges: [replaced_by], links: [apis, events] }
     - { type: timeline, start: deprecated_on, end: retires_on, card: [owner, replaced_by] }
     - type: table

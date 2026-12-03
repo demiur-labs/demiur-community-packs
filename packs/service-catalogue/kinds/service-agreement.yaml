@@ -15,7 +15,7 @@ x-studio:
     - due: review_by
       when: { status: [active] }
   views:
-    - { type: board, group: status, card: [level, review_by] }
+    - { type: board, group: status, since: true, card: [level, review_by] }
     - type: table
 type: object
 required: [title, level, status]

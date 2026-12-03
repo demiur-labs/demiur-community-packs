@@ -33,7 +33,7 @@ x-studio:
       when: { status: [approved] }
   views:
     - { type: board, group: topic, card: [audience, owner] }
-    - { type: board, group: status, card: [topic, next_review] }
+    - { type: board, group: status, since: true, card: [topic, next_review] }
     - { type: board, group: audience, card: [topic, owner] }
     - { type: timeline, start: next_review, card: [owner] }
     - type: table

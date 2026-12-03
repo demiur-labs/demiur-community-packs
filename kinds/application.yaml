@@ -13,7 +13,7 @@ x-studio:
     - filled: tier
     - filled: summary
   views:
-    - { type: board, group: status, card: [owner, tier] }
+    - { type: board, group: status, since: true, card: [owner, tier] }
     - { type: graph, edges: [depends_on, runs_on] }
     - type: table
 type: object

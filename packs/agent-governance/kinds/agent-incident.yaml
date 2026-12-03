@@ -16,7 +16,7 @@ x-studio:
     - filled: detected_on
     - filled: owner
   views:
-    - { type: board, group: status, card: [agent, severity] }
+    - { type: board, group: status, since: true, card: [agent, severity] }
     - { type: timeline, start: detected_on, end: closed_on, card: [agent, severity] }
     - type: table
 type: object

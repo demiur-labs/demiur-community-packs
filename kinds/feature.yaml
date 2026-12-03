@@ -16,7 +16,7 @@ x-studio:
     - filled: release
   views:
     - { type: map, columns: activity, lanes: [release, priority], card: [size, status] }
-    - { type: board, group: status, card: [release, size] }
+    - { type: board, group: status, since: true, card: [release, size] }
     - type: table
 type: object
 required: [title, activity, status]

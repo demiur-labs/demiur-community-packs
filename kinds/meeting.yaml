@@ -34,7 +34,7 @@ x-studio:
     - written: Who took part
     - written: What was decided
   views:
-    - { type: board, group: status, card: [group, held_on] }
+    - { type: board, group: status, since: true, card: [group, held_on] }
     - type: table
 type: object
 required: [title, status]

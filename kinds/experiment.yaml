@@ -36,7 +36,7 @@ x-studio:
     - written: What we believe
     - written: What we do on each result
   views:
-    - { type: board, group: status, card: [owner, outcome] }
+    - { type: board, group: status, since: true, card: [owner, outcome] }
     - type: table
 type: object
 required: [title, status]
