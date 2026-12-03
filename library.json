@@ -70,7 +70,7 @@
     },
     {
       "id": "risk",
-      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Risk\ndescription: What could go wrong, how likely and how bad, and what the team does about it.\nx-studio:\n  plural: Risks\n  icon: alert\n  folder: risks\n  title: title\n  rank: rank\n  columns: [type, likelihood, impact, roam, owner]\n  ready:\n    - filled: likelihood\n    - filled: impact\n    - filled: roam\n    - filled: owner\n    - due: due\n      when: { roam: [owned, accepted] }\n  views:\n    - { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner] }\n    - { type: board, group: roam, card: [owner] }\n    - { type: board, title: By type, group: type, card: [owner, roam] }\n    - type: table\ntype: object\nrequired: [title]\nproperties:\n  title:\n    type: string\n    title: Title\n  rank:\n    type: string\n    title: Place\n  type:\n    type: string\n    title: Type\n    description: >-\n      Where it comes from. Business for the market and the money, people for the team and those it depends on, technical for what\n      is built and run, schedule for dates.\n    oneOf:\n      - { const: business, title: Business }\n      - { const: people, title: People }\n      - { const: technical, title: Technical }\n      - { const: schedule, title: Schedule }\n  likelihood:\n    type: integer\n    title: Likelihood\n    description: How likely it is to happen, from 1, hardly ever, to 5, almost certainly.\n    minimum: 1\n    maximum: 5\n  impact:\n    type: integer\n    title: Impact\n    description: How bad it would be, from 1, barely felt, to 5, the work stops.\n    minimum: 1\n    maximum: 5\n  roam:\n    type: string\n    title: ROAM\n    description: Resolved, owned, accepted or mitigated.\n    oneOf:\n      - { const: resolved, title: Resolved }\n      - { const: owned, title: Owned }\n      - { const: accepted, title: Accepted }\n      - { const: mitigated, title: Mitigated }\n  owner:\n    type: string\n    title: Owner\n    description: The team that watches it and acts on it.\n    x-kind: team\n  due:\n    type: string\n    format: date\n    title: Due\n    description: The day by which the response is in place, or the risk is read again.\n  description:\n    type: string\n    title: Description\n    description: What could happen, and what would follow.\n    x-studio:\n      long: true\n  response:\n    type: string\n    title: Response\n    description: What the team does about it, and what it leaves as it is.\n    x-studio:\n      long: true\n"
+      "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Risk\ndescription: >-\n  What could go wrong, how likely and how bad, who watches it and what is done about it. Use it for a risk of a product, a team or\n  the whole organisation, and name it wherever it is carried.\nx-studio:\n  plural: Risks\n  icon: alert\n  folder: risks\n  title: title\n  rank: rank\n  columns: [type, likelihood, impact, roam, owner]\n  ready:\n    - filled: likelihood\n    - filled: impact\n    - filled: roam\n    - filled: owner\n    - due: due\n      when: { roam: [owned, accepted] }\n  views:\n    - { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner] }\n    - { type: board, group: roam, card: [owner] }\n    - { type: board, title: By type, group: type, card: [owner, roam] }\n    - type: table\ntype: object\nrequired: [title]\nproperties:\n  title:\n    type: string\n    title: Title\n  rank:\n    type: string\n    title: Place\n  type:\n    type: string\n    title: Type\n    description: >-\n      Where it comes from. Business for the market and the money, people for the team and those it depends on, technical for what\n      is built and run, schedule for dates, legal for what a law, a contract or a promise asks, security for information and who\n      may reach it.\n    oneOf:\n      - { const: business, title: Business }\n      - { const: people, title: People }\n      - { const: technical, title: Technical }\n      - { const: schedule, title: Schedule }\n      - { const: legal, title: Legal }\n      - { const: security, title: Security }\n  likelihood:\n    type: integer\n    title: Likelihood\n    description: How likely it is to happen, from 1, hardly ever, to 5, almost certainly.\n    minimum: 1\n    maximum: 5\n  impact:\n    type: integer\n    title: Impact\n    description: How bad it would be, from 1, barely felt, to 5, the work stops.\n    minimum: 1\n    maximum: 5\n  roam:\n    type: string\n    title: ROAM\n    description: >-\n      What is done about it. Owned while a team works on a response, mitigated once a response makes it less likely or less bad,\n      accepted where it is lived with as it is, resolved once it can no longer happen. Empty until someone takes it in hand.\n    oneOf:\n      - { const: resolved, title: Resolved }\n      - { const: owned, title: Owned }\n      - { const: accepted, title: Accepted }\n      - { const: mitigated, title: Mitigated }\n  owner:\n    type: string\n    title: Owner\n    description: The team that watches it and acts on it.\n    x-kind: team\n  due:\n    type: string\n    format: date\n    title: Due\n    description: The day by which the response is in place, or the risk is read again.\n  description:\n    type: string\n    title: Description\n    description: What could happen, and what would follow.\n    x-studio:\n      long: true\n  response:\n    type: string\n    title: Response\n    description: What is done about it, and what is left as it is.\n    x-studio:\n      long: true\n  decisions:\n    type: array\n    title: Decisions\n    description: What was decided about it, to accept it as it is or to choose its response, each a decision of the space.\n    items:\n      type: string\n      x-kind: decision\n  actions:\n    type: array\n    title: Actions\n    description: What its response asks of a team, each an action of the space.\n    items:\n      type: string\n      x-kind: action\n"
     },
     {
       "id": "server",
@@ -2379,6 +2379,190 @@
       ],
       "needs": [
         "product"
+      ]
+    },
+    {
+      "id": "risks",
+      "title": "Risks",
+      "description": "The risks the organisation carries, kept as files anyone allowed may read: each with how likely and how bad it is, the team that watches it, what is done about it and the day it is due, drawn as a matrix on the space's home, with the decisions that accept a risk or choose its response, and the actions that response asks of a team. It starts with a first risk to rename and three pages to fill in: how a risk is scored, how much risk the organisation takes, and how the register is kept.",
+      "area": "governance",
+      "kinds": [
+        "risk",
+        "decision",
+        "action"
+      ],
+      "views": [
+        {
+          "name": "risk-matrix",
+          "text": "title: Risks by impact and likelihood\nkind: risk\nview: { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner, roam] }\nhome: true\nrank: g\n"
+        },
+        {
+          "name": "risks-by-roam",
+          "text": "title: Risks by ROAM\nkind: risk\nview: { type: board, group: roam, since: true, card: [owner, due] }\nhome: true\nrank: n\n"
+        },
+        {
+          "name": "risks-not-ready",
+          "text": "title: Risks not ready\nkind: risk\nview: { type: table }\nnotReady: true\n"
+        },
+        {
+          "name": "when-risks-are-due",
+          "text": "title: When risks are due\nkind: risk\nview: { type: timeline, start: due, card: [owner, roam] }\nfilter: { roam: [owned, accepted, mitigated] }\n"
+        }
+      ],
+      "files": [
+        {
+          "path": "risks/a-first-risk.yaml",
+          "text": "title: A first risk\nrank: m\ndescription: >-\n  Rename this risk to something that could go wrong for the organisation, say here what could happen and what would follow, and\n  score it as How a risk is scored says.\n"
+        },
+        {
+          "path": "risks/how-we-work/how-a-risk-is-scored.md",
+          "text": "# How a risk is scored\n\nA risk is scored twice, from 1 to 5: how likely it is to happen, and how bad it would be. Its score is the one times the other,\nfrom 1 to 25, and the matrix of the space shades it by band. Score a risk as things stand today, with what is already done about\nit, and score it again once that changes.\n\nThe words below are the organisation's own. Fill in each empty cell once, with whoever answers for the organisation, and change\nthem as it learns. A level means the same for every risk: two teams that read a 4 read the same thing.\n\n## Likelihood\n\n| Level | In a word      | What it means here |\n| ----- | -------------- | ------------------ |\n| 1     | Hardly ever    |                    |\n| 2     | Unlikely       |                    |\n| 3     | Possible       |                    |\n| 4     | Likely         |                    |\n| 5     | Almost certain |                    |\n\n## Impact\n\nA risk takes the highest level any of its columns reaches.\n\n| Level | In a word      | Money | Customers and people | Law and contracts | The work |\n| ----- | -------------- | ----- | -------------------- | ----------------- | -------- |\n| 1     | Barely felt    |       |                      |                   |          |\n| 2     | Felt           |       |                      |                   |          |\n| 3     | Serious        |       |                      |                   |          |\n| 4     | Severe         |       |                      |                   |          |\n| 5     | The work stops |       |                      |                   |          |\n\n## The bands of the matrix\n\nThe space's matrix shades a cell from a score of 5, then of 10, then of 15. Say what each band asks of whoever watches a risk.\n\n| Score    | Band    | Who must know of it | Who may accept it | How often it is read again |\n| -------- | ------- | ------------------- | ----------------- | -------------------------- |\n| 1 to 4   | Low     |                     |                   |                            |\n| 5 to 9   | Medium  |                     |                   |                            |\n| 10 to 14 | High    |                     |                   |                            |\n| 15 to 25 | Highest |                     |                   |                            |\n\nThe levels and the bands are what the kind Risk and the view of the matrix say. Where the organisation scores on another scale,\nchange the kind and the view first, and this page with them.\n"
+        },
+        {
+          "path": "risks/how-we-work/how-much-risk-we-take.md",
+          "text": "# How much risk we take\n\nThis page says how much risk the organisation takes on, type by type: what it seeks or avoids, the highest score a team may live\nwith on its own, and who decides above it. Whoever answers for the organisation agrees to it, as a change to this page, and reads\nit again once a year. Until it is filled in, it sets no limit: say who decides each time a risk is accepted.\n\n- **Agreed by:**\n- **Agreed on:**\n- **Read again by:**\n\n| Type      | What the organisation seeks, or avoids | Highest score a team accepts alone | Above it, who decides |\n| --------- | -------------------------------------- | ---------------------------------- | --------------------- |\n| Business  |                                        |                                    |                       |\n| People    |                                        |                                    |                       |\n| Technical |                                        |                                    |                       |\n| Schedule  |                                        |                                    |                       |\n| Legal     |                                        |                                    |                       |\n| Security  |                                        |                                    |                       |\n\n## What follows from it\n\n- A risk scored above what its type allows is not accepted by its team alone: whoever the table names decides, from a decision\n  proposed with the risk.\n- An accepted risk names the decision that accepted it, under its Decisions, and the day it is read again, as its Due.\n- A risk whose type has no line here is decided by whoever agreed to this page.\n\nThe types are those of the kind Risk. Where the organisation adds one, add its line here.\n"
+        },
+        {
+          "path": "risks/how-we-work/how-the-register-is-kept.md",
+          "text": "# How the register is kept\n\nEach risk is a file anyone allowed may read, and anyone may propose a change to. It is recorded, scored, taken in hand by a team\nand read again, until it can no longer happen. Each step is a change to its file, saved in a draft and proposed like any other\nchange, so that who asked, who agreed, and when, is the history of that file.\n\n## A new risk\n\n- [ ] Record it as a risk: a title of a few words, what could happen and what would follow, and where it comes from, as its type.\n- [ ] Score it as [How a risk is scored](how-a-risk-is-scored.md) says, as things stand today.\n- [ ] Give it the team that watches it. Leave its ROAM empty until that team takes it in hand.\n- [ ] Propose it. Where its score is in a band that others must know of, say so in the proposal.\n\n## What is done about it\n\nROAM says what is done about a risk. Choose one, and give the risk what it then asks.\n\n| ROAM      | When                                  | What it asks                                                        |\n| --------- | ------------------------------------- | ------------------------------------------------------------------- |\n| Owned     | A team works on a response            | Its actions, each with a team and a day; the day, as Due            |\n| Mitigated | The response is in place              | A new score, as things now stand; the day it is read again, as Due  |\n| Accepted  | It is lived with as it is, for a time | A decision, by whoever How much risk we take names; the day, as Due |\n| Resolved  | It can no longer happen               | Why, in its response                                                |\n\nTo avoid a risk is to stop doing what carries it: once stopped, it is resolved. To pass it on, to an insurer or a supplier under\ncontract, is a response: once in place, the risk is mitigated, and its response names the contract.\n\n## Accepting a risk\n\n- [ ] Write a decision with the status \"proposed\": the risk and its score as its context, and what is accepted, until when.\n- [ ] Name it under the risk's Decisions, set the risk's ROAM to \"accepted\", and give the day it is read again as its Due.\n- [ ] Propose both in one change, to whoever [How much risk we take](how-much-risk-we-take.md) names for its type and score.\n- [ ] Once they agree, set the decision to \"accepted\", with the day.\n\n## A review of the register\n\n- [ ] At the interval the organisation sets, the group that answers for risks reads the register: the matrix, the risks past\n      their day, those with no ROAM, and those accepted.\n- [ ] Where the space keeps its minutes, record the review as a meeting, and each thing it decides as a decision.\n- [ ] Change each risk read again: its score, its ROAM, its Due and what is done.\n\n## The end of a risk\n\n- [ ] Once it can no longer happen, set its ROAM to \"resolved\", and say why in its response. Its file stays: it says what was\n      feared, and what was done.\n\nWhat makes a risk ready is said by its kind, in the kind's own file. Change it there where the organisation's rule differs, and\nchange this page with it.\n"
+        },
+        {
+          "path": "start-here/risks.md",
+          "text": "# Start with the risks\n\nThe Risks pack wrote this page when it came to this space. Tick each step once it is done, change the page as the team works, and\ndelete it once it has served.\n\n## What to do first\n\n- [ ] Fill in [How a risk is scored](../risks/how-we-work/how-a-risk-is-scored.md): what each level of likelihood and of impact\n      means here, and what each band of the matrix asks.\n- [ ] Fill in [How much risk we take](../risks/how-we-work/how-much-risk-we-take.md) with whoever answers for the organisation,\n      and propose it to them.\n- [ ] Rename [the first risk](../risks/a-first-risk.yaml) to something that could go wrong for the organisation, score it, and\n      give it the team that watches it: its page lists what it still lacks to be ready.\n- [ ] Read [How the register is kept](../risks/how-we-work/how-the-register-is-kept.md) with the group that reviews the risks,\n      and change it to how the organisation works.\n\n## How a risk lives\n\n```mermaid\nstateDiagram-v2\n  state \"no ROAM yet\" as untaken\n  [*] --> untaken\n  untaken --> owned: taken in hand\n  owned --> mitigated: response in place\n  owned --> accepted: decided\n  mitigated --> accepted: decided\n  owned --> resolved\n  mitigated --> resolved\n  accepted --> owned: taken up again\n```\n\nROAM is what a person sets: the drawing shows the usual way, and nothing moves a risk by itself. [How the register is\nkept](../risks/how-we-work/how-the-register-is-kept.md) says what each step asks, and who decides to accept a risk.\n"
+        }
+      ],
+      "plugin": {
+        "name": "risks",
+        "files": [
+          {
+            "path": "plugin.json",
+            "text": "{\n  \"$schema\": \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\",\n  \"name\": \"risks\",\n  \"version\": \"0.1.0\",\n  \"description\": \"Skills for a space that keeps a register of risks: write up a risk, and say what the register leaves open.\",\n  \"license\": \"Apache-2.0\"\n}\n"
+          },
+          {
+            "path": "skills/what-the-register-leaves-open/SKILL.md",
+            "text": "---\nname: what-the-register-leaves-open\ndescription: Lists what the risk register of a space leaves open, from the files it holds, such as risks nobody has taken in hand, risks not scored or past their day, accepted risks with no accepted decision or above what the organisation takes, and actions of a risk past their day. Use when someone asks what is open, what is late, or to prepare a review of the risks.\n---\n\n# What the register leaves open\n\nThe register is the files of `risks/`, with the records of `decisions/` and `actions/` they name. Each is a record of a kind that\na file of `.demiur/kinds/` describes: `risk.yaml`, `decision.yaml`, `action.yaml`. Read those files first, and the pages\n`risks/how-we-work/how-a-risk-is-scored.md` and `risks/how-we-work/how-much-risk-we-take.md`: their folders, their fields, their\ntitles, what each kind says under `x-studio.ready`, and what the pages fill in, are what the space expects, and they win over this\npage. This skill reads those files; it changes nothing.\n\n## Steps\n\n1. Read the risks: the YAML files of the kind's folder. Then read the decisions and the actions they name.\n2. Leave out the risks whose `roam` is `resolved`, and the actions that are `done` or `dropped`, unless someone asks about them.\n   Where someone asks about one team or one type, keep its risks alone.\n3. Hold what is left to the questions below. Ask for today's date where you do not have it.\n   - **Not taken in hand.** A risk with no `roam`.\n   - **Not ready.** A risk that misses what its kind expects of a ready one: a field with no value, or a day it is due by that\n     has passed.\n   - **Accepted, with no decision.** A risk whose `roam` is `accepted`, that names no decision, or none whose status is\n     `accepted`.\n   - **Above what the organisation takes.** A risk whose `roam` is `accepted`, and whose score, its likelihood times its impact,\n     is above the highest score the page How much risk we take gives its type. Name whom the page says decides. Where the page\n     gives no score, say so once, and skip the question.\n   - **Mitigated, with nothing named.** A risk whose `roam` is `mitigated`, that names no action and has no response.\n   - **Action late.** An action named by a risk, that is `open` or `doing`, and whose `due_on` is before today.\n   - **Link that leads nowhere.** A risk that names a team, a decision or an action by a path that leads to no record.\n\n## What to say\n\nOne short list a question, each item a risk's title, its file, its score, and the date or what it misses, in the title its kind\ngives the field: \"Due\", not `due`. Give each risk's owner beside it, as the team to ask. Then the risks of the highest band the\npage of scales names, by score, highest first. Then what you could not tell: a file that does not read as its kind, a date that\ndoes not read as one, a page of scales or of how much risk is taken still empty.\n\nSay what is listed, what is late and what is missing. Never say that a risk is under control, that the organisation is safe, or\nthat the register is complete.\n"
+          },
+          {
+            "path": "skills/write-up-a-risk/SKILL.md",
+            "text": "---\nname: write-up-a-risk\ndescription: Records one risk in the space's register, from what a person says could go wrong, scored on the space's own scales, with no ROAM until a team takes it in hand. Use when someone asks to record, add, log or write up a risk.\n---\n\n# Write up a risk\n\nA risk is one file in `risks/`, a record of the kind Risk, which `.demiur/kinds/risk.yaml` describes. Read that file first, and\nthe page `risks/how-we-work/how-a-risk-is-scored.md`: the kind's folder, its fields, their titles and its types, and the page's\nwords for each level, are what the space expects, and they win over this page.\n\n## What to ask for\n\n- What could happen, and what would follow, in the person's own words.\n- Where it comes from, as one of the kind's types.\n- How likely it is, and how bad it would be, each as a level of the space's scales. Say which level the page's words seem to fit,\n  for the person to choose.\n- The team that watches it, as a record of the space's teams.\n\nAsk for what is missing. Do not invent a likelihood, an impact, a team or a response, and do not take one from another\norganisation's register: a person gives what the organisation sees. Where the team has no record yet, say so and stop: a person\nrecords it first. Where a risk of `risks/` already seems to be the same, name it, and ask before writing a second.\n\n## What to write\n\nOne new file, named after the risk in lowercase words joined by hyphens, as `risks/van-breaks-down.yaml`:\n\n```yaml\ntitle: Van breaks down\ntype: technical\nlikelihood: 3\nimpact: 2\nowner: ../teams/deliveries.yaml\ndescription: >-\n  The one delivery van breaks down in a busy week. Orders wait until it is mended, and customers call.\n```\n\nThe example is made up: no such organisation, team or risk exists.\n\n- `owner` is the path of the team's record, from the risk's own folder. Read the space's kind Team for where its records are.\n- `roam` is left out: the team says when it takes a risk in hand. Say that the risk is not ready until it has one.\n- `due`, `response`, `decisions` and `actions` are left out, unless the person gave them.\n- Where the score, the likelihood times the impact, is in a band the page of scales says others must know of, say so, and whom.\n\n## Where the person asks to accept it\n\nWrite a second new file, a decision with the status `proposed`, in the folder the space's kind Decision names, with the risk and\nits score as its context and what is accepted, until when, as what was decided. Name it under the risk's `decisions`, set the\nrisk's `roam` to `accepted` and its `due` to the day it is read again, which the person gives. Read\n`risks/how-we-work/how-much-risk-we-take.md`, and say who it names to decide for this type and score, or that it names no one.\n\n## What not to do\n\n- Do not change another risk, a decision or an action already written, or a page of `risks/how-we-work/`, in the same change.\n- Do not set a decision to accepted, and do not set a risk to resolved: a person decides both.\n- Do not write that a risk is low, under control or acceptable. Say what was given, what was written, and what is missing.\n"
+          }
+        ]
+      }
+    },
+    {
+      "id": "risks-example",
+      "title": "Risks, a made-up example",
+      "description": "A made-up ferry company on a lake, drawn with the risks pack, for a demonstration or to see the pack filled before an organisation writes its own register: eleven risks of each type, scored or not yet, in each ROAM or in none, four decisions that accept a risk or choose its response, five actions, and the five teams that answer for them. No such organisation, team or person exists. It needs the risks pack, and comes with it.",
+      "kinds": [
+        "risk",
+        "decision",
+        "action"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "actions/second-quote.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Second quote\nstatus: done\nowner: ../teams/ticketing.yaml\ndue_on: 2026-11-30\ndone_on: 2026-11-24\ndetails: >-\n  Ask a second supplier of ticket machines to quote for the four machines of the quays.\n"
+        },
+        {
+          "path": "actions/spare-engine-parts.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Spare engine parts\nstatus: done\nowner: ../teams/fleet.yaml\ndue_on: 2026-10-31\ndone_on: 2026-10-28\ndetails: >-\n  Keep on the quay the engine parts of the large ferry that wear first.\n"
+        },
+        {
+          "path": "actions/supplier-access.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Supplier access\nstatus: open\nowner: ../teams/ticketing.yaml\ndue_on: 2027-01-15\ndetails: >-\n  Ask the supplier of the booking site who of its own staff may read the bookings, and how it knows.\n"
+        },
+        {
+          "path": "actions/train-two-mates.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Train two mates\nstatus: doing\nowner: ../teams/crewing.yaml\ndue_on: 2027-03-15\ndetails: >-\n  Two mates of the large ferry sit the licence of captain before the season starts.\n"
+        },
+        {
+          "path": "actions/two-step-sign-in.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Two-step sign-in\nstatus: open\nowner: ../teams/ticketing.yaml\ndue_on: 2026-11-20\ndetails: >-\n  Have every person of the staff sign in to the booking site in two steps.\n"
+        },
+        {
+          "path": "decisions/hire-a-captain.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Hire a captain\nstatus: rejected\ndecided_on: 2026-10-14\nowner: ../teams/management.yaml\ncontext: >-\n  The risk of too few captains, scored 16. A third captain for the large ferry would be paid all year for a summer of work.\ndecision: >-\n  No third captain this year: two mates train for the licence instead, and the risk is read again in March.\n"
+        },
+        {
+          "path": "decisions/no-fuel-contract.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: No fuel contract\nstatus: accepted\ndecided_on: 2026-10-14\nowner: ../teams/management.yaml\ncontext: >-\n  The risk of a rise in the price of fuel, scored 12. A supplier offered to fix the price of fuel for a year, above the price of\n  the day, and the fares are set again each spring.\ndecision: >-\n  No fixed price for fuel this year. The risk of a rise is accepted until the fares are set again in the spring.\n"
+        },
+        {
+          "path": "decisions/old-dock-until-may.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Old dock to May\nstatus: accepted\ndecided_on: 2026-11-05\nowner: ../teams/management.yaml\ncontext: >-\n  The risk that the new dock is late, scored 6. The old dock takes both ferries, with one crossing fewer each morning.\ndecision: >-\n  The ferries sail from the old dock until the new one is ready, and until the end of May at the latest.\n"
+        },
+        {
+          "path": "decisions/storm-refunds.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Storm refunds\nstatus: proposed\nowner: ../teams/management.yaml\ncontext: >-\n  The risk of storm crossings, scored 8. Customers ask for a refund of a crossing cancelled for a storm, and the season has held\n  up to ten such days.\ndecision: >-\n  A crossing cancelled for a storm is refunded in full, and the budget of each season holds twelve such days.\n"
+        },
+        {
+          "path": "risks/booking-breach.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Booking breach\nrank: e\ntype: security\nlikelihood: 2\nimpact: 4\nroam: owned\nowner: ../teams/ticketing.yaml\ndue: 2026-11-20\ndescription: >-\n  Someone reads the bookings held by the booking site: the names, emails and crossings of customers.\nresponse: >-\n  The staff sign in to the booking site in two steps, and the supplier of the site is asked who of its own staff may read the\n  bookings.\nactions:\n  - ../actions/two-step-sign-in.yaml\n  - ../actions/supplier-access.yaml\n"
+        },
+        {
+          "path": "risks/card-fees-up.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Card fees up\nrank: j\ntype: business\nlikelihood: 2\nimpact: 1\nroam: resolved\nowner: ../teams/accounts.yaml\ndescription: >-\n  The bank raises its fee on the card payments of the booking site and the quays.\nresponse: >-\n  Resolved: the new contract with the bank sets its fee for three years.\n"
+        },
+        {
+          "path": "risks/dock-works-late.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Dock works late\nrank: g\ntype: schedule\nlikelihood: 3\nimpact: 2\nroam: accepted\nowner: ../teams/fleet.yaml\ndue: 2027-02-15\ndescription: >-\n  The new dock at the south quay is not ready for the start of the season.\nresponse: >-\n  Accepted: the ferries sail from the old dock until the new one is ready, with one crossing fewer each morning.\ndecisions:\n  - ../decisions/old-dock-until-may.yaml\n"
+        },
+        {
+          "path": "risks/emission-rule.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Emission rule\nrank: f\ntype: legal\nlikelihood: 3\nimpact: 3\nroam: owned\nowner: ../teams/fleet.yaml\ndue: 2027-05-31\ndescription: >-\n  A stricter rule on the engines of boats on the lake asks for new engines on the small ferry sooner than planned.\nresponse: >-\n  The fleet team follows the draft rule, and has two engines priced for the small ferry.\n"
+        },
+        {
+          "path": "risks/ferry-out-in-july.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Ferry out in July\nrank: c\ntype: technical\nlikelihood: 2\nimpact: 5\nroam: mitigated\nowner: ../teams/fleet.yaml\ndue: 2027-04-15\ndescription: >-\n  The large ferry is out of service for a week in high season, and half the crossings of that week are lost.\nresponse: >-\n  The engine parts that wear first are kept on the quay, and the yearly check of the large ferry moves to March.\nactions:\n  - ../actions/spare-engine-parts.yaml\n"
+        },
+        {
+          "path": "risks/few-captains.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Few captains\nrank: b\ntype: people\nlikelihood: 4\nimpact: 4\nroam: owned\nowner: ../teams/crewing.yaml\ndue: 2027-03-31\ndescription: >-\n  Two captains hold the licence for the large ferry. Where one of them is ill in summer, the other cannot sail every crossing,\n  and crossings are cancelled.\nresponse: >-\n  Two mates train for the licence this winter. Until they pass, the small ferry takes the first crossing of each day.\ndecisions:\n  - ../decisions/hire-a-captain.yaml\nactions:\n  - ../actions/train-two-mates.yaml\n"
+        },
+        {
+          "path": "risks/fuel-price-rise.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Fuel price rise\nrank: d\ntype: business\nlikelihood: 4\nimpact: 3\nroam: accepted\nowner: ../teams/accounts.yaml\ndue: 2027-04-30\ndescription: >-\n  The price of fuel rises by a third over a season. Fares are set for the year, so the crossings cost more than they bring.\nresponse: >-\n  Accepted until the fares are set again in the spring, from the price of fuel then.\ndecisions:\n  - ../decisions/no-fuel-contract.yaml\n"
+        },
+        {
+          "path": "risks/harbour-lease.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Harbour lease\nrank: k\ntype: legal\nlikelihood: 2\nimpact: 4\nowner: ../teams/accounts.yaml\ndescription: >-\n  The lease of the harbour office ends in 2028, and says nothing of a renewal.\n"
+        },
+        {
+          "path": "risks/low-lake-water.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Low lake water\nrank: l\ndescription: >-\n  In a dry summer, the water at the north quay may be too low for the large ferry to dock.\n"
+        },
+        {
+          "path": "risks/storm-crossings.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Storm crossings\nrank: i\ntype: business\nlikelihood: 4\nimpact: 2\nroam: accepted\nowner: ../teams/management.yaml\ndue: 2027-01-31\ndescription: >-\n  Storms cancel crossings on more days than a season usually has, and their fares are refunded.\nresponse: >-\n  A crossing cancelled for a storm is refunded in full, and the budget of the season holds twelve such days.\ndecisions:\n  - ../decisions/storm-refunds.yaml\n"
+        },
+        {
+          "path": "risks/ticket-machines.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Ticket machines\nrank: h\ntype: people\nlikelihood: 2\nimpact: 3\nroam: mitigated\nowner: ../teams/ticketing.yaml\ndue: 2027-03-01\ndescription: >-\n  The one supplier of the ticket machines on the quays stops trading, and a machine that breaks is not mended.\nresponse: >-\n  A second supplier has quoted for the machines, and tickets are also sold on the booking site and on board.\nactions:\n  - ../actions/second-quote.yaml\n"
+        },
+        {
+          "path": "teams/accounts.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\nname: Accounts\nemail: accounts@example.com\nchannel: \"#accounts\"\n"
+        },
+        {
+          "path": "teams/crewing.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\nname: Crewing\nemail: crewing@example.com\nchannel: \"#crewing\"\n"
+        },
+        {
+          "path": "teams/fleet.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\nname: Fleet\nemail: fleet@example.com\nchannel: \"#fleet\"\n"
+        },
+        {
+          "path": "teams/management.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\nname: Management\nemail: management@example.com\nchannel: \"#management\"\n"
+        },
+        {
+          "path": "teams/ticketing.yaml",
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\nname: Ticketing\nemail: ticketing@example.com\nchannel: \"#ticketing\"\n"
+        }
+      ],
+      "needs": [
+        "risks"
       ]
     },
     {
