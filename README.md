@@ -31,6 +31,7 @@ The packs here are drafts: no team other than their author has used one yet.
 | [`audits`](packs/audits/)                       | The audits held and planned, what each found, who answers for each finding and its actions, and the certificates and labels held       |
 | [`objectives`](packs/objectives/)               | What the organisation sets out to reach in a period: its objectives and its teams', who answers for each, and the key results          |
 | [`legal-entities`](packs/legal-entities/)       | The organisation's companies, drawn as a tree of who owns what, each one's register and number, and what each files by when            |
+| [`portfolio`](packs/portfolio/)                 | The projects the organisation chooses among, by value and effort: who sponsors each, what it serves, its budget and its stage          |
 
 ## What the repository holds
 
@@ -90,6 +91,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | [`audits`](packs/audits/)                       | [`audits-example`](packs/audits-example/)                       | [`previews/audits/`](previews/audits/)                       |
 | [`objectives`](packs/objectives/)               | [`objectives-example`](packs/objectives-example/)               | [`previews/objectives/`](previews/objectives/)               |
 | [`legal-entities`](packs/legal-entities/)       | [`legal-entities-example`](packs/legal-entities-example/)       | [`previews/legal-entities/`](previews/legal-entities/)       |
+| [`portfolio`](packs/portfolio/)                 | [`portfolio-example`](packs/portfolio-example/)                 | [`previews/portfolio/`](previews/portfolio/)                 |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 

@@ -1,0 +1,11 @@
+# Made up for the portfolio-example pack: no such organisation, team or person exists.
+title: Riders a week
+status: measuring
+objective: ../more-riders.yaml
+unit: thousand rides a week
+baseline: 48
+target: 56
+current: 49
+measured_on: 2026-11-30
+method: >-
+  The rides counted at the doors of each bus, read by the network team each Monday.

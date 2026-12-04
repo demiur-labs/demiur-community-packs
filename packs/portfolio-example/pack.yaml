@@ -1,0 +1,8 @@
+title: Portfolio, a made-up example
+description: >-
+  A made-up bus company, drawn with the portfolio pack, for a demonstration or to see the pack filled before an organisation
+  records its own projects: ten projects proposed, approved, running, done, stopped or declined, the three objectives they serve
+  with a key result each, the eight decisions taken on them, and the five teams that sponsor and run them. No such organisation,
+  team or person exists. It needs the portfolio pack, and comes with it and the objectives pack.
+needs: [portfolio]
+kinds: [project, decision, objective, key-result, team]

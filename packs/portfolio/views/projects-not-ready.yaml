@@ -1,0 +1,4 @@
+title: Projects not ready
+kind: project
+view: { type: table }
+notReady: true

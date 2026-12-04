@@ -1,0 +1,11 @@
+# Made up for the portfolio-example pack: no such organisation, team or person exists.
+title: Diesel burnt
+status: measuring
+objective: ../cleaner-air.yaml
+unit: thousand litres of diesel a month
+baseline: 210
+target: 150
+current: 188
+measured_on: 2026-11-30
+method: >-
+  The fuel cards of the depots, added up by the depots team at the end of each month.

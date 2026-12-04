@@ -1,0 +1,6 @@
+title: Projects by value and effort
+kind: project
+view: { type: matrix, x: effort, y: value, card: [sponsor, status] }
+filter: { status: [proposed, approved, running] }
+home: true
+rank: f

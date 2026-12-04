@@ -1,0 +1,10 @@
+title: Portfolio
+area: governance
+description: >-
+  The projects the organisation chooses among, kept as pages anyone allowed may read: each with why, what it delivers, what it
+  brings and what it takes, the team that sponsors it and the team that runs it, the objectives it serves, how much it would
+  bring and take, its budget and how it goes, drawn as a matrix of value and effort on the space's home, with the decisions taken
+  at each stage. It needs the objectives pack, and comes with it. It starts with a first project to rename and two pages to fill
+  in: how a project is chosen, and how a project is followed.
+needs: [objectives]
+kinds: [project, decision]

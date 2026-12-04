@@ -1,0 +1,4 @@
+title: When projects finish
+kind: project
+view: { type: timeline, start: finish_by, card: [owner, health] }
+filter: { status: [approved, running] }
