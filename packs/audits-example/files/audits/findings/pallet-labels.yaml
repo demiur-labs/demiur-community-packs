@@ -1,0 +1,10 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Pallet labels
+status: open
+audit: ../supermarket-visit.yaml
+grade: minor
+reference: Terms for suppliers, labels of pallets
+owner: ../../teams/packing.yaml
+close_by: 2026-12-03
+description: >-
+  Two pallets of the day had no date of packing on their label. The chain asks for a fix within a week.

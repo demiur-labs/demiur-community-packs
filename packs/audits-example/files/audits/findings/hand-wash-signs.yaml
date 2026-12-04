@@ -1,0 +1,11 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Hand-wash signs
+status: left-as-is
+audit: ../cellar-hygiene.yaml
+grade: improvement
+owner: ../../teams/quality.yaml
+closed_on: 2026-11-20
+description: >-
+  Signs with pictures at the hand basins might be read faster than the written ones.
+decisions:
+  - ../../decisions/keep-the-signs.yaml

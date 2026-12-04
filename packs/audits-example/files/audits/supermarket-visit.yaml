@@ -1,0 +1,15 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Supermarket visit
+status: reported
+type: customer
+owner: ../teams/directors.yaml
+auditor: The quality team of a supermarket chain the dairy sells to
+scope: >-
+  The packing and the sending of the cheese the chain buys.
+criteria: The chain's terms for its suppliers, in the contract of 2026
+teams:
+  - ../teams/packing.yaml
+starts_on: 2026-11-26
+conclusion: >-
+  The chain keeps buying. The labels of its pallets are to be fixed within a week, and it asks that a recall be tried once this
+  winter.

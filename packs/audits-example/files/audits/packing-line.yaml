@@ -1,0 +1,13 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Packing line
+status: under-way
+type: internal
+owner: ../teams/quality.yaml
+auditor: Quality team, with a hand of the cellar
+scope: >-
+  The packing line, from the cheese that leaves the cellar to the boxes on the pallet, on three days of work.
+criteria: Our packing procedure, version 2
+teams:
+  - ../teams/packing.yaml
+starts_on: 2026-12-03
+ends_on: 2026-12-05

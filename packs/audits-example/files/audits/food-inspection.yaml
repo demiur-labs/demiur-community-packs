@@ -1,0 +1,16 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Food inspection
+status: reported
+type: authority
+owner: ../teams/directors.yaml
+auditor: The region's food inspectors
+scope: >-
+  The whole dairy, from the milk that comes in to the cheese that leaves, on a visit not announced.
+criteria: The rules on food the inspectors hold the dairy to
+teams:
+  - ../teams/milk-intake.yaml
+  - ../teams/cellar.yaml
+  - ../teams/packing.yaml
+starts_on: 2026-11-12
+conclusion: >-
+  Nothing to stop. The seal of the cold room door is to be replaced, and a letter sent to the inspectors by 15 January to say so.

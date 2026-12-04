@@ -1,0 +1,7 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Checks in diary
+status: doing
+owner: ../teams/quality.yaml
+due_on: 2026-12-18
+details: >-
+  The yearly check of every scale goes in the shared diary of the quality team, so that two people hold each date.

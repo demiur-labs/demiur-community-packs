@@ -1,0 +1,14 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Organic visit
+status: planned
+type: external
+owner: ../teams/quality.yaml
+auditor: Organic office
+scope: >-
+  The milk bought as organic, and the cheese made and sold from it, over the last year.
+criteria: Meadow organic mark, rules of 2026
+teams:
+  - ../teams/milk-intake.yaml
+  - ../teams/cellar.yaml
+starts_on: 2027-04-14
+ends_on: 2027-04-15

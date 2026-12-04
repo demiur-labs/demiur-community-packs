@@ -1,0 +1,11 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Allergen board
+status: closed
+audit: ../label-renewal.yaml
+grade: observation
+owner: ../../teams/packing.yaml
+closed_on: 2026-12-01
+description: >-
+  The board of allergens at the packing table names last year's cheese with nuts, which is no longer made.
+actions:
+  - ../../actions/board-reprinted.yaml

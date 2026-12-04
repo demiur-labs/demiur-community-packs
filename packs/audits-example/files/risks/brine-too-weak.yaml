@@ -1,0 +1,14 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Brine too weak
+type: technical
+likelihood: 2
+impact: 4
+roam: owned
+owner: ../teams/quality.yaml
+due: 2026-12-18
+description: >-
+  The brine holds less salt than the recipe asks, the rind does not form, and a batch of wheels is lost in the cellar.
+response: >-
+  The scales of the brine room checked, and their yearly check held by two people.
+actions:
+  - ../actions/check-the-scales.yaml

@@ -1,0 +1,14 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Traceability
+status: planned
+type: internal
+owner: ../teams/quality.yaml
+auditor: Packing team
+scope: >-
+  Three wheels picked at random, followed back to the milk they were made from, and forward to the shops that sold them.
+criteria: Our traceability procedure, version 3
+teams:
+  - ../teams/milk-intake.yaml
+  - ../teams/cellar.yaml
+starts_on: 2027-02-09
+ends_on: 2027-02-10

@@ -1,0 +1,119 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Finding
+description: >-
+  What an audit found: work that falls short of what it is held to, or could be better, how much it weighs, the team that answers
+  for it, why it happened and what is done about it, by when. Use it for each thing a report lists, one record each, so that
+  every one is followed until it is closed.
+x-studio:
+  plural: Findings
+  icon: flag
+  folder: audits/findings
+  title: title
+  columns: [audit, grade, status, owner, close_by]
+  ready:
+    - filled: audit
+    - filled: grade
+    - filled: owner
+    - filled: close_by
+      when: { status: [open, answered] }
+    - due: close_by
+      when: { status: [open, answered] }
+    - atLeast: { field: actions, count: 1 }
+      when: { status: [answered] }
+    - atLeast: { field: decisions, count: 1 }
+      when: { status: [left-as-is] }
+  views:
+    - { type: board, group: grade, card: [status, owner] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Open until the team that answers for it agrees why it happened and what to do, answered once it has, closed once what was
+      done is checked to work, left as is where whoever may decides to change nothing, and a decision says so.
+    oneOf:
+      - { const: open, title: Open }
+      - { const: answered, title: Answered }
+      - { const: closed, title: Closed }
+      - { const: left-as-is, title: Left as is }
+  audit:
+    type: string
+    title: Audit
+    description: The audit that found it.
+    x-kind: audit
+  grade:
+    type: string
+    title: Grade
+    description: >-
+      How much it weighs, as the report grades it. Major where it puts what the audit decides at stake, minor where something
+      asked is not done, or not every time, an observation where it could become a gap, to improve where the work could be
+      better. Where the auditor uses other words, How a finding is answered says which grade each is.
+    oneOf:
+      - { const: major, title: Major }
+      - { const: minor, title: Minor }
+      - { const: observation, title: Observation }
+      - { const: improvement, title: To improve }
+  reference:
+    type: string
+    title: Reference
+    description: >-
+      Where in the audit's criteria it falls short: the part of a policy, a contract or a standard, by the reference the report
+      gives.
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it, finds why it happened and sees that it is done.
+    x-kind: team
+  close_by:
+    type: string
+    format: date
+    title: Close by
+    description: >-
+      The day by which it is to be closed, as the auditor asks or How a finding is answered sets for its grade. Where the auditor
+      asks for an answer first, say by when in the description.
+  closed_on:
+    type: string
+    format: date
+    title: Closed on
+    description: The day it was closed, or left as is.
+  description:
+    type: string
+    title: What was found
+    description: What the auditor saw, where and how often, in the report's words or the team's.
+    x-studio:
+      long: true
+  cause:
+    type: string
+    title: Cause
+    description: >-
+      Why it happened, once the team has looked into it: not only what went wrong, but what let it.
+    x-studio:
+      long: true
+  actions:
+    type: array
+    title: Actions
+    description: What is done about it, each an action of the space with its team and its day.
+    items:
+      type: string
+      x-kind: action
+  decisions:
+    type: array
+    title: Decisions
+    description: The decision to leave it as it is, by whoever may, or to choose what is done.
+    items:
+      type: string
+      x-kind: decision
+  risks:
+    type: array
+    title: Risks
+    description: >-
+      The risks it bears on, each a risk of the space: a finding may make one more likely, or show one nobody wrote down.
+    items:
+      type: string
+      x-kind: risk

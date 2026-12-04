@@ -1,0 +1,15 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Drain cleaning
+status: closed
+audit: ../cellar-hygiene.yaml
+grade: minor
+reference: Cleaning plan, cellars
+owner: ../../teams/cellar.yaml
+close_by: 2026-11-27
+closed_on: 2026-11-25
+description: >-
+  The drains of cellar two were cleaned every two weeks in September and October. The plan asks for each week.
+cause: >-
+  The cleaning list on the door of cellar two was the summer one, which nobody changed in September.
+actions:
+  - ../../actions/drains-each-week.yaml

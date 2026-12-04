@@ -1,0 +1,12 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Organic mark
+status: held
+scheme: Meadow organic mark, rules of 2026
+body: Organic office
+supplier: ../../suppliers/mark-office.yaml
+scope: The milk bought as organic, and the cheese made and sold from it
+number: EXAMPLE-0107
+owner: ../../teams/quality.yaml
+issued_on: 2026-05-20
+expires_on: 2027-05-31
+next_audit: 2027-04-15

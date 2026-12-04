@@ -1,0 +1,121 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Audit
+description: >-
+  A look at how the organisation works, by someone who did not do the work: who looks, at what, against what, when, and what they
+  concluded. Use it for an audit of the organisation's own, one by a customer or an outside body, one of a supplier, and a visit
+  of an authority. What it found are findings, each a record that names it.
+x-studio:
+  plural: Audits
+  icon: document
+  folder: audits
+  title: title
+  columns: [type, status, starts_on, auditor, owner]
+  ready:
+    - filled: type
+    - filled: owner
+    - filled: auditor
+    - filled: criteria
+    - filled: starts_on
+    - filled: conclusion
+      when: { status: [reported, closed] }
+  views:
+    - { type: board, group: status, since: true, card: [type, starts_on] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned until it starts, under way while the auditor looks, reported once the organisation has the report, closed once each
+      of its findings is closed or left as is, cancelled where it is not held, and says why.
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: under-way, title: Under way }
+      - { const: reported, title: Reported }
+      - { const: closed, title: Closed }
+      - { const: cancelled, title: Cancelled }
+  type:
+    type: string
+    title: Type
+    description: >-
+      Who audits whom. Internal where people of the organisation audit work other than their own, by a customer or by an outside
+      body where they audit the organisation, the body for a certificate or a label, of a supplier where the organisation audits
+      one, by an authority where one inspects it.
+    oneOf:
+      - { const: internal, title: Internal }
+      - { const: customer, title: By a customer }
+      - { const: external, title: By an outside body }
+      - { const: supplier, title: Of a supplier }
+      - { const: authority, title: By an authority }
+  owner:
+    type: string
+    title: Owner
+    description: >-
+      The team that answers for it on the organisation's side: it agrees its dates and scope, receives the report and follows
+      what it found.
+    x-kind: team
+  auditor:
+    type: string
+    title: Auditor
+    description: >-
+      Who audits: the team of the organisation, or the firm, the customer, the body or the authority, by its name. Name no
+      person.
+  scope:
+    type: string
+    title: Scope
+    description: >-
+      What it looks at, and what it leaves out: the teams, the places, the work and the period.
+    x-studio:
+      long: true
+  criteria:
+    type: string
+    title: Criteria
+    description: >-
+      What the work is held to: the policies, the contracts, the standards or the laws, by the names and the versions the
+      organisation gives them.
+  teams:
+    type: array
+    title: Teams audited
+    description: The teams whose work it looks at.
+    items:
+      type: string
+      x-kind: team
+  suppliers:
+    type: array
+    title: Suppliers audited
+    description: The suppliers whose work it looks at, where the organisation audits one.
+    items:
+      type: string
+      x-kind: supplier
+  starts_on:
+    type: string
+    format: date
+    title: Starts on
+    description: The first day the auditor looks, or the day of a visit.
+  ends_on:
+    type: string
+    format: date
+    title: Ends on
+    description: The last day the auditor looks. Empty for a visit of one day.
+  conclusion:
+    type: string
+    title: Conclusion
+    description: >-
+      What the report concludes, in a few lines and in the auditor's words, and what follows for the organisation: a certificate
+      kept, a supplier kept on, a next visit.
+    x-studio:
+      long: true
+  report:
+    type: string
+    title: Report
+    description: The report, where the space holds it as a PDF.
+    x-link: pdf
+  kept_at:
+    type: string
+    title: Kept at
+    description: Where the report is kept, where the space does not hold it.

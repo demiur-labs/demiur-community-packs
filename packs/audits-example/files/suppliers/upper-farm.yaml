@@ -1,0 +1,5 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+name: Upper farm
+status: current
+provides: Raw milk, collected each morning.
+owner: ../teams/milk-intake.yaml

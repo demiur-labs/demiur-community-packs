@@ -1,0 +1,12 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Upper farm visit
+status: planned
+type: supplier
+owner: ../teams/milk-intake.yaml
+auditor: Milk intake team
+scope: >-
+  How the farm milks, cools and keeps its milk until it is collected.
+criteria: The contract for raw milk, its part on quality
+suppliers:
+  - ../suppliers/upper-farm.yaml
+starts_on: 2027-01-20

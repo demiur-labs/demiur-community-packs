@@ -1,0 +1,5 @@
+title: Findings by status
+kind: finding
+view: { type: board, group: status, since: true, card: [grade, owner, close_by] }
+home: true
+rank: n
