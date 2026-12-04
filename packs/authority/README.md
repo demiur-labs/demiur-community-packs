@@ -92,6 +92,12 @@ A space that wants the Studio to say it adds, under `x-studio.ready` in its own 
   organisation wants it found, the contract's page says under which delegation it was signed.
 - **Risks:** a risk is accepted by whoever How much risk we take names. A mandate or a delegation says who that may be.
 - **Policies:** a policy may say who approves an exception to it. Where that is an authority given, it is a delegation here too.
+- **Audits:** a finding left as is is a decision, taken by whoever How a finding is answered names: a group whose mandate says it
+  may, or a team given that authority here.
+- **Objectives and Portfolio:** who agrees to the objectives of the organisation, and who may approve a project up to which
+  budget, is a mandate or a delegation here. The decision that approves a project names neither.
+- **Legal entities:** who acts for an entity of the group is written by role in its file. Where the entity's board is a group that
+  decides, its mandate here says what it may decide, and the entity's file may link it.
 
 ## What it does not do
 

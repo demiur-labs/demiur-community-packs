@@ -67,6 +67,13 @@ its hint is not written: where a meeting decided nothing, its minutes say so the
   meetings as well, where a space holds both.
 - **Product and Architecture:** a decision of a meeting is a decision of the space, as one a design document or a team takes:
   each is found in the same folder.
+- **Risks, Audits, Objectives and Portfolio:** a review of the register of risks or of what audits found, a review of the
+  objectives, and a meeting that chooses among projects are meetings of the group that answers for each. What each decides is a
+  decision, the same kind in every pack, and the risks and audits packs name the same Action.
+- **Authority:** a group's mandate says what it may decide, who sits on it and its quorum. Its meetings name the same team, and
+  the quorum of each is read against the mandate.
+- **Legal entities:** a meeting of the board of an entity is a meeting of the team that acts for it, and a filing it asks for may
+  name what it decided in its notes.
 
 ## What it does not do
 

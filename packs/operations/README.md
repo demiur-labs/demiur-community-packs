@@ -105,6 +105,8 @@ is late does.
 - **Governance of AI agents:** an incident that an agent caused is an agent incident there, with the agent it names. Where it
   also stopped a system, record it here too, and link each page from the other in its text.
 - **Contracts:** where an incident came from a supplier, its page may link the contract that covers what was bought.
+- **Audits:** an incident may ask for an audit, and a finding may ask for a change. The Action they ask for is the same kind in
+  both packs.
 
 ## What it does not do
 

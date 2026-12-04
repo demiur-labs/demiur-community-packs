@@ -88,6 +88,12 @@ space that wants the Studio to say it adds, under `x-studio.ready` in its own co
 - **Policies, Contracts and Agent governance:** a policy, a contract or a guardrail may be the response to a risk. The risk says
   so in its response: their kinds are their own packs', and a shared kind names none of them.
 - **Operations:** an incident may be a risk that came true. Its post-mortem gives actions, and the risk is scored again.
+- **Audits:** a finding names the risks it bears on, and a risk's page lists the findings that name it. An audit may show a risk
+  nobody had written down: record it here, and name it under the finding's Risks.
+- **Objectives and Portfolio:** a risk may stand in the way of an objective or of a project. Its description names them, as the
+  risk is a shared kind and names no kind of a pack.
+- **Authority:** who may accept a risk, as How much risk we take names it, is a group whose mandate says it may, or a team given
+  that authority by a delegation of the authority pack.
 
 ## What it does not do
 

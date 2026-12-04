@@ -106,6 +106,10 @@ contract holds the dates: leave that field empty, or take it out of the space's 
   it looks at. An assessment reads what the supplier says and shows; its page may name the audit that went to see.
 - **Risks:** a supplier on which much rides, or one assessed on conditions, may be a risk of the register. The risk's
   description names the supplier.
+- **Legal entities:** a contract is signed by an entity of the group. Its page says which, in its own words: neither kind names
+  the other.
+- **Authority:** whoever signs a contract signs under a delegation of type Sign. Where the organisation wants it found, the
+  contract's page says which.
 
 ## What it does not do
 
