@@ -32,6 +32,7 @@ The packs here are drafts: no team other than their author has used one yet.
 | [`objectives`](packs/objectives/)               | What the organisation sets out to reach in a period: its objectives and its teams', who answers for each, and the key results          |
 | [`legal-entities`](packs/legal-entities/)       | The organisation's companies, drawn as a tree of who owns what, each one's register and number, and what each files by when            |
 | [`portfolio`](packs/portfolio/)                 | The projects the organisation chooses among, by value and effort: who sponsors each, what it serves, its budget and its stage          |
+| [`spec-folders`](packs/spec-folders/)           | The specs coding agents' tools keep as folders: each spec with its plan and tasks, changes under way and archived, capabilities        |
 
 ## What the repository holds
 
@@ -92,6 +93,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | [`objectives`](packs/objectives/)               | [`objectives-example`](packs/objectives-example/)               | [`previews/objectives/`](previews/objectives/)               |
 | [`legal-entities`](packs/legal-entities/)       | [`legal-entities-example`](packs/legal-entities-example/)       | [`previews/legal-entities/`](previews/legal-entities/)       |
 | [`portfolio`](packs/portfolio/)                 | [`portfolio-example`](packs/portfolio-example/)                 | [`previews/portfolio/`](previews/portfolio/)                 |
+| [`spec-folders`](packs/spec-folders/)           | [`spec-folders-example`](packs/spec-folders-example/)           | [`previews/spec-folders/`](previews/spec-folders/)           |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 
@@ -116,6 +118,7 @@ x-studio:
   # page: true                # its records are pages of Markdown, their fields the page's properties
   # parts:                    # for a kind of pages: the headings a page added by its name starts with
   #   - { title: When to use it, hint: The sign that says this is the one to follow. }
+  # file: spec.md             # its records are folders directly in its folder, each holding a file of this name
 type: object
 required: [name]
 properties:
@@ -136,6 +139,10 @@ A kind of pages may list its parts, at most twelve, in order: a title each, of a
 most 240 that says what the part holds. A page added by its name starts with them below its properties, each title a heading and
 each hint a line in italics, for a person to replace. A page already written keeps its parts as they are. Give a kind of pages its
 parts where every page of it has the same headings, and a first page that shows them.
+
+A kind may say `file:`, one name of a file, as `spec.md`: its records are then the folders directly in its folder that hold a file
+of that name, and that file is each one's record, as a coding agent's tool keeps a spec. The rest of each folder goes with its
+record. Such a kind may ask, in its readiness, that a record's folder hold another file: `- holds: plan.md`.
 
 A kind's id is its file's name, and is one kind in the whole library, whichever folder holds it: a pack whose kind takes an id
 the library has already is not offered, and neither is the other pack that holds it. A kind of `kinds/` may be added alone, and

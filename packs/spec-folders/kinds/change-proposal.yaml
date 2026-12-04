@@ -1,0 +1,30 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Change proposal
+description: >-
+  A change to a product that is under way, kept as a folder of its own directly in openspec/changes: the folder's proposal.md is
+  the record, and the tasks, the design and the changes to each capability's spec written beside it go with it. Once the change
+  is done, a tool moves its folder to the archive, where it is an archived change. A change proposal is ready once its folder
+  holds its tasks.
+x-studio:
+  plural: Change proposals
+  icon: flag
+  folder: openspec/changes
+  file: proposal.md
+  page: true
+  columns: [owner]
+  ready:
+    - holds: tasks.md
+type: object
+properties:
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for the change.
+    x-kind: team
+  capabilities:
+    type: array
+    title: Capabilities
+    description: The capability specs the change alters, for a team that names them in the properties at the top of proposal.md.
+    items:
+      type: string
+      x-kind: capability-spec

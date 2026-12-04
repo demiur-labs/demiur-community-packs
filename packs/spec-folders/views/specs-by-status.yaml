@@ -1,0 +1,5 @@
+title: Specs by status
+kind: spec
+view: { type: board, group: status, since: true, card: [owner] }
+home: true
+rank: a

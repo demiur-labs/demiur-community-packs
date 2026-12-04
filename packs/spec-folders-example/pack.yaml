@@ -1,0 +1,8 @@
+title: Spec folders, a made-up example
+description: >-
+  The made-up court bookings of a sports hall, drawn with the spec-folders pack, for a demonstration or to see the pack filled
+  before a team points it at its own folders: four specs, two of them not ready, two capability specs, two change proposals, one
+  of them not ready, and two archived changes. No such organisation, product or team exists. It needs the spec-folders pack, and
+  comes with it.
+needs: [spec-folders]
+kinds: [spec, change-proposal, archived-change, capability-spec]

@@ -81,13 +81,16 @@ that holds nothing but its line in italics is not written.
 - **Architecture:** it shares Design document, so a design written for a requirement is one the architecture pack draws too, and
   its skill Draft a design document writes one. Its page Constraints says what is imposed on the system from outside; a
   principle says what the team holds each of its own changes to, and how that is checked.
+- **Spec folders:** it reads the specs, changes and capability specs that coding agents' tools keep as folders, where they write
+  them. A space may hold both: they share Team, and neither names a kind of the other.
 
 ## What it does not do
 
 - It reads no code and runs no test: a file listed under "Proved by" or "Checked by" is what a person or an agent wrote there,
   and a status is what someone set.
 - It keeps no list of tasks: the steps that build a requirement are the change's own, and its design document's.
-- It reads no other tool's files, and follows no published method: the words are the pack's own.
+- It reads no other tool's files, and follows no published method: the words are the pack's own. The spec-folders pack reads the
+  folders other tools write.
 - It says what is filled, what is linked and what is missing, never that a requirement is met or a milestone reached.
 - Its skills accept nothing on the team's behalf: a decision or a principle stays proposed, a design document stays in review,
   and a change stays a proposal, until a person accepts it.

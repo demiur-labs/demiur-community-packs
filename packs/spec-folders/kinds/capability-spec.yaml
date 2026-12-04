@@ -1,0 +1,20 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Capability spec
+description: >-
+  What one capability of a product does today, kept as a folder of its own directly in openspec/specs: the folder's spec.md is the
+  record. A change proposal says how it would alter it; once the change is archived, the spec says what the change made true. Its
+  page lists the changes that name it.
+x-studio:
+  plural: Capability specs
+  icon: book
+  folder: openspec/specs
+  file: spec.md
+  page: true
+  columns: [owner]
+type: object
+properties:
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for the capability.
+    x-kind: team

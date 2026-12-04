@@ -1,0 +1,35 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Spec
+description: >-
+  One change to a product, written before it is built and kept as a folder of its own directly in specs: the folder's spec.md is
+  the record, and the plan.md, tasks.md and any other file written beside it go with it. Use it where a coding agent's tool keeps
+  each spec at specs/<number>-<name>/. A spec is ready once its folder holds its plan and its tasks.
+x-studio:
+  plural: Specs
+  icon: document
+  folder: specs
+  file: spec.md
+  page: true
+  columns: [status, owner]
+  ready:
+    - holds: plan.md
+    - holds: tasks.md
+  views:
+    - { type: board, group: status, since: true, card: [owner] }
+type: object
+properties:
+  status:
+    type: string
+    title: Status
+    description: >-
+      Where the spec stands, for a team that writes it in the properties at the top of spec.md. A tool that writes no properties
+      leaves it empty, and the spec is drawn under No value.
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: building, title: Building }
+      - { const: shipped, title: Shipped }
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for the spec.
+    x-kind: team
