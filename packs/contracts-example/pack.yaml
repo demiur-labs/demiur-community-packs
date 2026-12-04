@@ -1,7 +1,8 @@
 title: Contracts, a made-up example
 description: >-
   A made-up bakery drawn with the contracts pack, for a demonstration or to see the pack filled before a team writes its own:
-  nine contracts in each status, each a page with its four parts, the four suppliers they buy from and four teams. It holds no
-  signed copy. No such organisation, system or team exists. It needs the contracts pack, and comes with it.
+  nine contracts in each status, each a page with its four parts, the four suppliers they buy from, five assessments of those
+  suppliers, and four teams. It holds no signed copy. No such organisation, system or team exists. It needs the contracts pack,
+  and comes with it.
 needs: [contracts]
-kinds: [contract, supplier]
+kinds: [contract, supplier-assessment, supplier]

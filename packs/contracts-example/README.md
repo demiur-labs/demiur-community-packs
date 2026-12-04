@@ -20,12 +20,15 @@ a team keeps: its records would sit among the team's own.
   contracts to decide on; the tills' software and a sale to a supermarket, ending; and an old lease of vans, ended, which the
   lease in force replaces.
 - **Four suppliers,** a flour mill, a van hire firm, an insurer and a till maker, that the contracts buy from.
+- **Five assessments** of those suppliers: the flour mill's of 2025, replaced by that of 2026, approved; the van hire firm's, on
+  conditions and past the day of its next one; the insurer's, under way; and the till maker's, refused.
 - **Four teams,** Shops, Kitchen, Office and Deliveries, that answer for the contracts. What contracts cost a year has a column
   for each.
 
-Each contract says that it is made up under its title, and each other record on its first line. The pack's own first contract and
-its page stay as the pack writes them: the first contract is a third draft on the board, beside the example's two. The space's
-library lists the kinds this example fills a second time, under its own title, beside the contracts pack.
+Each contract and each assessment says that it is made up under its title, and each other record on its first line. The pack's own
+first contract, its first assessment and its pages stay as the pack writes them: the first contract is a third draft on the board,
+beside the example's two, and the first assessment is a second one under way, beside the insurer's. The space's library lists the
+kinds this example fills a second time, under its own title, beside the contracts pack.
 
 ## What it lacks
 
@@ -36,12 +39,12 @@ this example holds no signed copy: each contract says where its copy is kept ins
 
 Delete the files it wrote, which its folder [`files/`](files/) lists at the same paths, and
 `.demiur/packs/contracts-example.yaml`. The contracts pack stays. Change first any record of the team's own that names one of its
-teams, suppliers or contracts.
+teams, suppliers, contracts or assessments.
 
 ## What it does not do
 
 - It holds no record of a real organisation, system or person, and no clause of a real contract: each page says what a contract
-  covers in a few made-up words.
+  covers in a few made-up words. Its assessments put made-up questions, and copy no questionnaire.
 - Its amounts are numbers in no currency, as the pack's are.
 - It brings no kind, view or plugin of its own: they are the contracts pack's.
 - Its dates were chosen in November 2026. A date to decide by is then in the past for whoever reads it later.
