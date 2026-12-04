@@ -1698,6 +1698,60 @@
       }
     },
     {
+      "id": "spec-folders",
+      "title": "Spec folders",
+      "description": "The specs a team's coding agents keep as folders beside the code, read where their tools write them: each spec in specs with its plan and tasks, each change under way in openspec/changes, the changes archived, and the spec of each capability. Nothing is moved: a board says which spec has no plan or tasks yet, and which change has no tasks.",
+      "area": "product",
+      "kinds": [
+        "spec",
+        "change-proposal",
+        "archived-change",
+        "capability-spec"
+      ],
+      "views": [
+        {
+          "name": "archived-changes",
+          "text": "title: Archived changes\nkind: archived-change\nview: { type: table }\n"
+        },
+        {
+          "name": "capability-specs",
+          "text": "title: Capability specs\nkind: capability-spec\nview: { type: table }\nhome: true\nrank: c\n"
+        },
+        {
+          "name": "change-proposals",
+          "text": "title: Change proposals\nkind: change-proposal\nview: { type: table }\nhome: true\nrank: b\n"
+        },
+        {
+          "name": "specs-by-status",
+          "text": "title: Specs by status\nkind: spec\nview: { type: board, group: status, since: true, card: [owner] }\nhome: true\nrank: a\n"
+        }
+      ],
+      "files": [
+        {
+          "path": "start-here/spec-folders.md",
+          "text": "# Start with spec folders\n\nThe Spec folders pack wrote this page when it came to this space. Tick each step once it is done, change the page as the team\nworks, and delete it once it has served.\n\n## What to do first\n\n- [ ] Check that the team's tool writes where the pack's kinds look, as the table below says. Where it writes elsewhere, change\n      the kind's `folder` in its file under `.demiur/kinds/`.\n- [ ] Delete from `.demiur/kinds/` the kinds of a layout the team does not keep, and the saved views of `.demiur/views/` that\n      draw them.\n- [ ] Open a spec that the board says is not ready, and see what its folder lacks: its plan, its tasks, or both.\n- [ ] Where the team wants a status or an owner on its specs, write them in the properties at the top of one file first, run the\n      team's tool on that file, and keep them only if the tool still reads it as before.\n\n## What each kind reads\n\n| Kind            | A record is the file                          | Ready once its folder holds |\n| --------------- | --------------------------------------------- | --------------------------- |\n| Spec            | `specs/<name>/spec.md`                        | `plan.md` and `tasks.md`    |\n| Change proposal | `openspec/changes/<name>/proposal.md`         | `tasks.md`                  |\n| Archived change | `openspec/changes/archive/<name>/proposal.md` | Nothing asked               |\n| Capability spec | `openspec/specs/<name>/spec.md`               | Nothing asked               |\n\nEach folder directly in a kind's folder that holds the kind's file is one record. The rest of the folder goes with it: its page\nlists those files, and a move or a delete takes the folder whole. A file of the same name deeper in the folder, a hidden file and\nanything under a hidden folder are not records.\n\nA record is called by the title in its properties, else by its first heading, else by its folder's name. Its fields are its\nproperties alone: a status written in its text is not read.\n\nWhether a folder holds a plan or tasks is read from the list of its files: an empty `tasks.md` counts as there.\n"
+        }
+      ],
+      "ownKinds": [
+        {
+          "id": "archived-change",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Archived change\ndescription: >-\n  A change to a product that is done, its folder moved into openspec/changes/archive: the folder's proposal.md is the record, and\n  the files written beside it go with it. Its folder's name usually starts with the day it was archived, which the record does not\n  read as a field.\nx-studio:\n  plural: Archived changes\n  icon: check\n  folder: openspec/changes/archive\n  file: proposal.md\n  page: true\n  columns: [owner]\ntype: object\nproperties:\n  owner:\n    type: string\n    title: Owner\n    description: The team that answered for the change.\n    x-kind: team\n  capabilities:\n    type: array\n    title: Capabilities\n    description: The capability specs the change altered, for a team that names them in the properties at the top of proposal.md.\n    items:\n      type: string\n      x-kind: capability-spec\n"
+        },
+        {
+          "id": "capability-spec",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Capability spec\ndescription: >-\n  What one capability of a product does today, kept as a folder of its own directly in openspec/specs: the folder's spec.md is the\n  record. A change proposal says how it would alter it; once the change is archived, the spec says what the change made true. Its\n  page lists the changes that name it.\nx-studio:\n  plural: Capability specs\n  icon: book\n  folder: openspec/specs\n  file: spec.md\n  page: true\n  columns: [owner]\ntype: object\nproperties:\n  owner:\n    type: string\n    title: Owner\n    description: The team that answers for the capability.\n    x-kind: team\n"
+        },
+        {
+          "id": "change-proposal",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Change proposal\ndescription: >-\n  A change to a product that is under way, kept as a folder of its own directly in openspec/changes: the folder's proposal.md is\n  the record, and the tasks, the design and the changes to each capability's spec written beside it go with it. Once the change\n  is done, a tool moves its folder to the archive, where it is an archived change. A change proposal is ready once its folder\n  holds its tasks.\nx-studio:\n  plural: Change proposals\n  icon: flag\n  folder: openspec/changes\n  file: proposal.md\n  page: true\n  columns: [owner]\n  ready:\n    - holds: tasks.md\ntype: object\nproperties:\n  owner:\n    type: string\n    title: Owner\n    description: The team that answers for the change.\n    x-kind: team\n  capabilities:\n    type: array\n    title: Capabilities\n    description: The capability specs the change alters, for a team that names them in the properties at the top of proposal.md.\n    items:\n      type: string\n      x-kind: capability-spec\n"
+        },
+        {
+          "id": "spec",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Spec\ndescription: >-\n  One change to a product, written before it is built and kept as a folder of its own directly in specs: the folder's spec.md is\n  the record, and the plan.md, tasks.md and any other file written beside it go with it. Use it where a coding agent's tool keeps\n  each spec at specs/<number>-<name>/. A spec is ready once its folder holds its plan and its tasks.\nx-studio:\n  plural: Specs\n  icon: document\n  folder: specs\n  file: spec.md\n  page: true\n  columns: [status, owner]\n  ready:\n    - holds: plan.md\n    - holds: tasks.md\n  views:\n    - { type: board, group: status, since: true, card: [owner] }\ntype: object\nproperties:\n  status:\n    type: string\n    title: Status\n    description: >-\n      Where the spec stands, for a team that writes it in the properties at the top of spec.md. A tool that writes no properties\n      leaves it empty, and the spec is drawn under No value.\n    oneOf:\n      - { const: draft, title: Draft }\n      - { const: building, title: Building }\n      - { const: shipped, title: Shipped }\n  owner:\n    type: string\n    title: Owner\n    description: The team that answers for the spec.\n    x-kind: team\n"
+        }
+      ]
+    },
+    {
       "id": "agent-governance-example",
       "title": "Governance of AI agents, a made-up example",
       "description": "A made-up chain of bicycle shops drawn with the agent-governance pack, for a demonstration or to see the pack filled before an organisation writes its own: nine agents from N0 to N4, the ten guardrails that apply to them, five agent incidents and three decisions, with the five people who answer for them, named by their role, and their four teams. No such organisation, agent or person exists. It needs the agent-governance pack, and comes with it.",
@@ -4328,6 +4382,111 @@
       ],
       "needs": [
         "spec-driven"
+      ]
+    },
+    {
+      "id": "spec-folders-example",
+      "title": "Spec folders, a made-up example",
+      "description": "The made-up court bookings of a sports hall, drawn with the spec-folders pack, for a demonstration or to see the pack filled before a team points it at its own folders: four specs, two of them not ready, two capability specs, two change proposals, one of them not ready, and two archived changes. No such organisation, product or team exists. It needs the spec-folders pack, and comes with it.",
+      "kinds": [
+        "spec",
+        "change-proposal",
+        "archived-change",
+        "capability-spec"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "openspec/changes/archive/2026-10-06-book-by-the-hour/proposal.md",
+          "text": "---\nowner: ../../../../teams/hall-bookings.yaml\ncapabilities:\n  - ../../../specs/bookings/spec.md\n---\n\n# Book by the hour\n\n_Made up for the spec-folders example: no such sports hall or team exists._\n\nCourts were booked by the half day, and stood empty most of it.\n\n## What changed\n\n- A member books one court for one hour at a time.\n"
+        },
+        {
+          "path": "openspec/changes/archive/2026-10-06-book-by-the-hour/tasks.md",
+          "text": "# Tasks to book by the hour\n\n_Made up for the spec-folders example._\n\n- [x] Keep bookings by the hour\n- [x] Move the bookings by the half day to their first hour\n"
+        },
+        {
+          "path": "openspec/changes/archive/2026-11-03-pay-by-card/proposal.md",
+          "text": "---\nowner: ../../../../teams/hall-payments.yaml\ncapabilities:\n  - ../../../specs/payments/spec.md\n---\n\n# Pay by card\n\n_Made up for the spec-folders example: no such sports hall or team exists._\n\nMembers paid at the front desk, and hours booked and never paid were lost.\n\n## What changed\n\n- A member pays by card for each hour as they book it, and gets a receipt by email.\n"
+        },
+        {
+          "path": "openspec/changes/archive/2026-11-03-pay-by-card/tasks.md",
+          "text": "# Tasks to pay by card\n\n_Made up for the spec-folders example._\n\n- [x] Take a card payment for a booking\n- [x] Send the receipt by email\n"
+        },
+        {
+          "path": "openspec/changes/refund-on-cancel/proposal.md",
+          "text": "---\nowner: ../../../teams/hall-payments.yaml\ncapabilities:\n  - ../../specs/bookings/spec.md\n  - ../../specs/payments/spec.md\n---\n\n# Pay back a cancelled booking\n\n_Made up for the spec-folders example: no such sports hall or team exists._\n\nA member who cancels a day ahead or more pays nothing for the hour.\n\n## What changes\n\n- A booking cancelled a day ahead or more is paid back to the card it was paid with.\n\n## Still open\n\n- Whether a booking cancelled later is paid back in part.\n"
+        },
+        {
+          "path": "openspec/changes/send-reminders/design.md",
+          "text": "# How reminders are sent\n\n_Made up for the spec-folders example._\n\n- One run each evening finds the bookings of the next day, so that a member gets one message for all their hours.\n- A member who turned reminders off is left out of the run, not of the bookings.\n"
+        },
+        {
+          "path": "openspec/changes/send-reminders/proposal.md",
+          "text": "---\nowner: ../../../teams/hall-bookings.yaml\ncapabilities:\n  - ../../specs/bookings/spec.md\n---\n\n# Send a reminder before a booking\n\n_Made up for the spec-folders example: no such sports hall or team exists._\n\nMembers forget the hours they booked, and a court stays empty while others wait for one.\n\n## What changes\n\n- A member is sent a reminder the day before each hour they booked.\n- A member may turn reminders off.\n"
+        },
+        {
+          "path": "openspec/changes/send-reminders/specs/bookings/spec.md",
+          "text": "# Bookings, as this change alters them\n\n_Made up for the spec-folders example._\n\n- A member is sent a reminder the day before each hour they booked, unless they turned reminders off.\n"
+        },
+        {
+          "path": "openspec/changes/send-reminders/tasks.md",
+          "text": "# Tasks to send reminders\n\n_Made up for the spec-folders example._\n\n- [ ] Find each booking of the next day, once a day\n- [ ] Send each member a reminder of their bookings\n- [ ] Let a member turn reminders off\n"
+        },
+        {
+          "path": "openspec/specs/bookings/spec.md",
+          "text": "---\nowner: ../../../teams/hall-bookings.yaml\n---\n\n# Bookings\n\n_Made up for the spec-folders example: no such sports hall or team exists._\n\nWhat booking a court does today.\n\n- A member books one court for one hour at a time.\n- A booking may be made up to two weeks ahead.\n- A member sees the bookings they made until their hour has passed.\n"
+        },
+        {
+          "path": "openspec/specs/payments/spec.md",
+          "text": "---\nowner: ../../../teams/hall-payments.yaml\n---\n\n# Payments\n\n_Made up for the spec-folders example: no such sports hall or team exists._\n\nWhat paying for a booking does today.\n\n- A member pays by card for each hour as they book it.\n- A receipt is sent by email once the payment is taken.\n"
+        },
+        {
+          "path": "specs/001-book-a-court/plan.md",
+          "text": "# How a court is booked\n\n_Made up for the spec-folders example._\n\n- Keep each booking as a court, a day and an hour, and refuse a second booking of the same court at the same hour.\n- Work out the free hours of a day from the bookings already made, rather than keeping them apart.\n"
+        },
+        {
+          "path": "specs/001-book-a-court/spec.md",
+          "text": "---\nstatus: shipped\nowner: ../../teams/hall-bookings.yaml\n---\n\n# Book a court\n\n_Made up for the spec-folders example: no such sports hall or team exists._\n\nA member picks a court, a day and an hour, and the court is theirs for that hour.\n\n## What a member sees\n\n- The courts free at each hour of the day they pick.\n- Each booking they made, with its court and its hour, until the hour has passed.\n\n## What it leaves out\n\n- Paying for a booking: that is a spec of its own.\n"
+        },
+        {
+          "path": "specs/001-book-a-court/tasks.md",
+          "text": "# Tasks to book a court\n\n_Made up for the spec-folders example._\n\n- [x] Keep a booking, and refuse a second one of the same court and hour\n- [x] List the free hours of a day\n- [x] Show a member their bookings\n"
+        },
+        {
+          "path": "specs/002-pay-when-booking/plan.md",
+          "text": "# How a booking is paid\n\n_Made up for the spec-folders example._\n\n- Hold the hour for ten minutes while the payment is taken, and free it if the payment fails.\n- Send the receipt by email once the payment is taken.\n"
+        },
+        {
+          "path": "specs/002-pay-when-booking/spec.md",
+          "text": "---\nstatus: building\nowner: ../../teams/hall-payments.yaml\n---\n\n# Pay when booking\n\n_Made up for the spec-folders example: no such sports hall or team exists._\n\nA member pays for an hour as they book it, and the booking holds once the payment is taken.\n\n## What a member sees\n\n- The price of the hour before they book it.\n- A receipt with the booking.\n\n## What it leaves out\n\n- Paying back a booking cancelled: a change of its own is proposed for it.\n"
+        },
+        {
+          "path": "specs/002-pay-when-booking/tasks.md",
+          "text": "# Tasks to pay when booking\n\n_Made up for the spec-folders example._\n\n- [x] Show the price of an hour\n- [x] Hold an hour while it is paid\n- [ ] Free the hour when a payment fails\n- [ ] Send the receipt\n"
+        },
+        {
+          "path": "specs/003-cancel-a-booking/plan.md",
+          "text": "# How a booking is cancelled\n\n_Made up for the spec-folders example._\n\n- Delete the booking, and let the free hours of its day show the court again.\n"
+        },
+        {
+          "path": "specs/003-cancel-a-booking/spec.md",
+          "text": "---\nstatus: draft\nowner: ../../teams/hall-bookings.yaml\n---\n\n# Cancel a booking\n\n_Made up for the spec-folders example: no such sports hall or team exists._\n\nA member cancels an hour they booked, up to a day before it, and the court is free again for others.\n\n## What a member sees\n\n- A way to cancel each booking until the day before its hour.\n\n## Still open\n\n- Whether a cancelled hour is offered first to those on a waiting list.\n"
+        },
+        {
+          "path": "specs/004-waiting-list/spec.md",
+          "text": "# A waiting list for a full hour\n\n_Made up for the spec-folders example: no such sports hall or team exists. Written as a tool writes a spec, with no properties\nat the top._\n\nA member asks to be told when an hour that is fully booked frees up.\n"
+        },
+        {
+          "path": "teams/hall-bookings.yaml",
+          "text": "# Made up for the spec-folders-example pack: no such organisation, product or team exists.\nname: Bookings\nemail: bookings@example.com\nchannel: \"#bookings\"\n"
+        },
+        {
+          "path": "teams/hall-payments.yaml",
+          "text": "# Made up for the spec-folders-example pack: no such organisation, product or team exists.\nname: Payments\nemail: payments@example.com\nchannel: \"#payments\"\n"
+        }
+      ],
+      "needs": [
+        "spec-folders"
       ]
     }
   ]
