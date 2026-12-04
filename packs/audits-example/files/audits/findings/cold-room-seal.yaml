@@ -1,0 +1,11 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Cold room seal
+status: answered
+audit: ../food-inspection.yaml
+grade: minor
+owner: ../../teams/cellar.yaml
+close_by: 2027-01-15
+description: >-
+  The seal of the cold room door is torn at the bottom. The inspectors ask for a letter by 15 January that says it is replaced.
+cause: >-
+  The seal wore out, and the door is on no list of things to check.

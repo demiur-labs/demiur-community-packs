@@ -1,0 +1,97 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Attestation
+description: >-
+  What an outside body gave the organisation after auditing it, a certificate or a label: against what, for what scope, until
+  when, and when the body comes back to keep it. Use it for each one the organisation holds or seeks, so that its end and its
+  next audit are seen coming. It says what the body wrote, never more.
+x-studio:
+  plural: Attestations
+  icon: shield
+  folder: audits/attestations
+  title: title
+  columns: [scheme, status, expires_on, next_audit, owner]
+  ready:
+    - filled: body
+    - filled: scheme
+    - filled: scope
+    - filled: owner
+    - filled: expires_on
+      when: { status: [held] }
+    - due: expires_on
+      when: { status: [held] }
+    - due: next_audit
+      when: { status: [held] }
+  views:
+    - { type: board, group: status, card: [body, expires_on] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Sought while the organisation prepares for it, held from the day the body gives it, suspended where the body has suspended
+      it, ended once it is withdrawn, given up or past its day.
+    oneOf:
+      - { const: sought, title: Sought }
+      - { const: held, title: Held }
+      - { const: suspended, title: Suspended }
+      - { const: ended, title: Ended }
+  scheme:
+    type: string
+    title: Standard or label
+    description: What it is given against, by the name and the version the body gives it.
+  body:
+    type: string
+    title: Given by
+    description: The outside body that gives it, by its name.
+  supplier:
+    type: string
+    title: Supplier
+    description: The body's record, where the organisation pays it as a supplier.
+    x-kind: supplier
+  scope:
+    type: string
+    title: Scope
+    description: >-
+      What it covers, as the body wrote it: the sites, the work, the products or the services.
+  number:
+    type: string
+    title: Number
+    description: Its number, as the body wrote it, for a customer who asks.
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for keeping it, and prepares the body's audits.
+    x-kind: team
+  issued_on:
+    type: string
+    format: date
+    title: Issued on
+    description: The day the body gave it, or gave it again.
+  expires_on:
+    type: string
+    format: date
+    title: Expires on
+    description: The last day it holds, as the body wrote it. Empty where it has no end.
+  next_audit:
+    type: string
+    format: date
+    title: Next audit
+    description: The day by which the body audits the organisation again to keep it, as the body has set it.
+  audits:
+    type: array
+    title: Audits
+    description: The audits of the body it was given or kept on, each an audit of the space.
+    items:
+      type: string
+      x-kind: audit
+  copy:
+    type: string
+    title: Copy
+    description: The certificate or the letter of the body, where the space holds it as a PDF.
+    x-link: pdf

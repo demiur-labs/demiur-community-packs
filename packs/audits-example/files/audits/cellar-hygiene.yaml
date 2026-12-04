@@ -1,0 +1,16 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Cellar hygiene
+status: closed
+type: internal
+owner: ../teams/quality.yaml
+auditor: Quality team
+scope: >-
+  The two ripening cellars, their cleaning and their records, from June to October 2026.
+criteria: Our cleaning plan, version 4
+teams:
+  - ../teams/cellar.yaml
+starts_on: 2026-11-03
+ends_on: 2026-11-04
+conclusion: >-
+  The cellars were clean on the days seen. The drains of cellar two were cleaned less often than the plan asks. One idea on the
+  signs at the hand basins.

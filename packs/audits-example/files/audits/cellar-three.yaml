@@ -1,0 +1,10 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Cellar three
+status: cancelled
+type: internal
+owner: ../teams/quality.yaml
+auditor: Quality team
+scope: >-
+  The new third cellar, before its first cheese. Cancelled: the cellar opens next year, and is audited then.
+criteria: Our cleaning plan, version 4
+starts_on: 2027-03-10

@@ -1,0 +1,4 @@
+title: Findings not ready
+kind: finding
+view: { type: table }
+notReady: true

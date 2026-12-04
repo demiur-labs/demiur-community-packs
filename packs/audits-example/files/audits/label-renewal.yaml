@@ -1,0 +1,18 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Label renewal
+status: reported
+type: external
+owner: ../teams/quality.yaml
+auditor: Label office
+scope: >-
+  The making, the ripening and the packing of the valley cheese, at the dairy, over the last three years.
+criteria: Valley cheese label, rules of 2025
+teams:
+  - ../teams/cellar.yaml
+  - ../teams/quality.yaml
+  - ../teams/packing.yaml
+starts_on: 2026-11-17
+ends_on: 2026-11-19
+conclusion: >-
+  The label office gives the label again for three years once the major finding on the scales is closed, by 18 December. Two
+  other findings, one minor and one observation.

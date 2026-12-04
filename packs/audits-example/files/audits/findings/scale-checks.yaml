@@ -1,0 +1,17 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Scale checks
+status: answered
+audit: ../label-renewal.yaml
+grade: major
+reference: Label rules, part 6
+owner: ../../teams/quality.yaml
+close_by: 2026-12-18
+description: >-
+  The scales that weigh the salt for the brine were not checked this year, and nothing shows that they weigh right.
+cause: >-
+  The yearly check was booked by a person who left in the spring, and nobody else held the date.
+actions:
+  - ../../actions/check-the-scales.yaml
+  - ../../actions/checks-in-diary.yaml
+risks:
+  - ../../risks/brine-too-weak.yaml

@@ -1,0 +1,14 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Cellar log gaps
+status: answered
+audit: ../label-renewal.yaml
+grade: minor
+reference: Label rules, part 4
+owner: ../../teams/cellar.yaml
+close_by: 2027-01-29
+description: >-
+  The log of temperatures of cellar one has no reading on six days of October.
+cause: >-
+  The readings are written by hand at the end of the day, and skipped when the hand of the cellar is away.
+actions:
+  - ../../actions/log-by-the-door.yaml

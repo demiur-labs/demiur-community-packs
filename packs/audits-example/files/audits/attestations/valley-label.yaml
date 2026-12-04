@@ -1,0 +1,13 @@
+# Made up for the audits-example pack: no such organisation, team or person exists.
+title: Valley label
+status: held
+scheme: Valley cheese label, rules of 2025
+body: Label office
+supplier: ../../suppliers/label-office.yaml
+scope: The making, the ripening and the packing of the valley cheese, at the dairy
+number: EXAMPLE-0042
+owner: ../../teams/quality.yaml
+issued_on: 2024-02-01
+expires_on: 2027-01-31
+audits:
+  - ../label-renewal.yaml

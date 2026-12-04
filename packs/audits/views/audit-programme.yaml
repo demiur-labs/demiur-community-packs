@@ -1,0 +1,6 @@
+title: The audit programme
+kind: audit
+view: { type: timeline, start: starts_on, end: ends_on, card: [type, status] }
+filter: { status: [planned, under-way, reported, closed] }
+home: true
+rank: g

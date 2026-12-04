@@ -1,0 +1,4 @@
+title: When findings are due
+kind: finding
+view: { type: timeline, start: close_by, card: [grade, owner] }
+filter: { status: [open, answered] }
