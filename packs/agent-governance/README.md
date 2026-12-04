@@ -65,6 +65,10 @@ the organisation to fill in.
 - **Operations:** an agent incident is this pack's own, with the agent it names. Where an agent also stopped a system the
   organisation runs, the operations pack records an incident too: link each page from the other in its text, as neither kind names
   the other.
+- **Risks:** a risk of the register may be about an agent, and a guardrail may be its response, as the risk says in its response.
+  An agent's class of risk stays this pack's own.
+- **Audits:** an audit may look at the agents and their guardrails. Its criteria name the pages they are held to, such as the
+  charter of use, and what it finds is a finding of the audits pack.
 
 ## What it does not do
 

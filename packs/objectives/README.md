@@ -99,6 +99,8 @@ How progress is read says.
 - **Product and Scoping:** the vision of a product, and the success criteria of a scoping, say what a product aims for. An
   objective says what the organisation, or a team, aims for in a period, and may name a product in its Why.
 - **Authority:** who may agree to the objectives of the organisation is a decision of the group whose mandate says it may.
+- **Portfolio:** it needs this pack. A project names the objectives it serves, and an objective's page lists the projects that
+  name it.
 
 ## What it does not do
 

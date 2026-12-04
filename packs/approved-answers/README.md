@@ -85,6 +85,9 @@ it: it says what was agreed, and the skill that answers a questionnaire keeps to
   pages under What it rests on, and names none of their kinds, so that this pack comes alone.
 - **Policies:** a public policy is read as it is; an answer is what is sent in reply to one question. Where an answer only
   repeats a policy, link the policy instead.
+- **Audits:** an answer that says which certificate or label the organisation holds rests on an attestation of the audits pack. It
+  links the attestation's record under What it rests on, and whoever reads the answer again checks the day the attestation
+  expires.
 
 ## What it does not do
 

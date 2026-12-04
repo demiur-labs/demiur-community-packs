@@ -70,6 +70,11 @@ its parts are what makes it ready: the page of the policy lists those it still l
 
 - **Interfaces:** a waiver there sets aside a rule an interface is held to, for a time, as an exception here sets aside a
   policy. The two kinds have the same shape and stay apart: each names a kind of its own pack, and each pack comes alone.
+- **Audits:** an audit's criteria name the policies the work is held to, and a finding's reference names the part of a policy it
+  falls short of.
+- **Risks:** a policy may be the response to a risk. The risk says so in its response, as a shared kind names no kind of a pack.
+- **Authority:** who may approve a policy, or an exception to one, may be a group whose mandate says so, or a team given that
+  authority by a delegation of the authority pack.
 
 ## What it does not do
 

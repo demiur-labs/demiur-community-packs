@@ -100,6 +100,9 @@ observation needs no cause.
 - **Meetings and Authority:** a finding left as is is a decision, which a group takes where its mandate says it may. The Decision
   and the Action are the same kinds in each pack.
 - **Operations:** an incident may ask for an audit, and a finding may ask for a change. Their actions are the same kind.
+- **Approved answers:** an answer that says which certificate or label the organisation holds links the attestation's record under
+  What it rests on. Where an attestation ends, read again the answers that rest on it.
+- **Legal entities:** the report of an audit of an entity's accounts is filed with them, as a filing of that entity.
 
 ## What it does not do
 
