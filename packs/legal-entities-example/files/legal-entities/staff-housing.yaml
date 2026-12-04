@@ -1,0 +1,14 @@
+# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.
+name: Staff housing
+status: active
+legal_form: Private company
+registered_in: Estmark
+registration_number: EXAMPLE-E-0522
+registered_office: 12 Mill Lane, Estmark
+owned_by: estmark-schools.yaml
+share_held: 100
+incorporated_on: 2021-07-05
+year_end: "31 August"
+owner: ../teams/group-finance.yaml
+purpose: >-
+  Rents the flats where teachers from abroad live in their first year in Estmark.

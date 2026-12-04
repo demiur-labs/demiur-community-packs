@@ -1,0 +1,17 @@
+# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.
+name: Norvale schools
+status: active
+legal_form: Company limited by shares
+registered_in: Norvale
+registration_number: EXAMPLE-N-0002
+registered_office: 1 Quay Street, Norvale Port
+owned_by: group-holding.yaml
+share_held: 100
+incorporated_on: 2009-05-14
+year_end: "31 December"
+board: >-
+  Two directors, the group's chief executive and its finance director. Their names are in the register of directors, kept by
+  Group legal.
+owner: ../teams/group-legal.yaml
+purpose: >-
+  Runs the four language schools of Norvale, and employs their teachers.

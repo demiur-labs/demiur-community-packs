@@ -1,0 +1,14 @@
+# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.
+name: Summer camps
+status: closing
+legal_form: Private company
+registered_in: Estmark
+registration_number: EXAMPLE-E-0388
+registered_office: 12 Mill Lane, Estmark
+owned_by: estmark-schools.yaml
+share_held: 100
+incorporated_on: 2015-04-10
+year_end: "31 August"
+owner: ../teams/group-finance.yaml
+purpose: >-
+  Ran the language camps of the summer. The board decided in September 2026 to close it: the schools run the camps now.

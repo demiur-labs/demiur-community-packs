@@ -1,0 +1,8 @@
+title: Legal entities, a made-up example
+description: >-
+  A made-up group of language schools in two made-up countries, drawn with the legal entities pack, for a demonstration or to see
+  the pack filled before an organisation records its own entities: eight entities, from the holding at the top of the group to
+  one being formed, one being closed and one dissolved, eleven filings to file, filed or not needed, and the two teams that keep
+  them. No such organisation, entity, register or person exists. It needs the legal entities pack, and comes with it.
+needs: [legal-entities]
+kinds: [legal-entity, filing, team]

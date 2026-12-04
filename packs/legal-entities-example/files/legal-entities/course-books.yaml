@@ -1,0 +1,13 @@
+# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.
+name: Course books
+status: active
+legal_form: Company limited by shares
+registered_in: Norvale
+registration_number: EXAMPLE-N-0003
+registered_office: 1 Quay Street, Norvale Port
+owned_by: norvale-schools.yaml
+share_held: 60
+incorporated_on: 2018-02-19
+owner: ../teams/group-finance.yaml
+purpose: >-
+  Writes and sells the course books the schools teach from, with a publisher that holds the other shares.

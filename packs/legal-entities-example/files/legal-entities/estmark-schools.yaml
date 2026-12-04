@@ -1,0 +1,16 @@
+# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.
+name: Estmark schools
+status: active
+legal_form: Private company
+registered_in: Estmark
+registration_number: EXAMPLE-E-0417
+registered_office: 12 Mill Lane, Estmark
+owned_by: group-holding.yaml
+share_held: 100
+incorporated_on: 2016-08-01
+year_end: "31 August"
+board: >-
+  One managing director. The name is in the trade register, and in the group's register of directors, kept by Group legal.
+owner: ../teams/group-legal.yaml
+purpose: >-
+  Runs the two schools of Estmark, whose year follows the school year.

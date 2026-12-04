@@ -746,6 +746,83 @@
       }
     },
     {
+      "id": "legal-entities",
+      "title": "Legal entities",
+      "description": "The companies and other bodies of the organisation's own, kept as files anyone allowed may read: each entity with its legal form, where it is registered and under which number, which entity of the group owns it and how much, when its year ends and the team that keeps its records, drawn as a tree of the group on the space's home; and what each must file, with whom and by when, on a timeline. It starts with a first entity and a first filing to rename, and two pages to fill in: what each entity files, and how an entity is kept.",
+      "area": "governance",
+      "kinds": [
+        "legal-entity",
+        "filing"
+      ],
+      "views": [
+        {
+          "name": "entities-not-ready",
+          "text": "title: Entities not ready\nkind: legal-entity\nview: { type: table }\nnotReady: true\n"
+        },
+        {
+          "name": "filings-due-within-sixty-days",
+          "text": "title: Filings due within sixty days\nkind: filing\nview: { type: table }\nfilter:\n  status: [to-file]\n  due_by: { within: P60D }\n"
+        },
+        {
+          "name": "how-the-group-is-held",
+          "text": "title: How the group is held\nkind: legal-entity\nview: { type: tree, parent: owned_by, card: [registered_in, status] }\nfilter: { status: [forming, active, closing] }\nhome: true\nrank: g\n"
+        },
+        {
+          "name": "when-filings-are-due",
+          "text": "title: When filings are due\nkind: filing\nview: { type: timeline, start: due_by, card: [entity, owner] }\nfilter: { status: [to-file] }\nhome: true\nrank: n\n"
+        }
+      ],
+      "files": [
+        {
+          "path": "legal-entities/a-first-entity.yaml",
+          "text": "name: A first entity\n"
+        },
+        {
+          "path": "legal-entities/filings/a-first-filing.yaml",
+          "text": "title: A first filing\nstatus: to-file\nentity: ../a-first-entity.yaml\n"
+        },
+        {
+          "path": "legal-entities/how-we-work/how-an-entity-is-kept.md",
+          "text": "# How an entity is kept\n\nEach entity of the group is a file anyone allowed may read, and each of its filings is a file too. Each step below is a change\nto them, proposed like any other change, so that who asked, who agreed, and when, is the history of each file. Change the steps\nto how the group works.\n\n## A new entity\n\n- [ ] Record it as a legal entity with the status \"being formed\": its name, its legal form, where it will be registered, the\n      entity that will own it and how much, and why it is a separate entity.\n- [ ] Give it the team that keeps its records.\n- [ ] Once the register holds it, set it to \"active\", with its number, its registered office, the day it was incorporated and\n      the last day of its financial year.\n- [ ] Add its first filings, as [What each entity files](what-each-entity-files.md) says for its place and its form.\n\n## Each year\n\n- [ ] Before the year's first filing, the team that keeps an entity reads its file, and changes what has changed. A file of an\n      active entity that nobody has changed for a year is not ready, as its kind says.\n- [ ] For each filing filed, add the next one, with the day it is due by.\n- [ ] Once a filing is sent, set it to \"filed\", with the day, and the receipt whoever it is filed with gave.\n\n## When something changes\n\n- [ ] A change of name, of registered office, of owner or of who acts for it is a change to the entity's file, and a filing of\n      its own where [What each entity files](what-each-entity-files.md) says so.\n- [ ] Who acts for an entity is written by their roles. The names are kept in the register the law asks for: say in the\n      entity's file where it is.\n\n## Closing an entity\n\n- [ ] Once the group decides to close it, set it to \"being closed\", and add the filings that closing asks for.\n- [ ] Once the register no longer holds it, set it to \"dissolved\", with the day. Its file and its filings stay: they say what it\n      was, and what it filed.\n\n## What to keep out\n\n- The names, addresses and numbers of the people who act for an entity or hold its shares: they are personal, and the history of\n  a space keeps what was once written there.\n- A password, a code to file online, or the number of a bank account. Say where it is kept, never what it is.\n\nWhat makes an entity or a filing ready is said by its kind, in the kind's own file. Change it there where the group's rule\ndiffers, and change this page with it.\n"
+        },
+        {
+          "path": "legal-entities/how-we-work/what-each-entity-files.md",
+          "text": "# What each entity files\n\nEach entity of the group files what the law of the place it is registered in asks of an entity of its form. This page says,\nplace by place, what that is, with whom, by when, and who sees to it. Fill in each empty cell with whoever answers for the\ngroup's entities, from what the register, the tax office and the group's advisers say, and change it when they change it.\n\nThe rows are the organisation's own. Write what is filed in its own words, and keep where the rule comes from in the last column:\nthe pack carries no rule of any place.\n\n## Each year\n\n| Registered in | Legal form | What is filed | Filed with | Due by | Prepared by | Signed by | Where the rule comes from |\n| ------------- | ---------- | ------------- | ---------- | ------ | ----------- | --------- | ------------------------- |\n|               |            |               |            |        |             |           |                           |\n|               |            |               |            |        |             |           |                           |\n|               |            |               |            |        |             |           |                           |\n\n## When something changes\n\n| Registered in | What changes | What is filed | Filed with | Within | Where the rule comes from |\n| ------------- | ------------ | ------------- | ---------- | ------ | ------------------------- |\n|               |              |               |            |        |                           |\n|               |              |               |            |        |                           |\n\n## Who to ask\n\n| Registered in | Who advises the group there | Who in the group answers for it |\n| ------------- | --------------------------- | ------------------------------- |\n|               |                             |                                 |\n"
+        },
+        {
+          "path": "start-here/legal-entities.md",
+          "text": "# Start with the legal entities\n\nThe Legal entities pack wrote this page when it came to this space. Tick each step once it is done, change the page as the team\nworks, and delete it once it has served.\n\n## What to do first\n\n- [ ] Rename [the first entity](../legal-entities/a-first-entity.yaml) to the entity at the top of the group, and give it its\n      status, its legal form, where it is registered, its number, its year end and the team that keeps its records: its page\n      lists what it still lacks to be ready.\n- [ ] Add each other entity of the group, each naming the entity that owns it.\n- [ ] Fill in [What each entity files](../legal-entities/how-we-work/what-each-entity-files.md) with whoever answers for the\n      group's entities, place by place.\n- [ ] Rename [the first filing](../legal-entities/filings/a-first-filing.yaml) to the next one the top entity owes, and give it\n      who it is filed with, the day it is due by and the team that sees to it. Add the others each entity owes this year.\n- [ ] Read [How an entity is kept](../legal-entities/how-we-work/how-an-entity-is-kept.md) with the teams that keep the\n      entities, and change it to how the group works.\n\n## How an entity lives\n\n```mermaid\nstateDiagram-v2\n  state \"being formed\" as forming\n  state \"being closed\" as closing\n  [*] --> forming\n  forming --> active: registered\n  active --> closing: decided\n  closing --> dissolved: struck off\n```\n\nA status is what a person sets: the drawing shows the usual way, and nothing moves an entity by itself. [How an entity is\nkept](../legal-entities/how-we-work/how-an-entity-is-kept.md) says what each step asks.\n"
+        }
+      ],
+      "ownKinds": [
+        {
+          "id": "filing",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Filing\ndescription: >-\n  Something an entity of the group must file or send by a day: its accounts, a return, a notice of a change. Use it for each one,\n  with who it is filed with, the day it is due by, the team that sees to it and the day it was filed, and add the next one when\n  it comes back each year.\nx-studio:\n  plural: Filings\n  icon: calendar\n  folder: legal-entities/filings\n  title: title\n  columns: [entity, status, filed_with, due_by, filed_on, owner]\n  ready:\n    - filled: entity\n    - filled: filed_with\n    - filled: due_by\n      when: { status: [to-file, filed] }\n    - filled: owner\n    - due: due_by\n      when: { status: [to-file] }\n    - filled: filed_on\n      when: { status: [filed] }\n  views:\n    - { type: board, group: status, since: true, card: [entity, due_by] }\n    - type: table\ntype: object\nrequired: [title, status]\nproperties:\n  title:\n    type: string\n    title: Title\n  status:\n    type: string\n    title: Status\n    description: >-\n      To file until it is sent, filed once it is, not needed where whoever it is filed with says the entity need not file it, and\n      its notes say so.\n    oneOf:\n      - { const: to-file, title: To file }\n      - { const: filed, title: Filed }\n      - { const: not-needed, title: Not needed }\n  entity:\n    type: string\n    title: Entity\n    description: The entity that files it.\n    x-kind: legal-entity\n  filed_with:\n    type: string\n    title: Filed with\n    description: Who it is filed with, by name, as the register, the tax office or an authority.\n  period:\n    type: string\n    title: For\n    description: The year or the event it is for, as \"2026\" or \"a change of office\".\n  due_by:\n    type: string\n    format: date\n    title: Due by\n    description: The last day it may be filed, as whoever it is filed with sets it.\n  filed_on:\n    type: string\n    format: date\n    title: Filed on\n    description: The day it was sent.\n  receipt:\n    type: string\n    title: Receipt\n    description: The reference whoever it is filed with gave once it was received.\n  owner:\n    type: string\n    title: Owner\n    description: The team that prepares it and sees that it is filed.\n    x-kind: team\n  notes:\n    type: string\n    title: Notes\n    description: What it holds, who prepares it and who signs it, by their roles, and where the copy filed is kept.\n    x-studio:\n      long: true\n"
+        },
+        {
+          "id": "legal-entity",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Legal entity\ndescription: >-\n  A company, an association or another body of the organisation's own that a register holds: its legal form, where it is\n  registered and under which number, which entity of the group owns it and how much, when its year ends, and the team that keeps\n  its records. Use it for each entity of the group, so that what each files is followed, and the group is drawn as a tree.\nx-studio:\n  plural: Legal entities\n  icon: scales\n  folder: legal-entities\n  title: name\n  columns: [status, legal_form, registered_in, owned_by, year_end, owner]\n  ready:\n    - filled: status\n    - filled: legal_form\n    - filled: registered_in\n    - filled: registration_number\n      when: { status: [active, closing, dissolved] }\n    - filled: year_end\n    - filled: owner\n    - pointedBy: { kind: filing, field: entity }\n      when: { status: [active] }\n    - fresh: P12M\n      when: { status: [active] }\n  views:\n    - { type: board, group: status, card: [registered_in, owner] }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n    description: Its name, as the register writes it, or a short name the group uses.\n  status:\n    type: string\n    title: Status\n    description: >-\n      Being formed until the register holds it, active while it trades or acts, being closed once the group has decided to close\n      it, dissolved once the register no longer holds it.\n    oneOf:\n      - { const: forming, title: Being formed }\n      - { const: active, title: Active }\n      - { const: closing, title: Being closed }\n      - { const: dissolved, title: Dissolved }\n  legal_form:\n    type: string\n    title: Legal form\n    description: Its legal form, as the register writes it.\n  registered_in:\n    type: string\n    title: Registered in\n    description: The country, or the state, whose register holds it.\n  registration_number:\n    type: string\n    title: Registration number\n    description: Its number in that register.\n  registered_office:\n    type: string\n    title: Registered office\n    description: Its registered address, as the register writes it.\n  owned_by:\n    type: string\n    title: Owned by\n    description: The entity of the group that holds most of its shares. Empty for the entity at the top of the group.\n    x-kind: legal-entity\n  share_held:\n    type: number\n    title: Share held\n    description: The share of it, in per cent, that the entity it is owned by holds.\n    minimum: 0\n    maximum: 100\n  incorporated_on:\n    type: string\n    format: date\n    title: Incorporated on\n    description: The day the register first held it.\n  dissolved_on:\n    type: string\n    format: date\n    title: Dissolved on\n    description: The day the register stopped holding it.\n  year_end:\n    type: string\n    title: Year end\n    description: The last day of its financial year, as a day and a month, as \"31 December\".\n  board:\n    type: string\n    title: Who acts for it\n    description: >-\n      Its board, or the officers who sign for it, by their roles. Keep their names in the register the law asks for, and say\n      here where it is kept.\n  owner:\n    type: string\n    title: Owner\n    description: The team that keeps its records, and sees that what it must file is filed.\n    x-kind: team\n  purpose:\n    type: string\n    title: What it is for\n    description: What it does for the group, in a few lines, and why it is a separate entity.\n    x-studio:\n      long: true\n"
+        }
+      ],
+      "plugin": {
+        "name": "legal-entities",
+        "files": [
+          {
+            "path": "plugin.json",
+            "text": "{\n  \"$schema\": \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\",\n  \"name\": \"legal-entities\",\n  \"version\": \"0.1.0\",\n  \"description\": \"Skills for a space that keeps its legal entities: write up a filing, and say what the entities leave open.\",\n  \"license\": \"Apache-2.0\"\n}\n"
+          },
+          {
+            "path": "skills/what-the-entities-leave-open/SKILL.md",
+            "text": "---\nname: what-the-entities-leave-open\ndescription: Lists what the legal entities of a space leave open, from the files it holds, such as filings past their day or due soon, entities with no filing or not read for a year, entities being closed with filings to file, and links that lead nowhere. Use when someone asks what is due, what is late, or to prepare a review of the group's entities.\n---\n\n# What the entities leave open\n\nThe entities are the files of `legal-entities/`, with their filings in `legal-entities/filings/`. Each is a record of a kind that\na file of `.demiur/kinds/` describes: `legal-entity.yaml` and `filing.yaml`. Read those files first, and the page\n`legal-entities/how-we-work/what-each-entity-files.md`: their folders, their fields, their titles, what each kind says under\n`x-studio.ready`, and what the page fills in, are what the space expects, and they win over this page. This skill reads those\nfiles; it changes nothing.\n\n## Steps\n\n1. Read the entities and the filings: the YAML files of the kinds' folders.\n2. Leave out the entities that are `dissolved`, and the filings that are `filed` or `not-needed`, unless someone asks about\n   them. Where someone asks about one entity, keep it, the entities it owns, and their filings.\n3. Hold what is left to the questions below. Ask for today's date where you do not have it, and how far ahead to look where the\n   person does not say: sixty days, unless they give another.\n   - **Past its day.** A filing that is `to-file`, whose `due_by` is before today.\n   - **Due soon.** A filing that is `to-file`, whose `due_by` falls within the days looked ahead.\n   - **Not ready.** An entity or a filing that misses what its kind expects of a ready one: a field with no value, an active\n     entity no filing names, or an entity whose file has not changed for longer than its kind allows.\n   - **Being closed.** An entity that is `closing`, with the filings still to file for it.\n   - **Owned by one that is gone.** An entity that is not `dissolved`, owned by an entity that is.\n   - **Nothing for next year.** An entity that is `active`, with filings filed for a period, and none to file for the next,\n     where the page says it files each year.\n   - **Link that leads nowhere.** A record that names an entity or a team by a path that leads to no record.\n\n## What to say\n\nOne short list a question, each item a record's title or name, its file, and the date or what it misses, in the title its kind\ngives the field: \"Due by\", not `due_by`. Give each filing's entity and owner beside it, as the team to ask. Then the filings to\nfile, by day, the nearest first. Then what you could not tell: a file that does not read as its kind, a date that does not read\nas one, a page of what each entity files still empty.\n\nSay what is listed, what is late and what is missing. Never say that an entity is in good standing, that a filing was accepted,\nor what a law asks of it.\n"
+          },
+          {
+            "path": "skills/write-up-a-filing/SKILL.md",
+            "text": "---\nname: write-up-a-filing\ndescription: Records one filing an entity of the group owes, from what a person says, or the next of a filing already filed, with the status \"to file\". Use when someone asks to record, add or plan a filing, a return or the accounts of an entity, or the next year's filings.\n---\n\n# Write up a filing\n\nA filing is one file in `legal-entities/filings/`, a record of the kind Filing, which `.demiur/kinds/filing.yaml` describes, and\nit names an entity of `legal-entities/`, a record of the kind Legal entity. Read both kinds first, and the page\n`legal-entities/how-we-work/what-each-entity-files.md`: the kinds' folders, their fields and their titles, and what the page fills\nin, are what the space expects, and they win over this page.\n\n## What to ask for\n\n- The entity, as a record of the space's entities. Where it has no record yet, say so and stop: a person records it first.\n- What is filed, and the year or the event it is for.\n- Who it is filed with, and the day it is due by.\n- The team that sees to it, as a record of the space's teams.\n\nAsk for what is missing. Do not work out a day from a law or a rule you know: a day comes from the person, from whoever it is\nfiled with, or from the page, which the organisation fills in. Where the page gives the day for this entity's place and form,\nsay which row you read it from. Where a filing of the same entity, for the same period, already seems to be the same, name it,\nand ask before writing a second.\n\n## The next of a filing already filed\n\nWhere the person asks for next year's filings, read each filing whose `status` is `filed`, and for each that comes back each\nyear, as its notes or the page say, propose the next one: the same entity, the same `filed_with`, the same owner, the next\nperiod, and the day it is due by, as the page or the person gives it. List each proposed filing, with its day and where the day\ncomes from, and write those the person agrees to. Where an entity is `closing` or `dissolved`, propose none for it, and say so.\n\n## What to write\n\nOne new file for each filing, named after its entity and its title in lowercase words joined by hyphens, as\n`legal-entities/filings/harbour-shop-accounts-2027.yaml`:\n\n```yaml\ntitle: Accounts 2027\nstatus: to-file\nentity: ../harbour-shop.yaml\nfiled_with: The company register\nperiod: \"2027\"\ndue_by: 2028-06-30\nowner: ../../teams/accounts.yaml\nnotes: >-\n  Prepared by the accounts team, signed by the entity's directors.\n```\n\nThe example is made up: no such organisation, entity, team or register exists.\n\n- `entity` and `owner` are the paths of the records, from the filing's own folder. Read the space's kind Team for where its\n  records are.\n- `status` is `to-file`. `filed_on` and `receipt` are left out: they come once it is sent.\n- Write a year as `period` in quotes, so that it reads as words.\n\n## What to say\n\nList each filing written, its entity, its day and where the day comes from, then what each still lacks to be ready, in the title\nits kind gives the field: \"Due by\", not `due_by`.\n\n## What not to do\n\n- Do not change an entity, a filing already written, or a page of `legal-entities/how-we-work/`, in the same change.\n- Do not set a filing to filed or not needed: whoever sends it does, with the day and the receipt.\n- Do not file anything, reach a register, or say what a law asks: say what was given, what was written, and what is missing.\n"
+          }
+        ]
+      }
+    },
+    {
       "id": "meetings",
       "title": "Meetings",
       "description": "The minutes of the groups that decide for the organisation, such as a board, a committee or a steering group, kept as pages anyone allowed may read: when each group met, whether enough of its members took part, what it decided, as decisions, and what it asked of whom, as actions. It starts with a first meeting to rename and a page on how a meeting is minuted.",
@@ -2627,6 +2704,106 @@
       ],
       "needs": [
         "inventory"
+      ]
+    },
+    {
+      "id": "legal-entities-example",
+      "title": "Legal entities, a made-up example",
+      "description": "A made-up group of language schools in two made-up countries, drawn with the legal entities pack, for a demonstration or to see the pack filled before an organisation records its own entities: eight entities, from the holding at the top of the group to one being formed, one being closed and one dissolved, eleven filings to file, filed or not needed, and the two teams that keep them. No such organisation, entity, register or person exists. It needs the legal entities pack, and comes with it.",
+      "kinds": [
+        "legal-entity",
+        "filing",
+        "team"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "legal-entities/course-books.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\nname: Course books\nstatus: active\nlegal_form: Company limited by shares\nregistered_in: Norvale\nregistration_number: EXAMPLE-N-0003\nregistered_office: 1 Quay Street, Norvale Port\nowned_by: norvale-schools.yaml\nshare_held: 60\nincorporated_on: 2018-02-19\nowner: ../teams/group-finance.yaml\npurpose: >-\n  Writes and sells the course books the schools teach from, with a publisher that holds the other shares.\n"
+        },
+        {
+          "path": "legal-entities/estmark-schools.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\nname: Estmark schools\nstatus: active\nlegal_form: Private company\nregistered_in: Estmark\nregistration_number: EXAMPLE-E-0417\nregistered_office: 12 Mill Lane, Estmark\nowned_by: group-holding.yaml\nshare_held: 100\nincorporated_on: 2016-08-01\nyear_end: \"31 August\"\nboard: >-\n  One managing director. The name is in the trade register, and in the group's register of directors, kept by Group legal.\nowner: ../teams/group-legal.yaml\npurpose: >-\n  Runs the two schools of Estmark, whose year follows the school year.\n"
+        },
+        {
+          "path": "legal-entities/filings/course-books-accounts-2026.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Accounts 2026\nstatus: to-file\nentity: ../course-books.yaml\nfiled_with: The Norvale company register\nperiod: \"2026\"\ndue_by: 2027-03-31\nnotes: >-\n  Who prepares them is to be agreed with the publisher that holds the other shares.\n"
+        },
+        {
+          "path": "legal-entities/filings/course-books-audit-2026.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Audit report 2026\nstatus: not-needed\nentity: ../course-books.yaml\nfiled_with: The Norvale company register\nperiod: \"2026\"\nowner: ../../teams/group-finance.yaml\nnotes: >-\n  Not needed: the register wrote in October 2026 that an entity of its size files no audit report this year. Its letter is in\n  the finance drive.\n"
+        },
+        {
+          "path": "legal-entities/filings/estmark-schools-accounts-2026.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Accounts 2026\nstatus: to-file\nentity: ../estmark-schools.yaml\nfiled_with: The Estmark trade register\nperiod: \"year to August 2026\"\ndue_by: 2027-04-30\nowner: ../../teams/group-finance.yaml\nnotes: >-\n  Prepared by Group finance for the year that ended on 31 August 2026, signed by the managing director.\n"
+        },
+        {
+          "path": "legal-entities/filings/estmark-schools-return-2026.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Annual return 2026\nstatus: to-file\nentity: ../estmark-schools.yaml\nfiled_with: The Estmark trade register\nperiod: \"2026\"\ndue_by: 2027-01-31\nowner: ../../teams/group-legal.yaml\nnotes: >-\n  Its managing director and its registered office, as they stand.\n"
+        },
+        {
+          "path": "legal-entities/filings/group-holding-accounts-2025.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Accounts 2025\nstatus: filed\nentity: ../group-holding.yaml\nfiled_with: The Norvale company register\nperiod: \"2025\"\ndue_by: 2026-06-30\nfiled_on: 2026-06-18\nreceipt: EXAMPLE-R-2025-001\nowner: ../../teams/group-finance.yaml\nnotes: >-\n  Prepared by Group finance, checked by the group's auditor, signed by two directors. The copy filed is in the finance drive.\n"
+        },
+        {
+          "path": "legal-entities/filings/group-holding-accounts-2026.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Accounts 2026\nstatus: to-file\nentity: ../group-holding.yaml\nfiled_with: The Norvale company register\nperiod: \"2026\"\ndue_by: 2027-06-30\nowner: ../../teams/group-finance.yaml\nnotes: >-\n  Prepared by Group finance, checked by the group's auditor, signed by two directors.\n"
+        },
+        {
+          "path": "legal-entities/filings/group-holding-return-2026.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Annual return 2026\nstatus: to-file\nentity: ../group-holding.yaml\nfiled_with: The Norvale company register\nperiod: \"2026\"\ndue_by: 2026-12-15\nowner: ../../teams/group-legal.yaml\nnotes: >-\n  Its directors, its shares and its registered office, as they stand. Filed on line by Group legal.\n"
+        },
+        {
+          "path": "legal-entities/filings/norvale-schools-accounts-2026.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Accounts 2026\nstatus: to-file\nentity: ../norvale-schools.yaml\nfiled_with: The Norvale company register\nperiod: \"2026\"\ndue_by: 2027-06-30\nowner: ../../teams/group-finance.yaml\nnotes: >-\n  Prepared by Group finance, signed by both directors.\n"
+        },
+        {
+          "path": "legal-entities/filings/norvale-schools-tax-2025.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Tax return 2025\nstatus: to-file\nentity: ../norvale-schools.yaml\nfiled_with: The Norvale tax office\nperiod: \"2025\"\ndue_by: 2026-11-30\nowner: ../../teams/group-finance.yaml\nnotes: >-\n  Prepared by Group finance from the accounts of 2025. Late: the figures of one school came in after the day.\n"
+        },
+        {
+          "path": "legal-entities/filings/online-classes-registration.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Registration\nstatus: to-file\nentity: ../online-classes.yaml\nfiled_with: The Norvale company register\nperiod: \"forming\"\ndue_by: 2026-12-20\nowner: ../../teams/group-legal.yaml\nnotes: >-\n  Its articles, its first directors and its registered office, for the register to hold it from January.\n"
+        },
+        {
+          "path": "legal-entities/filings/summer-camps-final-accounts.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Final accounts\nstatus: to-file\nentity: ../summer-camps.yaml\nfiled_with: The Estmark trade register\nperiod: \"closing\"\ndue_by: 2027-02-28\nowner: ../../teams/group-finance.yaml\nnotes: >-\n  The last accounts, up to the day it stopped trading, which the register asks for before it is struck off.\n"
+        },
+        {
+          "path": "legal-entities/group-holding.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\nname: Group holding\nstatus: active\nlegal_form: Company limited by shares\nregistered_in: Norvale\nregistration_number: EXAMPLE-N-0001\nregistered_office: 1 Quay Street, Norvale Port\nincorporated_on: 2009-03-02\nyear_end: \"31 December\"\nboard: >-\n  Its board of five directors, chaired by the group's chair. Their names are in the register of directors, kept by Group legal.\nowner: ../teams/group-legal.yaml\npurpose: >-\n  Holds the shares of the schools of both countries, and employs the people who run the group.\n"
+        },
+        {
+          "path": "legal-entities/norvale-schools.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\nname: Norvale schools\nstatus: active\nlegal_form: Company limited by shares\nregistered_in: Norvale\nregistration_number: EXAMPLE-N-0002\nregistered_office: 1 Quay Street, Norvale Port\nowned_by: group-holding.yaml\nshare_held: 100\nincorporated_on: 2009-05-14\nyear_end: \"31 December\"\nboard: >-\n  Two directors, the group's chief executive and its finance director. Their names are in the register of directors, kept by\n  Group legal.\nowner: ../teams/group-legal.yaml\npurpose: >-\n  Runs the four language schools of Norvale, and employs their teachers.\n"
+        },
+        {
+          "path": "legal-entities/online-classes.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\nname: Online classes\nstatus: forming\nlegal_form: Company limited by shares\nregistered_in: Norvale\nowned_by: group-holding.yaml\nshare_held: 100\nyear_end: \"31 December\"\nowner: ../teams/group-legal.yaml\npurpose: >-\n  Will run the classes taught on line, apart from the schools, from its first day in the register.\n"
+        },
+        {
+          "path": "legal-entities/property-company.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\nname: Property company\nstatus: dissolved\nlegal_form: Company limited by shares\nregistered_in: Norvale\nregistration_number: EXAMPLE-N-0009\nregistered_office: 1 Quay Street, Norvale Port\nowned_by: group-holding.yaml\nshare_held: 100\nincorporated_on: 2010-01-11\ndissolved_on: 2025-09-30\nyear_end: \"31 December\"\nowner: ../teams/group-finance.yaml\npurpose: >-\n  Held the first school's building until it was sold in 2024.\n"
+        },
+        {
+          "path": "legal-entities/staff-housing.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\nname: Staff housing\nstatus: active\nlegal_form: Private company\nregistered_in: Estmark\nregistration_number: EXAMPLE-E-0522\nregistered_office: 12 Mill Lane, Estmark\nowned_by: estmark-schools.yaml\nshare_held: 100\nincorporated_on: 2021-07-05\nyear_end: \"31 August\"\nowner: ../teams/group-finance.yaml\npurpose: >-\n  Rents the flats where teachers from abroad live in their first year in Estmark.\n"
+        },
+        {
+          "path": "legal-entities/summer-camps.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\nname: Summer camps\nstatus: closing\nlegal_form: Private company\nregistered_in: Estmark\nregistration_number: EXAMPLE-E-0388\nregistered_office: 12 Mill Lane, Estmark\nowned_by: estmark-schools.yaml\nshare_held: 100\nincorporated_on: 2015-04-10\nyear_end: \"31 August\"\nowner: ../teams/group-finance.yaml\npurpose: >-\n  Ran the language camps of the summer. The board decided in September 2026 to close it: the schools run the camps now.\n"
+        },
+        {
+          "path": "teams/group-finance.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\nname: Group finance\nemail: group-finance@example.com\nchannel: \"#group-finance\"\n"
+        },
+        {
+          "path": "teams/group-legal.yaml",
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\nname: Group legal\nemail: group-legal@example.com\nchannel: \"#group-legal\"\n"
+        }
+      ],
+      "needs": [
+        "legal-entities"
       ]
     },
     {

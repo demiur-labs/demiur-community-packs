@@ -1,0 +1,11 @@
+# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.
+name: Online classes
+status: forming
+legal_form: Company limited by shares
+registered_in: Norvale
+owned_by: group-holding.yaml
+share_held: 100
+year_end: "31 December"
+owner: ../teams/group-legal.yaml
+purpose: >-
+  Will run the classes taught on line, apart from the schools, from its first day in the register.

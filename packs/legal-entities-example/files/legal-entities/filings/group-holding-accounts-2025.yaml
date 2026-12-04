@@ -1,0 +1,12 @@
+# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.
+title: Accounts 2025
+status: filed
+entity: ../group-holding.yaml
+filed_with: The Norvale company register
+period: "2025"
+due_by: 2026-06-30
+filed_on: 2026-06-18
+receipt: EXAMPLE-R-2025-001
+owner: ../../teams/group-finance.yaml
+notes: >-
+  Prepared by Group finance, checked by the group's auditor, signed by two directors. The copy filed is in the finance drive.
