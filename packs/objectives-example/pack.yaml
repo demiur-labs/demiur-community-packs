@@ -1,0 +1,8 @@
+title: Objectives, a made-up example
+description: >-
+  A made-up coffee roaster, drawn with the objectives pack, for a demonstration or to see the pack filled before an organisation
+  sets its own objectives: three objectives of the organisation for its year, the objectives of three teams for the quarter that
+  support them, two proposed for the next, two past and one dropped, nine key results, and the five teams that answer for them.
+  No such organisation, team or person exists. It needs the objectives pack, and comes with it.
+needs: [objectives]
+kinds: [objective, key-result, team]

@@ -1,0 +1,4 @@
+title: When objectives are due
+kind: objective
+view: { type: timeline, start: starts_on, end: reach_by, card: [owner, health] }
+filter: { status: [agreed] }

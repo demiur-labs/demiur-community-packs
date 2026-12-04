@@ -1,0 +1,11 @@
+# Made up for the objectives-example pack: no such organisation, team or person exists.
+title: Beans wasted
+status: measuring
+objective: ../less-waste.yaml
+unit: kilos of roasted beans thrown away in the month
+baseline: 140
+target: 70
+current: 118
+measured_on: 2026-11-30
+method: >-
+  The bin of stale beans is weighed each Friday by the roastery, and the weights of the month added up.

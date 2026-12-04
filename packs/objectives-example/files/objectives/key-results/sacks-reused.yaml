@@ -1,0 +1,11 @@
+# Made up for the objectives-example pack: no such organisation, team or person exists.
+title: Sacks reused
+status: measuring
+objective: ../reuse-sacks.yaml
+unit: per cent of jute sacks sent back and filled again
+baseline: 0
+target: 60
+current: 41
+measured_on: 2026-11-30
+method: >-
+  The sacks that come back are counted at the door of the roastery, against the sacks that left, each month.

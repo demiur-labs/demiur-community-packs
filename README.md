@@ -29,6 +29,7 @@ The packs here are drafts: no team other than their author has used one yet.
 | [`risks`](packs/risks/)                         | The risks the organisation carries: how likely and how bad, who watches each, what is done, the decisions that accept one, by when     |
 | [`authority`](packs/authority/)                 | Who may decide what: the rules of each group that decides, and each authority to decide, sign or spend, by whom, until when            |
 | [`audits`](packs/audits/)                       | The audits held and planned, what each found, who answers for each finding and its actions, and the certificates and labels held       |
+| [`objectives`](packs/objectives/)               | What the organisation sets out to reach in a period: its objectives and its teams', who answers for each, and the key results          |
 
 ## What the repository holds
 
@@ -86,6 +87,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | [`risks`](packs/risks/)                         | [`risks-example`](packs/risks-example/)                         | [`previews/risks/`](previews/risks/)                         |
 | [`authority`](packs/authority/)                 | [`authority-example`](packs/authority-example/)                 | [`previews/authority/`](previews/authority/)                 |
 | [`audits`](packs/audits/)                       | [`audits-example`](packs/audits-example/)                       | [`previews/audits/`](previews/audits/)                       |
+| [`objectives`](packs/objectives/)               | [`objectives-example`](packs/objectives-example/)               | [`previews/objectives/`](previews/objectives/)               |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 

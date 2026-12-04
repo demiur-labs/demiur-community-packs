@@ -1,0 +1,6 @@
+title: How objectives fit together
+kind: objective
+view: { type: tree, parent: supports, card: [owner, health] }
+filter: { status: [proposed, agreed] }
+home: true
+rank: g

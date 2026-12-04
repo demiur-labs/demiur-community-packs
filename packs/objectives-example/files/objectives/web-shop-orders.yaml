@@ -1,0 +1,9 @@
+# Made up for the objectives-example pack: no such organisation, team or person exists.
+title: Web shop orders
+status: proposed
+owner: ../teams/web-shop.yaml
+supports: cafes-buy-more.yaml
+starts_on: 2027-01-01
+reach_by: 2027-03-31
+why: >-
+  Cafés that run out between two deliveries could order a bag on the web shop, at the café price.

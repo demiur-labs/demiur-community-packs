@@ -1,0 +1,11 @@
+# Made up for the objectives-example pack: no such organisation, team or person exists.
+title: Cards in use
+status: missed
+objective: ../loyalty-cards.yaml
+unit: loyalty cards used in the month
+baseline: 0
+target: 300
+current: 120
+measured_on: 2026-06-30
+method: >-
+  The cards stamped at the counter, counted by the web shop team at the end of each month.

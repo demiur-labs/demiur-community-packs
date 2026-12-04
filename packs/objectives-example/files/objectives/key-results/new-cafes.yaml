@@ -1,0 +1,11 @@
+# Made up for the objectives-example pack: no such organisation, team or person exists.
+title: New cafés
+status: measuring
+objective: ../ten-new-cafes.yaml
+unit: cafés that placed a first order since October
+baseline: 0
+target: 10
+current: 7
+measured_on: 2026-11-30
+method: >-
+  The cafés with a first order in the accounts since 1 October, counted by the wholesale team each Monday.

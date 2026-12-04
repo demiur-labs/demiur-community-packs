@@ -1,0 +1,11 @@
+# Made up for the objectives-example pack: no such organisation, team or person exists.
+title: Reuse sacks
+status: agreed
+owner: ../teams/roastery.yaml
+supports: less-waste.yaml
+health: on-track
+starts_on: 2026-10-01
+reach_by: 2026-12-31
+next_review: 2026-12-15
+why: >-
+  Each sack of green beans could carry roasted beans to a café and come back, instead of a new bag each time.

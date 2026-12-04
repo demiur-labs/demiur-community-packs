@@ -1,0 +1,11 @@
+# Made up for the objectives-example pack: no such organisation, team or person exists.
+title: Pack by noon
+status: agreed
+owner: ../teams/dispatch.yaml
+supports: faster-parcels.yaml
+health: at-risk
+starts_on: 2026-10-01
+reach_by: 2026-12-31
+next_review: 2026-12-10
+why: >-
+  A parcel packed by noon leaves the same day with the courier's afternoon round.

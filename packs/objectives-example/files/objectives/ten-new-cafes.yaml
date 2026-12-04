@@ -1,0 +1,11 @@
+# Made up for the objectives-example pack: no such organisation, team or person exists.
+title: Ten new cafés
+status: agreed
+owner: ../teams/wholesale.yaml
+supports: cafes-buy-more.yaml
+health: on-track
+starts_on: 2026-10-01
+reach_by: 2026-12-31
+next_review: 2026-12-15
+why: >-
+  The cafés of the two towns next to the roaster know its name, and few have tried its coffee.

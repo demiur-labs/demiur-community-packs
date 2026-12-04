@@ -1,0 +1,6 @@
+title: Objectives by health
+kind: objective
+view: { type: board, group: health, since: true, card: [owner, next_review] }
+filter: { status: [agreed] }
+home: true
+rank: n

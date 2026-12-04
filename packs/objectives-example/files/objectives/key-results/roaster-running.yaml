@@ -1,0 +1,11 @@
+# Made up for the objectives-example pack: no such organisation, team or person exists.
+title: Roaster running
+status: reached
+objective: ../new-roaster.yaml
+unit: roasts a week on the new roaster
+baseline: 0
+target: 20
+current: 24
+measured_on: 2026-06-30
+method: >-
+  The roasting log, counted by the roastery each week.
