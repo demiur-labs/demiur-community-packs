@@ -1,0 +1,11 @@
+# Made up for the objectives-example pack: no such organisation, team or person exists.
+title: Roast to order
+status: agreed
+owner: ../teams/roastery.yaml
+supports: less-waste.yaml
+health: off-track
+starts_on: 2026-10-01
+reach_by: 2026-12-31
+next_review: 2026-12-15
+why: >-
+  Beans roasted for an order already placed are never thrown away.

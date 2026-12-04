@@ -1,0 +1,98 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Objective
+description: >-
+  What the organisation, or one of its teams, sets out to reach by a day, in a few words, with the key results that will show it
+  was reached. Use it for each objective of a period: those of the whole organisation, and those of a team, each naming the
+  objective it supports.
+x-studio:
+  plural: Objectives
+  icon: flag
+  folder: objectives
+  title: title
+  columns: [status, health, owner, supports, reach_by, next_review]
+  ready:
+    - filled: owner
+    - filled: reach_by
+    - filled: why
+    - pointedBy: { kind: key-result, field: objective }
+      when: { status: [agreed] }
+    - filled: health
+      when: { status: [agreed] }
+    - due: next_review
+      when: { status: [agreed] }
+    - due: reach_by
+      when: { status: [agreed] }
+    - filled: outcome
+      when: { status: [reached, missed] }
+  views:
+    - { type: board, group: status, card: [owner, reach_by] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Proposed until whoever sets it agrees, agreed while it is worked towards, reached or missed once its day has come and its
+      key results are read, dropped where it is given up before its day, and says why.
+    oneOf:
+      - { const: proposed, title: Proposed }
+      - { const: agreed, title: Agreed }
+      - { const: reached, title: Reached }
+      - { const: missed, title: Missed }
+      - { const: dropped, title: Dropped }
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it, reads its key results at each review, and says how it goes.
+    x-kind: team
+  supports:
+    type: string
+    title: Supports
+    description: >-
+      The objective of the organisation, or of a larger team, that this one serves. Empty for an objective of the whole
+      organisation.
+    x-kind: objective
+  health:
+    type: string
+    title: Health
+    description: >-
+      How it goes while it is agreed, as its owner reads its key results at each review. On track where it should be reached by
+      its day, at risk where it may not be, off track where it will not be unless something changes.
+    oneOf:
+      - { const: on-track, title: On track }
+      - { const: at-risk, title: At risk }
+      - { const: off-track, title: Off track }
+  starts_on:
+    type: string
+    format: date
+    title: Starts on
+    description: The first day of its period.
+  reach_by:
+    type: string
+    format: date
+    title: Reach by
+    description: The last day of its period, by which it is to be reached.
+  next_review:
+    type: string
+    format: date
+    title: Next review
+    description: The day its owner next reads its key results and says how it goes.
+  why:
+    type: string
+    title: Why
+    description: Why it matters now, in a few lines, and what it leaves out on purpose.
+    x-studio:
+      long: true
+  outcome:
+    type: string
+    title: Outcome
+    description: >-
+      Once its day has come: how far each key result went, what helped and what stood in the way, and what the next period keeps
+      of it.
+    x-studio:
+      long: true

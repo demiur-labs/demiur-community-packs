@@ -1,0 +1,9 @@
+# Made up for the objectives-example pack: no such organisation, team or person exists.
+title: Tasting days
+status: agreed
+owner: ../teams/wholesale.yaml
+supports: cafes-buy-more.yaml
+starts_on: 2026-10-01
+reach_by: 2026-12-31
+why: >-
+  Baristas who taste a coffee at the roaster order it more often than those who read about it.

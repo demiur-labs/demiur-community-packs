@@ -1,0 +1,4 @@
+title: Key results being measured
+kind: key-result
+view: { type: table }
+filter: { status: [measuring] }

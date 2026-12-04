@@ -1,0 +1,11 @@
+# Made up for the objectives-example pack: no such organisation, team or person exists.
+title: New roaster
+status: reached
+owner: ../teams/roastery.yaml
+starts_on: 2026-01-01
+reach_by: 2026-06-30
+why: >-
+  The old roaster was full three days a week, and its repairs took a day each month.
+outcome: >-
+  The new roaster ran 24 roasts a week by June, above the 20 aimed for. Training two roasters on it took a month longer than
+  planned.

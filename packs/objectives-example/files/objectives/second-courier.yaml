@@ -1,0 +1,8 @@
+# Made up for the objectives-example pack: no such organisation, team or person exists.
+title: Second courier
+status: proposed
+owner: ../teams/dispatch.yaml
+supports: faster-parcels.yaml
+starts_on: 2027-01-01
+why: >-
+  One courier serves the roaster, and a parcel waits a day whenever it is full.
