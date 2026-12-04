@@ -1,0 +1,4 @@
+title: What projects may spend, by sponsor
+kind: project
+view: { type: board, group: sponsor, sum: budget, card: [budget, spent] }
+filter: { status: [approved, running] }

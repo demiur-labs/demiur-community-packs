@@ -1,0 +1,150 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Project
+description: >-
+  Work the organisation chooses to do once, with a start and an end, as a page anyone allowed may read: why, what it delivers,
+  what it brings and what it takes, the team that sponsors it and the team that runs it, the objectives it serves, its budget and
+  how it goes. Use it for each project proposed, approved, running or ended, so that the organisation sees all of them together
+  and chooses among them.
+x-studio:
+  plural: Projects
+  icon: box
+  folder: projects
+  title: title
+  columns: [status, sponsor, owner, health, budget, finish_by]
+  page: true
+  parts:
+    - title: Why
+      hint: The problem or the chance, and why it is worth doing now rather than later.
+    - title: What it delivers
+      hint: What will exist at the end that does not today, and what it leaves out on purpose.
+    - title: What it brings
+      hint: The benefits expected, how the organisation will know it got them, and by when.
+    - title: What it takes
+      hint: The people, the money and the time it asks for, and what waits or stops while it runs.
+  ready:
+    - filled: sponsor
+    - filled: owner
+    - filled: value
+    - filled: effort
+    - written: Why
+    - written: What it delivers
+    - written: What it brings
+    - atLeast: { field: objectives, count: 1 }
+      when: { status: [approved, running] }
+    - atLeast: { field: decisions, count: 1 }
+      when: { status: [approved, running, done, stopped, declined] }
+    - filled: budget
+      when: { status: [approved, running] }
+    - filled: health
+      when: { status: [running] }
+    - due: next_review
+      when: { status: [running] }
+    - due: finish_by
+      when: { status: [running] }
+    - filled: outcome
+      when: { status: [done, stopped] }
+  views:
+    - { type: board, group: status, card: [sponsor, health] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Proposed until whoever chooses decides, approved once they agree and until it starts, running while the work is done, done
+      once it has delivered, stopped where it ends before, declined where the proposal is turned down. Each decision is a
+      decision of the space.
+    oneOf:
+      - { const: proposed, title: Proposed }
+      - { const: approved, title: Approved }
+      - { const: running, title: Running }
+      - { const: done, title: Done }
+      - { const: stopped, title: Stopped }
+      - { const: declined, title: Declined }
+  sponsor:
+    type: string
+    title: Sponsor
+    description: The team that asks for it, answers for what it brings, and decides at each stage with whoever chooses.
+    x-kind: team
+  owner:
+    type: string
+    title: Owner
+    description: The team that runs it, and says how it goes at each review.
+    x-kind: team
+  objectives:
+    type: array
+    title: Objectives
+    description: The objectives of the organisation it serves, each an objective of the space.
+    items:
+      type: string
+      x-kind: objective
+  value:
+    type: integer
+    title: Value
+    description: How much it would bring, from 1, little, to 5, a great deal, on the scale How a project is chosen sets.
+    minimum: 1
+    maximum: 5
+  effort:
+    type: integer
+    title: Effort
+    description: How much it would take, from 1, little, to 5, a great deal, on the scale How a project is chosen sets.
+    minimum: 1
+    maximum: 5
+  health:
+    type: string
+    title: Health
+    description: >-
+      How it goes while it runs, as its owner reads it at each review. On track where it should deliver what was approved, by its
+      day and within its budget, at risk where it may not, off track where it will not unless something changes.
+    oneOf:
+      - { const: on-track, title: On track }
+      - { const: at-risk, title: At risk }
+      - { const: off-track, title: Off track }
+  budget:
+    type: number
+    title: Budget
+    description: >-
+      What it may spend in all, as approved, as a number in the organisation's own currency. A board adds these numbers as they
+      are written: it knows no currency and no tax.
+    minimum: 0
+  spent:
+    type: number
+    title: Spent
+    description: What it has spent so far, as last read, in the same currency.
+    minimum: 0
+  starts_on:
+    type: string
+    format: date
+    title: Starts on
+    description: The day the work starts, or started.
+  finish_by:
+    type: string
+    format: date
+    title: Finish by
+    description: The day by which it is to have delivered, as last approved.
+  next_review:
+    type: string
+    format: date
+    title: Next review
+    description: The day its owner and its sponsor next read how it goes.
+  decisions:
+    type: array
+    title: Decisions
+    description: >-
+      The decisions taken on it, to approve it, to change its budget or its day, to stop it, each a decision of the space.
+    items:
+      type: string
+      x-kind: decision
+  outcome:
+    type: string
+    title: Outcome
+    description: >-
+      Once it ends: what it delivered, what it cost against its budget, what it brought so far, and what was learnt. Read what it
+      brings again later, as How a project is followed says.
+    x-studio:
+      long: true

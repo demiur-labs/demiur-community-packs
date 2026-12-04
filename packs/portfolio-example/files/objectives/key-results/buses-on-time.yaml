@@ -1,0 +1,11 @@
+# Made up for the portfolio-example pack: no such organisation, team or person exists.
+title: Buses on time
+status: measuring
+objective: ../fewer-late-buses.yaml
+unit: per cent of stops reached within two minutes of the timetable
+baseline: 78
+target: 90
+current: 76
+measured_on: 2026-11-30
+method: >-
+  The positions of the buses against the timetable, read by the network team each week.

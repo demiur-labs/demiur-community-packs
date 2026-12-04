@@ -1163,6 +1163,82 @@
       }
     },
     {
+      "id": "portfolio",
+      "title": "Portfolio",
+      "description": "The projects the organisation chooses among, kept as pages anyone allowed may read: each with why, what it delivers, what it brings and what it takes, the team that sponsors it and the team that runs it, the objectives it serves, how much it would bring and take, its budget and how it goes, drawn as a matrix of value and effort on the space's home, with the decisions taken at each stage. It needs the objectives pack, and comes with it. It starts with a first project to rename and two pages to fill in: how a project is chosen, and how a project is followed.",
+      "area": "governance",
+      "kinds": [
+        "project",
+        "decision"
+      ],
+      "views": [
+        {
+          "name": "projects-by-stage",
+          "text": "title: Projects by stage\nkind: project\nview: { type: board, group: status, since: true, card: [sponsor, health] }\nhome: true\nrank: n\n"
+        },
+        {
+          "name": "projects-by-value-and-effort",
+          "text": "title: Projects by value and effort\nkind: project\nview: { type: matrix, x: effort, y: value, card: [sponsor, status] }\nfilter: { status: [proposed, approved, running] }\nhome: true\nrank: f\n"
+        },
+        {
+          "name": "projects-not-ready",
+          "text": "title: Projects not ready\nkind: project\nview: { type: table }\nnotReady: true\n"
+        },
+        {
+          "name": "what-projects-may-spend",
+          "text": "title: What projects may spend, by sponsor\nkind: project\nview: { type: board, group: sponsor, sum: budget, card: [budget, spent] }\nfilter: { status: [approved, running] }\n"
+        },
+        {
+          "name": "when-projects-finish",
+          "text": "title: When projects finish\nkind: project\nview: { type: timeline, start: finish_by, card: [owner, health] }\nfilter: { status: [approved, running] }\n"
+        }
+      ],
+      "files": [
+        {
+          "path": "projects/a-first-project.md",
+          "text": "---\nkind: project\ntitle: A first project\nstatus: proposed\n---\n\n# A first project\n\nRename this page to a project the organisation runs now, or one it is asked to choose. Fill in the properties above, then the\nfour parts below, in your own words. Keep it short: what whoever chooses needs to know.\n[How a project is chosen](how-we-work/how-a-project-is-chosen.md) says what happens next.\n\n## Why\n\n- _The problem or the chance, and why it is worth doing now rather than later._\n\n## What it delivers\n\n- _What will exist at the end that does not today, and what it leaves out on purpose._\n\n## What it brings\n\n- _The benefits expected, how the organisation will know it got them, and by when._\n\n## What it takes\n\n- _The people, the money and the time it asks for, and what waits or stops while it runs._\n"
+        },
+        {
+          "path": "projects/how-we-work/how-a-project-is-chosen.md",
+          "text": "# How a project is chosen\n\nEach project is a page anyone allowed may read, and anyone may propose one. This page says how a project is proposed, how its\nvalue and its effort are scored, and who chooses at each stage. Fill in each empty cell once, with whoever answers for the\norganisation, and change it as the organisation learns.\n\n## Value and effort\n\nA project is scored twice, from 1 to 5: how much it would bring, and how much it would take. The matrix of the space places it\nby both. Write what each level means here, so that two teams that score a 4 mean the same.\n\n| Level | Value: what it would bring | Effort: what it would take |\n| ----- | -------------------------- | -------------------------- |\n| 1     |                            |                            |\n| 2     |                            |                            |\n| 3     |                            |                            |\n| 4     |                            |                            |\n| 5     |                            |                            |\n\n## Stages, and who decides\n\n| From     | To       | What the page must say first | Who decides | When they meet |\n| -------- | -------- | ---------------------------- | ----------- | -------------- |\n| Proposed | Approved |                              |             |                |\n| Approved | Running  |                              |             |                |\n| Running  | Done     |                              |             |                |\n| Running  | Stopped  |                              |             |                |\n\n## A proposal\n\n- [ ] Write the project as a page with the status \"proposed\": why, what it delivers, what it brings and what it takes.\n- [ ] Give it its sponsor and its owner, and score its value and its effort as the table above says.\n- [ ] Name the objectives of the organisation it serves. Where it serves none, say why in Why.\n- [ ] Propose it to whoever the table names.\n\n## Choosing\n\n- [ ] Whoever chooses reads the proposals together, on the matrix of value and effort, beside the projects already running and\n      the objectives they serve.\n- [ ] For each, write a decision: to approve it, with its budget and its day to finish by, or to decline it, and why.\n- [ ] Name the decision under the project's Decisions, and set the project to \"approved\" or \"declined\".\n\nWhat makes a project ready is said by its kind, in the kind's own file. Change it there where the organisation's rule differs,\nand change this page with it.\n"
+        },
+        {
+          "path": "projects/how-we-work/how-a-project-is-followed.md",
+          "text": "# How a project is followed\n\nWhile a project runs, its owner and its sponsor read at each review how it goes. Each review is a change to its page, so that\nits history is the record of the project. Fill in each empty cell once, with whoever answers for the organisation.\n\n## When\n\n| Projects of    | Reviewed every | By whom | Read together by |\n| -------------- | -------------- | ------- | ---------------- |\n| Any size       |                |         |                  |\n| A large budget |                |         |                  |\n\n## What each health means here\n\n| Health    | When                                                                             | What it asks |\n| --------- | -------------------------------------------------------------------------------- | ------------ |\n| On track  | It should deliver what was approved, by its day and within its budget            |              |\n| At risk   | It may not deliver what was approved, by its day or within its budget            |              |\n| Off track | It will not deliver what was approved, by its day or within its budget, as it is |              |\n\n## A review\n\n- [ ] Write what it has spent so far, and set its health, saying why in the change.\n- [ ] Give it the day of its next review.\n- [ ] Where it is off track, propose a change: what it delivers, its day, its budget, or to stop it. Each is a decision, named\n      under the project's Decisions, by whoever [How a project is chosen](how-a-project-is-chosen.md) names.\n\n## The end of a project\n\n- [ ] Once it has delivered, set it to \"done\". Once it ends before, set it to \"stopped\", with the decision that stopped it.\n- [ ] Write its outcome: what it delivered, what it cost against its budget, what it brought so far, and what was learnt.\n- [ ] Read what it brings again later, at the time its page said, and add it to the outcome.\n\nWhat makes a project ready is said by its kind, in the kind's own file. Change it there where the organisation's rule differs,\nand change this page with it.\n"
+        },
+        {
+          "path": "start-here/portfolio.md",
+          "text": "# Start with the portfolio\n\nThe Portfolio pack wrote this page when it came to this space. Tick each step once it is done, change the page as the team\nworks, and delete it once it has served.\n\n## What to do first\n\n- [ ] Fill in [How a project is chosen](../projects/how-we-work/how-a-project-is-chosen.md): what each level of value and of\n      effort means, and who decides at each stage.\n- [ ] Set the objectives of the organisation, as the objectives pack's own start page says, so that each project can name those\n      it serves.\n- [ ] Rename [the first project](../projects/a-first-project.md) to a project the organisation runs now, write its four parts,\n      and give it its sponsor, its owner, its value and its effort: its page lists what it still lacks to be ready.\n- [ ] Add the other projects that run now, then those proposed, so that the matrix shows them together.\n- [ ] Fill in [How a project is followed](../projects/how-we-work/how-a-project-is-followed.md): how often projects are\n      reviewed, by whom, and what each health asks.\n\n## How a project lives\n\n```mermaid\nstateDiagram-v2\n  [*] --> proposed\n  proposed --> approved: chosen\n  proposed --> declined: turned down\n  approved --> running: started\n  running --> done: delivered\n  running --> stopped: stopped early\n  approved --> stopped\n```\n\nA status is what a person sets: the drawing shows the usual way, and nothing moves a project by itself. [How a project is\nchosen](../projects/how-we-work/how-a-project-is-chosen.md) says who decides each step.\n"
+        }
+      ],
+      "ownKinds": [
+        {
+          "id": "project",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Project\ndescription: >-\n  Work the organisation chooses to do once, with a start and an end, as a page anyone allowed may read: why, what it delivers,\n  what it brings and what it takes, the team that sponsors it and the team that runs it, the objectives it serves, its budget and\n  how it goes. Use it for each project proposed, approved, running or ended, so that the organisation sees all of them together\n  and chooses among them.\nx-studio:\n  plural: Projects\n  icon: box\n  folder: projects\n  title: title\n  columns: [status, sponsor, owner, health, budget, finish_by]\n  page: true\n  parts:\n    - title: Why\n      hint: The problem or the chance, and why it is worth doing now rather than later.\n    - title: What it delivers\n      hint: What will exist at the end that does not today, and what it leaves out on purpose.\n    - title: What it brings\n      hint: The benefits expected, how the organisation will know it got them, and by when.\n    - title: What it takes\n      hint: The people, the money and the time it asks for, and what waits or stops while it runs.\n  ready:\n    - filled: sponsor\n    - filled: owner\n    - filled: value\n    - filled: effort\n    - written: Why\n    - written: What it delivers\n    - written: What it brings\n    - atLeast: { field: objectives, count: 1 }\n      when: { status: [approved, running] }\n    - atLeast: { field: decisions, count: 1 }\n      when: { status: [approved, running, done, stopped, declined] }\n    - filled: budget\n      when: { status: [approved, running] }\n    - filled: health\n      when: { status: [running] }\n    - due: next_review\n      when: { status: [running] }\n    - due: finish_by\n      when: { status: [running] }\n    - filled: outcome\n      when: { status: [done, stopped] }\n  views:\n    - { type: board, group: status, card: [sponsor, health] }\n    - type: table\ntype: object\nrequired: [title, status]\nproperties:\n  title:\n    type: string\n    title: Title\n  status:\n    type: string\n    title: Status\n    description: >-\n      Proposed until whoever chooses decides, approved once they agree and until it starts, running while the work is done, done\n      once it has delivered, stopped where it ends before, declined where the proposal is turned down. Each decision is a\n      decision of the space.\n    oneOf:\n      - { const: proposed, title: Proposed }\n      - { const: approved, title: Approved }\n      - { const: running, title: Running }\n      - { const: done, title: Done }\n      - { const: stopped, title: Stopped }\n      - { const: declined, title: Declined }\n  sponsor:\n    type: string\n    title: Sponsor\n    description: The team that asks for it, answers for what it brings, and decides at each stage with whoever chooses.\n    x-kind: team\n  owner:\n    type: string\n    title: Owner\n    description: The team that runs it, and says how it goes at each review.\n    x-kind: team\n  objectives:\n    type: array\n    title: Objectives\n    description: The objectives of the organisation it serves, each an objective of the space.\n    items:\n      type: string\n      x-kind: objective\n  value:\n    type: integer\n    title: Value\n    description: How much it would bring, from 1, little, to 5, a great deal, on the scale How a project is chosen sets.\n    minimum: 1\n    maximum: 5\n  effort:\n    type: integer\n    title: Effort\n    description: How much it would take, from 1, little, to 5, a great deal, on the scale How a project is chosen sets.\n    minimum: 1\n    maximum: 5\n  health:\n    type: string\n    title: Health\n    description: >-\n      How it goes while it runs, as its owner reads it at each review. On track where it should deliver what was approved, by its\n      day and within its budget, at risk where it may not, off track where it will not unless something changes.\n    oneOf:\n      - { const: on-track, title: On track }\n      - { const: at-risk, title: At risk }\n      - { const: off-track, title: Off track }\n  budget:\n    type: number\n    title: Budget\n    description: >-\n      What it may spend in all, as approved, as a number in the organisation's own currency. A board adds these numbers as they\n      are written: it knows no currency and no tax.\n    minimum: 0\n  spent:\n    type: number\n    title: Spent\n    description: What it has spent so far, as last read, in the same currency.\n    minimum: 0\n  starts_on:\n    type: string\n    format: date\n    title: Starts on\n    description: The day the work starts, or started.\n  finish_by:\n    type: string\n    format: date\n    title: Finish by\n    description: The day by which it is to have delivered, as last approved.\n  next_review:\n    type: string\n    format: date\n    title: Next review\n    description: The day its owner and its sponsor next read how it goes.\n  decisions:\n    type: array\n    title: Decisions\n    description: >-\n      The decisions taken on it, to approve it, to change its budget or its day, to stop it, each a decision of the space.\n    items:\n      type: string\n      x-kind: decision\n  outcome:\n    type: string\n    title: Outcome\n    description: >-\n      Once it ends: what it delivered, what it cost against its budget, what it brought so far, and what was learnt. Read what it\n      brings again later, as How a project is followed says.\n    x-studio:\n      long: true\n"
+        }
+      ],
+      "needs": [
+        "objectives"
+      ],
+      "plugin": {
+        "name": "portfolio",
+        "files": [
+          {
+            "path": "plugin.json",
+            "text": "{\n  \"$schema\": \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\",\n  \"name\": \"portfolio\",\n  \"version\": \"0.1.0\",\n  \"description\": \"Skills for a space that keeps its projects: write up a project, and say what the portfolio leaves open.\",\n  \"license\": \"Apache-2.0\"\n}\n"
+          },
+          {
+            "path": "skills/what-the-portfolio-leaves-open/SKILL.md",
+            "text": "---\nname: what-the-portfolio-leaves-open\ndescription: Lists what the portfolio of a space leaves open, from the files it holds, such as projects past their review or their day, approved with no objective or no decision, spending past their budget, objectives no project serves, and what projects may spend by sponsor. Use when someone asks what is late or open in the portfolio, or to prepare a meeting that chooses or reviews projects.\n---\n\n# What the portfolio leaves open\n\nThe portfolio is the pages of `projects/`, with the objectives of `objectives/` and the decisions of `decisions/` they name. Each\nis a record of a kind that a file of `.demiur/kinds/` describes: `project.yaml`, `objective.yaml` and `decision.yaml`. Read\nthose files first, and the page `projects/how-we-work/how-a-project-is-chosen.md`: their folders, their fields, their titles,\nwhat each kind says under `x-studio.ready`, and what the page fills in, are what the space expects, and they win over this page.\nThis skill reads those files; it changes nothing.\n\n## Steps\n\n1. Read the projects: the pages directly in the kind's folder, and any other page that says `kind: project`. The fields of a\n   page are the properties at its top. Then read the objectives and the decisions they name.\n2. Keep the projects that are `proposed`, `approved` or `running`, unless someone asks about those that ended. Where someone asks\n   about one sponsor or one objective, keep its projects alone.\n3. Hold what is left to the questions below. Ask for today's date where you do not have it.\n   - **Not ready.** A project that misses what its kind expects of a ready one: a field with no value, a part that holds nothing\n     but its hint, a list with too few, or a day that has passed.\n   - **Running, past its day.** A project that is `running`, whose `finish_by` is before today.\n   - **Past its budget.** A project whose `spent` is above its `budget`. Give both numbers, and the difference.\n   - **Approved, with no decision accepted.** A project that is `approved` or `running`, that names no decision whose status is\n     `accepted`.\n   - **Objective no project serves.** An objective that is `agreed`, that no project `approved` or `running` names. Say which\n     projects `proposed` name it, if any.\n   - **Link that leads nowhere.** A project that names a team, an objective or a decision by a path that leads to no record.\n4. Where someone asks what the projects may spend, add the `budget` of those `approved` or `running`, for each sponsor, as the\n   view What projects may spend does, and beside it what they have spent. Say which carry no budget. The sum is of the numbers as\n   they are written: it knows no currency and no tax.\n\n## What to say\n\nOne short list a question, each item a project's title, its file, and the date, the numbers or what it misses, in the title its\nkind gives the field: \"Finish by\", not `finish_by`. Give each project's sponsor and owner beside it, as the teams to ask. Then the\nprojects proposed, by value then by effort, highest value and lowest effort first, as the matrix places them. Then what you could\nnot tell: a page that does not read as its kind, a number or a date that does not read as one, a page of how projects are chosen\nstill empty.\n\nThe order of the proposals is the matrix's, not a choice. Never say which project to choose, that a project will succeed, or\nthat the portfolio is balanced.\n"
+          },
+          {
+            "path": "skills/write-up-a-project/SKILL.md",
+            "text": "---\nname: write-up-a-project\ndescription: Records one project of the space as a proposal, from what a person says the organisation could do, with its four parts, its sponsor, its owner and the objectives it serves, for whoever chooses to decide. Use when someone asks to record, propose, add or write up a project, an initiative or a business case.\n---\n\n# Write up a project\n\nA project is one page in `projects/`, a record of the kind Project, which `.demiur/kinds/project.yaml` describes. It names\nobjectives of `objectives/`, records of the kind Objective. Read both kinds first, and the page\n`projects/how-we-work/how-a-project-is-chosen.md`: the kinds' folders, their fields, their titles and the parts of a project,\nand what the page fills in, are what the space expects, and they win over this page.\n\n## What to ask for\n\n- Why it is worth doing now, what it would deliver, what it would bring and how the organisation would know, and what it would\n  take, in the person's own words.\n- The team that sponsors it and the team that would run it, as records of the space's teams.\n- The objectives of the organisation it serves, as records of the space's objectives.\n- Its value and its effort, each as a level of the page's scale. Say which level the page's words seem to fit, for the person to\n  choose.\n\nAsk for what is missing. Do not invent a benefit, a cost, a team, a level or a day, and do not take one from another\norganisation: a person gives what the organisation expects. Where a team has no record yet, say so and stop: a person records it\nfirst. Where it serves no objective the space holds, say so: the person names one, or says in Why why it serves none. Where a\nproject of `projects/` already seems to be the same, name it, and ask before writing a second.\n\n## What to write\n\nOne new page, named after the project in lowercase words joined by hyphens, as `projects/new-delivery-routes.md`:\n\n```markdown\n---\nkind: project\ntitle: New delivery routes\nstatus: proposed\nsponsor: ../teams/deliveries.yaml\nowner: ../teams/deliveries.yaml\nobjectives:\n  - ../objectives/fewer-late-deliveries.yaml\nvalue: 4\neffort: 2\n---\n\n# New delivery routes\n\n## Why\n\n- Two of the five vans cross the town twice a day, and late deliveries are the first complaint.\n\n## What it delivers\n\n- Routes drawn again for the five vans, and the order in which drivers load. It leaves out new vans.\n\n## What it brings\n\n- Deliveries on the day promised up from 82 to 90 per cent within three months, as the delivery log shows.\n\n## What it takes\n\n- The deliveries team for six weeks, and a week of each driver's time to try the routes.\n```\n\nThe example is made up: no such organisation, team, objective or project exists.\n\n- `sponsor`, `owner` and `objectives` are the paths of the records, from the page's own folder. Read the space's kinds Team and\n  Objective for where their records are.\n- `status` is `proposed`: whoever the page names decides, and a decision says so.\n- `budget`, `health`, `starts_on`, `finish_by`, `next_review`, `decisions` and `outcome` are left out: they come once it is\n  approved. Where the person gives what it would cost, write it in What it takes.\n- A part the person said nothing of keeps its line in italics, for a person to write.\n\n## What not to do\n\n- Do not change another project, an objective, a decision, or a page of `projects/how-we-work/`, in the same change.\n- Do not set a project to approved, running, done, stopped or declined, and do not write its decision: whoever chooses does.\n- Do not write that a project is worth doing, likely to succeed, or better than another. Say what was given, what was written,\n  and what is missing.\n"
+          }
+        ]
+      }
+    },
+    {
       "id": "product",
       "title": "Product",
       "description": "A product kept as files: its vision, the people it is for, a story map of activities and features, stories, releases on a roadmap, iterations, the experiments that test what the team believes, the retrospectives that look back on its work, risks, decisions and questions. It starts with an empty vision, three activities, two releases, a first experiment and a first retrospective, for the team to rename.",
@@ -3379,6 +3455,140 @@
       ],
       "needs": [
         "policies"
+      ]
+    },
+    {
+      "id": "portfolio-example",
+      "title": "Portfolio, a made-up example",
+      "description": "A made-up bus company, drawn with the portfolio pack, for a demonstration or to see the pack filled before an organisation records its own projects: ten projects proposed, approved, running, done, stopped or declined, the three objectives they serve with a key result each, the eight decisions taken on them, and the five teams that sponsor and run them. No such organisation, team or person exists. It needs the portfolio pack, and comes with it and the objectives pack.",
+      "kinds": [
+        "project",
+        "decision",
+        "objective",
+        "key-result",
+        "team"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "decisions/cash-free-go.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Cash-free go\nstatus: accepted\ndecided_on: 2025-06-17\nowner: ../teams/executive.yaml\ncontext: >-\n  The proposal to stop taking cash on board, once each rider can pay by card or app.\ndecision: >-\n  Approved, with a budget of 90,000, to finish by 31 March 2026.\n"
+        },
+        {
+          "path": "decisions/electric-buses-go.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Electric buses go\nstatus: accepted\ndecided_on: 2026-02-10\nowner: ../teams/executive.yaml\ncontext: >-\n  The proposal for twenty electric buses and their chargers, and what the town gives towards them.\ndecision: >-\n  Approved, with a budget of 4,200,000 and a day to finish by of 30 September 2027.\n"
+        },
+        {
+          "path": "decisions/night-line-go.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Night line go\nstatus: accepted\ndecided_on: 2026-11-20\nowner: ../teams/executive.yaml\ncontext: >-\n  The proposal to try a night line between the station and the hospital for six months.\ndecision: >-\n  Approved, with a budget of 120,000, to start on 10 January 2027.\n"
+        },
+        {
+          "path": "decisions/no-new-office.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: No new office\nstatus: accepted\ndecided_on: 2026-09-15\nowner: ../teams/executive.yaml\ncontext: >-\n  The proposal to move the offices to a new building beside the station.\ndecision: >-\n  Declined: the offices stay where they are, and the money goes to the electric buses.\n"
+        },
+        {
+          "path": "decisions/rota-tool-go.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Rota tool go\nstatus: accepted\ndecided_on: 2026-11-27\nowner: ../teams/executive.yaml\ncontext: >-\n  The proposal for a tool that draws the drivers' rotas, which the depots draw by hand today.\ndecision: >-\n  Approved, with a budget of 80,000, to start in February 2027.\n"
+        },
+        {
+          "path": "decisions/solar-roof-go.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Solar roof go\nstatus: accepted\ndecided_on: 2026-05-12\nowner: ../teams/executive.yaml\ncontext: >-\n  The proposal to cover the roof of the north depot with panels that charge the buses by day.\ndecision: >-\n  Approved, with a budget of 300,000, to finish by 28 February 2027.\n"
+        },
+        {
+          "path": "decisions/ticket-app-go.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Ticket app go\nstatus: accepted\ndecided_on: 2025-12-09\nowner: ../teams/executive.yaml\ncontext: >-\n  The proposal for an app that sells tickets and shows where the buses are.\ndecision: >-\n  Approved, with a budget of 600,000, to finish by 30 November 2026.\n"
+        },
+        {
+          "path": "decisions/tram-study-stops.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Tram study stops\nstatus: accepted\ndecided_on: 2026-07-07\nowner: ../teams/executive.yaml\ncontext: >-\n  The study of a tram on the main road, half done, and the town's answer that it pays for no tram before 2032.\ndecision: >-\n  The study stops where it is. What it found is kept with its page.\n"
+        },
+        {
+          "path": "objectives/cleaner-air.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Cleaner air\nstatus: agreed\nowner: ../teams/executive.yaml\nhealth: on-track\nstarts_on: 2026-01-01\nreach_by: 2027-12-31\nnext_review: 2027-01-15\nwhy: >-\n  The town asks its buses to burn less diesel, and riders say the old buses smell.\n"
+        },
+        {
+          "path": "objectives/fewer-late-buses.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Fewer late buses\nstatus: agreed\nowner: ../teams/executive.yaml\nhealth: off-track\nstarts_on: 2026-01-01\nreach_by: 2027-12-31\nnext_review: 2027-01-15\nwhy: >-\n  A bus that comes late twice loses a rider. Most of the lateness is on three roads at rush hour.\n"
+        },
+        {
+          "path": "objectives/key-results/buses-on-time.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Buses on time\nstatus: measuring\nobjective: ../fewer-late-buses.yaml\nunit: per cent of stops reached within two minutes of the timetable\nbaseline: 78\ntarget: 90\ncurrent: 76\nmeasured_on: 2026-11-30\nmethod: >-\n  The positions of the buses against the timetable, read by the network team each week.\n"
+        },
+        {
+          "path": "objectives/key-results/diesel-burnt.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Diesel burnt\nstatus: measuring\nobjective: ../cleaner-air.yaml\nunit: thousand litres of diesel a month\nbaseline: 210\ntarget: 150\ncurrent: 188\nmeasured_on: 2026-11-30\nmethod: >-\n  The fuel cards of the depots, added up by the depots team at the end of each month.\n"
+        },
+        {
+          "path": "objectives/key-results/riders-a-week.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Riders a week\nstatus: measuring\nobjective: ../more-riders.yaml\nunit: thousand rides a week\nbaseline: 48\ntarget: 56\ncurrent: 49\nmeasured_on: 2026-11-30\nmethod: >-\n  The rides counted at the doors of each bus, read by the network team each Monday.\n"
+        },
+        {
+          "path": "objectives/more-riders.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: More riders\nstatus: agreed\nowner: ../teams/executive.yaml\nhealth: at-risk\nstarts_on: 2026-01-01\nreach_by: 2027-12-31\nnext_review: 2027-01-15\nwhy: >-\n  Each rider more pays for the lines that run half empty, and takes a car off the road.\n"
+        },
+        {
+          "path": "projects/bus-lane-sensors.md",
+          "text": "---\nkind: project\ntitle: Bus lane sensors\nstatus: proposed\nsponsor: ../teams/network.yaml\nowner: ../teams/network.yaml\nobjectives:\n  - ../objectives/fewer-late-buses.yaml\nvalue: 4\neffort: 4\n---\n\n# Bus lane sensors\n\nMade up for the portfolio-example pack: no such organisation, team or person exists.\n\n## Why\n\n- Most of the lateness is on three roads at rush hour, where cars wait in the bus lanes.\n\n## What it delivers\n\n- Sensors at the lights of the three roads that turn them green for a bus. It leaves out the other roads.\n\n## What it brings\n\n- Buses on time on the three roads up from 70 to 85 per cent, as the positions of the buses show.\n\n## What it takes\n\n- The town's agreement for its lights, the network team for a year, and a firm that fits the sensors.\n"
+        },
+        {
+          "path": "projects/cash-free-buses.md",
+          "text": "---\nkind: project\ntitle: Cash-free buses\nstatus: done\nsponsor: ../teams/fares.yaml\nowner: ../teams/fares.yaml\nobjectives:\n  - ../objectives/fewer-late-buses.yaml\nvalue: 3\neffort: 2\nbudget: 90000\nspent: 84000\nstarts_on: 2025-09-01\nfinish_by: 2026-03-31\ndecisions:\n  - ../decisions/cash-free-go.yaml\noutcome: >-\n  No bus has taken cash since 31 March 2026. It cost 84,000 of its 90,000. Stops take half a minute less on average. Read again\n  in March 2027, to see whether the riders who paid cash came back.\n---\n\n# Cash-free buses\n\nMade up for the portfolio-example pack: no such organisation, team or person exists.\n\n## Why\n\n- Counting change at the door made each stop longer, and the cash had to be carried to the bank each night.\n\n## What it delivers\n\n- Card readers on every bus, and the end of cash on board. It leaves out the station's ticket office.\n\n## What it brings\n\n- Half a minute less at each stop, as the positions of the buses show.\n\n## What it takes\n\n- The fares team for six months, and a letter to each rider who paid cash.\n"
+        },
+        {
+          "path": "projects/depot-solar-roof.md",
+          "text": "---\nkind: project\ntitle: Depot solar roof\nstatus: running\nsponsor: ../teams/executive.yaml\nowner: ../teams/depots.yaml\nobjectives:\n  - ../objectives/cleaner-air.yaml\nvalue: 3\neffort: 2\nhealth: on-track\nbudget: 300000\nspent: 250000\nstarts_on: 2026-06-01\nfinish_by: 2027-02-28\nnext_review: 2026-12-10\ndecisions:\n  - ../decisions/solar-roof-go.yaml\n---\n\n# Depot solar roof\n\nMade up for the portfolio-example pack: no such organisation, team or person exists.\n\n## Why\n\n- The north depot's roof is flat and empty, and the new buses charge there by day.\n\n## What it delivers\n\n- Panels on the roof of the north depot, wired to the chargers. It leaves out the south depot, whose roof is to be mended first.\n\n## What it brings\n\n- A third of what the chargers draw, from the roof, as the depot's meter shows over a year.\n\n## What it takes\n\n- A roofer for three months, and the depots team for the wiring.\n"
+        },
+        {
+          "path": "projects/driver-rota-tool.md",
+          "text": "---\nkind: project\ntitle: Driver rota tool\nstatus: approved\nsponsor: ../teams/depots.yaml\nowner: ../teams/depots.yaml\nvalue: 2\neffort: 2\nbudget: 80000\nstarts_on: 2027-02-01\nfinish_by: 2027-05-31\ndecisions:\n  - ../decisions/rota-tool-go.yaml\n---\n\n# Driver rota tool\n\nMade up for the portfolio-example pack: no such organisation, team or person exists.\n\n## Why\n\n- The rotas of two hundred drivers are drawn by hand each week, and a change takes a day.\n\n## What it delivers\n\n- A tool that draws the rotas from the timetable and the drivers' wishes. It leaves out pay.\n\n## What it brings\n\n- A rota drawn in an hour, and fewer buses that leave late for want of a driver.\n\n## What it takes\n\n- The depots team for four months, and a licence each year.\n"
+        },
+        {
+          "path": "projects/electric-buses.md",
+          "text": "---\nkind: project\ntitle: Electric buses\nstatus: running\nsponsor: ../teams/executive.yaml\nowner: ../teams/depots.yaml\nobjectives:\n  - ../objectives/cleaner-air.yaml\nvalue: 5\neffort: 5\nhealth: at-risk\nbudget: 4200000\nspent: 1900000\nstarts_on: 2026-03-01\nfinish_by: 2027-09-30\nnext_review: 2026-12-18\ndecisions:\n  - ../decisions/electric-buses-go.yaml\n---\n\n# Electric buses\n\nMade up for the portfolio-example pack: no such organisation, team or person exists.\n\n## Why\n\n- Half the fleet is past its fifteenth year, and the town pays towards electric buses until the end of 2027.\n\n## What it delivers\n\n- Twenty electric buses, and chargers in the two depots. It leaves out the buses of the hill lines, which no battery climbs yet.\n\n## What it brings\n\n- A fifth less diesel burnt each month, as the depots' fuel cards show, once the twenty buses run.\n\n## What it takes\n\n- The depots team for eighteen months, and a second electrician. Eight buses wait for chargers the supplier delivers late.\n"
+        },
+        {
+          "path": "projects/new-head-office.md",
+          "text": "---\nkind: project\ntitle: New head office\nstatus: declined\nsponsor: ../teams/executive.yaml\nowner: ../teams/executive.yaml\nvalue: 2\neffort: 4\ndecisions:\n  - ../decisions/no-new-office.yaml\n---\n\n# New head office\n\nMade up for the portfolio-example pack: no such organisation, team or person exists.\n\n## Why\n\n- The offices are split between two old buildings, far from the station.\n\n## What it delivers\n\n- One office beside the station for every team that does not drive.\n\n## What it brings\n\n- Less time between the two buildings, and rent saved after ten years.\n\n## What it takes\n\n- A move, a lease of fifteen years, and a year of one person's time to run it.\n"
+        },
+        {
+          "path": "projects/night-line-trial.md",
+          "text": "---\nkind: project\ntitle: Night line trial\nstatus: approved\nsponsor: ../teams/network.yaml\nowner: ../teams/network.yaml\nobjectives:\n  - ../objectives/more-riders.yaml\nvalue: 3\neffort: 2\nbudget: 120000\nstarts_on: 2027-01-10\nfinish_by: 2027-06-30\ndecisions:\n  - ../decisions/night-line-go.yaml\n---\n\n# Night line trial\n\nMade up for the portfolio-example pack: no such organisation, team or person exists.\n\n## Why\n\n- Nurses of the night shift and late trains have no bus between the station and the hospital after eleven.\n\n## What it delivers\n\n- A bus every forty minutes from eleven to two, for six months. It leaves out the weekends, tried later if it works.\n\n## What it brings\n\n- At least sixty rides a night by its third month, as the door counts show, or it stops.\n\n## What it takes\n\n- Four drivers who choose nights, and one bus taken from the reserve.\n"
+        },
+        {
+          "path": "projects/stop-screens.md",
+          "text": "---\nkind: project\ntitle: Stop screens\nstatus: proposed\nsponsor: ../teams/network.yaml\nowner: ../teams/rider-apps.yaml\nvalue: 2\neffort: 3\n---\n\n# Stop screens\n\nMade up for the portfolio-example pack: no such organisation, team or person exists.\n\n## Why\n\n- Riders without the app ask at the stop when the next bus comes.\n\n## What it delivers\n\n- Screens at the twenty busiest stops that show when the next buses come. It leaves out the other stops.\n\n## What it brings\n\n- _The benefits expected, how the organisation will know it got them, and by when._\n\n## What it takes\n\n- The rider apps team for three months, and the power at each stop, which the town must bring.\n"
+        },
+        {
+          "path": "projects/ticket-app.md",
+          "text": "---\nkind: project\ntitle: Ticket app\nstatus: running\nsponsor: ../teams/fares.yaml\nowner: ../teams/rider-apps.yaml\nobjectives:\n  - ../objectives/more-riders.yaml\nvalue: 4\neffort: 3\nhealth: off-track\nbudget: 600000\nspent: 640000\nstarts_on: 2026-01-15\nfinish_by: 2026-11-30\nnext_review: 2026-12-08\ndecisions:\n  - ../decisions/ticket-app-go.yaml\n---\n\n# Ticket app\n\nMade up for the portfolio-example pack: no such organisation, team or person exists.\n\n## Why\n\n- Riders who cannot see where their bus is take the car, and one in four tickets is still bought on board.\n\n## What it delivers\n\n- An app that sells tickets and shows where each bus is. It leaves out season tickets, sold at the station.\n\n## What it brings\n\n- Two thousand more rides a week within a year of its launch, as the door counts show.\n\n## What it takes\n\n- The rider apps team for ten months, and a firm that builds apps. It is late: the payments part took twice what was planned.\n"
+        },
+        {
+          "path": "projects/tram-study.md",
+          "text": "---\nkind: project\ntitle: Tram study\nstatus: stopped\nsponsor: ../teams/executive.yaml\nowner: ../teams/network.yaml\nvalue: 4\neffort: 5\nbudget: 150000\nspent: 70000\nstarts_on: 2026-01-12\nfinish_by: 2026-12-18\ndecisions:\n  - ../decisions/tram-study-stops.yaml\noutcome: >-\n  Stopped half done, for 70,000 of its 150,000, once the town said it pays for no tram before 2032. The routes it drew are kept\n  with this page.\n---\n\n# Tram study\n\nMade up for the portfolio-example pack: no such organisation, team or person exists.\n\n## Why\n\n- The main road carries a bus every three minutes at rush hour, and still leaves riders at the stop.\n\n## What it delivers\n\n- A study of a tram on the main road: its route, its cost and who would pay. It leaves out the other roads.\n\n## What it brings\n\n- A choice the town can make with the numbers in front of it.\n\n## What it takes\n\n- A firm of engineers for a year, and the network team's time.\n"
+        },
+        {
+          "path": "teams/depots.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\nname: Depots\nemail: depots@example.com\nchannel: \"#depots\"\n"
+        },
+        {
+          "path": "teams/executive.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\nname: Executive\nemail: executive@example.com\nchannel: \"#executive\"\n"
+        },
+        {
+          "path": "teams/fares.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\nname: Fares\nemail: fares@example.com\nchannel: \"#fares\"\n"
+        },
+        {
+          "path": "teams/network.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\nname: Network\nemail: network@example.com\nchannel: \"#network\"\n"
+        },
+        {
+          "path": "teams/rider-apps.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\nname: Rider apps\nemail: rider-apps@example.com\nchannel: \"#rider-apps\"\n"
+        }
+      ],
+      "needs": [
+        "portfolio"
       ]
     },
     {

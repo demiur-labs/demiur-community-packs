@@ -1,0 +1,5 @@
+title: Projects by stage
+kind: project
+view: { type: board, group: status, since: true, card: [sponsor, health] }
+home: true
+rank: n
