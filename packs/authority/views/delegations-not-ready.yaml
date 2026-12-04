@@ -1,0 +1,4 @@
+title: Delegations not ready
+kind: delegation
+view: { type: table }
+notReady: true

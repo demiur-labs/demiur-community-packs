@@ -1,0 +1,6 @@
+title: What may be decided, signed or spent
+kind: delegation
+view: { type: board, group: type, card: [holder_team, up_to] }
+filter: { status: [in-force] }
+home: true
+rank: n

@@ -1,0 +1,13 @@
+# Made up for the authority-example pack: no such museum, group or person exists.
+title: Audit fees
+status: in-force
+type: spend
+scope: The fees of the firm that audits the museum's accounts.
+up_to: 25000
+holder_team: ../../teams/audit-committee.yaml
+holder_role: Chair of the audit committee
+given_by: ../../teams/trustees.yaml
+decision: ../../decisions/delegations-2026.yaml
+starts_on: 2026-01-21
+ends_on: 2027-03-31
+next_review: 2027-03-31

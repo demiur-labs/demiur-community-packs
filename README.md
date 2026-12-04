@@ -27,6 +27,7 @@ The packs here are drafts: no team other than their author has used one yet.
 | [`scoping`](packs/scoping/)                     | Nine workshops from a vision to the first stories, success criteria scored now and later, roles, rituals and a way of working          |
 | [`approved-answers`](packs/approved-answers/)   | The answers the organisation gives again and again, each owned, approved and read again, and the questionnaires answered from them     |
 | [`risks`](packs/risks/)                         | The risks the organisation carries: how likely and how bad, who watches each, what is done, the decisions that accept one, by when     |
+| [`authority`](packs/authority/)                 | Who may decide what: the rules of each group that decides, and each authority to decide, sign or spend, by whom, until when            |
 
 ## What the repository holds
 
@@ -82,6 +83,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | [`policies`](packs/policies/)                   | [`policies-example`](packs/policies-example/)                   | [`previews/policies/`](previews/policies/)                   |
 | [`approved-answers`](packs/approved-answers/)   | [`approved-answers-example`](packs/approved-answers-example/)   | [`previews/approved-answers/`](previews/approved-answers/)   |
 | [`risks`](packs/risks/)                         | [`risks-example`](packs/risks-example/)                         | [`previews/risks/`](previews/risks/)                         |
+| [`authority`](packs/authority/)                 | [`authority-example`](packs/authority-example/)                 | [`previews/authority/`](previews/authority/)                 |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 

@@ -1,0 +1,16 @@
+# Made up for the authority-example pack: no such museum, group or person exists.
+title: Spend the budget
+status: in-force
+type: spend
+scope: Payments within the budget of 2026.
+up_to: 100000
+holder_team: ../../teams/executive-team.yaml
+holder_role: Director
+given_by: ../../teams/trustees.yaml
+decision: ../../decisions/delegations-2026.yaml
+may_pass_on: true
+starts_on: 2026-01-21
+ends_on: 2026-12-31
+next_review: 2026-12-15
+conditions: >-
+  Each payment above 50000 is reported to the audit committee at its next meeting.

@@ -1,0 +1,17 @@
+# Made up for the authority-example pack: no such museum, group or person exists.
+title: Sign loans in
+status: in-force
+type: sign
+scope: Agreements with other museums that lend works for an exhibition.
+up_to: 30000
+holder_team: ../../teams/exhibitions.yaml
+holder_role: Head of exhibitions
+given_by: ../../teams/executive-team.yaml
+decision: ../../decisions/passing-on-2026.yaml
+passed_on_from: sign-contracts.yaml
+may_pass_on: false
+starts_on: 2026-02-04
+ends_on: 2027-04-30
+next_review: 2027-04-30
+conditions: >-
+  The head of collections reads each agreement before it is signed.

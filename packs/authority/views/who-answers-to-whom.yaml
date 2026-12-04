@@ -1,0 +1,5 @@
+title: Who answers to whom
+kind: mandate
+view: { type: tree, parent: answers_to, card: [status, next_review] }
+home: true
+rank: g

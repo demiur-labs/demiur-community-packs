@@ -1,0 +1,9 @@
+# Made up for the authority-example pack: no such museum, group or person exists.
+title: Free school visits
+status: accepted
+decided_on: 2026-11-10
+owner: ../teams/learning.yaml
+context: >-
+  Schools of the city asked whether their classes could visit for free on weekday mornings.
+decision: >-
+  Classes of the city's schools visit for free on weekday mornings, from January.

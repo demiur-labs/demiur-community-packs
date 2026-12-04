@@ -1,0 +1,15 @@
+# Made up for the authority-example pack: no such museum, group or person exists.
+title: Winter show costs
+status: in-force
+type: spend
+scope: "Payments for the winter exhibition: transport, insurance and printing."
+up_to: 20000
+holder_team: ../../teams/exhibitions.yaml
+holder_role: Head of exhibitions
+given_by: ../../teams/executive-team.yaml
+decision: ../../decisions/passing-on-2026.yaml
+passed_on_from: spend-the-budget.yaml
+may_pass_on: false
+starts_on: 2026-02-04
+ends_on: 2026-12-20
+next_review: 2026-12-20

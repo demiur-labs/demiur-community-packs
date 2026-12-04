@@ -1,0 +1,13 @@
+# Made up for the authority-example pack: no such museum, group or person exists.
+title: New wing works
+status: draft
+type: spend
+scope: Payments for the works of the new wing.
+up_to: 400000
+holder_team: ../../teams/new-wing-group.yaml
+given_by: ../../teams/trustees.yaml
+decision: ../../decisions/new-wing-budget.yaml
+starts_on: 2027-02-01
+next_review: 2027-08-01
+conditions: >-
+  Each payment above 100000 is reported to the trustees at their next meeting.
