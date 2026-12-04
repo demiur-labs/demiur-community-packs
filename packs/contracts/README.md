@@ -1,7 +1,9 @@
 # Contracts
 
 What the organisation signed, kept as pages anyone may read: each contract with whom it is with, the team that answers for it,
-what it amounts to in a year, when it ends and the date by which to decide whether it goes on, with the suppliers it buys from.
+what it amounts to in a year, when it ends and the date by which to decide whether it goes on, with the suppliers it buys from,
+and the assessments of the suppliers it depends on: what each was asked, what it showed, and whether the organisation buys from
+it.
 
 ## Who it is for
 
@@ -10,20 +12,26 @@ organisation is bound by: a manager, an accountant, an auditor, a buyer. None of
 
 ## What it adds
 
-- **A kind of its own:** Contract, a page drawn as a board by status and on a timeline of terms, from the day each starts to
-  the day it ends. A contract added by its name starts as a draft, unless another status is chosen with the name.
+- **Kinds of its own:**
+  - Contract, a page drawn as a board by status and on a timeline of terms, from the day each starts to the day it ends. A
+    contract added by its name starts as a draft, unless another status is chosen with the name.
+  - Supplier assessment, a page drawn as a board by outcome and as a table: the supplier, the contract it is for, how much
+    rides on it, whether it holds the organisation's information, the outcome, and the day it is assessed again. One added by
+    its name starts as under way.
 - **Kinds it shares:** the Supplier the organisation buys from, with the Person to call there, and the Team that answers for a
   contract.
 - **Views:** on the space's home, the contracts by status, and the dates to decide by of those in force, on a timeline; in the
-  library alone, a board by team that adds up what the contracts the organisation pays for cost a year, and a table of the
-  contracts in force to decide on within sixty days.
-- **A record to rename:** a first contract, with four parts to fill in.
-- **A page:** How a contract is followed, a checklist to follow or to change.
+  library alone, a board by team that adds up what the contracts the organisation pays for cost a year, a table of the
+  contracts in force to decide on within sixty days, and the days suppliers are assessed again, on a timeline.
+- **Records to rename:** a first contract and a first assessment, each with four parts to fill in.
+- **Two pages:** How a contract is followed, a checklist to follow or to change; and How a supplier is assessed, with what is
+  asked of a supplier by how much rides on it, who decides, and how often it is assessed again, to fill in.
 - **A page to start with:** Start with the contracts, at `start-here/contracts.md`: the steps of What to do first, below, as a
   checklist with links, and how a contract lives, drawn as a diagram.
 - **An agent plugin, `contracts`:** two skills a coding agent of the organisation may follow. Record a contract writes one
   contract with the status draft, from what a person says or from a copy they give, and asks for what is missing. What is due
-  for a decision lists the dates to decide by that are late or near and the ends that have passed, and changes nothing. The
+  for a decision lists the dates to decide by that are late or near, the ends that have passed, the suppliers due to be assessed
+  again, those bought from with no assessment, and those refused that a contract in force still names, and changes nothing. The
   Studio runs neither.
 
 ## What it looks like
@@ -49,12 +57,21 @@ last column, No value, holds those with no team: it is empty here, and cut at th
 
 ![What contracts cost a year, as a board by team with its sums](../../previews/contracts/what-contracts-cost-a-year.png)
 
+When suppliers are assessed again: the assessments concluded, on a timeline of the day each supplier is next assessed, with the
+outcome. The van hire firm's is past. The till maker, refused, has no next day, and is listed apart under the timeline:
+
+![When suppliers are assessed again, on a timeline](../../previews/contracts/when-suppliers-are-assessed-again.png)
+
 ## What to do first
 
 1. Rename the first contract to one the organisation already has, the one whose end is nearest, and write its four parts.
 2. Give it who it is with, the team that answers for it and the date to decide by: its page lists what it still lacks to be
    ready. Set its status to where the contract is today.
 3. Read How a contract is followed with whoever may sign for the organisation, and change it to how the organisation works.
+4. Fill in How a supplier is assessed with whoever may sign for the organisation: what is asked of a supplier, by how much
+   rides on it, and who decides.
+5. Rename the first assessment to the supplier the organisation depends on most, and write what it does for the organisation:
+   its page lists what it still lacks to be ready.
 
 ## The parts of a contract
 
@@ -63,6 +80,15 @@ them, and a contract added by its name starts with them below its properties, ea
 holds, for a person to replace. Changing the parts of the kind changes the contracts added after, never one already written. A
 contract is ready only once What it asks of us and How it ends are written, as well as who it is with, its owner and its date
 to decide by. A part that holds nothing but its hint is not written.
+
+## Assessing a supplier
+
+An assessment is a page of the same shape as a contract: four parts in every one, from what the supplier does for the
+organisation to what is asked of it. It is ready once it names its supplier, its owner and how much rides on it, and says what
+the supplier does for the organisation. Once concluded, it also has its outcome, the day it was given, and what the supplier was
+asked and showed; on conditions, it says what is asked of the supplier. A concluded assessment past the day of its next one reads
+overdue, and the space's agenda lists it. The next assessment of the same supplier is a new page that names the last under
+Replaces, so that each assessment stays as it was found.
 
 ## Suppliers the space already holds
 
@@ -76,6 +102,10 @@ contract holds the dates: leave that field empty, or take it out of the space's 
 - **Service catalogue:** an agreement with an organisation outside holds a level of a service; its contract here says what was
   signed. Neither kind names the other: the agreement's Agreed in may link the contract's page.
 - **Operations:** where an incident came from a supplier, its page may link the contract that covers what was bought.
+- **Audits:** an audit of a supplier is an audit of the audits pack, held where the contract allows it, and names the supplier
+  it looks at. An assessment reads what the supplier says and shows; its page may name the audit that went to see.
+- **Risks:** a supplier on which much rides, or one assessed on conditions, may be a risk of the register. The risk's
+  description names the supplier.
 
 ## What it does not do
 
@@ -86,6 +116,8 @@ contract holds the dates: leave that field empty, or take it out of the space's 
 - It fills in no part of a contract: one added by its name starts with its four parts, holding nothing but a line in italics that
   says what each is for.
 - It works out no date. The date to decide by is the one a person recorded, and is theirs to set again once it has passed.
+- It asks no question of a supplier and grades none: the questions are the organisation's to write, and an outcome is its
+  decision, never a judgment of the supplier's worth.
 - It tells nobody that a date is near: the timeline shows each date beside today's, and the skill lists those that have passed.
 - It adds the amounts as numbers: it knows no currency and no tax, and a contract with no amount adds nothing.
 - Nothing signs, renews or ends a contract: a status is what someone set.

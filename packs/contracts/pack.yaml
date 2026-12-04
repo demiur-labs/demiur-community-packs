@@ -2,6 +2,7 @@ title: Contracts
 area: governance
 description: >-
   What the organisation signed, kept as pages anyone may read: each contract with whom it is with, the team that answers for it,
-  what it amounts to in a year, when it ends and the date by which to decide whether it goes on, with the suppliers it buys from.
-  It starts with one contract to rename and a page on how a contract is followed.
-kinds: [contract, supplier]
+  what it amounts to in a year, when it ends and the date by which to decide whether it goes on, with the suppliers it buys from
+  and the assessments of those it depends on. It starts with one contract and one assessment to rename, a page on how a contract
+  is followed, and a page on how a supplier is assessed.
+kinds: [contract, supplier-assessment, supplier]

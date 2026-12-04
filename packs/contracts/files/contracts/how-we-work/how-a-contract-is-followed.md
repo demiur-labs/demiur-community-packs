@@ -9,6 +9,8 @@ agreed, and when, is the history of that page.
 - [ ] Record it as a page of the kind Contract, with the status "draft": with whom, what it covers, what it asks of the
       organisation and how it ends.
 - [ ] Give it the team that answers for it, and what it amounts to in a year.
+- [ ] Where it is with a supplier the organisation will depend on, or that will hold its information, assess the supplier
+      first, as [How a supplier is assessed](how-a-supplier-is-assessed.md) says, and give the outcome in the proposal.
 - [ ] Propose it. Who must approve a proposal that adds a contract is the space's own rule: set it to those who may sign for the
       organisation.
 

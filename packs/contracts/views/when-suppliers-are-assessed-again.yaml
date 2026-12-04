@@ -1,0 +1,4 @@
+title: When suppliers are assessed again
+kind: supplier-assessment
+view: { type: timeline, start: next_assessment, card: [supplier, outcome] }
+filter: { status: [concluded] }

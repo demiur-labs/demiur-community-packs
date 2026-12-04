@@ -1,0 +1,111 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Supplier assessment
+description: >-
+  A look at a supplier before the organisation buys from it, and again at set times: what it does for the organisation, how much
+  rides on it, what it was asked and what it showed, and whether the organisation buys from it, on what conditions, until when.
+  Use it for a supplier the organisation depends on, or that holds its information. Its page says what was found, in the team's
+  own words.
+x-studio:
+  plural: Supplier assessments
+  icon: check
+  folder: suppliers/assessments
+  title: title
+  columns: [supplier, criticality, status, outcome, next_assessment, owner]
+  page: true
+  parts:
+    - title: What it does for us
+      hint: What the supplier does or holds for the organisation, and what would stop if it stopped.
+    - title: What it was asked, and what it showed
+      hint: The questions put to it, and the answers, documents or visits it gave, each with its date.
+    - title: What it lacks
+      hint: What falls short of what the organisation asks of a supplier on which this much rides, in the team's own words.
+    - title: What we ask of it
+      hint: The conditions on which the organisation buys from it, by when each is to be met, and how the team checks.
+  ready:
+    - filled: supplier
+    - filled: owner
+    - filled: criticality
+    - written: What it does for us
+    - filled: outcome
+      when: { status: [concluded] }
+    - filled: assessed_on
+      when: { status: [concluded] }
+    - written: What it was asked, and what it showed
+      when: { status: [concluded] }
+    - written: What we ask of it
+      when: { outcome: [on-conditions] }
+    - due: next_assessment
+      when: { status: [concluded] }
+  views:
+    - { type: board, group: outcome, card: [supplier, criticality] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Under way while the supplier is asked and its answers are read, concluded once its outcome is given, replaced once a later
+      assessment of the same supplier takes its place.
+    oneOf:
+      - { const: under-way, title: Under way }
+      - { const: concluded, title: Concluded }
+      - { const: replaced, title: Replaced }
+  supplier:
+    type: string
+    title: Supplier
+    description: The supplier assessed, a record of the space's suppliers.
+    x-kind: supplier
+  contract:
+    type: string
+    title: Contract
+    description: The contract it was assessed for, where there is one.
+    x-kind: contract
+  owner:
+    type: string
+    title: Owner
+    description: The team that assesses it, and answers for what is asked of the supplier after.
+    x-kind: team
+  criticality:
+    type: string
+    title: Criticality
+    description: >-
+      How much rides on the supplier. High where the work would stop without it, or it holds what the organisation must protect,
+      medium where its failure would be felt, low where another would do as well.
+    oneOf:
+      - { const: high, title: High }
+      - { const: medium, title: Medium }
+      - { const: low, title: Low }
+  holds_information:
+    type: boolean
+    title: Holds our information
+    description: Whether it holds or reaches information of the organisation's, or of the people it serves.
+  outcome:
+    type: string
+    title: Outcome
+    description: >-
+      What the organisation decided once it read the answers: to buy from the supplier, to buy on the conditions its page says,
+      or not to buy from it. It is the organisation's decision, never a grade of the supplier.
+    oneOf:
+      - { const: approved, title: Approved }
+      - { const: on-conditions, title: On conditions }
+      - { const: refused, title: Refused }
+  assessed_on:
+    type: string
+    format: date
+    title: Assessed on
+    description: The day its outcome was given.
+  next_assessment:
+    type: string
+    format: date
+    title: Next assessment
+    description: The day by which the supplier is assessed again, as How a supplier is assessed sets for its criticality.
+  replaces:
+    type: string
+    title: Replaces
+    description: The earlier assessment of the same supplier that this one takes the place of. Set it to replaced.
+    x-kind: supplier-assessment
