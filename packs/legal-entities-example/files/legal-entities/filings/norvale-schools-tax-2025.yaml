@@ -1,0 +1,10 @@
+# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.
+title: Tax return 2025
+status: to-file
+entity: ../norvale-schools.yaml
+filed_with: The Norvale tax office
+period: "2025"
+due_by: 2026-11-30
+owner: ../../teams/group-finance.yaml
+notes: >-
+  Prepared by Group finance from the accounts of 2025. Late: the figures of one school came in after the day.

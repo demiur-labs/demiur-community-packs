@@ -1,0 +1,10 @@
+# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.
+title: Annual return 2026
+status: to-file
+entity: ../estmark-schools.yaml
+filed_with: The Estmark trade register
+period: "2026"
+due_by: 2027-01-31
+owner: ../../teams/group-legal.yaml
+notes: >-
+  Its managing director and its registered office, as they stand.

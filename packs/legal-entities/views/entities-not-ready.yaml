@@ -1,0 +1,4 @@
+title: Entities not ready
+kind: legal-entity
+view: { type: table }
+notReady: true

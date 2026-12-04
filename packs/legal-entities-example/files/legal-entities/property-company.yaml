@@ -1,0 +1,15 @@
+# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.
+name: Property company
+status: dissolved
+legal_form: Company limited by shares
+registered_in: Norvale
+registration_number: EXAMPLE-N-0009
+registered_office: 1 Quay Street, Norvale Port
+owned_by: group-holding.yaml
+share_held: 100
+incorporated_on: 2010-01-11
+dissolved_on: 2025-09-30
+year_end: "31 December"
+owner: ../teams/group-finance.yaml
+purpose: >-
+  Held the first school's building until it was sold in 2024.

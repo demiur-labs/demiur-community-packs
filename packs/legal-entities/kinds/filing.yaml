@@ -1,0 +1,79 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Filing
+description: >-
+  Something an entity of the group must file or send by a day: its accounts, a return, a notice of a change. Use it for each one,
+  with who it is filed with, the day it is due by, the team that sees to it and the day it was filed, and add the next one when
+  it comes back each year.
+x-studio:
+  plural: Filings
+  icon: calendar
+  folder: legal-entities/filings
+  title: title
+  columns: [entity, status, filed_with, due_by, filed_on, owner]
+  ready:
+    - filled: entity
+    - filled: filed_with
+    - filled: due_by
+      when: { status: [to-file, filed] }
+    - filled: owner
+    - due: due_by
+      when: { status: [to-file] }
+    - filled: filed_on
+      when: { status: [filed] }
+  views:
+    - { type: board, group: status, since: true, card: [entity, due_by] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      To file until it is sent, filed once it is, not needed where whoever it is filed with says the entity need not file it, and
+      its notes say so.
+    oneOf:
+      - { const: to-file, title: To file }
+      - { const: filed, title: Filed }
+      - { const: not-needed, title: Not needed }
+  entity:
+    type: string
+    title: Entity
+    description: The entity that files it.
+    x-kind: legal-entity
+  filed_with:
+    type: string
+    title: Filed with
+    description: Who it is filed with, by name, as the register, the tax office or an authority.
+  period:
+    type: string
+    title: For
+    description: The year or the event it is for, as "2026" or "a change of office".
+  due_by:
+    type: string
+    format: date
+    title: Due by
+    description: The last day it may be filed, as whoever it is filed with sets it.
+  filed_on:
+    type: string
+    format: date
+    title: Filed on
+    description: The day it was sent.
+  receipt:
+    type: string
+    title: Receipt
+    description: The reference whoever it is filed with gave once it was received.
+  owner:
+    type: string
+    title: Owner
+    description: The team that prepares it and sees that it is filed.
+    x-kind: team
+  notes:
+    type: string
+    title: Notes
+    description: What it holds, who prepares it and who signs it, by their roles, and where the copy filed is kept.
+    x-studio:
+      long: true

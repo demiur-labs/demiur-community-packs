@@ -1,0 +1,10 @@
+# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.
+title: Final accounts
+status: to-file
+entity: ../summer-camps.yaml
+filed_with: The Estmark trade register
+period: "closing"
+due_by: 2027-02-28
+owner: ../../teams/group-finance.yaml
+notes: >-
+  The last accounts, up to the day it stopped trading, which the register asks for before it is struck off.

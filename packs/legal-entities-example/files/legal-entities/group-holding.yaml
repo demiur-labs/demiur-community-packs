@@ -1,0 +1,14 @@
+# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.
+name: Group holding
+status: active
+legal_form: Company limited by shares
+registered_in: Norvale
+registration_number: EXAMPLE-N-0001
+registered_office: 1 Quay Street, Norvale Port
+incorporated_on: 2009-03-02
+year_end: "31 December"
+board: >-
+  Its board of five directors, chaired by the group's chair. Their names are in the register of directors, kept by Group legal.
+owner: ../teams/group-legal.yaml
+purpose: >-
+  Holds the shares of the schools of both countries, and employs the people who run the group.

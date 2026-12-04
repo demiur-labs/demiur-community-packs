@@ -1,0 +1,6 @@
+title: How the group is held
+kind: legal-entity
+view: { type: tree, parent: owned_by, card: [registered_in, status] }
+filter: { status: [forming, active, closing] }
+home: true
+rank: g

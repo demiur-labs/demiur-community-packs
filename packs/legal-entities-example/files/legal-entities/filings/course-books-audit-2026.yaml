@@ -1,0 +1,10 @@
+# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.
+title: Audit report 2026
+status: not-needed
+entity: ../course-books.yaml
+filed_with: The Norvale company register
+period: "2026"
+owner: ../../teams/group-finance.yaml
+notes: >-
+  Not needed: the register wrote in October 2026 that an entity of its size files no audit report this year. Its letter is in
+  the finance drive.

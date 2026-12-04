@@ -1,0 +1,103 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Legal entity
+description: >-
+  A company, an association or another body of the organisation's own that a register holds: its legal form, where it is
+  registered and under which number, which entity of the group owns it and how much, when its year ends, and the team that keeps
+  its records. Use it for each entity of the group, so that what each files is followed, and the group is drawn as a tree.
+x-studio:
+  plural: Legal entities
+  icon: scales
+  folder: legal-entities
+  title: name
+  columns: [status, legal_form, registered_in, owned_by, year_end, owner]
+  ready:
+    - filled: status
+    - filled: legal_form
+    - filled: registered_in
+    - filled: registration_number
+      when: { status: [active, closing, dissolved] }
+    - filled: year_end
+    - filled: owner
+    - pointedBy: { kind: filing, field: entity }
+      when: { status: [active] }
+    - fresh: P12M
+      when: { status: [active] }
+  views:
+    - { type: board, group: status, card: [registered_in, owner] }
+    - type: table
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+    description: Its name, as the register writes it, or a short name the group uses.
+  status:
+    type: string
+    title: Status
+    description: >-
+      Being formed until the register holds it, active while it trades or acts, being closed once the group has decided to close
+      it, dissolved once the register no longer holds it.
+    oneOf:
+      - { const: forming, title: Being formed }
+      - { const: active, title: Active }
+      - { const: closing, title: Being closed }
+      - { const: dissolved, title: Dissolved }
+  legal_form:
+    type: string
+    title: Legal form
+    description: Its legal form, as the register writes it.
+  registered_in:
+    type: string
+    title: Registered in
+    description: The country, or the state, whose register holds it.
+  registration_number:
+    type: string
+    title: Registration number
+    description: Its number in that register.
+  registered_office:
+    type: string
+    title: Registered office
+    description: Its registered address, as the register writes it.
+  owned_by:
+    type: string
+    title: Owned by
+    description: The entity of the group that holds most of its shares. Empty for the entity at the top of the group.
+    x-kind: legal-entity
+  share_held:
+    type: number
+    title: Share held
+    description: The share of it, in per cent, that the entity it is owned by holds.
+    minimum: 0
+    maximum: 100
+  incorporated_on:
+    type: string
+    format: date
+    title: Incorporated on
+    description: The day the register first held it.
+  dissolved_on:
+    type: string
+    format: date
+    title: Dissolved on
+    description: The day the register stopped holding it.
+  year_end:
+    type: string
+    title: Year end
+    description: The last day of its financial year, as a day and a month, as "31 December".
+  board:
+    type: string
+    title: Who acts for it
+    description: >-
+      Its board, or the officers who sign for it, by their roles. Keep their names in the register the law asks for, and say
+      here where it is kept.
+  owner:
+    type: string
+    title: Owner
+    description: The team that keeps its records, and sees that what it must file is filed.
+    x-kind: team
+  purpose:
+    type: string
+    title: What it is for
+    description: What it does for the group, in a few lines, and why it is a separate entity.
+    x-studio:
+      long: true
