@@ -1,0 +1,27 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Archived change
+description: >-
+  A change to a product that is done, its folder moved into openspec/changes/archive: the folder's proposal.md is the record, and
+  the files written beside it go with it. Its folder's name usually starts with the day it was archived, which the record does not
+  read as a field.
+x-studio:
+  plural: Archived changes
+  icon: check
+  folder: openspec/changes/archive
+  file: proposal.md
+  page: true
+  columns: [owner]
+type: object
+properties:
+  owner:
+    type: string
+    title: Owner
+    description: The team that answered for the change.
+    x-kind: team
+  capabilities:
+    type: array
+    title: Capabilities
+    description: The capability specs the change altered, for a team that names them in the properties at the top of proposal.md.
+    items:
+      type: string
+      x-kind: capability-spec
