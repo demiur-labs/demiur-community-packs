@@ -2,7 +2,7 @@
 
 The library of kinds and packs that Demiur Studio offers to a space. Demiur Studio opens a Git repository, which it calls a
 space, as pages, tables and diagrams that people read and change, and writes each change as a commit. The Studio is not public
-yet, and no deployment of it reads this library yet: [Where it is read](#where-it-is-read) says what does.
+yet, and Demiur's own deployment of it is the one that reads this library: [Where it is read](#where-it-is-read) says how.
 
 - A **kind** is a sort of record a team keeps as files: a risk, a decision, a component. It is one file of [`kinds/`](kinds/).
 - A **pack** is kinds a space takes together, with the views it saves of them and the files it starts with: a product, an
@@ -198,7 +198,9 @@ none of it, and offers only the kinds and the packs that pass its own reading.
 
 ## Where it is read
 
-A deployment of the Studio names one library, and reads its `library.json`. None names this one yet.
+A deployment of the Studio names one library, and reads the `library.json` of its `main`. Demiur's own deployment names this one:
+a kind or a pack is offered there within minutes of being merged with its `library.json`, and a space that has added it keeps its
+own copy, which nothing merged here changes.
 The Studio's own repository keeps a copy of this one, pinned at a commit, as the sample its demonstration and its tests read: a
 change here reaches them when that pin moves.
 
