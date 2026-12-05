@@ -489,7 +489,7 @@
         },
         {
           "path": "start-here/authority.md",
-          "text": "# Start with authority\n\nThe Authority pack wrote this page when it came to this space. Tick each step once it is done, change the page as the team works,\nand delete it once it has served.\n\n## What to do first\n\n- [ ] Record each group that decides as a team of the space, where it is not one yet: the board, each committee, each steering\n      group.\n- [ ] Rename [the first mandate](../authority/mandates/a-first-mandate.md) to the group at the top, such as the board, name that\n      group under Group, and fill in its six parts with it.\n- [ ] Add a mandate for each group that answers to it, and name the first one under Answers to.\n- [ ] Rename [the first delegation](../authority/delegations/a-first-delegation.yaml) to an authority a team holds here, from\n      where the organisation writes it today, and say who gave it, up to how much and until when: its page lists what it still\n      lacks to be ready.\n- [ ] Read [How an authority is given and withdrawn](../authority/how-we-work/how-an-authority-is-given-and-withdrawn.md) with\n      the group at the top, and change it to how the organisation works.\n\n## How a delegation lives\n\n```mermaid\nstateDiagram-v2\n  state \"in force\" as inforce\n  [*] --> draft\n  draft --> inforce: whoever gives it agrees\n  inforce --> withdrawn: taken back\n  inforce --> ended: its end comes, or another replaces it\n```\n\nA status is what a person sets: the drawing shows the usual way, and nothing moves a delegation by itself. A delegation passed on\nfrom another is withdrawn or ended with it. [How an authority is given and\nwithdrawn](../authority/how-we-work/how-an-authority-is-given-and-withdrawn.md) says what each step asks.\n"
+          "text": "# Start with authority\n\nThe Authority pack wrote this page when it came to this space. Tick each step once it is done, change the page as the team works,\nand delete it once it has served.\n\n## What to do first\n\n- [ ] Record each group that decides as a team of the space, where it is not one yet: the board, each committee, each steering\n      group.\n- [ ] Rename [the first mandate](../authority/mandates/a-first-mandate.md) to the group at the top, such as the board, name that\n      group under Group, and fill in its six parts with it.\n- [ ] Add a mandate for each group that answers to it, and name the first one under Answers to.\n- [ ] Rename [the first delegation](../authority/delegations/a-first-delegation.yaml) to an authority a team holds here, from\n      where the organisation writes it today, and say who gave it, up to how much and until when: its page lists what it still\n      lacks to be ready.\n- [ ] Read [How an authority is given and withdrawn](../authority/how-we-work/how-an-authority-is-given-and-withdrawn.md) with\n      the group at the top, and change it to how the organisation works.\n\n## How a mandate lives\n\n```mermaid\nstateDiagram-v2\n  state \"in force\" as inforce\n  [*] --> draft\n  draft --> inforce: the group it answers to adopts it\n  inforce --> retired: the group ends, or a later mandate takes its place\n```\n\n## How a delegation lives\n\n```mermaid\nstateDiagram-v2\n  state \"in force\" as inforce\n  [*] --> draft\n  draft --> inforce: whoever gives it agrees\n  inforce --> withdrawn: taken back\n  inforce --> ended: its end comes, or another replaces it\n```\n\nA status is what a person sets: the drawings show the usual way, and nothing moves a mandate or a delegation by itself. A\ndelegation passed on from another is withdrawn or ended with it. [How an authority is given and\nwithdrawn](../authority/how-we-work/how-an-authority-is-given-and-withdrawn.md) says what each step asks.\n"
         }
       ],
       "ownKinds": [
@@ -2288,7 +2288,7 @@
     {
       "id": "authority-example",
       "title": "Authority, a made-up example",
-      "description": "A made-up museum of a city, drawn with the authority pack, for a demonstration or to see the pack filled before an organisation writes down who may decide what: the mandates of its trustees, two committees, its executive team and a group not yet adopted, fourteen delegations to decide, sign or spend, given by the trustees or passed on by the director, in force, draft, withdrawn or ended, the seven decisions that gave them, and the ten teams that hold them. No such organisation, group or person exists. It needs the authority pack, and comes with it.",
+      "description": "A made-up museum of a city, drawn with the authority pack, for a demonstration or to see the pack filled before an organisation writes down who may decide what: the mandates of its trustees, two committees, its executive team and a group not yet adopted, fourteen delegations to decide, sign or spend, given by the trustees or passed on by the director, in force, draft, withdrawn or ended, seven decisions, among them those that adopted the mandates, gave the delegations or took one back, and the nine teams that hold them or took a decision. No such organisation, group or person exists. It needs the authority pack, and comes with it.",
       "kinds": [
         "mandate",
         "delegation",
@@ -2330,7 +2330,7 @@
         },
         {
           "path": "authority/delegations/shop-purchases.yaml",
-          "text": "# Made up for the authority-example pack: no such museum, group or person exists.\ntitle: Shop purchases\nstatus: withdrawn\ntype: spend\nscope: Stock bought for the museum's shop.\nup_to: 5000\nholder_team: ../../teams/visitor-services.yaml\nholder_role: Head of visitor services\ngiven_by: ../../teams/executive-team.yaml\ndecision: ../../decisions/passing-on-2026.yaml\npassed_on_from: spend-the-budget.yaml\nstarts_on: 2026-02-04\nends_on: 2026-10-14\nnext_review: 2026-12-31\nconditions: >-\n  Taken back on the 14th of October, once the trustees gave the shop to a partner.\n"
+          "text": "# Made up for the authority-example pack: no such museum, group or person exists.\ntitle: Shop purchases\nstatus: withdrawn\ntype: spend\nscope: Stock bought for the museum's shop.\nup_to: 5000\nholder_team: ../../teams/visitor-services.yaml\nholder_role: Head of visitor services\ngiven_by: ../../teams/executive-team.yaml\ndecision: ../../decisions/passing-on-2026.yaml\npassed_on_from: spend-the-budget.yaml\nstarts_on: 2026-02-04\nends_on: 2026-10-14\nnext_review: 2026-12-31\nconditions: >-\n  Taken back on the 14th of October by the executive team, which gave it, once it gave the shop to a partner.\n"
         },
         {
           "path": "authority/delegations/sign-contracts.yaml",
@@ -2398,7 +2398,7 @@
         },
         {
           "path": "decisions/shop-to-a-partner.yaml",
-          "text": "# Made up for the authority-example pack: no such museum, group or person exists.\ntitle: Shop to a partner\nstatus: accepted\ndecided_on: 2026-10-14\nowner: ../teams/trustees.yaml\ncontext: >-\n  The museum's shop lost money three years running. A partner offers to run it and to pay a rent.\ndecision: >-\n  A partner runs the shop from the 15th of October. Visitor services no longer buy for it.\n"
+          "text": "# Made up for the authority-example pack: no such museum, group or person exists.\ntitle: Shop to a partner\nstatus: accepted\ndecided_on: 2026-10-14\nowner: ../teams/executive-team.yaml\ncontext: >-\n  The museum's shop lost money three years running. A partner offers to run it and to pay a rent.\ndecision: >-\n  A partner runs the shop from the 15th of October. Visitor services no longer buy for it: their delegation to buy its stock is\n  taken back on the 14th.\n"
         },
         {
           "path": "teams/acquisitions.yaml",
@@ -2407,10 +2407,6 @@
         {
           "path": "teams/audit-committee.yaml",
           "text": "# Made up for the authority-example pack: no such museum, group or person exists.\nname: Audit committee\nemail: audit-committee@example.com\nchannel: \"#audit-committee\"\n"
-        },
-        {
-          "path": "teams/collections.yaml",
-          "text": "# Made up for the authority-example pack: no such museum, group or person exists.\nname: Collections\nemail: collections@example.com\nchannel: \"#collections\"\n"
         },
         {
           "path": "teams/executive-team.yaml",
