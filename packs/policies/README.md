@@ -40,6 +40,11 @@ The next reviews of the policies in force, on a timeline. One is past:
 
 ![The next reviews of policies, on a timeline](../../previews/policies/policy-reviews.png)
 
+The reviews within thirty days, as a table: the policies in force whose next review is today or in the next thirty days. What
+it holds moves with the day: drawn on 2026-12-05, it held two, and the review that is past is not among them:
+
+![The reviews within thirty days, as a table](../../previews/policies/reviews-within-thirty-days.png)
+
 ## What to do first
 
 1. Rename the first policy to a rule the organisation already follows, and write it in its five parts.

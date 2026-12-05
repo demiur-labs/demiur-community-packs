@@ -37,6 +37,10 @@ The space's home, with the graph of components:
 
 ![The space's home, with the graph of components](../../previews/architecture/home.png)
 
+The architecture: every component, whatever its status, and what each uses:
+
+![The architecture: the graph of every component](../../previews/architecture/architecture.png)
+
 Today, what is live or retiring, and the Target, what is live or planned. A component a view leaves out is drawn dashed where
 one it keeps uses it:
 
