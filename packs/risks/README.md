@@ -65,9 +65,9 @@ The risks not ready: the first risk and one not scored, one nobody has taken in 
 
 ## What makes a risk ready
 
-A risk is ready once it has a likelihood, an impact, a ROAM and the team that watches it, as its kind says. A risk that is owned
-or accepted is also due by a day: past it, the risk reads overdue on its page, its card and its row, and the space's agenda lists
-it.
+A risk is ready once it has a likelihood, an impact, a ROAM and the team that watches it, as its kind says. A risk that is owned,
+accepted or mitigated is also due by a day, when its response is to be in place or the risk read again: past it, the risk reads
+overdue on its page, its card and its row, and the space's agenda lists it.
 
 An accepted risk names the decision that accepted it, as How the register is kept says, and the skill What the register leaves
 open lists one that does not. The kind does not ask for it, as a product team that shares the kind accepts a risk without one. A
@@ -102,5 +102,6 @@ space that wants the Studio to say it adds, under `x-studio.ready` in its own co
 - It works out no score of its own: the matrix shades the likelihood times the impact a person chose.
 - It names nobody who accepts a risk: How much risk we take is the organisation's to write, and whoever approves the proposal
   that accepts a risk agrees to it.
-- It tells nobody that a risk is due: the timeline shows each day beside today's, and the skill lists those that have passed.
+- It sends nobody a reminder that a risk is due: one past its day reads overdue and the space's agenda lists it, the timeline
+  shows each day beside today's, and the skill lists those that have passed.
 - It says what is filled, what is linked and what is missing, never that a risk is under control or that the organisation is safe.
