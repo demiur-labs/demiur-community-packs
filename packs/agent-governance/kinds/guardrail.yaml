@@ -54,6 +54,7 @@ properties:
   owner:
     type: string
     title: Owner
+    description: The person who answers for it, and who changes it.
     x-kind: person
   tests:
     type: string

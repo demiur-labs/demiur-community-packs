@@ -56,7 +56,7 @@ properties:
   owner:
     type: string
     title: Owner
-    description: Who follows it until it is closed.
+    description: The person who follows it until it is closed.
     x-kind: person
   effect:
     type: string
