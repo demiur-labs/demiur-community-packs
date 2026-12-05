@@ -23,7 +23,7 @@ It is not for a space a team keeps: its folders would sit among the team's own.
   of the bookings spec as the change alters it; and Pay back a cancelled booking, with no tasks yet, so not ready. Each names the
   capability specs it alters.
 - **Two archived changes** in `openspec/changes/archive/`: Book by the hour and Pay by card, each with its tasks done.
-- **Two teams:** Bookings and Payments, that own them.
+- **Two teams:** Hall bookings and Hall payments, that own them.
 
 Both layouts sit in one space here, to show the four kinds; a team keeps the one its tool writes. Each spec, change and team says
 that it is made up: a page under its title, a team on its first line. So do the plans, tasks and designs beside them.
