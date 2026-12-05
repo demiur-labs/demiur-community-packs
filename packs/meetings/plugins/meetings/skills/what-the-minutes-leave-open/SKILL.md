@@ -30,9 +30,9 @@ that a file of `.demiur/kinds/` describes: `meeting.yaml`, `decision.yaml`, `act
 
 ## What to say
 
-One short list a question, each item a meeting's title, its file, and the date or what it misses, in the title its kind gives the
-field: "Minutes approved on", not `approved_on`. Give each one's group beside it. Then what you could not tell: a page that does
-not read as its kind, or a date that does not read as one.
+One short list per question, each item a meeting's title, its file, and the date or what it misses, in the title its kind gives
+the field: "Minutes approved on", not `approved_on`. Give each one's group beside it. Then what you could not tell: a page that
+does not read as its kind, or a date that does not read as one.
 
 Say what is listed, what is late and what is missing. Never say that a meeting was valid, that a decision binds the
 organisation, or that the minutes are complete.

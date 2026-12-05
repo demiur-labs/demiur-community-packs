@@ -1,6 +1,6 @@
 ---
 name: write-up-a-delegation
-description: Records one delegation in the space, from what a person says a team or a role may decide, sign or spend, as a draft that names who gives it, and never sets it in force. Use when someone asks to record, add or write up a delegation, a signing right or a spending limit.
+description: Records one delegation in the space, from what a person says a team or a role may decide, sign or spend, as a draft that names who gives it, and, where the person asks, a proposed decision that gives it. It never sets either in force. Use when someone asks to record, add or write up a delegation, a signing right or a spending limit.
 ---
 
 # Write up a delegation

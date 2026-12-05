@@ -33,7 +33,7 @@ This skill reads those files; it changes nothing.
 
 ## What to say
 
-One short list a question, each item a project's title, its file, and the date, the numbers or what it misses, in the title its
+One short list per question, each item a project's title, its file, and the date, the numbers or what it misses, in the title its
 kind gives the field: "Finish by", not `finish_by`. Give each project's sponsor and owner beside it, as the teams to ask. Then the
 projects proposed, by value then by effort, highest value and lowest effort first, as the matrix places them. Then what you could
 not tell: a page that does not read as its kind, a number or a date that does not read as one, a page of how projects are chosen

@@ -40,7 +40,7 @@ assessment, leave out what this page says of assessments. This skill reads those
 
 ## What to say
 
-One short list a question, each item a contract's title, its file, who it is with, and the date or what it misses, in the
+One short list per question, each item a contract's title, its file, who it is with, and the date or what it misses, in the
 title its kind gives the field: "Decide by", not `decide_by`. For an assessment, give its title, its file and the supplier it
 names; for a supplier with no assessment, its name and the contracts that name it. Give each record's owner beside it, as the
 team to ask. Then what you could not tell: a page that does not read as its kind, or a date that does not read as one.

@@ -1,6 +1,6 @@
 ---
 name: write-up-a-risk
-description: Records one risk in the space's register, from what a person says could go wrong, scored on the space's own scales, with no ROAM until a team takes it in hand. Use when someone asks to record, add, log or write up a risk.
+description: Records one risk in the space's register, from what a person says could go wrong, scored on the space's own scales, with no ROAM until a team takes it in hand, and, where the person asks to accept it, a proposed decision that accepts it. Use when someone asks to record, add, log or write up a risk.
 ---
 
 # Write up a risk

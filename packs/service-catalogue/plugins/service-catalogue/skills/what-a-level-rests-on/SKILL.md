@@ -38,7 +38,7 @@ For each service: its name, its file, its owner and its status. Under it, the ap
 tier and its owner. Then each level, with its tier, its targets and its holders. Then the teams to tell before a level changes,
 each once, those that own the service first.
 
-Then what does not hold together, one short list a question, each item with its file. Then what you could not tell: a relation
+Then what does not hold together, one short list per question, each item with its file. Then what you could not tell: a relation
 that leads to no file, or a field that does not read as its kind says.
 
 Lay a level's tier beside the tiers of the applications under it, and let a person judge: the two are not measured alike. Say

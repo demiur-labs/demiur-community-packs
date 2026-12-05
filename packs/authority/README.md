@@ -27,9 +27,10 @@ matter, and who gave them the right, such as a new member, an auditor or a bank,
   checklist with links, and how a delegation lives, drawn as a diagram.
 - **An agent plugin, `authority`:** two skills a coding agent of the organisation may follow. Write up a delegation records one
   delegation from a person's words, as a draft that names who gives it, says what the giver's mandate or own delegation holds of
-  it, and never sets it in force. What authority leaves open lists delegations past their end or their review, groups that give
-  an authority or meet with no mandate in force, delegations passed on beyond the one they come from, and decisions of a team no
-  delegation or mandate names, and changes nothing. The Studio runs neither.
+  it, and never sets it in force; where the person asks, it writes the decision that gives it, as proposed. What authority leaves
+  open lists delegations past their end or their review, groups that give an authority or meet with no mandate in force,
+  delegations passed on beyond the one they come from, and decisions of a team no delegation or mandate names, and changes
+  nothing. The Studio runs neither.
 
 ## What it looks like
 

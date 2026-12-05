@@ -21,10 +21,10 @@ who it reaches.
   to fill in.
 - **A page to start with:** Start with the interfaces, at `start-here/interfaces.md`: the steps of What to do first, below, as a
   checklist with links, and how an interface lives, drawn as a diagram.
-- **An agent plugin, `interfaces`:** two skills a coding agent of the team may follow. Catalogue an interface drafts a record
-  from a description the space holds, and leaves its owner, its audience and its status to a person. Who a change reaches lists
-  the interfaces a change touches, the consumers that declared using them and the teams to tell, and changes nothing. The Studio
-  runs neither.
+- **An agent plugin, `interfaces`:** two skills a coding agent of the team may follow. Catalogue an interface drafts a record from
+  a description the space holds, or one for each description no record links, and asks which first where there are more than five;
+  it leaves their owner, their audience and their status to a person. Who a change reaches lists the interfaces a change touches,
+  the consumers that declared using them and the teams to tell, and changes nothing. The Studio runs neither.
 
 ## What it looks like
 

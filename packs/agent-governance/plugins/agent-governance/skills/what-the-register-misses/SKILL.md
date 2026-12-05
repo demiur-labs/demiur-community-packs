@@ -27,7 +27,7 @@ this page. This skill reads those files; it changes nothing.
 
 ## What to say
 
-One short list a question, each item a record's title, its file, and what it misses, in the title its kind gives the field:
+One short list per question, each item a record's title, its file, and what it misses, in the title its kind gives the field:
 "Next review", not `next_review`. Then what you could not tell: a file that does not read as its kind, a path that leads to no
 file, or a table of the page that is not filled in.
 
