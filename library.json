@@ -4495,11 +4495,11 @@
         },
         {
           "path": "teams/hall-bookings.yaml",
-          "text": "# Made up for the spec-folders-example pack: no such organisation, product or team exists.\nname: Bookings\nemail: bookings@example.com\nchannel: \"#bookings\"\n"
+          "text": "# Made up for the spec-folders-example pack: no such organisation, product or team exists.\nname: Hall bookings\nemail: hall-bookings@example.com\nchannel: \"#hall-bookings\"\n"
         },
         {
           "path": "teams/hall-payments.yaml",
-          "text": "# Made up for the spec-folders-example pack: no such organisation, product or team exists.\nname: Payments\nemail: payments@example.com\nchannel: \"#payments\"\n"
+          "text": "# Made up for the spec-folders-example pack: no such organisation, product or team exists.\nname: Hall payments\nemail: hall-payments@example.com\nchannel: \"#hall-payments\"\n"
         }
       ],
       "needs": [
