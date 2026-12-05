@@ -5,4 +5,4 @@ description: >-
   cancelled, with the decisions they took and the actions they asked of three teams. No such organisation, group or person
   exists. It needs the meetings pack, and comes with it.
 needs: [meetings]
-kinds: [meeting, decision, action]
+kinds: [meeting, decision, action, team]

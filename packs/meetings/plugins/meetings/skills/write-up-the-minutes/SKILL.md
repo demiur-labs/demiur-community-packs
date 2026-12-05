@@ -23,8 +23,10 @@ say whether the quorum was reached, leave `quorum` out and say that the minutes 
 
 ## What to write
 
-One new page, named after the group and the day in lowercase words joined by hyphens, as
-`meetings/steering-group-2027-03-04.md`:
+One page, named after the group and the day in lowercase words joined by hyphens, as `meetings/steering-group-2027-03-04.md`.
+The space's page on minutes has a meeting added as planned before the group meets, so look for that page first. Where it is
+there, fill it in: keep its properties and what a person wrote under its parts, write what the person gave in place of a part's
+hint, and set its status as below. Where it is not, write a new one:
 
 ```markdown
 ---
@@ -98,6 +100,7 @@ team the person gave as `owner`, and `due_on` only where they gave a day.
 - Do not write more than what was decided and asked: no account of who said what.
 - Do not record a decision from a meeting whose quorum was not reached. Write its items under Agenda, and say they go to the next
   meeting.
+- Do not write a second page for a meeting the space already holds, nor change what its parts already say: add to it.
 - Do not change the meeting before, its decisions or its actions in the same change: say which ones bear on it, and let a
   person change them.
 - Do not say whether a decision is lawful, valid or binding. Say what was given, what was written, and what is missing.
