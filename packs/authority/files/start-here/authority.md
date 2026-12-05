@@ -16,6 +16,16 @@ and delete it once it has served.
 - [ ] Read [How an authority is given and withdrawn](../authority/how-we-work/how-an-authority-is-given-and-withdrawn.md) with
       the group at the top, and change it to how the organisation works.
 
+## How a mandate lives
+
+```mermaid
+stateDiagram-v2
+  state "in force" as inforce
+  [*] --> draft
+  draft --> inforce: the group it answers to adopts it
+  inforce --> retired: the group ends, or a later mandate takes its place
+```
+
 ## How a delegation lives
 
 ```mermaid
@@ -27,6 +37,6 @@ stateDiagram-v2
   inforce --> ended: its end comes, or another replaces it
 ```
 
-A status is what a person sets: the drawing shows the usual way, and nothing moves a delegation by itself. A delegation passed on
-from another is withdrawn or ended with it. [How an authority is given and
+A status is what a person sets: the drawings show the usual way, and nothing moves a mandate or a delegation by itself. A
+delegation passed on from another is withdrawn or ended with it. [How an authority is given and
 withdrawn](../authority/how-we-work/how-an-authority-is-given-and-withdrawn.md) says what each step asks.
