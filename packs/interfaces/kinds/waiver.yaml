@@ -8,22 +8,32 @@ x-studio:
   icon: clock
   folder: interfaces/waivers
   title: title
-  columns: [interface, rule, expires_on]
+  columns: [status, interface, rule, expires_on]
   ready:
     - filled: interface
     - filled: rule
     - filled: reason
     - filled: expires_on
     - due: expires_on
+      when: { status: [in-force] }
   views:
     - { type: timeline, start: starts_on, end: expires_on, card: [interface, rule] }
     - type: table
 type: object
-required: [title]
+required: [title, status]
 properties:
   title:
     type: string
     title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      In force from the day it is agreed. Ended once the need is over, or once the day it expires has passed and nobody asks
+      for another: its record stays, to say what was agreed.
+    oneOf:
+      - { const: in-force, title: In force }
+      - { const: ended, title: Ended }
   interface:
     type: string
     title: Interface

@@ -17,7 +17,7 @@ a team keeps: its records would sit among the team's own.
 - **The policies pack,** which it needs, where the space does not hold it yet.
 - **Eight policies,** each with the five parts of a policy: five in force, two of them public, each with its next review, one of
   them past; two drafts; and one retired, with the policy that replaces it.
-- **Four exceptions** agreed to the policies in force: one already over, two that last until the end of January, and one ahead.
+- **Four exceptions** agreed to the policies in force: one over and ended, two that last until the end of January, and one ahead.
 - **Four teams,** Sales, Bookkeeping, Admin and Workshop, that answer for the policies and ask for the exceptions.
 
 Each record says that it is made up: a YAML record on its first line, a page under its title. The first policy and the page How

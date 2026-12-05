@@ -1,5 +1,6 @@
 # Made up for the policies-example pack: no such organisation, team or person exists.
 title: Shared login
+status: in-force
 policy: ../password-manager.md
 for_whom: The workshop's label printer
 reason: >-

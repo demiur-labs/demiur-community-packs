@@ -11,7 +11,8 @@ needs to know what a pull request is.
 ## What it adds
 
 - **Kinds of its own:** Policy, a page drawn as a board by status and on a timeline of reviews, and Exception, drawn on a
-  timeline. A policy added by its name starts as a draft, unless another status is chosen with the name.
+  timeline. A policy added by its name starts as a draft, unless another status is chosen with the name. An exception starts in
+  force; past the day it expires it reads overdue, and the space's agenda lists it, until a person sets it to ended.
 - **A kind it shares:** the Team that answers for a policy.
 - **Views:** on the space's home, the policies by status, and the next reviews of those in force; in the library alone, a table of
   the reviews within thirty days.
@@ -21,7 +22,7 @@ needs to know what a pull request is.
   checklist with links, and how a policy lives, drawn as a diagram.
 - **An agent plugin, `policies`:** two skills a coding agent of the organisation may follow. Draft a policy writes one policy
   with the status draft, in the person's own words, and asks for what is missing. What is due for review lists the reviews that
-  are late or near and the exceptions past their date, and changes nothing. The Studio runs neither.
+  are late or near and the exceptions in force past their date, and changes nothing. The Studio runs neither.
 
 ## What it looks like
 

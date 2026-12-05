@@ -36,5 +36,6 @@ A rule above may be set aside for one interface, for a time. It is one record of
 - [ ] Give the date it expires. A waiver with no date is a change to the rule: change this page.
 - [ ] Propose it. Whoever agrees to it is whoever approves the proposal.
 - [ ] Before the date, meet the rule, or ask again.
+- [ ] Once it is over, set its status to "ended". Its record stays, to say what was agreed, and reads overdue no more.
 
 No check reads a waiver. It says what the team agreed, and until when, to whoever reads a finding about that rule.

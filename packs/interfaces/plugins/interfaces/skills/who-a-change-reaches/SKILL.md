@@ -27,8 +27,8 @@ and their titles are what the space expects, and they win over this page. This s
    `data_models`. Leave out those whose `status` is `stopped`.
 5. For each consumer, read the places it links in the changed file. Where the change touches lines of one of those places, say
    so. Where you cannot tell from the change, say that instead.
-6. Read the waivers that name each interface, and keep those whose `expires_on` is today or later. Ask for today's date where
-   you do not have it.
+6. Read the waivers that name each interface, and keep those whose `status` is `in-force` and whose `expires_on` is today or
+   later. Ask for today's date where you do not have it.
 
 ## What to say
 
