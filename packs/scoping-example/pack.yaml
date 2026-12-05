@@ -5,4 +5,4 @@ description: >-
   success criteria from its kick-off, five roles and the five people who hold them, four rituals and a first way of working. No
   such organisation, product, team or person exists. It needs the scoping pack, and comes with it and the packs that pack needs.
 needs: [scoping]
-kinds: [workshop, success-criterion, role, ritual, way-of-working, vision]
+kinds: [workshop, success-criterion, role, ritual, way-of-working, vision, person]

@@ -5,4 +5,4 @@ description: >-
   it, four principles, two design documents, and the decisions and questions behind them. No such organisation, product or
   team exists. It needs the spec-driven pack, and comes with it.
 needs: [spec-driven]
-kinds: [requirement, milestone, principle, design-document, decision, question]
+kinds: [requirement, milestone, principle, design-document, decision, question, team]

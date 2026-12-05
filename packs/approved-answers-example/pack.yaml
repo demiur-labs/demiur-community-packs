@@ -5,4 +5,4 @@ description: >-
   withdrawn, each with its four parts, and five questionnaires answered from them, with the four teams that answer for them. No
   such organisation, team or person exists. It needs the approved-answers pack, and comes with it.
 needs: [approved-answers]
-kinds: [answer, questionnaire]
+kinds: [answer, questionnaire, team]

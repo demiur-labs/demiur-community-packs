@@ -5,4 +5,4 @@ description: >-
   five suppliers and five teams, one of which has ended. No such organisation, system or team exists. It needs the inventory
   pack, and comes with it.
 needs: [inventory]
-kinds: [application, server, cluster, domain, certificate, supplier]
+kinds: [application, server, cluster, domain, certificate, supplier, team]

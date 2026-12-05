@@ -6,4 +6,4 @@ description: >-
   ended, seven decisions, among them those that adopted the mandates, gave the delegations or took one back, and the nine teams
   that hold them or took a decision. No such organisation, group or person exists. It needs the authority pack, and comes with it.
 needs: [authority]
-kinds: [mandate, delegation, decision]
+kinds: [mandate, delegation, decision, team]

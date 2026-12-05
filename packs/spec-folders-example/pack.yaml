@@ -5,4 +5,4 @@ description: >-
   of them not ready, and two archived changes. No such organisation, product or team exists. It needs the spec-folders pack, and
   comes with it.
 needs: [spec-folders]
-kinds: [spec, change-proposal, archived-change, capability-spec]
+kinds: [spec, change-proposal, archived-change, capability-spec, team]

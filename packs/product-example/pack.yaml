@@ -5,4 +5,5 @@ description: >-
   stories and iterations, experiments, retrospectives, risks, decisions and questions. No such organisation, product or team
   exists. It needs the product pack, and comes with it.
 needs: [product]
-kinds: [vision, persona, activity, feature, story, release, iteration, experiment, retrospective, risk, decision, question]
+kinds: [vision, persona, activity, feature, story, release, iteration, experiment, retrospective, risk, decision, question,
+  action, team]

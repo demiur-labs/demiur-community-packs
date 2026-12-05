@@ -5,4 +5,4 @@ description: >-
   give, with four teams, six applications and two suppliers. No such organisation, system or team exists. It needs the operations
   pack, and comes with it.
 needs: [operations]
-kinds: [incident, postmortem, runbook, exercise, change, continuity-plan, action]
+kinds: [incident, postmortem, runbook, exercise, change, continuity-plan, action, application, supplier, team]
