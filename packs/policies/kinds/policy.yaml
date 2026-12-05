@@ -25,6 +25,7 @@ x-studio:
     - filled: owner
     - filled: applies_to
     - filled: next_review
+      when: { status: [draft, in-force] }
     - written: Why it exists
     - written: The rule
     - due: next_review

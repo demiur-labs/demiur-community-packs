@@ -57,8 +57,8 @@ it holds moves with the day: drawn on 2026-12-05, it held two, and the review th
 A policy is worth its parts: the same five headings in every one, from why it exists to who to ask. The kind lists them, and a
 policy added by its name starts with them below its properties, each with a line in italics that says what it holds, for a
 person to replace. Changing the parts of the kind changes the policies added after, never one already written. A policy is ready
-only once Why it exists and The rule are written, as well as its owner, who it applies to and its next review. A part that holds
-nothing but its hint is not written.
+only once Why it exists and The rule are written, as well as its owner, who it applies to and, unless it is retired, its next
+review. A part that holds nothing but its hint is not written.
 
 A policy is also to change now and then: a draft within thirty days of its last change, a policy in force within a year, whatever
 its next review says. Past that, it reads overdue on its page, its card and its row, and the space's agenda lists it, as a review
@@ -89,6 +89,7 @@ its parts are what makes it ready: the page of the policy lists those it still l
   says what each is for.
 - It names no approver: whoever approves the proposal that changes a policy agrees to it, as the space's own rules of approval
   say.
-- It tells nobody that a review is late: the timeline shows each date beside today's, and the skill lists those that have passed.
+- It sends nobody a reminder that a review is late: a policy past its next review reads overdue and the space's agenda lists it,
+  the timeline shows each date beside today's, and the skill lists those that have passed.
 - Nothing enforces an exception: it says what was agreed, for whom and until when.
 - It says what is filled, what is linked and what is missing, never that a policy is followed.
