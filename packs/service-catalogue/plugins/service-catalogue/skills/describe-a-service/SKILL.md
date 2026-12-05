@@ -84,7 +84,8 @@ The example is made up: no such organisation or service exists.
 
 ## What not to do
 
-- Do not record who holds a level: an agreement is a person's to propose, once it is agreed.
+- Do not record who holds a level: a person records each agreement as requested, then proposes it, as the space's page on
+  services says.
 - Do not change another service, a level of another service, a page of `catalogue/` or a kind's file in the same change.
 - Do not set a service or a level offered, closed or withdrawn: a person decides each.
 - Do not say that a level can be kept, nor that its targets are right. Say what was asked, what was written, and what is

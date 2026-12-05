@@ -110,6 +110,7 @@ private person.
 - It fills in no part of a service: one added by its name starts with its three parts, holding nothing but a line in italics that
   says what each is for.
 - It takes no request: How to ask for it says where a request goes.
-- It tells nobody that a day is near: a timeline shows each day beside today's, and the skill lists those that have passed.
+- It sends nobody a reminder that a day is near: a service or an agreement past its day to review reads overdue and the space's
+  agenda lists it, a timeline shows each day beside today's, and the skill lists those that have passed.
 - It follows no published framework for keeping services, and uses none of their words.
 - It says what is filled, what is linked and what is missing, never that a level can be kept or that a promise was met.
