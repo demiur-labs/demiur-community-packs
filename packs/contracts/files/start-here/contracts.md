@@ -21,7 +21,7 @@ and delete it once it has served.
 ```mermaid
 stateDiagram-v2
   direction LR
-  state "in-force" as in_force
+  state "in force" as in_force
   [*] --> draft
   draft --> in_force: signed
   in_force --> ending: a side says it will not go on

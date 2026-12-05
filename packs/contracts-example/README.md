@@ -19,7 +19,8 @@ a team keeps: its records would sit among the team's own.
   secrecy of recipes, drafts; flour, the shops' insurance, two vans and a shop's lease, in force, on the timeline of the
   contracts to decide on; the tills' software and a sale to a supermarket, ending; and an old lease of vans, ended, which the
   lease in force replaces.
-- **Four suppliers,** a flour mill, a van hire firm, an insurer and a till maker, that the contracts buy from.
+- **Four suppliers,** a flour mill, a van hire firm, an insurer and a till maker, that the contracts buy from. The till maker is
+  leaving, as the tills' contract ends.
 - **Five assessments** of those suppliers: the flour mill's of 2025, replaced by that of 2026, approved; the van hire firm's, on
   conditions and past the day of its next one; the insurer's, under way; and the till maker's, refused.
 - **Four teams,** Shops, Kitchen, Office and Deliveries, that answer for the contracts. What contracts cost a year has a column
