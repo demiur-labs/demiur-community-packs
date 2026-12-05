@@ -25,10 +25,11 @@ x-studio:
     - filled: counterparty
     - filled: owner
     - filled: decide_by
+      when: { status: [in-force] }
     - written: What it asks of us
     - written: How it ends
     - due: decide_by
-      when: { status: [in-force, ending] }
+      when: { status: [in-force] }
   views:
     - { type: board, group: status, since: true, card: [counterparty, decide_by] }
     - { type: timeline, start: starts_on, end: ends_on, card: [counterparty, renewal] }

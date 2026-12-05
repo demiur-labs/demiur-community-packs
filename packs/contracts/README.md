@@ -83,8 +83,9 @@ outcome. The van hire firm's is past. The till maker, refused, has no next day, 
 A contract's page is worth its parts: the same four headings in every one, from what it covers to who to ask. The kind lists
 them, and a contract added by its name starts with them below its properties, each with a line in italics that says what it
 holds, for a person to replace. Changing the parts of the kind changes the contracts added after, never one already written. A
-contract is ready only once What it asks of us and How it ends are written, as well as who it is with, its owner and its date
-to decide by. A part that holds nothing but its hint is not written.
+contract is ready only once What it asks of us and How it ends are written, as well as who it is with, its owner and, while it is
+in force, its date to decide by. A part that holds nothing but its hint is not written. A contract in force past that date reads
+overdue on its page, its card and its row, and the space's agenda lists it.
 
 ## Assessing a supplier
 
@@ -127,7 +128,8 @@ contract holds the dates: leave that field empty, or take it out of the space's 
 - It works out no date. The date to decide by is the one a person recorded, and is theirs to set again once it has passed.
 - It asks no question of a supplier and grades none: the questions are the organisation's to write, and an outcome is its
   decision, never a judgment of the supplier's worth.
-- It tells nobody that a date is near: the timeline shows each date beside today's, and the skill lists those that have passed.
+- It sends nobody a reminder that a date is near: a contract in force past its date to decide by reads overdue and the space's
+  agenda lists it, the timeline shows each date beside today's, and the skill lists those that are late or near.
 - It adds the amounts as numbers: it knows no currency and no tax, and a contract with no amount adds nothing.
 - Nothing signs, renews or ends a contract: a status is what someone set.
 - It says what is filled, what is linked and what is missing, never that a contract is valid, in order or followed.
