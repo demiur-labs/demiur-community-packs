@@ -5,4 +5,4 @@ description: >-
   that deliver the services and six teams. No such organisation, system or team exists. It needs the service-catalogue pack, and
   comes with it.
 needs: [service-catalogue]
-kinds: [offering, service-level, service-agreement]
+kinds: [offering, service-level, service-agreement, application, team]

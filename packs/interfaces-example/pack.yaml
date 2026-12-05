@@ -5,4 +5,4 @@ description: >-
   It holds no description of an API, events or a data model, so its interfaces link none. No such organisation, system or team
   exists. It needs the interfaces pack, and comes with it.
 needs: [interfaces]
-kinds: [interface, consumer, waiver]
+kinds: [interface, consumer, waiver, team]

@@ -1759,7 +1759,9 @@
         "agent",
         "guardrail",
         "agent-incident",
-        "decision"
+        "decision",
+        "person",
+        "team"
       ],
       "views": [],
       "files": [
@@ -1918,7 +1920,8 @@
       "description": "A made-up maker of software that books meeting rooms, drawn with the approved answers pack, for a demonstration or to see the pack filled before a team writes its own: twelve answers on security, privacy, continuity and the company, approved, draft and withdrawn, each with its four parts, and five questionnaires answered from them, with the four teams that answer for them. No such organisation, team or person exists. It needs the approved-answers pack, and comes with it.",
       "kinds": [
         "answer",
-        "questionnaire"
+        "questionnaire",
+        "team"
       ],
       "views": [],
       "files": [
@@ -2019,7 +2022,8 @@
         "component",
         "quality-scenario",
         "design-document",
-        "decision"
+        "decision",
+        "team"
       ],
       "views": [],
       "files": [
@@ -2292,7 +2296,8 @@
       "kinds": [
         "mandate",
         "delegation",
-        "decision"
+        "decision",
+        "team"
       ],
       "views": [],
       "files": [
@@ -2448,7 +2453,8 @@
       "kinds": [
         "contract",
         "supplier-assessment",
-        "supplier"
+        "supplier",
+        "team"
       ],
       "views": [],
       "files": [
@@ -2552,7 +2558,8 @@
       "kinds": [
         "interface",
         "consumer",
-        "waiver"
+        "waiver",
+        "team"
       ],
       "views": [],
       "files": [
@@ -2691,7 +2698,8 @@
         "cluster",
         "domain",
         "certificate",
-        "supplier"
+        "supplier",
+        "team"
       ],
       "views": [],
       "files": [
@@ -3224,7 +3232,10 @@
         "exercise",
         "change",
         "continuity-plan",
-        "action"
+        "action",
+        "application",
+        "supplier",
+        "team"
       ],
       "views": [],
       "files": [
@@ -3659,7 +3670,9 @@
         "retrospective",
         "risk",
         "decision",
-        "question"
+        "question",
+        "action",
+        "team"
       ],
       "views": [],
       "files": [
@@ -4011,7 +4024,8 @@
         "role",
         "ritual",
         "way-of-working",
-        "vision"
+        "vision",
+        "person"
       ],
       "views": [],
       "files": [
@@ -4119,7 +4133,9 @@
       "kinds": [
         "offering",
         "service-level",
-        "service-agreement"
+        "service-agreement",
+        "application",
+        "team"
       ],
       "views": [],
       "files": [
@@ -4250,7 +4266,8 @@
         "principle",
         "design-document",
         "decision",
-        "question"
+        "question",
+        "team"
       ],
       "views": [],
       "files": [
@@ -4391,7 +4408,8 @@
         "spec",
         "change-proposal",
         "archived-change",
-        "capability-spec"
+        "capability-spec",
+        "team"
       ],
       "views": [],
       "files": [

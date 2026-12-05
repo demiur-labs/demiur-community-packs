@@ -5,4 +5,4 @@ description: >-
   suppliers, and four teams. It holds no signed copy. No such organisation, system or team exists. It needs the contracts pack,
   and comes with it.
 needs: [contracts]
-kinds: [contract, supplier-assessment, supplier]
+kinds: [contract, supplier-assessment, supplier, team]
