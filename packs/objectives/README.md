@@ -85,7 +85,7 @@ no key result and no health:
   its card and its row, and the space's agenda lists it. Once reached or missed, it has its outcome.
 - **A key result** names its objective, and has a unit, a baseline, a target and how it is measured. While it is being measured,
   it has a current value, and its file has changed within the last two months: a key result nobody has measured for longer is not
-  ready.
+  ready, reads overdue on its page, its card and its row, and the space's agenda lists it.
 
 The two months are the kind's, and an organisation that reviews more or less often changes them in its own copy of the kind, as
 How progress is read says.
@@ -109,5 +109,6 @@ How progress is read says.
 - It works out no progress and no health: the key results hold the numbers a person wrote, and the objective's owner says how it
   goes. The skill says how far each key result has gone beside how much of its period has passed, as arithmetic.
 - It keeps no measure that has no objective, such as a figure watched every month with no period: a key result always names one.
-- It tells nobody that a review is due: the board and the timeline show each day, and the skill lists those that have passed.
+- It sends nobody a reminder that a review is due: a record past its day reads overdue and the space's agenda lists it, the board
+  and the timeline show each day, and the skill lists those that have passed.
 - It says what is filled, what is linked and what is missing, never that an objective will be reached or that a team did well.

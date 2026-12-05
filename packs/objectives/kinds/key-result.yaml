@@ -33,8 +33,9 @@ properties:
     type: string
     title: Status
     description: >-
-      Being measured while its objective is agreed, reached or missed once the objective's day has come and its last value is in,
-      dropped where it no longer shows what the objective is after, and its objective says why.
+      Being measured from the day it is written, while its objective is proposed or agreed, reached or missed once the
+      objective's day has come and its last value is in, dropped where it no longer shows what the objective is after, and its
+      objective says why.
     oneOf:
       - { const: measuring, title: Being measured }
       - { const: reached, title: Reached }
