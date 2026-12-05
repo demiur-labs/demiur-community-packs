@@ -22,7 +22,7 @@ stateDiagram-v2
   open --> mitigated: it hurts less
   mitigated --> resolved
   open --> resolved
-  resolved --> closed: what was asked is followed up
+  resolved --> closed: its post-mortem is published, or none is needed
 ```
 
 A status is what a person sets: the drawing shows the usual way, and nothing moves an incident by itself. [How an incident is

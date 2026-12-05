@@ -121,8 +121,8 @@ is late does.
 ## What it does not do
 
 - It reads no alert, no monitor and no log: an incident is what someone recorded, and what nobody recorded is not there.
-- It calls nobody, pages nobody and tells nobody that a day is near: a timeline shows each day beside today's, and the skill
-  lists those that have passed.
+- It calls nobody, pages nobody and sends nobody a reminder that a day is near: a record past its day reads overdue and the
+  space's agenda lists it, a timeline shows each day beside today's, and the skill lists those that have passed.
 - It runs no runbook and makes no change: each is a page a person follows. It holds no password, no key and no token, and says
   where each is kept.
 - It is no place to say who is to blame: a post-mortem looks for what made an incident possible in how things work.
