@@ -20,8 +20,8 @@ Made up for the operations-example pack: no such organisation, system or team ex
 
 ## Summary
 
-- For fifteen hours, about 1 payment in 6 failed, as the payment provider answered late and the shop gave up too soon. The shop
-  now waits longer, and will ask a second time before it shows an error.
+- For about seventy minutes, 1 payment in 6 failed, then 1 in 40 until the next morning, as the payment provider answered late
+  and the shop gave up too soon. The shop now waits longer, and will ask a second time before it shows an error.
 
 ## Impact
 

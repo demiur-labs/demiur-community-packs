@@ -42,8 +42,9 @@ Made up for the operations-example pack: no such organisation, system or team ex
 
 ## What helped, what got in the way
 
-- Helped: Grow a disk was tried in September, and its steps were right.
-- Got in the way: the step that checks the new size waits ten minutes, which the runbook does not say.
+- Helped: Grow a disk was followed as written, and its steps were right.
+- Got in the way: its second step waits up to ten minutes, and nothing showed meanwhile whether the database had seen the new
+  size.
 
 ## Actions
 
