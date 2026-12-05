@@ -36,7 +36,7 @@ kind gives the field: "Done when", not `acceptance`. Then what you could not tel
 path you could not follow.
 
 A file that is there says nothing of what it proves. Say that you checked that each file exists, and that you did not read or run
-it, unless someone asked you to.
+it: this skill runs nothing.
 
 Say what is listed, what is linked and what is missing. Never say that a requirement is met, that a milestone is reached, or
 that the code keeps a principle.

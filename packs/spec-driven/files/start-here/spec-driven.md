@@ -20,9 +20,9 @@ the team works, and delete it once it has served.
 stateDiagram-v2
   direction LR
   [*] --> proposed
-  proposed --> planned: it has a milestone
+  proposed --> planned: the team agrees to build it
   planned --> doing
-  doing --> done: what proves it passes
+  doing --> done: what proves it is listed
   proposed --> dropped
   planned --> dropped
 ```
