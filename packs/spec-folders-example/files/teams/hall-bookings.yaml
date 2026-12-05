@@ -1,4 +1,4 @@
 # Made up for the spec-folders-example pack: no such organisation, product or team exists.
-name: Bookings
-email: bookings@example.com
-channel: "#bookings"
+name: Hall bookings
+email: hall-bookings@example.com
+channel: "#hall-bookings"
