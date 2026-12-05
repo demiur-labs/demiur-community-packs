@@ -44,7 +44,7 @@ x-studio:
     - filled: outcome
       when: { status: [done, stopped] }
   views:
-    - { type: board, group: status, card: [sponsor, health] }
+    - { type: board, group: status, since: true, card: [sponsor, health] }
     - type: table
 type: object
 required: [title, status]

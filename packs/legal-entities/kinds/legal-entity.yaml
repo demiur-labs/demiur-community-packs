@@ -23,7 +23,7 @@ x-studio:
     - fresh: P12M
       when: { status: [active] }
   views:
-    - { type: board, group: status, card: [registered_in, owner] }
+    - { type: board, group: status, since: true, card: [registered_in, owner] }
     - type: table
 type: object
 required: [name]

@@ -21,7 +21,7 @@ x-studio:
     - fresh: P2M
       when: { status: [measuring] }
   views:
-    - { type: board, group: status, card: [objective, current, target] }
+    - { type: board, group: status, since: true, card: [objective, current, target] }
     - type: table
 type: object
 required: [title, status]

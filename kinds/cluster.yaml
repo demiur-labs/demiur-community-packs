@@ -13,7 +13,7 @@ x-studio:
     - filled: type
     - filled: owner
   views:
-    - { type: board, group: status, card: [type, owner] }
+    - { type: board, group: status, since: true, card: [type, owner] }
     - { type: graph, edges: [control_plane, workers] }
     - type: table
 type: object
