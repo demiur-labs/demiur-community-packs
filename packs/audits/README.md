@@ -110,7 +110,7 @@ observation needs no cause.
   no clause of a standard, a law or a scheme, and its grades are words an organisation may change.
 - It works out no grade, and judges nothing: a finding takes the grade its report gives, and a person sets each status.
 - It names nobody who closes a finding or leaves one as it is: How a finding is answered is the organisation's to write.
-- It tells nobody that a finding or an attestation is due: the timelines show each day beside today's, and the skill lists those
-  that have passed or come near.
+- It sends nobody a reminder that a finding or an attestation is due: one past its day reads overdue and the space's agenda lists
+  it, the timelines show each day beside today's, and the skill lists those that have passed or come near.
 - It says what is filled, what is linked and what is missing, never that an audit was passed or that the organisation holds to
   what it is audited against.

@@ -20,7 +20,7 @@ not for a space a team keeps: its records would sit among the team's own.
 - **Eight findings** of the audits held, of each of the four grades: two open, one of them past its day and one with no team and
   no day; three answered, one of them with no action yet; two closed; and one left as is.
 - **Three attestations:** a label and a mark held, each with the day it expires, and a label sought.
-- **Five actions** the findings ask of a team, two done, two under way and one open; **a decision** that leaves a finding as it
+- **Five actions** the findings ask of a team, two done, two doing and one open; **a decision** that leaves a finding as it
   is; and **a risk** a finding bears on.
 - **Five teams,** Cellar, Quality, Packing, Milk intake and Directors, and **three suppliers:** the farm the dairy audits, and the
   two offices that give its label and its mark.
