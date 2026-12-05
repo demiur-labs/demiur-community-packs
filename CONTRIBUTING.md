@@ -41,7 +41,9 @@ gives it, so that one idea has one name:
   overdue, and the space's agenda lists it.
 - Readiness asks a record only what its status needs. A `filled` or a `written` that a planned, ended or retired record cannot
   meet takes a `when` as well: `- filled: quorum` and `when: { status: [held, approved] }`.
-- `replaces` is on the new record, and names the record it replaces. The old record's page lists what replaces it.
+- `replaces` is on the new record, and names the record it replaces: one link where a record takes the place of one alone, as a
+  contract or a design document does, and a list where a merge may make one take the place of several, as a team, a decision or
+  a delegation may. The old record's page lists what replaces it.
 - A choice's `const` is what a record, a view's filter and a skill keep: lowercase words joined by hyphens, as `in-force`. Its
   `title` is what a person reads: the same words, the first capitalised, as `In force`. A field whose values are codes already
   read as words, as sizes `S`, `M` and `L`, keeps its `enum`.

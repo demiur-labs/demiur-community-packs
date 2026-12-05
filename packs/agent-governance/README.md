@@ -56,8 +56,8 @@ The agent incidents still open, contained or corrected, by status:
 ## Where it comes from
 
 The fields of the register, the five levels of autonomy, the four classes of risk and the steps of an agent's life are those of
-Demiur's own referential for the governance of AI, which is written in French and kept elsewhere. The pack carries their
-structure, in English. It carries none of the referential's text: the tables that say what each class asks arrive empty, for
+Demiur's own framework for the governance of AI, which is written in French and kept elsewhere. The pack carries their
+structure, in English. It carries none of the framework's text: the tables that say what each class asks arrive empty, for
 the organisation to fill in.
 
 ## Beside other packs
