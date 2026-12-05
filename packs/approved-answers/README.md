@@ -98,5 +98,6 @@ it: it says what was agreed, and the skill that answers a questionnaire keeps to
 - It sends nothing: a questionnaire is answered and sent by a person, outside the space.
 - It names no approver: whoever approves the proposal that changes an answer agrees to it, as the space's own rules of approval
   say.
-- It tells nobody that a review is late: the timeline shows each date beside today's, and the skill lists those that have passed.
+- It sends nobody a reminder that a review is late: an answer past its next review reads overdue and the space's agenda lists it,
+  the timeline shows each date beside today's, and the skill lists those that have passed.
 - It says what is filled, what is linked and what is missing, never that an answer is true.
