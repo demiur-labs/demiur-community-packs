@@ -26,8 +26,8 @@ for good. The maintainer says which rule was broken, unless saying so would harm
 ## Reporting
 
 This repository has no private address. Report a comment, an issue or an account with GitHub's "Report content": the report goes
-to GitHub, which acts on its own terms. The maintainer reads every issue that mentions conduct, but an issue is public: write there
-nothing that should stay private.
+to GitHub, which acts on its own terms. The maintainer reads every issue that mentions conduct, but an issue is public: write
+there nothing that should stay private.
 
 ## Where it applies
 

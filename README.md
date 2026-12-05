@@ -54,10 +54,10 @@ CONTRIBUTING.md      # how to propose a kind or a pack, and how it is read
 AGENTS.md            # the same, for a coding agent that works here
 ```
 
-A pack may bring one agent plugin, in `plugins/<name>/`, named as its `plugin.json` names it: its manifest, files at its top such as
-a README, and its skills. The Studio checks it as it checks any plugin, offers the pack only where it has no error, and lists each
-script, command and address its skills hold for a person to read before it comes to a space. It never holds an `mcp.json`, nor any
-other folder, where a client would keep hooks it runs by itself.
+A pack may bring one agent plugin, in `plugins/<name>/`, named as its `plugin.json` names it: its manifest, files at its top such
+as a README, and its skills. The Studio checks it as it checks any plugin, offers the pack only where it has no error, and lists
+each script, command and address its skills hold for a person to read before it comes to a space. It never holds an `mcp.json`,
+nor any other folder, where a client would keep hooks it runs by itself.
 
 A pack says, under `area:`, which area of work it is for: `product`, `architecture`, `operations` or `governance`. The Studio
 shows the packs of a library by area, in that order, and names each area in the languages it speaks. A pack with no area, or with
@@ -157,9 +157,9 @@ any pack may name it. A kind of a pack's own folder comes with that pack alone: 
   of a standard or of a law, nor a summary of one: a pack made for a standard gives the registers that standard asks for, empty.
   Where an official source allows its text to be reused, that text is imported on a team's request, with its source, the date it
   was read and its licence.
-- **Anything a forge or a machine runs.** A pack holds text files only, at paths the Studio writes: no workflow of a forge, no file
-  marked to be run, no link, nothing under a hidden folder, no `mcp.json`. What a pack calls a workflow is a procedure written as a
-  page, a status drawn as a board, and skills, never a file a forge runs.
+- **Anything a forge or a machine runs.** A pack holds text files only, at paths the Studio writes: no workflow of a forge, no
+  file marked to be run, no link, nothing under a hidden folder, no `mcp.json`. What a pack calls a workflow is a procedure
+  written as a page, a status drawn as a board, and skills, never a file a forge runs.
 - **Anything real about a person or a system.** Example records are fictional, and say so. No personal data, no secret, even one
   made up to look real, and hosts in `example.com`.
 - **A promise.** No word of a pack says "conformant", "certified" or "compliant". A pack says what is filled, what is linked and
