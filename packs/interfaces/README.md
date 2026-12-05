@@ -12,7 +12,8 @@ who it reaches.
 ## What it adds
 
 - **Kinds of its own:** Interface, drawn as a board by status and as a graph with the descriptions it links; Consumer, drawn as
-  a board by status, and by interface in the view Who uses what; and Waiver, drawn on a timeline.
+  a board by status, and by interface in the view Who uses what; and Waiver, drawn on a timeline. A waiver starts in force; past
+  the day it expires it reads overdue, and the space's agenda lists it, until a person sets it to ended.
 - **A kind it shares:** the Team that owns an interface, and that is told before one changes.
 - **Views:** on the space's home, the interfaces by status and who uses what; in the library alone, the interfaces on their
   way out.

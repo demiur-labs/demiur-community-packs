@@ -1,5 +1,6 @@
 # Made up for the interfaces-example pack: no such organisation, system or team exists.
 title: Two error forms
+status: in-force
 interface: ../catalogue/tracking-api.yaml
 rule: Errors have one form
 reason: >-

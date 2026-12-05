@@ -27,6 +27,7 @@ who asked, who agreed, and when, is the history of that page.
 - [ ] Where someone cannot follow a policy for a time, record an exception: which policy, for whom, why, and until when.
 - [ ] Propose it. An exception with no date is a change to the policy: change the page.
 - [ ] Before the date, follow the policy again, or ask again.
+- [ ] Once it is over, set its status to "ended". Its record stays, to say what was agreed, and reads overdue no more.
 
 ## The end of a policy
 

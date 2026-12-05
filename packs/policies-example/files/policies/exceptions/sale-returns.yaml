@@ -1,5 +1,6 @@
 # Made up for the policies-example pack: no such organisation, team or person exists.
 title: Sale returns
+status: in-force
 policy: ../returns.md
 for_whom: Orders of the November sale
 reason: >-

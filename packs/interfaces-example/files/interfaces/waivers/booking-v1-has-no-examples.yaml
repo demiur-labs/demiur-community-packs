@@ -1,5 +1,6 @@
 # Made up for the interfaces-example pack: no such organisation, system or team exists.
 title: v1 keeps no examples
+status: in-force
 interface: ../catalogue/booking-api-v1.yaml
 rule: Every operation has an example
 reason: >-
