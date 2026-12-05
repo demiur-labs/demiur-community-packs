@@ -35,7 +35,7 @@ expects, and they win over this page. This skill reads those files; it changes n
 
 ## What to say
 
-One short list a question, each item a title, its file, and the date or what it misses, in the title its kind gives the field:
+One short list per question, each item a title, its file, and the date or what it misses, in the title its kind gives the field:
 "Ends on", not `ends_on`. Give beside each delegation the group or team that gave it, as the one to ask. Then what you could not
 tell: a file that does not read as its kind, a date that does not read as one, a space with no meetings to read.
 

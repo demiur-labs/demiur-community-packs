@@ -31,7 +31,7 @@ expects, and they win over this page. This skill reads those files; it changes n
 
 ## What to say
 
-One short list a question, each item a requirement's or a principle's title, its file, and what it misses, in the title its
+One short list per question, each item a requirement's or a principle's title, its file, and what it misses, in the title its
 kind gives the field: "Done when", not `acceptance`. Then what you could not tell: a page that does not read as its kind, or a
 path you could not follow.
 

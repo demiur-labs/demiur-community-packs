@@ -32,7 +32,7 @@ expects, and they win over this page. This skill reads those files; it changes n
 
 ## What to say
 
-One short list a question, each item a record's title, its file, and the date or what it misses, in the title its kind gives the
+One short list per question, each item a record's title, its file, and the date or what it misses, in the title its kind gives the
 field: "Next review", not `next_review`. Give each answer's owner beside it, as the team to ask, and each questionnaire's owner
 and who asked. Then what you could not tell: a page that does not read as its kind, or a date that does not read as one.
 

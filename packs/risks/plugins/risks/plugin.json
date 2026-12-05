@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "risks",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Skills for a space that keeps a register of risks: write up a risk, and say what the register leaves open.",
   "license": "Apache-2.0"
 }

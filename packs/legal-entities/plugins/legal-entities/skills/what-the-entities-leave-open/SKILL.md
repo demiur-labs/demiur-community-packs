@@ -30,7 +30,7 @@ files; it changes nothing.
 
 ## What to say
 
-One short list a question, each item a record's title or name, its file, and the date or what it misses, in the title its kind
+One short list per question, each item a record's title or name, its file, and the date or what it misses, in the title its kind
 gives the field: "Due by", not `due_by`. Give each filing's entity and owner beside it, as the team to ask. Then the filings to
 file, by day, the nearest first. Then what you could not tell: a file that does not read as its kind, a date that does not read
 as one, a page of what each entity files still empty.

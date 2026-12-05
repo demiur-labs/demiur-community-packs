@@ -27,8 +27,8 @@ use it too, for its filings alone.
 - **A page to start with:** Start with the legal entities, at `start-here/legal-entities.md`. It holds the steps of What to do
   first, below, as a checklist with links, and how an entity lives, drawn as a diagram.
 - **An agent plugin, `legal-entities`:** two skills a coding agent of the organisation may follow. The Studio runs neither.
-  - Write up a filing records one filing to file from a person's words, or proposes the next of those already filed, with the
-    days the person or the page gives.
+  - Write up a filing records one filing to file from a person's words, or proposes the next of those already filed and writes
+    those the person agrees to, with the days the person or the page gives.
   - What the entities leave open lists filings past their day or due soon, entities with no filing or not read for a year,
     entities being closed with filings to file, and links that lead nowhere. It changes nothing.
 

@@ -38,7 +38,7 @@ files; it changes nothing.
 
 ## What to say
 
-One short list a question, each item a record's title, its file, and the date or what it misses, in the title its kind gives the
+One short list per question, each item a record's title, its file, and the date or what it misses, in the title its kind gives the
 field: "Close by", not `close_by`. Give each finding's grade and owner beside it, as the team to ask. Then the open findings by
 grade, major first, and in each grade by the day they are to be closed by. Then what you could not tell: a file that does not
 read as its kind, a date that does not read as one, a page of how findings are answered still empty.

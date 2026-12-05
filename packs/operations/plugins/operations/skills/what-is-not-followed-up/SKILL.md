@@ -47,7 +47,7 @@ the space expects, and they win over this page. This skill reads those files; it
 
 ## What to say
 
-One short list a question, each item a record's title, its file, and the date or what it misses, in the title its kind gives the
+One short list per question, each item a record's title, its file, and the date or what it misses, in the title its kind gives the
 field: "To publish by", not `due_on`. Give each record's owner beside it, as the team to ask. Then what you could not tell: a page
 that does not read as its kind, or a date that does not read as one.
 

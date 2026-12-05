@@ -31,7 +31,7 @@ page. This skill reads those files; it changes nothing.
 
 ## What to say
 
-One short list a question, each item a risk's title, its file, its score, and the date or what it misses, in the title its kind
+One short list per question, each item a risk's title, its file, its score, and the date or what it misses, in the title its kind
 gives the field: "Due", not `due`. Give each risk's owner beside it, as the team to ask. Then the risks of the highest band the
 page of scales names, by score, highest first. Then what you could not tell: a file that does not read as its kind, a date that
 does not read as one, a page of scales or of how much risk is taken still empty.

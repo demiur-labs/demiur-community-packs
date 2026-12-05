@@ -1,6 +1,6 @@
 ---
 name: catalogue-an-interface
-description: Drafts the record of an interface in the space's catalogue from the description the space holds of it, an API, events or a data model. Use when someone asks to add an interface to the catalogue, or to catalogue the descriptions no record names yet.
+description: Drafts the record of an interface in the space's catalogue from the description the space holds of it, an API, events or a data model, or one record for each description no record links yet, asking which first where there are more than five. Use when someone asks to add an interface to the catalogue, or to catalogue the descriptions no record names yet.
 ---
 
 # Catalogue an interface

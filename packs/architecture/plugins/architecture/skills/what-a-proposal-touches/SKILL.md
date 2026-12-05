@@ -11,7 +11,8 @@ nothing.
 
 ## Steps
 
-1. List the files the proposal changes, against the branch it would join:
+1. List the files the proposal changes, against the branch it would join. The command below names `main`: where the proposal
+   joins another branch, as a pull request into `develop` does, name that one instead.
 
    ```bash
    git diff --name-only main...HEAD

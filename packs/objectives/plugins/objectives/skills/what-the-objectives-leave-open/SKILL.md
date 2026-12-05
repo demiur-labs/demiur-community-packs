@@ -33,7 +33,7 @@ files; it changes nothing.
 
 ## What to say
 
-One short list a question, each item a record's title, its file, and the date or what it misses, in the title its kind gives the
+One short list per question, each item a record's title, its file, and the date or what it misses, in the title its kind gives the
 field: "Reach by", not `reach_by`. Give each objective's owner beside it, as the team to ask. Then each objective agreed, with its
 health, and under it each key result with its two shares and its last measure, as "about half the way, two thirds of the
 period, measured on 2027-02-01". Then what you could not tell: a file that does not read as its kind, a number or a date that

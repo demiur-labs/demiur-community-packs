@@ -1,6 +1,6 @@
 ---
 name: write-up-a-filing
-description: Records one filing an entity of the group owes, from what a person says, or the next of a filing already filed, with the status "to file". Use when someone asks to record, add or plan a filing, a return or the accounts of an entity, or the next year's filings.
+description: Records a filing an entity of the group owes, from what a person says, or the next of each filing already filed that the person agrees to, each with the status "to file". Use when someone asks to record, add or plan a filing, a return or the accounts of an entity, or the next year's filings.
 ---
 
 # Write up a filing
