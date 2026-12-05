@@ -58,10 +58,10 @@ properties:
   audience:
     type: string
     title: Audience
-    description: Internal for the organisation alone, partner for those it has an agreement with, public for anyone.
+    description: Internal for the organisation alone, partners for those it has an agreement with, public for anyone.
     oneOf:
       - { const: internal, title: Internal }
-      - { const: partner, title: Partner }
+      - { const: partners, title: Partners }
       - { const: public, title: Public }
   status:
     type: string
