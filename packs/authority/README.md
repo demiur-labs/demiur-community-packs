@@ -62,11 +62,12 @@ The delegations not ready: the first delegation, one past its end, and one that 
 
 1. Record each group that decides as a team of the space, where it is not one yet: the board, each committee, each steering
    group.
-2. Rename the first mandate to the group at the top, such as the board, name that group, and fill in its six parts with it. Add a
-   mandate for each group that answers to it.
-3. Rename the first delegation to an authority a team holds here, from where the organisation writes it today, and say who gave
+2. Rename the first mandate to the group at the top, such as the board, name that group under Group, and fill in its six parts
+   with it.
+3. Add a mandate for each group that answers to it, and name the first one under Answers to.
+4. Rename the first delegation to an authority a team holds here, from where the organisation writes it today, and say who gave
    it, up to how much and until when: its page lists what it still lacks to be ready.
-4. Read How an authority is given and withdrawn with the group at the top, and change it to how the organisation works.
+5. Read How an authority is given and withdrawn with the group at the top, and change it to how the organisation works.
 
 ## What makes a mandate or a delegation ready
 
@@ -105,6 +106,7 @@ A space that wants the Studio to say it adds, under `x-studio.ready` in its own 
   standard or of a founding document, and no list of the matters a board must keep.
 - It checks no signature, no payment and no vote: a delegation says what was given, never what was done with it.
 - It adds no amounts and knows no currency: Up to is a number as a person wrote it.
-- It tells nobody that a delegation ends: the timeline shows each end beside today, and the skill lists those that have passed.
+- It sends nobody a reminder that a delegation ends: one in force past its end reads overdue and the space's agenda lists it, the
+  timeline shows each end beside today, and the skill lists those that have passed.
 - It says what is filled, what is linked and what is missing, never that an authority binds the organisation or that a decision
   was taken within one.

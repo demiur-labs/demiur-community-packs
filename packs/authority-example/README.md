@@ -23,7 +23,7 @@ what. It is not for a space an organisation keeps: its records would sit among i
   draft, one was withdrawn and one has ended.
 - **Seven decisions:** those that gave the delegations and adopted the mandates, one still proposed, one that took a delegation
   back, and one taken by a team that holds no authority the files record.
-- **Ten teams,** each group of a mandate, and the teams that hold the delegations or took a decision.
+- **Nine teams,** each group of a mandate, and the teams that hold the delegations or took a decision.
 
 Each record says that it is made up: a YAML record on its first line, a page under its title. The people of each group are named
 by their role. The first mandate, the first delegation and the page How an authority is given and withdrawn stay as the
