@@ -67,7 +67,8 @@ The example is made up: no such organisation, team, objective or project exists.
 - `status` is `proposed`: whoever the page names decides, and a decision says so.
 - `budget`, `health`, `starts_on`, `finish_by`, `next_review`, `decisions` and `outcome` are left out: they come once it is
   approved. Where the person gives what it would cost, write it in What it takes.
-- A part the person said nothing of keeps its line in italics, for a person to write.
+- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these four, unless the space
+  changed them. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.
 
 ## What not to do
 
