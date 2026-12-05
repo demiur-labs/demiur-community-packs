@@ -12,7 +12,7 @@ leaves: Activities in order, and features under each with a priority and a size
 
 # Story map
 
-Give it a day, a length and who leads it once it is planned. Write its minutes here once it is held.
+Give it a day, a length and who leads it, then set it to planned. Write its minutes here once it is held.
 
 ## Who took part
 
