@@ -1,6 +1,8 @@
 # Demiur community packs
 
-The library of kinds and packs that Demiur Studio offers to a space.
+The library of kinds and packs that Demiur Studio offers to a space. Demiur Studio opens a Git repository, which it calls a
+space, as pages, tables and diagrams that people read and change, and writes each change as a commit. The Studio is not public
+yet, and no deployment of it reads this library yet: [Where it is read](#where-it-is-read) says what does.
 
 - A **kind** is a sort of record a team keeps as files: a risk, a decision, a component. It is one file of [`kinds/`](kinds/).
 - A **pack** is kinds a space takes together, with the views it saves of them and the files it starts with: a product, an
