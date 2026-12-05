@@ -1715,15 +1715,15 @@
         },
         {
           "name": "capability-specs",
-          "text": "title: Capability specs\nkind: capability-spec\nview: { type: table }\nhome: true\nrank: c\n"
+          "text": "title: Capability specs\nkind: capability-spec\nview: { type: table }\n"
         },
         {
           "name": "change-proposals",
-          "text": "title: Change proposals\nkind: change-proposal\nview: { type: table }\nhome: true\nrank: b\n"
+          "text": "title: Change proposals\nkind: change-proposal\nview: { type: table }\nhome: true\nrank: n\n"
         },
         {
           "name": "specs-by-status",
-          "text": "title: Specs by status\nkind: spec\nview: { type: board, group: status, since: true, card: [owner] }\nhome: true\nrank: a\n"
+          "text": "title: Specs by status\nkind: spec\nview: { type: board, group: status, since: true, card: [owner] }\nhome: true\nrank: g\n"
         }
       ],
       "files": [
