@@ -31,8 +31,11 @@ x-studio:
     - filled: group
     - filled: held_on
     - filled: quorum
+      when: { status: [held, approved] }
     - written: Who took part
+      when: { status: [held, approved] }
     - written: What was decided
+      when: { status: [held, approved] }
   views:
     - { type: board, group: status, since: true, card: [group, held_on] }
     - type: table

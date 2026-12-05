@@ -13,7 +13,8 @@ without reading every meeting.
 ## What it adds
 
 - **Kinds it shares, made for it:** Meeting, a page drawn as a board by status. A meeting added by its name starts as planned,
-  unless another status is chosen with the name; its quorum starts empty, and the meeting is not ready without it.
+  unless another status is chosen with the name; its quorum starts empty, and once it is held the meeting is not ready without
+  it.
 - **Kinds it shares:** the Decision a meeting takes, which starts as proposed, and the Action it asks of a team, which starts as
   open, with the Team each group is.
 - **Views, each on the space's home:** the meetings by date, on a timeline, and the minutes still to approve, by group.
@@ -57,9 +58,10 @@ or without minutes to approve:
 
 Minutes are worth their parts: the same six headings each time, from who took part to the next meeting. The kind lists them, and a
 record added by its name starts with them below its properties, each with a line in italics that says what it holds, for a person
-to replace. Changing the parts of the kind changes the meetings added after, never minutes already written. Minutes are ready only
-once Who took part and What was decided are written, as well as the group, the day and the quorum. A part that holds nothing but
-its hint is not written: where a meeting decided nothing, its minutes say so there.
+to replace. Changing the parts of the kind changes the meetings added after, never minutes already written. A meeting needs its
+group and its day to be ready. Once it is held, its minutes are ready only once Who took part and What was decided are written,
+and the quorum is said. A part that holds nothing but its hint is not written: where a meeting decided nothing, its minutes say
+so there.
 
 ## Beside other packs
 
