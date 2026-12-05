@@ -1,6 +1,6 @@
 ---
 name: implement-a-requirement
-description: Builds one requirement of the space from its page, what makes it done, the design and decisions it rests on and the principles in force, in a change of its own, and lists the files that prove it. Use when someone asks to implement, build or continue a requirement.
+description: Builds one requirement of the space from its page, what makes it done, the design and decisions it rests on and the principles in force, in a change of its own on a branch, runs the project's own checks and those the principles name, and lists the files that prove it. Use when someone asks to implement, build or continue a requirement.
 ---
 
 # Implement a requirement
@@ -23,6 +23,7 @@ Work on one requirement at a time, and leave the project as its own checks found
    change's to fix.
 4. Stop, and say what is missing, where any of these holds. A person completes the requirement first.
    - Its status is `proposed` or `dropped`: nobody has agreed to build it.
+   - Its status is `done`: a person has set it so. Where it must change, a person sets it back, or writes a new requirement.
    - It has no line under `acceptance`, or a line nobody could check.
    - A question it names has the status `open`.
    - The design document it names has a status other than `accepted`.

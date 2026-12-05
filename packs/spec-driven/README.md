@@ -27,8 +27,9 @@ for the work, whoever builds it, and whoever reviews it.
 - **An agent plugin, `spec-driven`:** three skills a coding agent of the team may follow. Draft the principles writes up to five
   principles, each proposed, from the rules the project already holds itself to: its own checks, its pages for contributors and
   its accepted decisions; it runs nothing. Implement a requirement reads the principles in force and the design the requirement
-  names, builds it in a change of its own, test first, runs the checks the principles name, lists the files that prove it, and
-  leaves it doing for a person to set done. What is not proven lists the requirements that say done with nothing that proves
+  names, builds it on a branch of its own, test first, runs the project's own checks before and after and the checks the
+  principles name, records as proposed the decisions the work meets, lists the files that prove it, and leaves it doing for a
+  person to set done. What is not proven lists the requirements that say done with nothing that proves
   them, those waiting on a design, and the principles in force that nothing checks, and changes nothing. The Studio runs none of
   them.
 

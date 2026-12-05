@@ -46,7 +46,9 @@ properties:
   status:
     type: string
     title: Status
-    description: Proposed until the team agrees to build it, then planned, doing, and done once what proves it is listed.
+    description: >-
+      Proposed until the team agrees to build it, then planned, doing, and done once what proves it is listed. Dropped where the
+      team decides not to build it.
     oneOf:
       - { const: proposed, title: Proposed }
       - { const: planned, title: Planned }
