@@ -16,7 +16,7 @@ x-studio:
     - filled: roam
     - filled: owner
     - due: due
-      when: { roam: [owned, accepted] }
+      when: { roam: [owned, accepted, mitigated] }
   views:
     - { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner] }
     - { type: board, group: roam, card: [owner] }
