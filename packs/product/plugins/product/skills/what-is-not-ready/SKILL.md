@@ -18,6 +18,13 @@ Read each kind file first: what it says wins over this page, and a kind that say
 - `written: <part>`: the page has a heading of level 2 with that part's title, and something written under it before the next
   heading of level 1 or 2. The part's hint, as the kind writes it under `x-studio.parts`, and headings below level 2 are not
   something written.
+- `due: <field>`: the date in that field is today or later, or the field is empty. A date before today is overdue: say since
+  when. Ask for today's date where you do not have it.
+- `fresh: <time>`: the record's file changed within that time, as `P2M` for two months, counted from its last change in the
+  space's history. Where you cannot read that day, say so under what you could not tell.
+- `holds: <file>`: the record's folder holds a file of that name beside the record.
+- `when: { <field>: [<value>, …] }`, beside any of these: the expectation counts only for a record whose field holds one of those
+  values. Hold a record of another value to the others alone.
 
 ## Steps
 

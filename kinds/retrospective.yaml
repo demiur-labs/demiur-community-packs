@@ -27,8 +27,11 @@ x-studio:
     - filled: team
     - filled: held_on
     - atLeast: { field: actions, count: 1 }
+      when: { status: [held] }
     - written: What got in the way
+      when: { status: [held] }
     - written: What we try next
+      when: { status: [held] }
   views:
     - { type: timeline, start: held_on, card: [team, iteration, release] }
     - type: table
