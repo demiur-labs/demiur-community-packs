@@ -47,7 +47,7 @@ before the one this pack writes, still empty:
 
 ## What to do first
 
-1. Give each workshop a day, a length and who leads it, in How a scoping runs.
+1. Give each workshop a day, a length and who leads it, in its own properties, and set it to planned, as How a scoping runs says.
 2. Hold the first, on the vision, and write what it decided into the vision and its success criteria, as a draft.
 3. Propose the draft, and set the workshop's status to published once it is merged.
 

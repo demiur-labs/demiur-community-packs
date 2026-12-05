@@ -5,7 +5,8 @@ and delete it once it has served.
 
 ## What to do first
 
-- [ ] Give each workshop a day, a length and who leads it, in [How a scoping runs](../scoping/how-we-work/how-a-scoping-runs.md).
+- [ ] Give each workshop a day, a length and who leads it, in its own properties, and set it to planned, as [How a scoping
+      runs](../scoping/how-we-work/how-a-scoping-runs.md) says.
 - [ ] Hold the first, [on the vision](../scoping/workshops/vision.md), and write what it decided into the vision and its success
       criteria, as a draft.
 - [ ] Propose the draft, and set the workshop's status to published once it is merged.

@@ -12,7 +12,7 @@ leaves: Releases with dates, a horizon, a win and what to watch, and the first i
 
 # Roadmap
 
-Give it a day, a length and who leads it once it is planned. Write its minutes here once it is held.
+Give it a day, a length and who leads it, then set it to planned. Write its minutes here once it is held.
 
 ## Who took part
 

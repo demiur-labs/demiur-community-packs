@@ -12,7 +12,7 @@ leaves: A role for each part someone plays, with who holds it, and the rituals w
 
 # Roles
 
-Give it a day, a length and who leads it once it is planned. Write its minutes here once it is held.
+Give it a day, a length and who leads it, then set it to planned. Write its minutes here once it is held.
 
 ## Who took part
 
