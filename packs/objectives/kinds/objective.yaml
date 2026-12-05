@@ -25,7 +25,7 @@ x-studio:
     - filled: outcome
       when: { status: [reached, missed] }
   views:
-    - { type: board, group: status, card: [owner, reach_by] }
+    - { type: board, group: status, since: true, card: [owner, reach_by] }
     - type: table
 type: object
 required: [title, status]
