@@ -1,8 +1,9 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Agent incident
 description: >-
-  Something an agent did, or nearly did, that it should not have: what was stopped, who was told and what changed since. One
-  that was avoided is recorded too. Its page tells what happened, as facts.
+  Something an agent did, or nearly did, that it should not have: what was stopped, who was told and what changed since. One that
+  was avoided is recorded too. Its page tells what happened, as facts. Use it for what an agent did; where a system stopped or did
+  less, whatever the cause, that is an incident too.
 x-studio:
   plural: Agent incidents
   icon: alert

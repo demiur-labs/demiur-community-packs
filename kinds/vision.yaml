@@ -1,8 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Vision
 description: >-
-  What a product is for, for whom, and what it is not, with its manifesto as one sentence in four parts. One per product, drawn
-  as a canvas on its home.
+  What a product is for, for whom, and what it is not, with its manifesto as one sentence in four parts. One per product, drawn as
+  a canvas on its home. Use it before the personas and the story map, which follow from it.
 x-studio:
   plural: Visions
   icon: image

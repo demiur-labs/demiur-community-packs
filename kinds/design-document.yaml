@@ -4,7 +4,7 @@ description: >-
   A change to a system, written before it is built, for those who must agree to it: the problem, what is wanted and what is not,
   the options with what each costs, what the team would do, how it rolls out and back, and what is still open. Every design
   document has the same parts, so that a reviewer compares the options instead of looking for them. What it settles is then
-  recorded as a decision.
+  recorded as a decision. Use it for a change others must agree to before it is built; a choice already made is a decision.
 x-studio:
   plural: Design documents
   icon: document

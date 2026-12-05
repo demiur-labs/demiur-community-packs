@@ -1,7 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Question
 description: >-
-  Something the team does not know yet and needs to. Its page holds what is known; once answered, a decision may follow.
+  Something the team does not know yet and needs to. Its page holds what is known; once answered, a decision may follow. Use it
+  for what nobody can answer yet. A belief the team can test is an experiment, and an answer that settles something is a decision.
 x-studio:
   plural: Questions
   icon: document

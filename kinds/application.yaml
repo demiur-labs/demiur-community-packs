@@ -2,7 +2,8 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Application
 description: >-
   Software the organisation runs or uses, its own or bought as a service: who owns it, how much it matters, where it is in its
-  life, what it needs to work, and the servers and the clusters it runs on.
+  life, what it needs to work, and the servers and the clusters it runs on. Use it for each piece of software a team answers for,
+  and a server for each machine it runs on.
 x-studio:
   plural: Applications
   icon: box

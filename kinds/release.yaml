@@ -1,8 +1,9 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Release
 description: >-
-  What the product holds at a date, and why, with the win the team celebrates then. The releases are the lanes of a story map,
-  and a roadmap on a timeline.
+  What the product holds at a date, and why, with the win the team celebrates then. The releases are the lanes of a story map, and
+  a roadmap on a timeline. Use it for each date at which the product's people get something new; an iteration is a stretch of the
+  team's own work.
 x-studio:
   plural: Releases
   icon: flag

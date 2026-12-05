@@ -2,7 +2,7 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Risk
 description: >-
   What could go wrong, how likely and how bad, who watches it and what is done about it. Use it for a risk of a product, a team or
-  the whole organisation, and name it wherever it is carried.
+  the whole organisation, and name it wherever it is carried. What has already gone wrong is an incident.
 x-studio:
   plural: Risks
   icon: alert

@@ -1,6 +1,9 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Person
-description: Someone a record names, as a contact or an owner. Keep to what work needs, and nothing personal beyond it.
+description: >-
+  Someone a record names, as a contact or an owner. Keep to what work needs, and nothing personal beyond it. Use it where a record
+  names one person, as whom to call. Where a group answers for something, name a team; someone the product is made for, as the
+  team pictures them, is a persona.
 x-studio:
   plural: People
   icon: person

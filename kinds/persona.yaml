@@ -1,8 +1,9 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Persona
 description: >-
-  Someone the product is made for, as the team pictures them. Its page tells their day; its fields what they want, where they
-  meet the product and what gets in their way. Its sheet is one page to print or to show.
+  Someone the product is made for, as the team pictures them. Its page tells their day; its fields what they want, where they meet
+  the product and what gets in their way. Its sheet is one page to print or to show. Use it for each sort of people the product is
+  made for, never for one real person: someone a record names is a person.
 x-studio:
   plural: Personas
   icon: person

@@ -1,6 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Activity
-description: A step of what people do with the product, from left to right. The activities are the backbone of a story map.
+description: >-
+  A step of what people do with the product, from left to right. The activities are the backbone of a story map. Use it for each
+  step people take with the product, in the order they take it: the features sit under it.
 x-studio:
   plural: Activities
   icon: diagram

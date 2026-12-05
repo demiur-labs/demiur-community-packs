@@ -1,9 +1,10 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Retrospective
 description: >-
-  A team looking back together on a stretch of its work, such as an iteration or a release, to change how it works: what became
-  of what it tried last time, what it set out to do, what went well, what got in the way, and the few things it tries next, each
-  an action. Its page has the same parts every time, so that the next one starts from what the last one decided to try.
+  A team looking back together on a stretch of its work, such as an iteration or a release, to change how it works: what became of
+  what it tried last time, what it set out to do, what went well, what got in the way, and the few things it tries next, each an
+  action. Its page has the same parts every time, so that the next one starts from what the last one decided to try. Use it to
+  change how the team works; one thing that went wrong with what the organisation runs is an incident.
 x-studio:
   plural: Retrospectives
   icon: record

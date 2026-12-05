@@ -2,8 +2,9 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Meeting
 description: >-
   A meeting of a group that decides, such as a board, a committee or a steering group, as minutes anyone may read: when it met,
-  whether enough of its members took part to decide, what it decided and what it asked of whom. Its page has the same parts
-  each time, so that a decision is found again and the next meeting starts from what the last one asked.
+  whether enough of its members took part to decide, what it decided and what it asked of whom. Its page has the same parts each
+  time, so that a decision is found again and the next meeting starts from what the last one asked. Use it for each meeting of
+  such a group; what it decided are decisions, and what it asked are actions, each a record of its own.
 x-studio:
   plural: Meetings
   icon: calendar

@@ -3,7 +3,8 @@ title: Term
 description: >-
   A word or a phrase the organisation gives one meaning, as a page anyone who reads the space may read: what it means here, what
   it does not, the team that answers for that meaning, and the terms close to it. A page that uses the word may link the term, so
-  that its reader finds the meaning where the word is.
+  that its reader finds the meaning where the word is. Use it for a word people of the organisation read differently, or that a
+  newcomer would not know.
 x-studio:
   plural: Terms
   icon: book
