@@ -15,7 +15,7 @@ what each decides is written here afterwards, as a draft those it concerns revie
 - **Kinds of its own:** Workshop, a page drawn as a board by status and on a timeline, with three parts: who took part, what was
   decided and what is still open; Success criterion, scored from 1 to 10 now, in a year and in two; Role and Ritual; and Way of
   working, one record drawn as a canvas.
-- **Kinds it leans on:** Person, who leads a workshop and holds a role, and Team, which a person belongs to.
+- **Kinds it shares:** Person, who leads a workshop and holds a role, and Team, which a person belongs to.
 - **Views:** on the space's home, the workshops by status and the success criteria; in the library alone, the way of working.
 - **Records to fill in:** nine workshops in order, Vision, Roles, Personas, Story map, Architecture, Risks, Roadmap, Way of
   working and Backlog, each with its goal, who to invite, what to bring and what it must leave, and no day yet; and an empty way
@@ -56,6 +56,16 @@ before the one this pack writes, still empty:
 A workshop's page holds its minutes under the same three headings in every one: who took part, what was decided and what is still
 open. The kind lists them, and a workshop added by its name starts with them, each with a line in italics that says what it
 holds, for a person to replace. What a workshop decides is written in the records it is about: its minutes say which.
+
+## Beside other packs
+
+- **Product and Architecture:** it needs both, and adds them where the space does not hold them yet. What a workshop decides is
+  written in their records, as a draft its people propose: the vision, the personas, the story map, the releases, the risks and
+  the stories of the product, and the components and the environments of the architecture.
+- **Objectives:** the success criteria of a scoping say what a product aims for. An objective says what the organisation, or a
+  team, aims for in a period, and may name the product in its Why.
+- **Meetings:** a workshop and a ritual are the team's own. A meeting of the meetings pack is one of a group that decides for the
+  organisation, such as a board or a steering group, with a quorum and minutes to approve.
 
 ## What it does not do
 

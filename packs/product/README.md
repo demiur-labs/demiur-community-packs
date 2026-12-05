@@ -10,10 +10,10 @@ A team that decides what a product does next, and whoever needs to read why: the
 
 ## What it adds
 
-- **Kinds:** Vision, Persona, Activity, Feature, Story, Release, Iteration, Experiment and Retrospective, with Risk, Decision,
-  Question and the Action a retrospective gives, which belong to no pack, and the Team that owns a record. A feature added by its
-  name starts as an idea, a story as a draft, an experiment and a retrospective as planned, and a question and an action as
-  open, unless another status is chosen with the name.
+- **Kinds it shares, made for it:** Vision, Persona, Activity, Feature, Story, Release, Iteration, Experiment and Retrospective.
+- **Kinds it shares:** Risk, Decision and Question, the Action a retrospective gives, and the Team that owns a record. A feature
+  added by its name starts as an idea, a story as a draft, an experiment and a retrospective as planned, and a question and an
+  action as open, unless another status is chosen with the name.
 - **Views:** on the space's home, the story map of features by activity and release, and the vision as a canvas; in the library
   alone, the releases on a roadmap with their features under them and the iterations behind, the matrix of risks, the experiments
   planned or running on a timeline, and the questions still open.
@@ -81,6 +81,19 @@ Each kind lists its parts, and a record added by its name starts with them below
 says what it holds, for a person to replace. Changing the parts of a kind changes the pages added after, never one already
 written. An experiment is ready only once What we believe and What we do on each result are written; a retrospective that is
 held, once What got in the way and What we try next are. A part that holds nothing but its hint is not written.
+
+## Beside other packs
+
+- **Scoping:** it needs this pack. Its workshops write into the product's records, each as a draft: the vision and its success
+  criteria, the personas, the story map, the releases and the first iterations, the risks, and the stories of the first
+  iteration.
+- **Spec-driven:** a story says what one persona wants of a feature; a requirement says what must be true of the product, and
+  what proves it. A release is what the product holds at a date; a milestone is a step reached once what it brings holds. A space
+  may hold both packs: they share Decision and Question, and neither names a kind of the other.
+- **Risks:** it brings the same Risk, kept in the same folder, and the same Decision and Action. A risk a release lists sits in
+  the same register, and the risks pack's matrix draws it, as the product's view Risks does.
+- **Objectives:** the vision says what the product is for. An objective says what the organisation, or a team, aims for in a
+  period, and may name the product in its Why.
 
 ## What it does not do
 

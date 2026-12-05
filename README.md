@@ -11,30 +11,31 @@ yet, and Demiur's own deployment of it is the one that reads this library: [Wher
 Adding a kind or a pack to a space copies its files there, as one commit on a draft. From then on they are the space's own: they
 change there, and nothing here reaches them again. A pack is a starting point, not a subscription.
 
-The packs here are drafts: no team other than their author has used one yet.
+The packs here are drafts: no team other than their author has used one yet. They are listed as the Studio shows them: by area,
+product, architecture, operations and governance, then by id.
 
 | Pack                                            | What it gives a space                                                                                                                  |
 | ----------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
 | [`product`](packs/product/)                     | A product kept as files: a vision, personas, a story map, stories, releases, experiments, retrospectives, risks, decisions, questions  |
-| [`architecture`](packs/architecture/)           | The components of a system, drawn as a graph on the space's home, the qualities it must keep, and the designs and decisions behind it  |
-| [`spec-driven`](packs/spec-driven/)             | What a product must do, for people and coding agents: requirements, what proves each, milestones, principles, designs, decisions       |
-| [`agent-governance`](packs/agent-governance/)   | The register of the AI agents an organisation runs: who answers for each, how far it acts alone, its guardrails, incidents and reviews |
-| [`interfaces`](packs/interfaces/)               | The APIs, events and data models a space describes: who owns each, who uses it, where it is in its life and what replaces it           |
-| [`policies`](packs/policies/)                   | The rules people follow, as pages anyone may propose a change to: who answers for each, whether it is in force, when it is reviewed    |
-| [`contracts`](packs/contracts/)                 | What the organisation signed, as pages: with whom, who answers for each, the date to decide by, and its suppliers' assessments         |
-| [`inventory`](packs/inventory/)                 | What the organisation runs: its applications, what each depends on, its servers, clusters, domains and certificates, and who owns each |
-| [`service-catalogue`](packs/service-catalogue/) | The services the organisation offers its people: who answers for each, its levels as tiers or plans, and who holds which level         |
-| [`operations`](packs/operations/)               | Incidents and post-mortems, runbooks and the exercises that try them, changes, continuity plans, and the actions they give             |
-| [`meetings`](packs/meetings/)                   | The minutes of the groups that decide: when each met, whether it had its quorum, what it decided and what it asked of whom             |
 | [`scoping`](packs/scoping/)                     | Nine workshops from a vision to the first stories, success criteria scored now and later, roles, rituals and a way of working          |
-| [`approved-answers`](packs/approved-answers/)   | The answers the organisation gives again and again, each owned, approved and read again, and the questionnaires answered from them     |
-| [`risks`](packs/risks/)                         | The risks the organisation carries: how likely and how bad, who watches each, what is done, the decisions that accept one, by when     |
-| [`authority`](packs/authority/)                 | Who may decide what: the rules of each group that decides, and each authority to decide, sign or spend, by whom, until when            |
-| [`audits`](packs/audits/)                       | The audits held and planned, what each found, who answers for each finding and its actions, and the certificates and labels held       |
-| [`objectives`](packs/objectives/)               | What the organisation sets out to reach in a period: its objectives and its teams', who answers for each, and the key results          |
-| [`legal-entities`](packs/legal-entities/)       | The organisation's companies, drawn as a tree of who owns what, each one's register and number, and what each files by when            |
-| [`portfolio`](packs/portfolio/)                 | The projects the organisation chooses among, by value and effort: who sponsors each, what it serves, its budget and its stage          |
+| [`spec-driven`](packs/spec-driven/)             | What a product must do, for people and coding agents: requirements, what proves each, milestones, principles, designs, decisions       |
 | [`spec-folders`](packs/spec-folders/)           | The specs coding agents' tools keep as folders: each spec with its plan and tasks, changes under way and archived, capabilities        |
+| [`architecture`](packs/architecture/)           | The components of a system, drawn as a graph on the space's home, the qualities it must keep, and the designs and decisions behind it  |
+| [`interfaces`](packs/interfaces/)               | The APIs, events and data models a space describes: who owns each, who uses it, where it is in its life and what replaces it           |
+| [`inventory`](packs/inventory/)                 | What the organisation runs: its applications, what each depends on, its servers, clusters, domains and certificates, and who owns each |
+| [`operations`](packs/operations/)               | Incidents and post-mortems, runbooks and the exercises that try them, changes, continuity plans, and the actions they give             |
+| [`service-catalogue`](packs/service-catalogue/) | The services the organisation offers its people: who answers for each, its levels as tiers or plans, and who holds which level         |
+| [`agent-governance`](packs/agent-governance/)   | The register of the AI agents an organisation runs: who answers for each, how far it acts alone, its guardrails, incidents and reviews |
+| [`approved-answers`](packs/approved-answers/)   | The answers the organisation gives again and again, each owned, approved and read again, and the questionnaires answered from them     |
+| [`audits`](packs/audits/)                       | The audits held and planned, what each found, who answers for each finding and its actions, and the certificates and labels held       |
+| [`authority`](packs/authority/)                 | Who may decide what: the rules of each group that decides, and each authority to decide, sign or spend, by whom, until when            |
+| [`contracts`](packs/contracts/)                 | What the organisation signed, as pages: with whom, who answers for each, the date to decide by, and its suppliers' assessments         |
+| [`legal-entities`](packs/legal-entities/)       | The organisation's companies, drawn as a tree of who owns what, each one's register and number, and what each files by when            |
+| [`meetings`](packs/meetings/)                   | The minutes of the groups that decide: when each met, whether it had its quorum, what it decided and what it asked of whom             |
+| [`objectives`](packs/objectives/)               | What the organisation sets out to reach in a period: its objectives and its teams', who answers for each, and the key results          |
+| [`policies`](packs/policies/)                   | The rules people follow, as pages anyone may propose a change to: who answers for each, whether it is in force, when it is reviewed    |
+| [`portfolio`](packs/portfolio/)                 | The projects the organisation chooses among, by value and effort: who sponsors each, what it serves, its budget and its stage          |
+| [`risks`](packs/risks/)                         | The risks the organisation carries: how likely and how bad, who watches each, what is done, the decisions that accept one, by when     |
 
 ## What the repository holds
 
@@ -76,26 +77,26 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 
 | Pack                                            | Its example                                                     | Its previews                                                 |
 | ----------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------ |
-| [`architecture`](packs/architecture/)           | [`architecture-example`](packs/architecture-example/)           | [`previews/architecture/`](previews/architecture/)           |
 | [`product`](packs/product/)                     | [`product-example`](packs/product-example/)                     | [`previews/product/`](previews/product/)                     |
-| [`spec-driven`](packs/spec-driven/)             | [`spec-driven-example`](packs/spec-driven-example/)             | [`previews/spec-driven/`](previews/spec-driven/)             |
 | [`scoping`](packs/scoping/)                     | [`scoping-example`](packs/scoping-example/)                     | [`previews/scoping/`](previews/scoping/)                     |
-| [`inventory`](packs/inventory/)                 | [`inventory-example`](packs/inventory-example/)                 | [`previews/inventory/`](previews/inventory/)                 |
-| [`interfaces`](packs/interfaces/)               | [`interfaces-example`](packs/interfaces-example/)               | [`previews/interfaces/`](previews/interfaces/)               |
-| [`service-catalogue`](packs/service-catalogue/) | [`service-catalogue-example`](packs/service-catalogue-example/) | [`previews/service-catalogue/`](previews/service-catalogue/) |
-| [`contracts`](packs/contracts/)                 | [`contracts-example`](packs/contracts-example/)                 | [`previews/contracts/`](previews/contracts/)                 |
-| [`operations`](packs/operations/)               | [`operations-example`](packs/operations-example/)               | [`previews/operations/`](previews/operations/)               |
-| [`agent-governance`](packs/agent-governance/)   | [`agent-governance-example`](packs/agent-governance-example/)   | [`previews/agent-governance/`](previews/agent-governance/)   |
-| [`meetings`](packs/meetings/)                   | [`meetings-example`](packs/meetings-example/)                   | [`previews/meetings/`](previews/meetings/)                   |
-| [`policies`](packs/policies/)                   | [`policies-example`](packs/policies-example/)                   | [`previews/policies/`](previews/policies/)                   |
-| [`approved-answers`](packs/approved-answers/)   | [`approved-answers-example`](packs/approved-answers-example/)   | [`previews/approved-answers/`](previews/approved-answers/)   |
-| [`risks`](packs/risks/)                         | [`risks-example`](packs/risks-example/)                         | [`previews/risks/`](previews/risks/)                         |
-| [`authority`](packs/authority/)                 | [`authority-example`](packs/authority-example/)                 | [`previews/authority/`](previews/authority/)                 |
-| [`audits`](packs/audits/)                       | [`audits-example`](packs/audits-example/)                       | [`previews/audits/`](previews/audits/)                       |
-| [`objectives`](packs/objectives/)               | [`objectives-example`](packs/objectives-example/)               | [`previews/objectives/`](previews/objectives/)               |
-| [`legal-entities`](packs/legal-entities/)       | [`legal-entities-example`](packs/legal-entities-example/)       | [`previews/legal-entities/`](previews/legal-entities/)       |
-| [`portfolio`](packs/portfolio/)                 | [`portfolio-example`](packs/portfolio-example/)                 | [`previews/portfolio/`](previews/portfolio/)                 |
+| [`spec-driven`](packs/spec-driven/)             | [`spec-driven-example`](packs/spec-driven-example/)             | [`previews/spec-driven/`](previews/spec-driven/)             |
 | [`spec-folders`](packs/spec-folders/)           | [`spec-folders-example`](packs/spec-folders-example/)           | [`previews/spec-folders/`](previews/spec-folders/)           |
+| [`architecture`](packs/architecture/)           | [`architecture-example`](packs/architecture-example/)           | [`previews/architecture/`](previews/architecture/)           |
+| [`interfaces`](packs/interfaces/)               | [`interfaces-example`](packs/interfaces-example/)               | [`previews/interfaces/`](previews/interfaces/)               |
+| [`inventory`](packs/inventory/)                 | [`inventory-example`](packs/inventory-example/)                 | [`previews/inventory/`](previews/inventory/)                 |
+| [`operations`](packs/operations/)               | [`operations-example`](packs/operations-example/)               | [`previews/operations/`](previews/operations/)               |
+| [`service-catalogue`](packs/service-catalogue/) | [`service-catalogue-example`](packs/service-catalogue-example/) | [`previews/service-catalogue/`](previews/service-catalogue/) |
+| [`agent-governance`](packs/agent-governance/)   | [`agent-governance-example`](packs/agent-governance-example/)   | [`previews/agent-governance/`](previews/agent-governance/)   |
+| [`approved-answers`](packs/approved-answers/)   | [`approved-answers-example`](packs/approved-answers-example/)   | [`previews/approved-answers/`](previews/approved-answers/)   |
+| [`audits`](packs/audits/)                       | [`audits-example`](packs/audits-example/)                       | [`previews/audits/`](previews/audits/)                       |
+| [`authority`](packs/authority/)                 | [`authority-example`](packs/authority-example/)                 | [`previews/authority/`](previews/authority/)                 |
+| [`contracts`](packs/contracts/)                 | [`contracts-example`](packs/contracts-example/)                 | [`previews/contracts/`](previews/contracts/)                 |
+| [`legal-entities`](packs/legal-entities/)       | [`legal-entities-example`](packs/legal-entities-example/)       | [`previews/legal-entities/`](previews/legal-entities/)       |
+| [`meetings`](packs/meetings/)                   | [`meetings-example`](packs/meetings-example/)                   | [`previews/meetings/`](previews/meetings/)                   |
+| [`objectives`](packs/objectives/)               | [`objectives-example`](packs/objectives-example/)               | [`previews/objectives/`](previews/objectives/)               |
+| [`policies`](packs/policies/)                   | [`policies-example`](packs/policies-example/)                   | [`previews/policies/`](previews/policies/)                   |
+| [`portfolio`](packs/portfolio/)                 | [`portfolio-example`](packs/portfolio-example/)                 | [`previews/portfolio/`](previews/portfolio/)                 |
+| [`risks`](packs/risks/)                         | [`risks-example`](packs/risks-example/)                         | [`previews/risks/`](previews/risks/)                         |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 
