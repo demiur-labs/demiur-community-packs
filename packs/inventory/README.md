@@ -18,9 +18,9 @@ when one part stops; the teams that own those parts; and whoever asks for that l
 - **Kinds of its own:** Domain, drawn on a timeline of the days each expires; Certificate, drawn as a board by how it renews.
 - **Kinds it shares:** the Supplier behind an application, a server or a domain, with the Person to call there, and the Team
   that owns each record.
-- **Views:** on the space's home, what depends on what, as a graph of the applications that are not retired with the servers they
-  run on, and the applications by status; in the library alone, the certificates renewed by hand, on a timeline of the days they
-  expire.
+- **Views:** on the space's home, what depends on what, as a graph of the applications that are not retired with the servers and
+  the clusters they run on, and the applications by status; in the library alone, the certificates renewed by hand, on a timeline
+  of the days they expire.
 - **Pages:** What the inventory keeps, to fill in; How something comes and goes, a checklist to follow or to change; and How
   the inventory outlives a reorganisation, how it is laid out so that a team renamed, split or merged moves no file.
 - **A page to start with:** Start with the inventory, at `start-here/inventory.md`: the steps of What to do first, below, as a
@@ -109,7 +109,8 @@ they expire, and only those are on the timeline.
 - It is no place for what comes and goes by itself, as a container, or a machine a service starts and stops in a cluster: the
   tool that makes them knows them better.
 - It holds no password, no key, no token, and no computer or phone given to a person.
-- It renews nothing and tells nobody that a day is near: a timeline shows each day beside today's.
+- It renews nothing and sends nobody a reminder that a day is near: a domain or a certificate past the day it expires reads
+  overdue and the space's agenda lists it, and a timeline shows each day beside today's.
 - The graph on the home draws 120 records at most, servers and clusters included, and says how many more there are.
 - It follows no published framework for keeping such a register, and copies none of their text.
 - It says what is filled, what is linked and what is missing, never that the inventory is complete or that stopping something is
