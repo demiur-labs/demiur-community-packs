@@ -48,6 +48,11 @@ The contracts to decide on, those in force, on a timeline of the dates to decide
 
 ![The contracts in force, on a timeline of the dates to decide by](../../previews/contracts/contracts-to-decide-on.png)
 
+The contracts to decide on within sixty days, as a table: those in force whose date to decide by is today or in the next sixty
+days. What it holds moves with the day: drawn on 2026-12-05, it held two:
+
+![The contracts to decide on within sixty days, as a table](../../previews/contracts/contracts-to-decide-on-within-sixty-days.png)
+
 The contracts by status. The pack's own first contract is one of the drafts:
 
 ![The contracts, as a board by status](../../previews/contracts/contracts-by-status.png)

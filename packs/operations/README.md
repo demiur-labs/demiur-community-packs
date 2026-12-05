@@ -63,6 +63,11 @@ The runbooks to try, on a timeline of their next try:
 
 ![The runbooks to try, on a timeline](../../previews/operations/runbooks-to-try.png)
 
+The runbooks to try within thirty days, as a table: those in use whose next try is today or in the next thirty days. What it
+holds moves with the day: drawn on 2026-12-05, it held two:
+
+![The runbooks to try within thirty days, as a table](../../previews/operations/runbooks-to-try-within-thirty-days.png)
+
 The changes ahead, on a timeline of their days, with the risk and the window of each:
 
 ![The changes ahead, on a timeline](../../previews/operations/changes-ahead.png)
@@ -70,6 +75,11 @@ The changes ahead, on a timeline of their days, with the risk and the window of 
 The continuity plans to try, on a timeline of their next try:
 
 ![The continuity plans to try, on a timeline](../../previews/operations/continuity-plans-to-try.png)
+
+The continuity plans to try within thirty days, as a table: those in force whose next try is today or in the next thirty days.
+Drawn on 2026-12-05, it held one:
+
+![The continuity plans to try within thirty days, as a table](../../previews/operations/continuity-plans-to-try-within-thirty-days.png)
 
 The actions to do, by team:
 
