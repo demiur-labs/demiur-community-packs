@@ -77,7 +77,7 @@ Whether a folder holds a plan or tasks is read from the list of its files: an em
 
 ## The tools that write these folders
 
-The folders are the ones the tools wrote when this pack was written, in December 2026, and the pack is compatible with them. A
+The folders are the ones the tools wrote when this pack was written, in December 2026, and the pack's kinds read those folders. A
 tool that moves its folders needs the kind's `folder` changed with it.
 
 - **GitHub's Spec Kit** writes each spec at `specs/<number>-<name>/`, with `spec.md`, then `plan.md` and `tasks.md`: the Spec

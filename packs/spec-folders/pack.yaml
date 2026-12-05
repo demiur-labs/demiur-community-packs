@@ -3,5 +3,6 @@ area: product
 description: >-
   The specs a team's coding agents keep as folders beside the code, read where their tools write them: each spec in specs with
   its plan and tasks, each change under way in openspec/changes, the changes archived, and the spec of each capability. Nothing
-  is moved: a board says which spec has no plan or tasks yet, and which change has no tasks.
+  is moved: the board of specs says which spec has no plan or tasks yet, and the table of change proposals which change has no
+  tasks.
 kinds: [spec, change-proposal, archived-change, capability-spec]

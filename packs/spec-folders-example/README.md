@@ -33,3 +33,9 @@ that it is made up: a page under its title, a team on its first line. So do the 
 Delete the files it wrote, which its folder [`files/`](files/) lists at the same paths, and
 `.demiur/packs/spec-folders-example.yaml`. The spec-folders pack stays. Where a record of the team's own names one of the two
 teams, change it first.
+
+## What it does not do
+
+- It holds no record of a real organisation, product or person, and no code: its specs, plans and tasks build nothing.
+- It brings no kind, view or plugin of its own: they are the spec-folders pack's.
+- It was written by hand, not by the tools whose folders it copies, and runs none of them.

@@ -13,6 +13,20 @@ works, and delete it once it has served.
 - [ ] Where the team wants a status or an owner on its specs, write them in the properties at the top of one file first, run the
       team's tool on that file, and keep them only if the tool still reads it as before.
 
+## How a spec lives
+
+```mermaid
+stateDiagram-v2
+  direction LR
+  [*] --> draft
+  draft --> building: the team starts on it
+  building --> shipped
+```
+
+A spec has a status only where the team writes one in the properties at the top of its `spec.md`: a spec a tool writes with no
+properties has none, and the board draws it under No value. Nothing moves a spec by itself. A change proposal, archived once it
+is done, has no status: its folder says where it is.
+
 ## What each kind reads
 
 | Kind            | A record is the file                          | Ready once its folder holds |
