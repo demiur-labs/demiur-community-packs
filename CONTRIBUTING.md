@@ -1,7 +1,7 @@
 # Contributing
 
-A kind or a pack is proposed as a pull request, by a person or by a coding agent on a person's behalf. This page says how, and what
-a proposal is read against. An agent reads [`AGENTS.md`](AGENTS.md) too.
+A kind or a pack is proposed as a pull request, by a person or by a coding agent on a person's behalf. This page says how, and
+what a proposal is read against. An agent reads [`AGENTS.md`](AGENTS.md) too.
 
 ## Before you start
 
@@ -14,8 +14,8 @@ a proposal is read against. An agent reads [`AGENTS.md`](AGENTS.md) too.
 ## Proposing a kind
 
 Add one file to `kinds/`, named after the kind in lowercase letters, digits and hyphens: `kinds/server.yaml` is the kind `server`.
-Give it a `title`, a `description` that says when to use it, and a `title` for each field. Its id must be new to the whole library,
-the kinds of `packs/*/kinds/` included.
+Give it a `title`, a `description` that says when to use it, and a `title` for each field. Its id must be new to the whole
+library, the kinds of `packs/*/kinds/` included.
 
 A kind of `kinds/` may be added to a space alone, and any pack may name it. A kind that one pack alone needs goes in that pack's
 own `kinds/` folder instead.
@@ -31,22 +31,27 @@ gives it, so that one idea has one name:
   description says so.
 - `status` is a choice, required, in the order a record lives: before it is in use, in use, leaving, gone. Its first choice is
   where a record added by its name starts. A kind whose first choice would claim what nobody said leaves it optional, as Agent,
-  Component, Consumer and Interface do.
+  Component, Consumer, Interface and Legal entity do. So does a kind whose empty status says the usual case, as Team, where it
+  means active, and a kind whose records a tool writes with no properties, as Spec.
 - A date says what it is by its ending: `_on` for the day something happens or happened (`held_on`, `starts_on`, `expires_on`),
   `_by` for the day by which something must be done (`decide_by`, `review_by`), `_since` for the day a state began
   (`in_force_since`), and `next_` before an activity that comes back (`next_review`, `next_try`).
 - A date by which something is to be done, `_by`, `next_` or an expiry, says so in the kind's readiness with `due`, and with
   `when` the statuses for which it counts: `- due: next_review` and `when: { status: [in-force] }`. A record past it reads
   overdue, and the space's agenda lists it.
+- Readiness asks a record only what its status needs. A `filled` or a `written` that a planned, ended or retired record cannot
+  meet takes a `when` as well: `- filled: quorum` and `when: { status: [held, approved] }`.
 - `replaces` is on the new record, and names the record it replaces. The old record's page lists what replaces it.
 - A choice's `const` is what a record, a view's filter and a skill keep: lowercase words joined by hyphens, as `in-force`. Its
   `title` is what a person reads: the same words, the first capitalised, as `In force`. A field whose values are codes already
   read as words, as sizes `S`, `M` and `L`, keeps its `enum`.
 
-Some older kinds still differ: Release's and Iteration's `starts` and `ends`, Question's and Risk's `due`, Server's
-`commissioned`, `decommissioned` and `support_ends`, Supplier's `contract_ends`, Consumer's `since`, Component's `team`, and
-Interface's and Policy's `replaced_by`. A change to one of them renames the field in its kind, its views and its pack's files and
-skills together, and says in its pull request what a space that has it already would change by hand.
+Some older kinds still differ: Release's and Iteration's `starts` and `ends`, Question's and Risk's `due`, Action's and
+Post-mortem's `due_on`, Meeting's `next_on`, Server's `commissioned`, `decommissioned` and `support_ends`, Supplier's
+`contract_ends`, Consumer's `since` and `team`, Component's and Retrospective's `team`, Exception's and Waiver's `owner`, which is
+the team that asked, Interface's and Policy's `replaced_by`, and Environment's choices of `updated`, which hold spaces. A change
+to one of them renames the field in its kind, its views and its pack's files and skills together, and says in its pull request
+what a space that has it already would change by hand.
 
 ## Proposing a pack
 
@@ -154,8 +159,8 @@ Commits follow the history: a subject such as `feat(architecture): the pack brin
 
 ## How a pull request is merged
 
-The maintainer runs the Studio's check on the branch, adds `library.json`, and reads the proposal against the rules of the library.
-A pull request is merged once the check offers what it adds and the maintainer has read it, as [`CODEOWNERS`](CODEOWNERS)
+The maintainer runs the Studio's check on the branch, adds `library.json`, and reads the proposal against the rules of the
+library. A pull request is merged once the check offers what it adds and the maintainer has read it, as [`CODEOWNERS`](CODEOWNERS)
 says. Until a pack has a second keeper, a proposal the maintainer writes is read by no one else.
 
 A proposal the check does not offer, or that breaks a rule, gets a comment that says which, and why.
