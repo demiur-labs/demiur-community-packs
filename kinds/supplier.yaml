@@ -1,8 +1,9 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Supplier
 description: >-
-  A company you buy from, with who to call, and when its contract ends where the space keeps no contracts: with the contracts
-  pack, each contract holds its own dates.
+  A company the organisation buys from, with who to call, and when its contract ends where the space keeps no contracts: with the
+  contracts pack, each contract holds its own dates. Use it for each company a team deals with, so that whoever calls it next
+  knows whom to ask.
 x-studio:
   plural: Suppliers
   icon: tag

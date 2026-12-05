@@ -1,6 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Story
-description: What one persona wants of a feature, and how the team knows it is done. Small enough to be done in days.
+description: >-
+  What one persona wants of a feature, and how the team knows it is done. Small enough to be done in days. Use it for each piece
+  of a feature the team plans in an iteration.
 x-studio:
   plural: Stories
   icon: document

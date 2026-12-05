@@ -2,7 +2,8 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Requirement
 description: >-
   Something the product must do, or a quality it must keep, said so that someone can check it, with what makes it done and the
-  files that prove it. Its page says why it is asked.
+  files that prove it. Its page says why it is asked. Use it for what a person or a coding agent checks a change against; a story
+  says what one persona wants, in their words.
 x-studio:
   plural: Requirements
   icon: check

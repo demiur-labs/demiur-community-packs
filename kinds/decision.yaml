@@ -1,6 +1,9 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Decision
-description: Something decided, by whom and why, so that nobody decides it again without knowing.
+description: >-
+  Something decided, by whom and why, so that nobody decides it again without knowing. Use it once something is settled. What
+  nobody knows yet is a question, and a change to a system still to be agreed is a design document: once settled, each leads to a
+  decision.
 x-studio:
   plural: Decisions
   icon: scales

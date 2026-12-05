@@ -1,6 +1,7 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Location
-description: Where something is. Nested in other kinds, and kept with their records.
+description: >-
+  Where something is. Nested in other kinds, as a server's location, and kept with their records: it is never a record of its own.
 type: object
 properties:
   site:

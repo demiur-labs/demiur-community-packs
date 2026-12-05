@@ -1,8 +1,9 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Milestone
 description: >-
-  A step of the work that runs from one end to the other, with what it brings and how the team knows it is reached. The
-  milestones are the columns of the map of requirements.
+  A step of the work that runs from one end to the other, with what it brings and how the team knows it is reached. The milestones
+  are the columns of the map of requirements. Use it for a step reached once what it brings holds, on no set day; a release is
+  what the product holds at a date.
 x-studio:
   plural: Milestones
   icon: flag

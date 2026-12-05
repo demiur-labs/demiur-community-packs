@@ -3,7 +3,8 @@ title: Incident
 description: >-
   Something that went wrong with what the organisation runs, or nearly did: what stopped or did less, how badly, since when, and
   which team leads the response until it is closed. One that was avoided is recorded too. Its page holds what was seen and what
-  was done, with the time of each, as facts.
+  was done, with the time of each, as facts. Use it as soon as something goes wrong, or nearly does; what could go wrong and has
+  not yet is a risk.
 x-studio:
   plural: Incidents
   icon: alert

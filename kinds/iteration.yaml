@@ -1,8 +1,9 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Iteration
 description: >-
-  A stretch of days the team plans together and ends on something to show. A story names the iteration it is planned in, and
-  the stories of each are a column of a board.
+  A stretch of days the team plans together and ends on something to show. A story names the iteration it is planned in, and the
+  stories of each are a column of a board. Use it where the team plans its work in stretches of days; what the product's people
+  get at a date is a release.
 x-studio:
   plural: Iterations
   icon: calendar

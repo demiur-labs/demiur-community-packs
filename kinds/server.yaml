@@ -1,8 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Server
 description: >-
-  A machine you run, physical or virtual, with who answers for it, where it is, who hosts or maintains it and until when it is
-  supported.
+  A machine the organisation runs, physical or virtual, with who answers for it, where it is, who hosts or maintains it and until
+  when it is supported. Use it for each machine a team keeps and renews; one a cluster starts and stops by itself needs no record.
 x-studio:
   plural: Servers
   icon: server

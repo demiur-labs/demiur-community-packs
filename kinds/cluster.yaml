@@ -2,7 +2,8 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Cluster
 description: >-
   Servers that run one system together, as a Kubernetes, a Kafka or a MongoDB cluster: its type, who answers for it, who runs it
-  where another does, and its servers, in its control plane or among its worker nodes, as its type has them.
+  where another does, and its servers, in its control plane or among its worker nodes, as its type has them. Use it where several
+  servers run one system together. A machine the cluster starts and stops by itself needs no record.
 x-studio:
   plural: Clusters
   icon: diagram
