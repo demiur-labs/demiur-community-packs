@@ -1,8 +1,8 @@
 title: Policies, a made-up example
 description: >-
-  A made-up furniture workshop that sells online drawn with the policies pack, for a demonstration or to see the pack filled
+  A made-up furniture workshop that sells online, drawn with the policies pack, for a demonstration or to see the pack filled
   before a team writes its own: eight policies, in force, draft and retired, public and internal, each with its five parts, and
   four exceptions agreed to them, with the four teams that answer for them. No such organisation, team or person exists. It
   needs the policies pack, and comes with it.
 needs: [policies]
-kinds: [policy, exception]
+kinds: [policy, exception, team]
