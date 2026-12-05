@@ -22,7 +22,9 @@ by both. Write what each level means here, so that two teams that score a 4 mean
 | From     | To       | What the page must say first | Who decides | When they meet |
 | -------- | -------- | ---------------------------- | ----------- | -------------- |
 | Proposed | Approved |                              |             |                |
+| Proposed | Declined |                              |             |                |
 | Approved | Running  |                              |             |                |
+| Approved | Stopped  |                              |             |                |
 | Running  | Done     |                              |             |                |
 | Running  | Stopped  |                              |             |                |
 

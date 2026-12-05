@@ -7,8 +7,8 @@ works, and delete it once it has served.
 
 - [ ] Fill in [How a project is chosen](../projects/how-we-work/how-a-project-is-chosen.md): what each level of value and of
       effort means, and who decides at each stage.
-- [ ] Set the objectives of the organisation, as the objectives pack's own start page says, so that each project can name those
-      it serves.
+- [ ] Set the objectives of the organisation, as [the objectives pack's own start page](objectives.md) says, so that each project
+      can name those it serves.
 - [ ] Rename [the first project](../projects/a-first-project.md) to a project the organisation runs now, write its four parts,
       and give it its sponsor, its owner, its value and its effort: its page lists what it still lacks to be ready.
 - [ ] Add the other projects that run now, then those proposed, so that the matrix shows them together.
