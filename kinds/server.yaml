@@ -9,6 +9,13 @@ x-studio:
   folder: inventory/servers
   title: name
   columns: [status, environment, cores, memory_gb, owner, support_ends]
+  ready:
+    - filled: owner
+      when: { status: [planned, live, retiring] }
+    - filled: support_ends
+      when: { status: [live, retiring] }
+    - due: support_ends
+      when: { status: [live, retiring] }
   views:
     - type: table
     - { type: board, group: environment, sum: cores, card: [owner, cores] }
