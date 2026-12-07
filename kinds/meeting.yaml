@@ -37,6 +37,8 @@ x-studio:
       when: { status: [held, approved] }
     - written: What was decided
       when: { status: [held, approved] }
+    - fresh: P30D
+      when: { status: [held] }
   views:
     - { type: board, group: status, since: true, card: [group, held_on] }
     - type: table
