@@ -105,6 +105,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | [`policies`](packs/policies/)                   | [`policies-example`](packs/policies-example/)                   | [`previews/policies/`](previews/policies/)                   |
 | [`portfolio`](packs/portfolio/)                 | [`portfolio-example`](packs/portfolio-example/)                 | [`previews/portfolio/`](previews/portfolio/)                 |
 | [`risks`](packs/risks/)                         | [`risks-example`](packs/risks-example/)                         | [`previews/risks/`](previews/risks/)                         |
+| [`team-knowledge`](packs/team-knowledge/)       | [`team-knowledge-example`](packs/team-knowledge-example/)       | [`previews/team-knowledge/`](previews/team-knowledge/)       |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 
