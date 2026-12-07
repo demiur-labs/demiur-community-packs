@@ -28,8 +28,10 @@ a team keeps: its records would sit among the team's own.
 
 Each contract and each assessment says that it is made up under its title, and each other record on its first line. The pack's own
 first contract, its first assessment and its pages stay as the pack writes them: the first contract is a third draft on the board,
-beside the example's two, and the first assessment is a second one under way, beside the insurer's. The space's library lists the
-kinds this example fills a second time, under its own title, beside the contracts pack.
+beside the example's two, and the first assessment is a second one under way, beside the insurer's. The space's library gives this
+example no part of its own beside the contracts pack: its file, `.demiur/packs/contracts-example.yaml`, says `shows: contracts`.
+Where that file lacks the line, as one an older Studio wrote, the library lists the kinds the example fills a second time, under
+its own title: add the line.
 
 ## What it lacks
 

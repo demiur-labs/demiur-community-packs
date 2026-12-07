@@ -26,8 +26,9 @@ is not for a space a team keeps: its records would sit among the team's own.
 
 Each record says on its first line that it is made up. The first objective, the first key result and the two pages of the
 objectives pack stay as the pack writes them: the tree shows the first objective alone, and the pages of how objectives are set
-and how progress is read are still to fill in. The space's library lists the kinds this example fills a second time, under its
-own title, beside the objectives pack.
+and how progress is read are still to fill in. The space's library gives this example no part of its own beside the objectives
+pack: its file, `.demiur/packs/objectives-example.yaml`, says `shows: objectives`. Where that file lacks the line, as one an older
+Studio wrote, the library lists the kinds the example fills a second time, under its own title: add the line.
 
 ## Taking it out
 

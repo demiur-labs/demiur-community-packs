@@ -26,9 +26,10 @@ team keeps: its records would sit among the team's own.
 - **A first way of working,** with its method, its board's columns and what makes a story ready and done.
 
 Each record says that it is made up: a YAML record on its first line, a page under its title. The records and pages of the
-scoping, product and architecture packs stay as those packs write them: the nine workshops are drawn to plan, and the empty
-vision and way of working are drawn after the example's. The space's library lists the kinds this example fills a second time,
-under its own title, beside the scoping pack.
+scoping, product and architecture packs stay as those packs write them: the nine workshops are drawn to plan, and the empty vision
+and way of working are drawn after the example's. The space's library gives this example no part of its own beside the scoping
+pack: its file, `.demiur/packs/scoping-example.yaml`, says `shows: scoping`. Where that file lacks the line, as one an older
+Studio wrote, the library lists the kinds the example fills a second time, under its own title: add the line.
 
 ## Why it needs the scoping pack alone
 

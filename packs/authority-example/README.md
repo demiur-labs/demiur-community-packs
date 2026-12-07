@@ -26,10 +26,11 @@ what. It is not for a space an organisation keeps: its records would sit among i
 - **Nine teams,** each group of a mandate, and the teams that hold the delegations or took a decision.
 
 Each record says that it is made up: a YAML record on its first line, a page under its title. The people of each group are named
-by their role. The first mandate, the first delegation and the page How an authority is given and withdrawn stay as the
-authority pack writes them: the tree shows the first mandate at the top, beside the trustees, and the table of what is not ready
-lists the first delegation. The space's library lists the kinds this example fills a second time, under its own title, beside the
-authority pack.
+by their role. The first mandate, the first delegation and the page How an authority is given and withdrawn stay as the authority
+pack writes them: the tree shows the first mandate at the top, beside the trustees, and the table of what is not ready lists the
+first delegation. The space's library gives this example no part of its own beside the authority pack: its file,
+`.demiur/packs/authority-example.yaml`, says `shows: authority`. Where that file lacks the line, as one an older Studio wrote, the
+library lists the kinds the example fills a second time, under its own title: add the line.
 
 ## Taking it out
 

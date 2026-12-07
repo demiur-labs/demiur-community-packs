@@ -25,10 +25,12 @@ team keeps: its records would sit among the team's own.
 - **Two retrospectives,** one held with its two actions and one planned, and **two teams,** Mobile and Marketing.
 - **Five risks** on the matrix, **three decisions,** two accepted and one proposed, and **four questions,** three of them open.
 
-Each record says that it is made up: a YAML record on its first line, a page under its title. The records and pages of the
-product pack stay as that pack writes them: its empty vision, its three activities and its two releases, with no feature, are
-drawn beside the example's, and its first experiment is listed under the timeline of experiments, with no day. The space's
-library lists the kinds this example fills a second time, under its own title, beside the product pack.
+Each record says that it is made up: a YAML record on its first line, a page under its title. The records and pages of the product
+pack stay as that pack writes them: its empty vision, its three activities and its two releases, with no feature, are drawn beside
+the example's, and its first experiment is listed under the timeline of experiments, with no day. The space's library gives this
+example no part of its own beside the product pack: its file, `.demiur/packs/product-example.yaml`, says `shows: product`. Where
+that file lacks the line, as one an older Studio wrote, the library lists the kinds the example fills a second time, under its own
+title: add the line.
 
 ## Taking it out
 

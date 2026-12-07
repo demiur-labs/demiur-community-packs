@@ -25,8 +25,9 @@ a team keeps: its records would sit among the team's own.
 - **Four teams,** Parcels, Tracking, Partner desk and Billing, that own the interfaces and are told before one changes.
 
 Each record says that it is made up, on its first line, and the page under its title. The pages of the interfaces pack stay as
-that pack writes them. The space's library lists the kinds this example fills a second time, under its own title, beside the
-interfaces pack.
+that pack writes them. The space's library gives this example no part of its own beside the interfaces pack: its file,
+`.demiur/packs/interfaces-example.yaml`, says `shows: interfaces`. Where that file lacks the line, as one an older Studio wrote,
+the library lists the kinds the example fills a second time, under its own title: add the line.
 
 ## What it lacks
 

@@ -27,8 +27,9 @@ a space a team keeps: its records would sit among the team's own.
   which hold their levels.
 
 Each record says that it is made up, on its first line, and each service under its title. The pages of the service-catalogue pack
-stay as that pack writes them. The space's library lists the kinds this example fills a second time, under its own title, beside
-the service-catalogue pack.
+stay as that pack writes them. The space's library gives this example no part of its own beside the service-catalogue pack: its
+file, `.demiur/packs/service-catalogue-example.yaml`, says `shows: service-catalogue`. Where that file lacks the line, as one an
+older Studio wrote, the library lists the kinds the example fills a second time, under its own title: add the line.
 
 ## Taking it out
 

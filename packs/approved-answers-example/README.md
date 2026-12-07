@@ -24,8 +24,10 @@ space a team keeps: its records would sit among the team's own.
 
 Each record says that it is made up: a YAML record on its first line, a page under its title. An answer names what it rests on,
 such as a policy or a contract, without a link: the example holds none of them. The first answer and the page How an answer is
-approved stay as the approved answers pack writes them: the board shows the first answer with no topic. The space's library lists
-the kinds this example fills a second time, under its own title, beside the approved answers pack.
+approved stay as the approved answers pack writes them: the board shows the first answer with no topic. The space's library gives
+this example no part of its own beside the approved answers pack: its file, `.demiur/packs/approved-answers-example.yaml`, says
+`shows: approved-answers`. Where that file lacks the line, as one an older Studio wrote, the library lists the kinds the example
+fills a second time, under its own title: add the line.
 
 ## Taking it out
 

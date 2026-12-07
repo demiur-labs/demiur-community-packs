@@ -30,7 +30,9 @@ a team keeps: its records would sit among the team's own.
   ended when Online took its place, and which Online says it replaces.
 
 Each record says that it is made up, on its first line. The pages of the inventory pack stay as that pack writes them. The space's
-library lists the kinds this example fills a second time, under its own title, beside the inventory pack.
+library gives this example no part of its own beside the inventory pack: its file, `.demiur/packs/inventory-example.yaml`, says
+`shows: inventory`. Where that file lacks the line, as one an older Studio wrote, the library lists the kinds the example fills a
+second time, under its own title: add the line.
 
 ## Taking it out
 

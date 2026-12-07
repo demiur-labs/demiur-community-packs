@@ -27,8 +27,9 @@ not for a space a team keeps: its records would sit among the team's own.
 
 Each record says on its first line that it is made up. The first audit and the three pages of the audits pack stay as the pack
 writes them: the first audit has no day, so the programme lists it apart, under the timeline, and the pages of how audits are
-planned and how findings are answered are still to fill in. The space's library lists the kinds this example fills a second
-time, under its own title, beside the audits pack.
+planned and how findings are answered are still to fill in. The space's library gives this example no part of its own beside the
+audits pack: its file, `.demiur/packs/audits-example.yaml`, says `shows: audits`. Where that file lacks the line, as one an older
+Studio wrote, the library lists the kinds the example fills a second time, under its own title: add the line.
 
 ## Taking it out
 

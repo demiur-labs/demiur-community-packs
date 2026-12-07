@@ -20,9 +20,11 @@ a team keeps: its records would sit among the team's own.
 - **Four exceptions** agreed to the policies in force: one over and ended, two that last until the end of January, and one ahead.
 - **Four teams,** Sales, Bookkeeping, Admin and Workshop, that answer for the policies and ask for the exceptions.
 
-Each record says that it is made up: a YAML record on its first line, a page under its title. The first policy and the page How
-a policy changes stay as the policies pack writes them: the board shows the first policy among the drafts. The space's library
-lists the kinds this example fills a second time, under its own title, beside the policies pack.
+Each record says that it is made up: a YAML record on its first line, a page under its title. The first policy and the page How a
+policy changes stay as the policies pack writes them: the board shows the first policy among the drafts. The space's library gives
+this example no part of its own beside the policies pack: its file, `.demiur/packs/policies-example.yaml`, says `shows: policies`.
+Where that file lacks the line, as one an older Studio wrote, the library lists the kinds the example fills a second time, under
+its own title: add the line.
 
 ## Taking it out
 

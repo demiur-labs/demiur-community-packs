@@ -26,9 +26,10 @@ space a team keeps: its records would sit among the team's own.
 - **Four teams,** Shop, Picking, Delivery and Hosting, **six applications** and **two suppliers** that the records name.
 
 Each record says that it is made up: a YAML record on its first line, a page under its title. The first runbook, post-mortem,
-exercise, change and continuity plan, and the five pages of `operations/`, stay as the operations pack writes them: the views
-list each first record with no day under its timeline. The space's library lists the kinds this example fills a second time,
-under its own title, beside the operations pack.
+exercise, change and continuity plan, and the five pages of `operations/`, stay as the operations pack writes them: the views list
+each first record with no day under its timeline. The space's library gives this example no part of its own beside the operations
+pack: its file, `.demiur/packs/operations-example.yaml`, says `shows: operations`. Where that file lacks the line, as one an older
+Studio wrote, the library lists the kinds the example fills a second time, under its own title: add the line.
 
 ## Taking it out
 
