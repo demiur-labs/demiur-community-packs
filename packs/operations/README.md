@@ -14,12 +14,13 @@ as every other of its kind, so that a reader who did not write it finds what the
 ## What it adds
 
 - **Kinds it shares, made for it:** Incident, a page drawn as a board by status and on a timeline from the day it started to the
-  day it was resolved; Action, drawn as a board by status and on a timeline of the days each is due.
-- **Kinds of its own:** Post-mortem, a page drawn as a board by status; Runbook, a page drawn as a board by status; Exercise, a
-  page drawn on a timeline and as a board by outcome; Change, a page drawn as a board by status; Continuity plan, a page drawn as
-  a board by status. Each added by its name starts at the first of its statuses: an incident as open, a post-mortem, a runbook and
-  a continuity plan as a draft, an exercise and a change as planned, an action as open. Its other fields start empty: a new
-  incident is in the column with no severity until someone gives it one, and a new action in the column with no team.
+  day it was resolved; Runbook, a page drawn as a board by status, which the team knowledge pack names too; Action, drawn as a
+  board by status and on a timeline of the days each is due.
+- **Kinds of its own:** Post-mortem, a page drawn as a board by status; Exercise, a page drawn on a timeline and as a board by
+  outcome; Change, a page drawn as a board by status; Continuity plan, a page drawn as a board by status. Each added by its name
+  starts at the first of its statuses: an incident as open, a post-mortem, a runbook and a continuity plan as a draft, an
+  exercise and a change as planned, an action as open. Its other fields start empty: a new incident is in the column with no
+  severity until someone gives it one, and a new action in the column with no team.
 - **Kinds it shares:** the Application an incident stops or a runbook acts on, with the kinds an application names: the Server
   and the Cluster it runs on, with the Location of a server, and the Supplier it is bought from, with the Person to call there;
   and the Team that owns each record. A space that has the inventory has them already.
@@ -117,6 +118,8 @@ is late does.
 - **Contracts:** where an incident came from a supplier, its page may link the contract that covers what was bought.
 - **Audits:** an incident may ask for an audit, and a finding may ask for a change. The Action they ask for is the same kind in
   both packs.
+- **Team knowledge:** it names the same Runbook, among a team's decisions, learnings, terms and meeting notes. What a post-mortem
+  teaches may be written down there as a learning that links the post-mortem's page in its text.
 
 ## What it does not do
 
