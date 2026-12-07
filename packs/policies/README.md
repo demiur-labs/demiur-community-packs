@@ -14,8 +14,8 @@ needs to know what a pull request is.
   timeline. A policy added by its name starts as a draft, unless another status is chosen with the name. An exception starts in
   force; past the day it expires it reads overdue, and the space's agenda lists it, until a person sets it to ended.
 - **A kind it shares:** the Team that answers for a policy.
-- **Views:** on the space's home, the policies by status, and the next reviews of those in force; in the library alone, a table of
-  the reviews within thirty days.
+- **Views:** on the space's home, the policies by status, and the next reviews of those in force; only as a tab of the
+  Policies page, a table of the reviews within thirty days.
 - **A record to rename:** a first policy, with the five parts of a policy to fill in.
 - **A page:** How a policy changes, a checklist to follow or to change.
 - **A page to start with:** Start with the policies, at `start-here/policies.md`: the steps of What to do first, below, as a

@@ -16,7 +16,7 @@ teams that hold its levels; and whoever asks what was promised to whom: a manage
 - **Kinds it shares:** the Team that owns a service or holds a level, and the Application that delivers a service, which brings
   the Server and the Cluster it runs on and its Supplier, with the Person to call there and the Location of a server.
 - **Views:** on the space's home, the catalogue, a map of the levels with the services across and the tiers down, and the services
-  by status; in the library alone, who holds which level, and the agreements to review, on a timeline.
+  by status; only as tabs of the Service agreements page, who holds which level, and the agreements to review, on a timeline.
 - **Pages:** What each tier promises, to fill in, and How a service is offered, changed and withdrawn, a checklist to follow or to
   change.
 - **A page to start with:** Start with the service catalogue, at `start-here/service-catalogue.md`: the steps of What to do first,

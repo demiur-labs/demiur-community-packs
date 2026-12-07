@@ -15,8 +15,8 @@ A team that builds or integrates a system, and whoever reviews what a change to 
 - **Kinds it shares:** Design document, a page drawn as a board by status, and Decision, with the Team that owns each record.
   A design document added by its name starts as a draft; a decision, as proposed.
 - **Views:** on the space's home, the graph of components, and the design documents still to decide on, on a timeline of the
-  days to decide by; in the library alone, the board of quality scenarios, and the graph of components as it is Today, those
-  live or retiring, and as it is aimed at, the Target, those live or planned.
+  days to decide by; only as tabs of their kinds' pages, the board of quality scenarios, and the graph of components as it is
+  Today, those live or retiring, and as it is aimed at, the Target, those live or planned.
 - **Records to rename:** a first design document, with the seven parts every design document has; and three environments,
   Development, Test and Production, in that order.
 - **Pages:** Context and scope, Constraints, How a decision is taken, How a design is reviewed, and How the code is built and

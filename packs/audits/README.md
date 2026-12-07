@@ -20,8 +20,8 @@ auditor, a customer or a board, reads the same files.
 - **A kind of its own:** Attestation, a certificate or a label an outside body gave the organisation, drawn as a board by status
   and as a timeline of the days they expire.
 - **Views:** on the space's home, the audit programme, and the findings by status, whose cards say how long each has held its
-  column; in the library alone, when findings are due and when attestations expire, on timelines, and the findings not ready, as a
-  table.
+  column; only as tabs of the Findings and Attestations pages, when findings are due and when attestations expire, on
+  timelines, and the findings not ready, as a table.
 - **A record to rename:** a first audit, planned, with nothing else said.
 - **Three pages to fill in:** How the audits are planned, with what is audited, how often and by whom; How an audit is held, a
   checklist from before to after; and How a finding is answered, with how fast each grade is answered and closed, and who decides.

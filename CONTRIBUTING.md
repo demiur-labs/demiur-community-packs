@@ -69,8 +69,8 @@ Add a folder to `packs/`, named after the pack:
   Give the pack's main view the rank `g`, and any other a later one: where a space holds several packs, the main view of each is
   then named before the others. A pack that needs others may give its main view the rank `f`, so that a space that holds it opens
   on that view rather than on one of the packs it needs. Put two of its views on the home at most: its main view, and the one
-  ranked next. A space that holds several packs names every view on its home; a pack's other views stay in its section of the
-  space's library, a click away.
+  ranked next. A space that holds several packs names every view on its home. Every view is also a tab of its kind's page, after
+  the kind's own views and in the same order: a pack's other views are there, a click away, and not in the space's library.
 - `files/`: what it starts a space with, at the same paths in the space. Each file is a record of one of the pack's kinds, which
   reads with no problem, or a page of Markdown. Among them, `start-here/<id>.md`, named after the pack: the steps of its README's
   What to do first, as a task list that links the records and pages they name, and how its main kind moves through its statuses,

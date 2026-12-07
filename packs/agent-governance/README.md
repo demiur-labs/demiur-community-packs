@@ -15,8 +15,8 @@ a manager, a customer, an insurer or an auditor who asks what the agents do and 
   mode; and Agent incident, a page drawn as a board by status. An agent incident added by its name starts as open, unless
   another status is chosen with the name.
 - **Kinds it shares:** Decision, with the Person who owns a record and the Team they belong to.
-- **Views:** on the space's home, the agents by autonomy and risk and their next reviews on a timeline; in the library alone,
-  the agent incidents still open.
+- **Views:** on the space's home, the agents by autonomy and risk and their next reviews on a timeline; only as a tab of the
+  Agent incidents page, the agent incidents still open.
 - **Pages, each to fill in:** Charter of use, Levels and classes, The life of an agent, and When an agent goes wrong.
 - **A page to start with:** Start with the governance of AI agents, at `start-here/agent-governance.md`: the steps of What to do
   first, below, as a checklist with links, and how an agent lives, drawn as a diagram.
