@@ -1,0 +1,87 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Learning
+description: >-
+  Something a team found out and wants to keep, as a page anyone who reads the space may read: what it learned, how and when, what
+  it does differently since, and what would make it stop holding. Use it for what an incident, an experiment, a project, a
+  review or a long search taught, once someone would otherwise have to find it again. What the team then chose is a decision, and
+  a word it agreed on is a term, each a record of its own.
+x-studio:
+  plural: Learnings
+  icon: flag
+  folder: learnings
+  title: title
+  columns: [status, owner, learned_on]
+  page: true
+  parts:
+    - title: What we learned
+      hint: The learning in a sentence or two, as someone who was not there would need it.
+    - title: How we learned it
+      hint: What happened, when and where, and the pages it rests on, each as a link.
+    - title: What we do since
+      hint: What changed because of it, such as a decision, a runbook or a habit, or that nothing has yet.
+    - title: When it would stop holding
+      hint: What would make it untrue, for whoever reads it again.
+  ready:
+    - filled: owner
+    - filled: learned_on
+    - written: What we learned
+    - written: How we learned it
+    - fresh: P30D
+      when: { status: [proposed] }
+    - fresh: P12M
+      when: { status: [agreed] }
+  views:
+    - { type: board, group: status, since: true, card: [owner, learned_on] }
+    - type: table
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+  status:
+    type: string
+    title: Status
+    description: >-
+      Proposed until the team that answers for it agrees that it holds, agreed while it does, retired once it no longer holds or
+      a later learning takes its place.
+    oneOf:
+      - { const: proposed, title: Proposed }
+      - { const: agreed, title: Agreed }
+      - { const: retired, title: Retired }
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it, and that reads it again.
+    x-kind: team
+  learned_on:
+    type: string
+    format: date
+    title: Learned on
+    description: The day the team found it out, or the last day of what taught it.
+  decisions:
+    type: array
+    title: Decisions
+    description: The decisions it led to, each a decision of the space.
+    items:
+      type: string
+      x-kind: decision
+  meeting:
+    type: string
+    title: Meeting
+    description: The meeting where it was told or agreed, where there was one.
+    x-kind: meeting
+  related:
+    type: array
+    title: Related
+    description: The learnings a reader of this one should read too.
+    items:
+      type: string
+      x-kind: learning
+  replaces:
+    type: array
+    title: Replaces
+    description: The earlier learnings this one takes the place of. Set each of them to retired.
+    items:
+      type: string
+      x-kind: learning

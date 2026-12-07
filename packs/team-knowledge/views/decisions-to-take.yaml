@@ -1,0 +1,4 @@
+title: Decisions to take
+kind: decision
+view: { type: table }
+filter: { status: [proposed] }
