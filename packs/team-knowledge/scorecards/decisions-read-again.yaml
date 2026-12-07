@@ -1,0 +1,17 @@
+# What the team asks of the decisions it took: a scorecard of the team. The team knowledge pack wrote it here because the space
+# had none at this path; change it as the team decides, by a proposal a person approves.
+#
+# A decision's kind asks for no time: it stays as it was taken until a later one replaces it. This asks more of the accepted ones:
+# that each changes within a year, counted from its file's last change in the space's history, so that someone reads it again and
+# says whether it still holds. Any change counts. A decision past its year reads overdue on this rule, wherever the Studio shows
+# it, and this never makes the decision not ready.
+#
+# Name the team that keeps it under `owner:`, by the path of its record, as `owner: ../../teams/<team>.yaml`. A decision the team
+# chooses not to read again for a time is set aside here, under `set_aside:`, with a reason and a day it ends.
+title: Decisions read again
+description: Each accepted decision is read again within a year, so that what the team decided still holds.
+kind: decision
+filter: { status: [accepted] }
+rules:
+  - title: Read again within a year
+    fresh: P12M

@@ -47,6 +47,7 @@ packs/<id>/
   README.md          # who it is for, what to do first, what it does not do: it stays here
   kinds/*.yaml       # kinds of its own, which come with it alone
   views/*.yaml       # saved views, each copied to the space's .demiur/views/
+  scorecards/*.yaml  # what a team asks of the records of its kinds, each copied to the space's .demiur/scorecards/
   files/**           # what it starts a space with, at the same paths in the space: records, and pages of Markdown
   plugins/<name>/    # one agent plugin at most: its plugin.json, files at its top, and its skills
   agents.yaml        # what agents may change in a space, written as .demiur/agents.yaml where the space has none
@@ -66,6 +67,12 @@ A pack may say what agents may change in a space, in `agents.yaml`: kind by kind
 and `elsewhere` for the rest. It names only kinds the pack adds, leans on, or that the packs it needs add, and never an account,
 which is a space's own. Adding the pack writes it as `.demiur/agents.yaml` only where the space has none. The Studio reads it as a
 rule of the team, which tells whoever reviews an agent's proposal what it does past the rule: it grants and blocks nothing.
+[`packs/team-knowledge/`](packs/team-knowledge/) holds one. A made-up example holds none.
+
+A pack may carry scorecards, four at most, in `scorecards/*.yaml`: what a team asks of the records of one kind, rule by rule, as a
+scorecard of a space says it. Each asks only of a kind the pack adds or leans on, or that the packs it needs add, names no team
+that keeps it and sets nothing aside, both a space's own. Adding the pack writes each as `.demiur/scorecards/<name>.yaml` only
+where the space has no file there. The Studio offers the pack only where it reads each of its scorecards with nothing to say.
 [`packs/team-knowledge/`](packs/team-knowledge/) holds one. A made-up example holds none.
 
 A pack says, under `area:`, which area of work it is for: `product`, `architecture`, `operations` or `governance`. The Studio
