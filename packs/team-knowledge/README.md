@@ -22,6 +22,8 @@ reads what a person approved.
   inventory has those already.
 - **What agents may change:** the file `.demiur/agents.yaml`, written where the space has none, which says kind by kind and
   folder by folder what the team lets its agents add, change or never touch, and why. It names no account.
+- **A scorecard, Decisions read again:** the file `.demiur/scorecards/decisions-read-again.yaml`, written where the space has
+  none, which asks that each accepted decision be read again within a year. It names no team that keeps it: the team adds its own.
 - **Views:** on the space's home, what the team learned, on a timeline, and the learnings to agree, by team; in the library
   alone, tables of the decisions to take, the terms to agree, and the learnings and the terms not ready.
 - **Records to rename:** a first learning and a first term, each with the parts every page of its kind has, to fill in.
@@ -89,8 +91,9 @@ reads overdue on its page, its card and its row, and the space's agenda lists it
 and who changed it, a person or an agent as the commit claims.
 
 Any change counts: How the team keeps its knowledge asks whoever reads a record again to write the day and what they found at the
-end of its page. A decision asks for no such time: it stays as it was taken until a later decision replaces it. Approved minutes
-ask for none either.
+end of its page. A decision's kind asks for no such time: it stays as it was taken until a later decision replaces it. The pack's
+scorecard, Decisions read again, asks it of the accepted ones: each is to change within a year, and the scorecard's page says
+which are past it, by the team that answers for each. It never makes a decision not ready. Approved minutes ask for no time.
 
 ## What agents may write
 

@@ -71,6 +71,10 @@ Add a folder to `packs/`, named after the pack:
   on that view rather than on one of the packs it needs. Put two of its views on the home at most: its main view, and the one
   ranked next. A space that holds several packs names every view on its home. Every view is also a tab of its kind's page, after
   the kind's own views and in the same order: a pack's other views are there, a click away, and not in the space's library.
+- `scorecards/`, four at most: what a team asks of the records of one kind, each copied to the space's `.demiur/scorecards/`
+  where the space has no file there. A scorecard names a `title`, a `description`, a `kind` the pack adds or leans on, or that a
+  pack it needs adds, a `filter` read as a view's, and `rules`, each one of a kind's readiness expectations with a `title`. It
+  names no `owner:` and sets nothing aside: both are a space's own. [`packs/team-knowledge/`](packs/team-knowledge/) holds one.
 - `files/`: what it starts a space with, at the same paths in the space. Each file is a record of one of the pack's kinds, which
   reads with no problem, or a page of Markdown. Among them, `start-here/<id>.md`, named after the pack: the steps of its README's
   What to do first, as a task list that links the records and pages they name, and how its main kind moves through its statuses,

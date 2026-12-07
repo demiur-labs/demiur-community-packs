@@ -14,6 +14,7 @@ packs/<id>/pack.yaml         a pack: its title, its area, its description, its k
 packs/<id>/README.md         who the pack is for, what to do first, what it does not do
 packs/<id>/kinds/*.yaml      kinds that come with this pack alone
 packs/<id>/views/*.yaml      the views it saves
+packs/<id>/scorecards/*.yaml what it asks of the records of one kind, rule by rule: no owner, nothing set aside
 packs/<id>/files/**          what it starts a space with: records, and pages of Markdown
 packs/<id>/plugins/<name>/   one agent plugin at most: its plugin.json, its skills/<skill>/SKILL.md, and any file at its top
 packs/<id>/agents.yaml       what agents may change in a space, by kind and by folder: it names no account

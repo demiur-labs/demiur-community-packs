@@ -3,6 +3,7 @@ area: governance
 description: >-
   What a team knows, written by its people and its agents and approved by its people: what it learned, what it decided, the words
   it agreed on, its runbooks and the notes of its meetings. A learning, a term, a runbook and minutes held are to change within a
-  time, or read overdue. It says, kind by kind and folder by folder, what agents may add, change or never touch. It starts with a
-  first learning and a first term to rename, and two pages: how the team keeps its knowledge, and what its agents may write.
+  time, or read overdue, and a scorecard asks the same of accepted decisions, within a year. It says, kind by kind and folder by
+  folder, what agents may add, change or never touch. It starts with a first learning and a first term to rename, and two pages:
+  how the team keeps its knowledge, and what its agents may write.
 kinds: [learning, decision, term, runbook, meeting]
