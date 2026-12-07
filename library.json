@@ -1754,7 +1754,7 @@
     {
       "id": "team-knowledge",
       "title": "Team knowledge",
-      "description": "What a team knows, written by its people and its agents and approved by its people: what it learned, what it decided, the words it agreed on, its runbooks and the notes of its meetings. A learning, a term, a runbook and minutes held are to change within a time, or read overdue. It says, kind by kind and folder by folder, what agents may add, change or never touch. It starts with a first learning and a first term to rename, and two pages: how the team keeps its knowledge, and what its agents may write.",
+      "description": "What a team knows, written by its people and its agents and approved by its people: what it learned, what it decided, the words it agreed on, its runbooks and the notes of its meetings. A learning, a term, a runbook and minutes held are to change within a time, or read overdue, and a scorecard asks the same of accepted decisions, within a year. It says, kind by kind and folder by folder, what agents may add, change or never touch. It starts with a first learning and a first term to rename, and two pages: how the team keeps its knowledge, and what its agents may write.",
       "area": "governance",
       "kinds": [
         "learning",
@@ -1787,6 +1787,12 @@
         {
           "name": "what-we-learned",
           "text": "title: What we learned\nkind: learning\nview: { type: timeline, start: learned_on, card: [owner, status] }\nfilter: { status: [proposed, agreed] }\nhome: true\nrank: g\n"
+        }
+      ],
+      "scorecards": [
+        {
+          "name": "decisions-read-again",
+          "text": "# What the team asks of the decisions it took: a scorecard of the team. The team knowledge pack wrote it here because the space\n# had none at this path; change it as the team decides, by a proposal a person approves.\n#\n# A decision's kind asks for no time: it stays as it was taken until a later one replaces it. This asks more of the accepted ones:\n# that each changes within a year, counted from its file's last change in the space's history, so that someone reads it again and\n# says whether it still holds. Any change counts. A decision past its year reads overdue on this rule, wherever the Studio shows\n# it, and this never makes the decision not ready.\n#\n# Name the team that keeps it under `owner:`, by the path of its record, as `owner: ../../teams/<team>.yaml`. A decision the team\n# chooses not to read again for a time is set aside here, under `set_aside:`, with a reason and a day it ends.\ntitle: Decisions read again\ndescription: Each accepted decision is read again within a year, so that what the team decided still holds.\nkind: decision\nfilter: { status: [accepted] }\nrules:\n  - title: Read again within a year\n    fresh: P12M\n"
         }
       ],
       "files": [
