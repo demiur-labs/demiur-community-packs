@@ -39,8 +39,8 @@ reads what a person approved.
 
 ## What it looks like
 
-Drawn by the Studio with the records of [its made-up example](../team-knowledge-example/), the team that runs the bookings of a
-chain of climbing gyms, which no organisation runs. Adding that example to a space adds this pack with it, for a demonstration.
+Drawn by the Studio with the records of [its made-up example](../team-knowledge-example/), the bookings and front desk teams of
+a chain of climbing gyms, which no organisation runs. Adding that example to a space adds this pack with it, for a demonstration.
 
 The space's home, with what the team learned:
 

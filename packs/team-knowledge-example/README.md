@@ -1,7 +1,7 @@
 # Team knowledge, a made-up example
 
-The [team knowledge pack](../team-knowledge/), filled with a made-up chain of climbing gyms and the team that runs its bookings,
-so that its views have something to draw. No such organisation, team, system or person exists.
+The [team knowledge pack](../team-knowledge/), filled with a made-up chain of climbing gyms, its bookings team and its front
+desks, so that its views have something to draw. No such organisation, team, system or person exists.
 
 ![The gyms' home, with what the team learned](../../previews/team-knowledge/home.png)
 
