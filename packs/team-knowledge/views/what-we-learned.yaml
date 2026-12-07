@@ -1,0 +1,6 @@
+title: What we learned
+kind: learning
+view: { type: timeline, start: learned_on, card: [owner, status] }
+filter: { status: [proposed, agreed] }
+home: true
+rank: g

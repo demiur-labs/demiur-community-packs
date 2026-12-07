@@ -22,6 +22,10 @@ x-studio:
   ready:
     - filled: owner
     - written: What it means
+    - fresh: P30D
+      when: { status: [proposed] }
+    - fresh: P12M
+      when: { status: [agreed] }
   views:
     - { type: board, group: status, since: true, card: [owner] }
     - { type: graph, edges: [related] }

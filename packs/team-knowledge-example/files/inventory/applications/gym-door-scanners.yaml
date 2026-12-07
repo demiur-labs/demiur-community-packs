@@ -1,0 +1,6 @@
+# Made up for the team-knowledge-example pack: no such organisation, team, system or person exists.
+name: Door scanners
+summary: The scanners at each gym's door that read a climber's booking or day pass. Made up for the example.
+status: live
+tier: standard
+owner: ../../teams/gym-front-desks.yaml

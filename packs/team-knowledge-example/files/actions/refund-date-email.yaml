@@ -1,0 +1,8 @@
+# Made up for the team-knowledge-example pack: no such organisation, team, system or person exists.
+title: Refund date email
+status: done
+owner: ../teams/gym-bookings.yaml
+due_on: 2026-11-25
+done_on: 2026-11-24
+details: >-
+  Add the day the money should be back to the cancellation email.

@@ -1,0 +1,6 @@
+# Made up for the team-knowledge-example pack: no such organisation, team, system or person exists.
+name: Booking app
+summary: Where climbers book a session at one of the gyms, pay for it and cancel it. Made up for the example.
+status: live
+tier: critical
+owner: ../../teams/gym-bookings.yaml

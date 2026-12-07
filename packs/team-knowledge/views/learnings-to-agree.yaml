@@ -1,0 +1,6 @@
+title: Learnings to agree, by team
+kind: learning
+view: { type: board, group: owner, card: [learned_on] }
+filter: { status: [proposed] }
+home: true
+rank: n

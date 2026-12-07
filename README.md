@@ -36,6 +36,7 @@ product, architecture, operations and governance, then by id.
 | [`policies`](packs/policies/)                   | The rules people follow, as pages anyone may propose a change to: who answers for each, whether it is in force, when it is reviewed    |
 | [`portfolio`](packs/portfolio/)                 | The projects the organisation chooses among, by value and effort: who sponsors each, what it serves, its budget and its stage          |
 | [`risks`](packs/risks/)                         | The risks the organisation carries: how likely and how bad, who watches each, what is done, the decisions that accept one, by when     |
+| [`team-knowledge`](packs/team-knowledge/)       | What a team learned and decided, the words it agreed on, its runbooks and meeting notes, and what its agents may add or change         |
 
 ## What the repository holds
 
@@ -48,6 +49,7 @@ packs/<id>/
   views/*.yaml       # saved views, each copied to the space's .demiur/views/
   files/**           # what it starts a space with, at the same paths in the space: records, and pages of Markdown
   plugins/<name>/    # one agent plugin at most: its plugin.json, files at its top, and its skills
+  agents.yaml        # what agents may change in a space, written as .demiur/agents.yaml where the space has none
 packs/<id>-example/  # a pack's made-up example: its pack.yaml, its README.md and its files/, records of the pack's kinds
 previews/<id>/       # screenshots of a pack's views, drawn with its example: shown in its README, never in a space
 library.json         # generated from the files above: the one file the Studio reads of a library
@@ -59,6 +61,12 @@ A pack may bring one agent plugin, in `plugins/<name>/`, named as its `plugin.js
 as a README, and its skills. The Studio checks it as it checks any plugin, offers the pack only where it has no error, and lists
 each script, command and address its skills hold for a person to read before it comes to a space. It never holds an `mcp.json`,
 nor any other folder, where a client would keep hooks it runs by itself.
+
+A pack may say what agents may change in a space, in `agents.yaml`: kind by kind and folder by folder, `add`, `change` or `never`,
+and `elsewhere` for the rest. It names only kinds the pack adds, leans on, or that the packs it needs add, and never an account,
+which is a space's own. Adding the pack writes it as `.demiur/agents.yaml` only where the space has none. The Studio reads it as a
+rule of the team, which tells whoever reviews an agent's proposal what it does past the rule: it grants and blocks nothing.
+[`packs/team-knowledge/`](packs/team-knowledge/) holds one. A made-up example holds none.
 
 A pack says, under `area:`, which area of work it is for: `product`, `architecture`, `operations` or `governance`. The Studio
 shows the packs of a library by area, in that order, and names each area in the languages it speaks. A pack with no area, or with
@@ -97,6 +105,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | [`policies`](packs/policies/)                   | [`policies-example`](packs/policies-example/)                   | [`previews/policies/`](previews/policies/)                   |
 | [`portfolio`](packs/portfolio/)                 | [`portfolio-example`](packs/portfolio-example/)                 | [`previews/portfolio/`](previews/portfolio/)                 |
 | [`risks`](packs/risks/)                         | [`risks-example`](packs/risks-example/)                         | [`previews/risks/`](previews/risks/)                         |
+| [`team-knowledge`](packs/team-knowledge/)       | [`team-knowledge-example`](packs/team-knowledge-example/)       | [`previews/team-knowledge/`](previews/team-knowledge/)       |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 

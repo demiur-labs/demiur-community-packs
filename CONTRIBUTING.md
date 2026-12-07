@@ -77,6 +77,11 @@ Add a folder to `packs/`, named after the pack:
   as a Mermaid state diagram. A page that sits directly in the folder of a kind of pages is read as a record of that kind: keep
   the pack's other pages in a folder of their own, such as `how-we-work/`.
 - `plugins/<name>/`, one at most: an agent plugin, with its `plugin.json`, files at its top such as a README, and its skills.
+- `agents.yaml`, where the pack says what agents may change: under `kinds:` and `folders:`, one word each, `add`, `change` or
+  `never`, and `elsewhere:` for every other file. Name only the kinds the pack adds or leans on, or that the packs it needs add,
+  and give each rule a comment that says why, in words a team would accept. It never names `accounts:`, which are a space's own.
+  It is written as `.demiur/agents.yaml` only where the space has none. [`packs/team-knowledge/`](packs/team-knowledge/) holds
+  one.
 
 A pack names, or leans on, every kind it holds. [`packs/architecture/`](packs/architecture/) holds each of these.
 
@@ -92,8 +97,9 @@ An example is a pack of its own, `packs/<id>-example/`, beside the pack it shows
 - `files/`: made-up records of the pack's kinds, at the paths the pack's kinds keep them, and never at a path the pack itself
   writes. Each says it is made up: a YAML record in a comment on its first line, a page in a line under its title.
 
-It holds no kind, view or plugin. Fill each saved view of the pack, so that none draws empty, and each status a view filters on.
-Keep a record's title short enough for a card or a node of a graph, about sixteen characters, or the Studio cuts it.
+It holds no kind, view, plugin or `agents.yaml`. Fill each saved view of the pack, so that none draws empty, and each status a
+view filters on. Keep a record's title short enough for a card or a node of a graph, about sixteen characters, or the Studio cuts
+it.
 
 ## Previews
 

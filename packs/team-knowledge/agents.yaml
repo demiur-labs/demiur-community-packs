@@ -1,0 +1,41 @@
+# What agents may change in this space, kind by kind and folder by folder: a rule of the team. The team knowledge pack wrote it
+# here because the space had none; change it as the team decides, by a proposal a person approves.
+#
+# - add: agents may add records or files there, and change none already there.
+# - change: agents may propose any change there.
+# - never: agents add, change, move and take away nothing there.
+#
+# Where a file's kind and its folder say two things, the stricter holds. Taking a file away is a change, and a move is a change
+# where it was and an addition where it goes. The rule is read from the published version: a proposal that changes this file
+# counts only once a person publishes it.
+#
+# It grants nothing and blocks nothing. A proposal an agent opens says on its page what it does past this file, and so does the
+# check of the forge where the team turns it on; a person reviews each proposal, and the forge's permissions stay the only ones.
+#
+# It names no account. Where the forge does not mark an agent's account as a bot, list it under `accounts:`, one login a line, so
+# that its proposals are said to be an agent's.
+kinds:
+  # A learning says what someone found out on a day. An agent may write a new one down, as proposed, for the team to agree. One
+  # already written is changed by a person, or replaced by a later learning.
+  learning: add
+  # An agent may propose a decision for people to take. One taken is replaced by a later decision, never rewritten.
+  decision: add
+  # An agent may propose a word it meets. What a term means is agreed by the team that answers for it.
+  term: add
+  # An agent may write up a meeting from its notes, as a new page. Minutes already there are the group's to change and approve.
+  meeting: add
+  # A runbook goes stale when what it acts on changes. An agent that changes a system may propose the step that changed with it.
+  runbook: change
+  # An agent may add a thing to do, and say how it went.
+  action: change
+  # Who the teams are, and what each answers for, is the people's to say.
+  team: never
+  # A record of a person is about that person: agents leave it to people.
+  person: never
+folders:
+  # The space's kinds, its views and this file are the rules agents are read against: people change them.
+  .demiur: never
+  # How the team keeps its knowledge is the team's to say.
+  knowledge/how-we-work: never
+# Elsewhere, agents may propose any change, which a person reviews.
+elsewhere: change
