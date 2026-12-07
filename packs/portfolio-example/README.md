@@ -25,9 +25,10 @@ is not for a space a team keeps: its records would sit among the team's own.
 - **Five teams,** Depots, Executive, Fares, Network and Rider apps, that sponsor and run the projects.
 
 Each project says that it is made up under its title, and each other record on its first line. The first project, the first
-objective and the pages of both packs stay as the packs write them: the matrix shows the first project apart, as it is not
-scored yet. The space's library lists the kinds this example fills a second time, under its own title, beside the portfolio
-pack.
+objective and the pages of both packs stay as the packs write them: the matrix shows the first project apart, as it is not scored
+yet. The space's library gives this example no part of its own beside the portfolio pack: its file,
+`.demiur/packs/portfolio-example.yaml`, says `shows: portfolio`. Where that file lacks the line, as one an older Studio wrote, the
+library lists the kinds the example fills a second time, under its own title: add the line.
 
 ## Taking it out
 

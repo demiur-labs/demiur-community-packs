@@ -27,10 +27,12 @@ entities. It is not for a space a team keeps: its records would sit among the te
   - One not needed, with why.
 - **Two teams,** Group legal and Group finance, that keep the entities and see to the filings.
 
-Each record says on its first line that it is made up. Its countries, registers, numbers and addresses are made up too. The
-first entity, the first filing and the two pages of the legal entities pack stay as the pack writes them: the tree leaves out
-the first entity, which has no status yet, and the page of what each entity files is still to fill in. The space's library lists
-the kinds this example fills a second time, under its own title, beside the legal entities pack.
+Each record says on its first line that it is made up. Its countries, registers, numbers and addresses are made up too. The first
+entity, the first filing and the two pages of the legal entities pack stay as the pack writes them: the tree leaves out the first
+entity, which has no status yet, and the page of what each entity files is still to fill in. The space's library gives this
+example no part of its own beside the legal entities pack: its file, `.demiur/packs/legal-entities-example.yaml`, says
+`shows: legal-entities`. Where that file lacks the line, as one an older Studio wrote, the library lists the kinds the example
+fills a second time, under its own title: add the line.
 
 ## Taking it out
 

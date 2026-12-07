@@ -23,10 +23,11 @@ a space an organisation keeps: its records would sit among its own.
 - **Ten actions** the meetings asked of three teams, Treasury, Works and Volunteers: three done, and seven open or doing.
 - **Six teams:** the three groups, and the three teams they ask things of.
 
-Each record says that it is made up: a YAML record on its first line, a page under its title. The first meeting and the page
-How a meeting is minuted stay as the meetings pack writes them: the timeline lists the first meeting under it, with no day. The
-people of each group are named by their role. The space's library lists the kinds this example fills a second time, under its
-own title, beside the meetings pack.
+Each record says that it is made up: a YAML record on its first line, a page under its title. The first meeting and the page How a
+meeting is minuted stay as the meetings pack writes them: the timeline lists the first meeting under it, with no day. The people
+of each group are named by their role. The space's library gives this example no part of its own beside the meetings pack: its
+file, `.demiur/packs/meetings-example.yaml`, says `shows: meetings`. Where that file lacks the line, as one an older Studio wrote,
+the library lists the kinds the example fills a second time, under its own title: add the line.
 
 ## Taking it out
 

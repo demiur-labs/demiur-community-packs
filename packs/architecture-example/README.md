@@ -25,9 +25,11 @@ space a team keeps: its records would sit among the team's own.
   accepted.
 - **Three decisions:** two accepted and one proposed.
 
-Each record says that it is made up: a YAML record on its first line, a page under its title. The pages and the three
-environments of the architecture pack stay as that pack writes them. The space's library lists the kinds this example fills a
-second time, under its own title, beside the architecture pack.
+Each record says that it is made up: a YAML record on its first line, a page under its title. The pages and the three environments
+of the architecture pack stay as that pack writes them. The space's library gives this example no part of its own beside the
+architecture pack: its file, `.demiur/packs/architecture-example.yaml`, says `shows: architecture`. Where that file lacks the
+line, as one an older Studio wrote, the library lists the kinds the example fills a second time, under its own title: add the
+line.
 
 ## What it lacks
 

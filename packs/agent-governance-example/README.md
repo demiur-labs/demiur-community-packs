@@ -26,8 +26,10 @@ space an organisation keeps: its records would sit among its own.
   **four teams,** Support, Finance desk, Stock and Digital.
 
 Each record says that it is made up: a YAML record on its first line, a page under its title. The four pages of
-`agent-governance/` stay as the agent-governance pack writes them. The space's library lists the kinds this example fills a
-second time, under its own title, beside the agent-governance pack.
+`agent-governance/` stay as the agent-governance pack writes them. The space's library gives this example no part of its own
+beside the agent-governance pack: its file, `.demiur/packs/agent-governance-example.yaml`, says `shows: agent-governance`. Where
+that file lacks the line, as one an older Studio wrote, the library lists the kinds the example fills a second time, under its own
+title: add the line.
 
 ## Taking it out
 

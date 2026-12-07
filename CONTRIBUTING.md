@@ -103,7 +103,7 @@ cannot leaves them out, and says so in the pull request.
 
 - Take them in demo mode, in English, light, at 1440 by 900 pixels, with the window's own scale.
 - Draw them from a space that holds the pack and the records of its example alone. Leave out the example's file in
-  `.demiur/packs/`, so that the library lists the pack once, as a team's space does.
+  `.demiur/packs/`: a team's space has none, and a Studio older than its line `shows:` lists the pack's kinds a second time.
 - Take no picture of a screen that shows a word the library never uses, such as the Studio's badge for a record that has every
   field its kind asks for.
 - Take them again when a view, a kind or the example changes what they show.

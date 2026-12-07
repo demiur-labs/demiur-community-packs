@@ -28,11 +28,13 @@ space a team keeps: its records would sit among the team's own.
   the third, whether cards are sold outside the country, is named by none yet.
 - **Two teams:** Gift cards, that owns them, and Payments, that reviews the design documents.
 
-Each record says that it is made up: a YAML record on its first line, a page under its title. The files a requirement lists
-under "Proved by", and a principle under "Checked by", are not in the space: they are what a team would write there. The records
-and pages of the spec-driven pack stay as that pack writes them: its two milestones, with no requirement, are drawn beside the
-example's, and its first principle, proposed, beside the example's four. The space's library
-lists the kinds this example fills a second time, under its own title, beside the spec-driven pack.
+Each record says that it is made up: a YAML record on its first line, a page under its title. The files a requirement lists under
+"Proved by", and a principle under "Checked by", are not in the space: they are what a team would write there. The records and
+pages of the spec-driven pack stay as that pack writes them: its two milestones, with no requirement, are drawn beside the
+example's, and its first principle, proposed, beside the example's four. The space's library gives this example no part of its own
+beside the spec-driven pack: its file, `.demiur/packs/spec-driven-example.yaml`, says `shows: spec-driven`. Where that file lacks
+the line, as one an older Studio wrote, the library lists the kinds the example fills a second time, under its own title: add the
+line.
 
 ## Taking it out
 

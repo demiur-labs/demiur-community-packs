@@ -23,9 +23,10 @@ for a space a team keeps: its records would sit among the team's own.
 - **Five teams,** Fleet, Ticketing, Crewing, Accounts and Management, that watch the risks and take the decisions.
 
 Each record says on its first line that it is made up. The first risk and the three pages of the risks pack stay as the pack
-writes them: the matrix shows the first risk apart, with the risk that is not scored, and the pages of scales and of how much
-risk is taken are still to fill in. The space's library lists the kinds this example fills a second time, under its own title,
-beside the risks pack.
+writes them: the matrix shows the first risk apart, with the risk that is not scored, and the pages of scales and of how much risk
+is taken are still to fill in. The space's library gives this example no part of its own beside the risks pack: its file,
+`.demiur/packs/risks-example.yaml`, says `shows: risks`. Where that file lacks the line, as one an older Studio wrote, the library
+lists the kinds the example fills a second time, under its own title: add the line.
 
 ## Taking it out
 
