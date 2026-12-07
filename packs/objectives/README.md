@@ -21,8 +21,8 @@ organisation aimed for and how far it went reads the same files.
 - **Views:**
   - On the space's home: how objectives fit together, and the objectives by health, whose cards say how long each has held its
     column.
-  - In the library alone: when objectives are due, on a timeline; the key results being measured, as a table; and the
-    objectives not ready, as a table.
+  - Only as tabs of the Objectives and Key results pages: when objectives are due, on a timeline; the key results being
+    measured, as a table; and the objectives not ready, as a table.
 - **Records to rename:** a first objective, proposed, and a first key result that names it.
 - **Two pages to fill in:**
   - How objectives are set: the periods, who proposes and who agrees, and what an objective and a key result say.

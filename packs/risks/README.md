@@ -16,7 +16,7 @@ insurer, reads the same files.
   are due; the Decision that accepts a risk or chooses its response, which starts as proposed; the Action a response asks of a
   team, which starts as open; and the Team that watches each risk.
 - **Views:** on the space's home, the risks by impact and likelihood, and the risks by ROAM, each card saying how long it has
-  held its column; in the library alone, when risks are due, on a timeline, and the risks not ready, as a table.
+  held its column; only as tabs of the Risks page, when risks are due, on a timeline, and the risks not ready, as a table.
 - **A record to rename:** a first risk, with nothing scored.
 - **Three pages to fill in:** How a risk is scored, with the words of each level and what each band of the matrix asks; How much
   risk we take, type by type, and who decides above it; and How the register is kept, a checklist from a new risk to its end.

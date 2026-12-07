@@ -19,8 +19,8 @@ the kinds of the other.
   - **Capability spec,** `openspec/specs/<name>/spec.md`, what one capability does today. Its page lists the change proposals and
     the archived changes that name it under "Capabilities".
 - **Kind it shares:** the Team that owns a record.
-- **Views:** on the space's home, the specs by status, and the change proposals; in the library alone, the capability specs and
-  the archived changes.
+- **Views:** on the space's home, the specs by status, and the change proposals; only as tabs of their kinds' pages, the
+  capability specs and the archived changes.
 - **A page to start with:** Start with spec folders, at `start-here/spec-folders.md`: the steps of What to do first, below, as a
   checklist, and what each kind reads.
 
@@ -44,11 +44,11 @@ The change proposals. Pay back a cancelled booking has no tasks yet:
 
 ![The change proposals, as a table](../../previews/spec-folders/change-proposals.png)
 
-The capability specs, in the library alone:
+The capability specs, only as a tab of the Capability specs page:
 
 ![The capability specs, as a table](../../previews/spec-folders/capability-specs.png)
 
-The archived changes, in the library alone:
+The archived changes, only as a tab of the Archived changes page:
 
 ![The archived changes, as a table](../../previews/spec-folders/archived-changes.png)
 

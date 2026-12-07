@@ -16,7 +16,8 @@ what each decides is written here afterwards, as a draft those it concerns revie
   decided and what is still open; Success criterion, scored from 1 to 10 now, in a year and in two; Role and Ritual; and Way of
   working, one record drawn as a canvas.
 - **Kinds it shares:** Person, who leads a workshop and holds a role, and Team, which a person belongs to.
-- **Views:** on the space's home, the workshops by status and the success criteria; in the library alone, the way of working.
+- **Views:** on the space's home, the workshops by status and the success criteria; only as a tab of the Ways of working page,
+  the way of working.
 - **Records to fill in:** nine workshops in order, Vision, Roles, Personas, Story map, Architecture, Risks, Roadmap, Way of
   working and Backlog, each with its goal, who to invite, what to bring and what it must leave, and no day yet; and an empty way
   of working.

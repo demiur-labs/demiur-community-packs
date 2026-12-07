@@ -21,8 +21,8 @@ project names the objectives it serves.
 - **Views:**
   - On the space's home: the projects by value and effort, named first, and the projects by stage, whose cards say how long each
     has held its column.
-  - In the library alone: when projects finish, on a timeline; what projects may spend, by sponsor, on a board that adds up their
-    budgets; and the projects not ready, as a table.
+  - Only as tabs of the Projects page: when projects finish, on a timeline; what projects may spend, by sponsor, on a board
+    that adds up their budgets; and the projects not ready, as a table.
 - **A record to rename:** a first project, with four parts to fill in.
 - **Two pages to fill in:**
   - How a project is chosen: what each level of value and of effort means, who decides at each stage, and a checklist from a

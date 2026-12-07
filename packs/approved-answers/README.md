@@ -15,8 +15,8 @@ what the organisation says outside. None of them needs to know what a pull reque
   Questionnaire, a page drawn as a board by status and on a timeline from the day it came to the day it is due. An answer added
   by its name starts as a draft, and a questionnaire as received, unless another status is chosen with the name.
 - **A kind it shares:** the Team that answers for an answer or a questionnaire.
-- **Views:** on the space's home, the answers by topic, and the questionnaires to answer; in the library alone, the next reviews
-  of the answers approved, on a timeline, and a table of those to review within thirty days.
+- **Views:** on the space's home, the answers by topic, and the questionnaires to answer; only as tabs of the Answers page, the
+  next reviews of the answers approved, on a timeline, and a table of those to review within thirty days.
 - **A record to rename:** a first answer, with the four parts of an answer to fill in.
 - **A page:** How an answer is approved, a checklist to follow or to change.
 - **A page to start with:** Start with the approved answers, at `start-here/approved-answers.md`: the steps of What to do first,

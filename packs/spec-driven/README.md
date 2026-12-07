@@ -17,8 +17,8 @@ for the work, whoever builds it, and whoever reviews it.
   with the name.
 - **Kinds it shares:** Design document, a page with seven parts, which a requirement names under "Design" where its build needs
   a choice others must agree to first; Decision and Question; and the Team that owns a record.
-- **Views:** on the space's home, the requirements by milestone and the requirements by status; in the library alone, those
-  still proposed, and the principles in force.
+- **Views:** on the space's home, the requirements by milestone and the requirements by status; only as tabs of their kinds'
+  pages, those still proposed, and the principles in force.
 - **Records to rename:** two milestones, and a first principle, with the four parts every principle has.
 - **Pages:** From a requirement to the published version, a checklist to follow or to change, and What done means, the team's
   own list.
@@ -50,11 +50,12 @@ The requirements by status, from proposed to done. The column of those dropped f
 
 ![The requirements by status, as a board](../../previews/spec-driven/requirements-by-status.png)
 
-The requirements still proposed, in the library alone:
+The requirements still proposed, only as a tab of the Requirements page:
 
 ![The proposed requirements, as a table](../../previews/spec-driven/proposed-requirements.png)
 
-The principles in force, in the library alone. The first principle this pack writes is proposed, and is not among them:
+The principles in force, only as a tab of the Principles page. The first principle this pack writes is proposed, and is not
+among them:
 
 ![The principles in force, as a table](../../previews/spec-driven/principles-in-force.png)
 

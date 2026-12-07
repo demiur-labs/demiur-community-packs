@@ -18,7 +18,8 @@ use it too, for its filings alone.
   - They come with the Team that keeps each entity and sees to each filing.
 - **Views:**
   - On the space's home: how the group is held, and when filings are due.
-  - In the library alone: the filings due within sixty days, and the entities not ready, as tables.
+  - Only as tabs of the Filings and Legal entities pages: the filings due within sixty days, and the entities not ready, as
+    tables.
 - **Records to rename:** a first entity, with nothing said, and a first filing that names it.
 - **Two pages to fill in:**
   - What each entity files: place by place and form by form, what is filed each year and when something changes, with whom, by

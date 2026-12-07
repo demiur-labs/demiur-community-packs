@@ -18,8 +18,8 @@ matter, and who gave them the right, such as a new member, an auditor or a bank,
 - **Kinds it shares:** the Decision that adopts a mandate or gives a delegation, which starts as proposed, and the Team each group
   is, and that holds or gives each delegation.
 - **Views:** on the space's home, who answers to whom, as a tree of the mandates, and what may be decided, signed or spent, as a
-  board of the delegations in force by type; in the library alone, when delegations end, on a timeline, and the delegations not
-  ready, as a table.
+  board of the delegations in force by type; only as tabs of the Delegations page, when delegations end, on a timeline, and
+  the delegations not ready, as a table.
 - **Two records to rename:** a first mandate, with the six parts every mandate has, and a first delegation.
 - **A page:** How an authority is given and withdrawn, where an authority comes from, and a checklist from giving one to taking
   it back.
