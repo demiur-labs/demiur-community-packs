@@ -38,3 +38,7 @@ Change these to how the team works, then keep to them.
 
 What makes a change ready is said by its kind, in the kind's own file. Change it there where the team's rule differs, and change
 this page with it.
+
+Which changes are to name who approved them, and the day, is said by the scorecard Changes approved, in
+`.demiur/scorecards/changes-approved.yaml`. It starts with high risk alone: give its filter the risks the table above says call
+for an approver, and change both together.
