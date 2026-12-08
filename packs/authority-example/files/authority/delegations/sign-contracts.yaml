@@ -7,6 +7,7 @@ up_to: 250000
 holder_team: ../../teams/executive-team.yaml
 holder_role: Director
 given_by: ../../teams/trustees.yaml
+owner: ../../teams/trustees.yaml
 decision: ../../decisions/delegations-2026.yaml
 may_pass_on: true
 starts_on: 2026-01-21

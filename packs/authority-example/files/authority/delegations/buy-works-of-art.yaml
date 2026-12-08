@@ -6,6 +6,7 @@ scope: Works of art bought for the collection, one at a time.
 up_to: 120000
 holder_team: ../../teams/acquisitions.yaml
 given_by: ../../teams/trustees.yaml
+owner: ../../teams/trustees.yaml
 decision: ../../decisions/acquisitions-limit.yaml
 starts_on: 2025-07-01
 next_review: 2027-06-30

@@ -17,7 +17,8 @@ the history of that file.
 ## Giving an authority
 
 - [ ] Write a delegation with the status draft: its type, its scope, up to how much, the team that holds it and the role in it,
-      the group or team that gives it, the day it starts, its end where it has one, and its next review.
+      the group or team that gives it, its owner, which keeps it and is most often the one that gives it, the day it starts, its
+      end where it has one, and its next review.
 - [ ] Where a team passes on part of its own, name that delegation under Passed on from, and check that it may be passed on.
 - [ ] Write the decision that gives it, with the status proposed and the group or team that gives it as its owner, and name it
       under the delegation's Decision.

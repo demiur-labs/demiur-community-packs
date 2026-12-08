@@ -6,6 +6,7 @@ scope: The hiring of seasonal staff for the galleries and the desk, for six mont
 holder_team: ../../teams/visitor-services.yaml
 holder_role: Head of visitor services
 given_by: ../../teams/executive-team.yaml
+owner: ../../teams/executive-team.yaml
 decision: ../../decisions/passing-on-2026.yaml
 passed_on_from: hire-staff.yaml
 may_pass_on: false

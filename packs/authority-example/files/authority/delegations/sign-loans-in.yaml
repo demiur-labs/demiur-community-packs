@@ -7,6 +7,7 @@ up_to: 30000
 holder_team: ../../teams/exhibitions.yaml
 holder_role: Head of exhibitions
 given_by: ../../teams/executive-team.yaml
+owner: ../../teams/executive-team.yaml
 decision: ../../decisions/passing-on-2026.yaml
 passed_on_from: sign-contracts.yaml
 may_pass_on: false
