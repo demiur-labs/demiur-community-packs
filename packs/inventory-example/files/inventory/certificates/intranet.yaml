@@ -1,5 +1,6 @@
 # Made up for the inventory-example pack: no such organisation, system or team exists.
 name: Intranet
+status: live
 hosts:
   - intranet.example.com
 domain: ../domains/example-com.yaml

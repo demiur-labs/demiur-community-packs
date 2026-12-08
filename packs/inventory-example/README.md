@@ -23,8 +23,9 @@ a team keeps: its records would sit among the team's own.
 - **Two clusters:** apps, a Kubernetes cluster that is planned, where one server is in the control plane and among the worker
   nodes both, and where the team wiki and the delivery tracker are to run; and stock-db, a PostgreSQL primary and its replica,
   worker nodes alone, that holds the stock.
-- **One domain,** `example.com`, which a registrar renews by itself.
-- **Four certificates:** one a tool renews, and three a person renews, on the timeline of the certificates renewed by hand.
+- **One domain,** `example.com`, live, which a registrar renews by itself.
+- **Four certificates:** one a tool renews, and three a person renews, on the timeline of the certificates renewed by hand. Three
+  are live. The warehouse VPN's is retiring: nobody renews it again, and the VPN stops on the day it expires.
 - **Five suppliers,** behind the applications bought as a service, the servers and the domain.
 - **Five teams:** Online, Warehouse, Finance and IT desk, that own the records, each with its team on the forge; and Web, which
   ended when Online took its place, and which Online says it replaces.

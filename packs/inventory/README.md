@@ -16,11 +16,12 @@ when one part stops; the teams that own those parts; and whoever asks for that l
   Cluster, servers that run one system together, as Kubernetes, Kafka or MongoDB, with its type, and its servers in its control
   plane and among its worker nodes, as its type has them: drawn as a board by status and as a graph of its servers.
 - **Kinds of its own:** Domain, drawn on a timeline of the days each expires; Certificate, drawn as a board by how it renews.
+  Each goes planned, live, retiring and retired, as an application does.
 - **Kinds it shares:** the Supplier behind an application, a server or a domain, with the Person to call there, and the Team
   that owns each record.
 - **Views:** on the space's home, what depends on what, as a graph of the applications that are not retired with the servers and
   the clusters they run on, and the applications by status; only as a tab of the Certificates page, the certificates renewed
-  by hand, on a timeline of the days they expire.
+  by hand that are live or retiring, on a timeline of the days they expire.
 - **Pages:** What the inventory keeps, to fill in; How something comes and goes, a checklist to follow or to change; and How
   the inventory outlives a reorganisation, how it is laid out so that a team renamed, split or merged moves no file.
 - **A page to start with:** Start with the inventory, at `start-here/inventory.md`: the steps of What to do first, below, as a
@@ -48,7 +49,8 @@ The applications by status:
 
 ![The applications, as a board by status](../../previews/inventory/applications-by-status.png)
 
-The certificates renewed by hand, on a timeline of the days they expire. One that a tool renews is not on it:
+The certificates renewed by hand that are live or retiring, on a timeline of the days they expire. One that a tool renews is not
+on it, nor one planned or retired:
 
 ![The certificates renewed by hand, on a timeline](../../previews/inventory/certificates-renewed-by-hand.png)
 
@@ -58,14 +60,16 @@ The certificates renewed by hand, on a timeline of the days they expire. One tha
 2. Record the three applications that matter most, the team that owns each, and what each depends on. Where one runs on a server
    the organisation keeps, record the server; on a cluster, record the cluster, its type and its servers; where it is bought as a
    service, name its supplier.
-3. Record the domains the organisation holds, with the day each expires.
+3. Record the domains the organisation holds, each live, with the day it expires.
 
-An application, a server or a cluster added by its name starts as planned, and a supplier as current, unless another status is
-chosen with the name. The page that adds an application offers the space's teams as its owner: one added without an owner lacks a
-field its kind asks for, and the health page lists it until it has one. A cluster added by its name has no type and no owner: its
-card and its kind's page say it is not ready until both are filled. A server is ready once it has an owner and, while it is live
-or retiring, the last day it is supported: past that day, it reads overdue and the space's agenda lists it. An application that is
-retiring has the day it stops, and reads overdue past it in the same way.
+An application, a server, a cluster, a domain or a certificate added by its name starts as planned, and a supplier as current,
+unless another status is chosen with the name. The page that adds an application offers the space's teams as its owner: one added
+without an owner lacks a field its kind asks for, and the health page lists it until it has one. A cluster added by its name has
+no type and no owner: its card and its kind's page say it is not ready until both are filled. A server is ready once it has an
+owner and, while it is live or retiring, the last day it is supported: past that day, it reads overdue and the space's agenda
+lists it. An application that is retiring has the day it stops, and a domain, live or retiring, the day it expires: each reads
+overdue past it in the same way. A team that lets a domain go sets it retiring, then retired once it is gone, and it no longer
+reads overdue.
 
 ## Applications and servers the space already holds
 
@@ -93,7 +97,10 @@ starts and stops its machines by itself, the cluster names none of them: the too
 
 Most certificates today are renewed by a tool, every few weeks. Their record says which tool renews them, and holds no date: a
 date would change each time, and the record would be wrong by the next month. Only the certificates a person renews keep the day
-they expire, and only those are on the timeline.
+they expire, and only those are on the timeline: one renewed by hand with no such day is not ready.
+
+A certificate that nobody will renew again, as one for names the organisation lets go, is retiring. It then keeps the day it
+expires, whoever renewed it until then, reads overdue past that day, and is set retired once nothing presents it.
 
 ## Beside other packs
 
@@ -111,9 +118,9 @@ they expire, and only those are on the timeline.
 - It is no place for what comes and goes by itself, as a container, or a machine a service starts and stops in a cluster: the
   tool that makes them knows them better.
 - It holds no password, no key, no token, and no computer or phone given to a person.
-- It renews nothing and sends nobody a reminder that a day is near: a domain or a certificate past the day it expires, a server
-  past the end of its support, or an application past the day it was to stop, reads overdue and the space's agenda lists it, and
-  a timeline shows each day beside today's.
+- It renews nothing and sends nobody a reminder that a day is near: a domain or a certificate live or retiring past the day it
+  expires, a server past the end of its support, or an application past the day it was to stop, reads overdue and the space's
+  agenda lists it, and a timeline shows each day beside today's.
 - The graph on the home draws 120 records at most, servers and clusters included, and says how many more there are.
 - It follows no published framework for keeping such a register, and copies none of their text.
 - It says what is filled, what is linked and what is missing, never that the inventory is complete or that stopping something is

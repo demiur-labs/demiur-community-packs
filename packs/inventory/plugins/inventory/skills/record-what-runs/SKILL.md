@@ -18,10 +18,10 @@ titles and what it says under `x-studio.ready` are what the space expects, and t
 - **A cluster:** its name, its type, its status, its environment where it serves one, the team that answers for it, who runs it
   where another does, and its servers: those of its control plane, where its type has one and the organisation runs it, and its
   worker nodes. Which server has which role is what the person says: do not infer it from a server's name.
-- **A domain:** its name, who it is registered with, the team that answers for it, the day it expires and whether it renews by
-  itself.
-- **A certificate:** the names it proves, the team that answers for it, and whether it renews by itself. Where a person renews
-  it, the day it expires; where it renews by itself, the tool or the service that renews it.
+- **A domain:** its name, its status, who it is registered with, the team that answers for it, the day it expires and whether it
+  renews by itself.
+- **A certificate:** the names it proves, its status, the team that answers for it, and whether it renews by itself. Where a
+  person renews it, the day it expires; where it renews by itself, the tool or the service that renews it.
 
 Each team, supplier, application, server, cluster or domain the person names is a record the space already holds: find it, and
 write its path. Where one has no record yet, say so and leave that field out: a person records it first, or asks for it in
@@ -48,8 +48,8 @@ The example is made up: no such organisation or application exists.
 
 - A relation is the path of the record it names, from the new record's own folder. Read the space's kinds Team and Supplier for
   where their records are.
-- An application's, a server's or a cluster's `status` is the one the person gives: `planned` before it is in use, `live` once it
-  is. Do not set `retiring` or `retired`: a person decides when something stops.
+- A `status` is the one the person gives: `planned` before it is in use, or before a domain is registered or a certificate
+  issued, `live` once it is. Do not set `retiring` or `retired`: a person decides when something stops, or is let go.
 - A cluster's `type` is one of the choices its kind lists. Where the person's is none of them, write `other` and its name in
   `notes`. A server may be under both `control_plane` and `workers`, where the person says it is both.
 - An application that runs on a cluster names it under `clusters`, and not the cluster's servers under `runs_on`.
@@ -64,6 +64,6 @@ The example is made up: no such organisation or application exists.
 - Do not record a computer or a phone given to a person.
 - Do not change another record in the same change, nor a page of `inventory/`. Where another application depends on the new
   one, or a new server belongs to a cluster, say which record to change, and leave it to a person to ask.
-- Do not set an application, a server or a cluster retiring or retired, nor the day a server was decommissioned: a person decides
-  each.
+- Do not set an application, a server, a cluster, a domain or a certificate retiring or retired, nor the day a server was
+  decommissioned: a person decides each.
 - Say what was asked, what was written, and what is missing. Never say that the inventory is complete.

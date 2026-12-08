@@ -10,7 +10,7 @@ and delete it once it has served.
 - [ ] Record the three applications that matter most, the team that owns each, and what each depends on. Where one runs on a
       server the organisation keeps, record the server; on a cluster, record the cluster, its type and its servers; where it is
       bought as a service, name its supplier.
-- [ ] Record the domains the organisation holds, with the day each expires.
+- [ ] Record the domains the organisation holds, each live, with the day it expires.
 
 ## How an application lives
 
@@ -23,5 +23,7 @@ stateDiagram-v2
   retiring --> retired
 ```
 
-A status is what a person sets: the drawing shows the usual way, and nothing moves an application or a server by itself. [How
-something comes and goes](../inventory/how-we-work/how-something-comes-and-goes.md) says what to do before and after each step.
+A server, a cluster, a domain and a certificate take the same steps: a domain or a certificate is retiring once the team lets it
+go on the day it expires. A status is what a person sets: the drawing shows the usual way, and nothing moves a record by itself.
+[How something comes and goes](../inventory/how-we-work/how-something-comes-and-goes.md) says what to do before and after each
+step.

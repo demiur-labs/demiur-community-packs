@@ -1,30 +1,47 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Domain
 description: >-
-  A domain name the organisation holds, as example.com: who it is registered with, who answers for it, the day it expires, how it
-  renews and the applications it leads to. Its record holds no password and none of its zone's settings.
+  A domain name the organisation holds, as example.com: who it is registered with, who answers for it, where it is in its life,
+  the day it expires, how it renews and the applications it leads to. Its record holds no password and none of its zone's
+  settings.
 x-studio:
   plural: Domains
   icon: place
   folder: inventory/domains
   title: name
-  columns: [registrar, owner, expires_on, renewal]
+  columns: [status, registrar, owner, expires_on, renewal]
   ready:
     - filled: registrar
+      when: { status: [planned, live, retiring] }
     - filled: owner
+      when: { status: [planned, live, retiring] }
     - filled: expires_on
+      when: { status: [live, retiring] }
     - filled: renewal
+      when: { status: [planned, live, retiring] }
     - due: expires_on
+      when: { status: [live, retiring] }
   views:
     - { type: timeline, start: expires_on, card: [owner, renewal] }
     - type: table
 type: object
-required: [name]
+required: [name, status]
 properties:
   name:
     type: string
     title: Name
     description: The domain, as it is registered.
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned until it is registered, live while the organisation holds it, retiring once it is decided to let it go on the day it
+      expires, retired once it is let go.
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: live, title: Live }
+      - { const: retiring, title: Retiring }
+      - { const: retired, title: Retired }
   registrar:
     type: string
     title: Registrar
@@ -44,7 +61,9 @@ properties:
     type: string
     format: date
     title: Expires on
-    description: The day it expires, as the registrar shows it. Set the next one once it has renewed.
+    description: >-
+      The day it expires, as the registrar shows it. Set the next one once it has renewed. While it is retiring, the day it is let
+      go.
   renewal:
     type: string
     title: Renewal
