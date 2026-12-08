@@ -1,10 +1,9 @@
 title: Inventory
 area: operations
 description: >-
-  What the organisation runs and uses, kept as files: each application, its own or bought as a service, with who owns it, where
-  it is in its life, what it depends on and the servers and the clusters it runs on, drawn as a graph on the space's home; each
-  cluster, as Kubernetes, Kafka or MongoDB, with its servers in its control plane and among its worker nodes; the suppliers
-  behind them, the domains the organisation holds, each with the day it expires, and its certificates, with that day where a
-  person renews one. It starts with three pages: what the inventory keeps, how something comes and goes, and how it outlives a
-  reorganisation.
+  What the organisation runs and uses, kept as files: each application, its own or bought as a service, with who owns it, where it
+  is in its life, what it depends on and the servers and clusters it runs on, drawn as a graph on the space's home; each cluster,
+  as Kubernetes, Kafka or MongoDB, with the servers of its control plane and worker nodes; the suppliers behind them; its domains,
+  each with the day it expires, and its certificates, with that day where a person renews one. Three pages say what the inventory
+  keeps, how something comes and goes, and how it outlives a reorganisation.
 kinds: [application, server, cluster, domain, certificate, supplier]

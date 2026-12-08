@@ -679,7 +679,7 @@
     {
       "id": "inventory",
       "title": "Inventory",
-      "description": "What the organisation runs and uses, kept as files: each application, its own or bought as a service, with who owns it, where it is in its life, what it depends on and the servers and the clusters it runs on, drawn as a graph on the space's home; each cluster, as Kubernetes, Kafka or MongoDB, with its servers in its control plane and among its worker nodes; the suppliers behind them, the domains the organisation holds, each with the day it expires, and its certificates, with that day where a person renews one. It starts with three pages: what the inventory keeps, how something comes and goes, and how it outlives a reorganisation.",
+      "description": "What the organisation runs and uses, kept as files: each application, its own or bought as a service, with who owns it, where it is in its life, what it depends on and the servers and clusters it runs on, drawn as a graph on the space's home; each cluster, as Kubernetes, Kafka or MongoDB, with the servers of its control plane and worker nodes; the suppliers behind them; its domains, each with the day it expires, and its certificates, with that day where a person renews one. Three pages say what the inventory keeps, how something comes and goes, and how it outlives a reorganisation.",
       "area": "operations",
       "kinds": [
         "application",
@@ -2393,7 +2393,7 @@
     {
       "id": "authority-example",
       "title": "Authority, a made-up example",
-      "description": "A made-up museum of a city, drawn with the authority pack, for a demonstration or to see the pack filled before an organisation writes down who may decide what: the mandates of its trustees, two committees, its executive team and a group not yet adopted, fourteen delegations to decide, sign or spend, given by the trustees or passed on by the director, in force, draft, withdrawn or ended, seven decisions, among them those that adopted the mandates, gave the delegations or took one back, and the nine teams that hold them or took a decision. No such organisation, group or person exists. It needs the authority pack, and comes with it.",
+      "description": "A made-up museum of a city, drawn with the authority pack, for a demonstration or to see the pack filled before an organisation writes down who may decide what: the mandates of its trustees, two committees, its executive team and a group not yet adopted; fourteen delegations to decide, sign or spend, given by the trustees or passed on by the director, in each status; seven decisions, among them those that adopted the mandates, gave the delegations or took one back; and the nine teams they name. No such organisation, group or person exists. It needs the authority pack, and comes with it.",
       "kinds": [
         "mandate",
         "delegation",
