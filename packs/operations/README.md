@@ -24,6 +24,9 @@ as every other of its kind, so that a reader who did not write it finds what the
 - **Kinds it shares:** the Application an incident stops or a runbook acts on, with the kinds an application names: the Server
   and the Cluster it runs on, with the Location of a server, and the Supplier it is bought from, with the Person to call there;
   and the Team that owns each record. A space that has the inventory has them already.
+- **A scorecard, Changes approved:** the file `.demiur/scorecards/changes-approved.yaml`, written where the space has none, which
+  asks each change of high risk that is approved, done or rolled back to name the team that approved it, and the day. It names no
+  team that keeps it: the team adds its own.
 - **Views:** on the space's home, the incidents not closed, by severity, and the post-mortems to publish, on a timeline of the
   days each is due; only as tabs of their kinds' pages, the runbooks to try, on a timeline of their next try, and a table of
   those to try within thirty days; the changes ahead, on a timeline of their days; the continuity plans to try, on a timeline of
@@ -109,6 +112,16 @@ published, a change approved, an incident resolved or closed. A held exercise al
 A runbook is also to change now and then: a draft within thirty days of its last change, a runbook in use within a year, whatever
 its next try says. Past that, it reads overdue on its page, its card and its row, and the space's agenda lists it, as a try that
 is late does.
+
+## Who approves a change
+
+A change's kind asks for no approver: a change of low risk may need none, and the team says which risks call for one in the
+table "What each risk means here" of How a change is made. The pack's scorecard, Changes approved, asks it of the changes of high
+risk that are approved, done or rolled back: each is to name the team that approved it, and the day, and the scorecard's page
+says which do not, by the team that makes each. The day is asked of an approved change by its kind already: the scorecard asks
+it too once the change is done or rolled back. The scorecard never makes a change not ready. The table starts empty, and the
+scorecard with high risk alone: once the table says which risks call for an approver, give the scorecard's filter the same
+risks, in `.demiur/scorecards/changes-approved.yaml`.
 
 ## Beside other packs
 
