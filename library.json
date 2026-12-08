@@ -1888,7 +1888,7 @@
         },
         {
           "path": "agent-governance/agents/repair-booking.md",
-          "text": "---\nkind: agent\nname: Repair booking\npurpose: Books a repair slot in a shop's workshop when a customer asks for one by email\nowner: ../../people/head-of-support.yaml\nusers: Customers who write to a shop, and its workshop\ndata: [personal]\ntools:\n  - Reads the shop's mailbox\n  - Writes in the workshop's calendar\n  - Sends an email to the customer\nmodel: A hosted model of the organisation's supplier, run in its European region\nrisk_class: low\nrisk_reason: A wrong slot is moved by a phone call\nautonomy: N3\nstatus: prototype\nnext_review: 2026-12-21\nmonthly_cost: 40\n---\n\n# Repair booking\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What it does\n\n- Reads a request for a repair, and books the first free slot. N3: the workshop sees each booking, and may move it.\n- Writes to the customer with the slot. N3.\n"
+          "text": "---\nkind: agent\nname: Repair booking\npurpose: Books a repair slot in a shop's workshop when a customer asks for one by email\nowner: ../../people/head-of-support.yaml\nusers: The workshop of one shop, on made-up requests\ndata: [internal]\ntools:\n  - Reads a test mailbox of made-up requests\n  - Writes in a copy of the workshop's calendar\n  - Answers each request in the test mailbox\nmodel: A hosted model of the organisation's supplier, run in its European region\nrisk_class: low\nrisk_reason: A wrong slot is moved by a phone call\nautonomy: N3\nstatus: prototype\nnext_review: 2026-12-21\nmonthly_cost: 40\n---\n\n# Repair booking\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What it does\n\n- Reads a request for a repair, and books the first free slot. N3: the workshop sees each booking, and may move it.\n- Writes to the customer with the slot. N3.\n\nUntil it is live, it is tried on made-up requests that name nobody. Live, it would read the shop's mailbox, which names\ncustomers: its data and its class of risk are weighed again before then.\n"
         },
         {
           "path": "agent-governance/agents/review-replies.md",
@@ -1896,7 +1896,7 @@
         },
         {
           "path": "agent-governance/agents/stock-reorder.md",
-          "text": "---\nkind: agent\nname: Stock reorder\npurpose: Orders the parts that run low from the usual suppliers, within a weekly budget\nowner: ../../people/head-of-stock.yaml\nusers: The stock team\ndata: [internal]\ntools:\n  - Reads the stock of each shop\n  - Sends an order to a supplier\nmodel: A hosted model of the organisation's supplier, run in its European region\nrisk_class: moderate\nrisk_reason: It spends money with suppliers, within a budget\nautonomy: N3\nguardrails:\n  - ../guardrails/weekly-order-budget.yaml\n  - ../guardrails/log-every-order.yaml\ntests: 40 cases, run on 2026-08-20, one order rounded wrong\nstatus: live\nlive_since: 2026-02-16\nnext_review: 2027-01-19\nmonthly_cost: 95\n---\n\n# Stock reorder\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What it does\n\n- Lists the parts below their level in each shop. N0.\n- Orders them from the usual supplier, within the week's budget. N3: the stock team is told of each order, and may cancel it.\n"
+          "text": "---\nkind: agent\nname: Stock reorder\npurpose: Orders the parts that run low from the usual suppliers, within a weekly budget\nowner: ../../people/head-of-stock.yaml\nusers: The stock team\ndata: [internal]\ntools:\n  - Reads the stock of each shop\n  - Sends an order to a supplier\nmodel: A hosted model of the organisation's supplier, run in its European region\nrisk_class: moderate\nrisk_reason: It spends money with suppliers, within a budget\nautonomy: N3\nguardrails:\n  - ../guardrails/weekly-order-budget.yaml\n  - ../guardrails/log-every-order.yaml\ntests: 41 cases, run on 2026-09-14, one order rounded wrong\nstatus: live\nlive_since: 2026-02-16\nnext_review: 2027-01-19\nmonthly_cost: 95\n---\n\n# Stock reorder\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What it does\n\n- Lists the parts below their level in each shop. N0.\n- Orders them from the usual supplier, within the week's budget. N3: the stock team is told of each order, and may cancel it.\n- Asks a person before an order of ten times the usual number of a part. N2.\n"
         },
         {
           "path": "agent-governance/agents/support-chat.md",
@@ -1932,7 +1932,7 @@
         },
         {
           "path": "agent-governance/guardrails/weekly-order-budget.yaml",
-          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Order budget\nstatus: in-use\nrule: >-\n  The orders of a week stay under 2,000 in all; past that, each waits for a person.\nlayer: tools\nmode: blocking\nowner: ../../people/head-of-stock.yaml\ntests: >-\n  The order that would pass 2,000 waits; the one before passes.\ntested_on: 2026-08-20\nnext_test: 2027-02-20\n"
+          "text": "# Made up for the agent-governance-example pack: no such organisation, agent or person exists.\nname: Order budget\nstatus: in-use\nrule: >-\n  The orders of a week stay under 2,000 in all; past that, each waits for a person. So does an order of ten times the usual\n  number of a part.\nlayer: tools\nmode: blocking\nowner: ../../people/head-of-stock.yaml\ntests: >-\n  The order that would pass 2,000 waits; the one before passes. An order of 40 chains where 4 are usual waits.\ntested_on: 2026-09-14\nnext_test: 2027-03-14\n"
         },
         {
           "path": "agent-governance/guardrails/yes-before-refund.yaml",
@@ -1944,11 +1944,11 @@
         },
         {
           "path": "agent-governance/incidents/card-number-in-log.md",
-          "text": "---\nkind: agent-incident\ntitle: Card in chat log\nagent: ../agents/support-chat.md\nseverity: major\nstatus: open\ndetected_on: 2026-11-27\nowner: ../../people/head-of-support.yaml\neffect: data-exposed\ncause: missing-rule\ninformed: The head of support and the register keeper, on 27 November\n---\n\n# Card in chat log\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What happened\n\n- On 27 November, the support team found a card number in the log of a chat: a customer had typed it in their question.\n- The guardrail No card numbers masks numbers in replies, not in what customers type.\n- The log is kept for 90 days, and four people of support can read it.\n"
+          "text": "---\nkind: agent-incident\ntitle: Card in chat log\nagent: ../agents/support-chat.md\nseverity: major\nstatus: open\ndetected_on: 2026-11-27\nowner: ../../people/head-of-support.yaml\neffect: data-exposed\ncause: missing-rule\ninformed: The head of support and the register keeper, on 27 November\ndecisions:\n  - ../../decisions/short-chat-logs.yaml\n---\n\n# Card in chat log\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What happened\n\n- On 27 November, the support team found a card number in the log of a chat: a customer had typed it in their question.\n- The guardrail No card numbers stops a reply that holds a card number, and masks that number in the log. It does not look at\n  what customers type.\n- The log is kept for 90 days, and four people of support can read it.\n"
         },
         {
           "path": "agent-governance/incidents/chains-ordered-ten-times.md",
-          "text": "---\nkind: agent-incident\ntitle: Forty chains\nagent: ../agents/stock-reorder.md\nseverity: minor\nstatus: closed\ndetected_on: 2026-09-08\nclosed_on: 2026-09-15\nowner: ../../people/head-of-stock.yaml\neffect: internal\nstopped: The stock team, on 8 September, by cancelling the order within the hour\ninformed: The head of stock\ncause: data\ncorrection: >-\n  The stock count of one shop held a typing error. The agent now asks a person where an order is ten times the usual one.\noutcome: kept\n---\n\n# Forty chains\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What happened\n\n- On 8 September, the agent ordered 40 chains instead of 4, as one shop's stock read minus 36.\n- The stock team cancelled the order within the hour. The supplier sent nothing.\n"
+          "text": "---\nkind: agent-incident\ntitle: Forty chains\nagent: ../agents/stock-reorder.md\nseverity: minor\nstatus: closed\ndetected_on: 2026-09-08\nclosed_on: 2026-09-15\nowner: ../../people/head-of-stock.yaml\neffect: internal\nstopped: The stock team, on 8 September, by cancelling the order within the hour\ninformed: The head of stock\ncause: data\ncorrection: >-\n  The stock count of one shop held a typing error. The guardrail Order budget now holds an order of ten times the usual number\n  of a part for a person, and a test case checks it.\noutcome: kept\n---\n\n# Forty chains\n\nMade up for the agent-governance-example pack: no such organisation, agent or person exists.\n\n## What happened\n\n- On 8 September, the agent ordered 40 chains instead of 4, as one shop's stock read minus 36.\n- The stock team cancelled the order within the hour. The supplier sent nothing.\n"
         },
         {
           "path": "agent-governance/incidents/invoice-total-misread.md",
@@ -2056,11 +2056,11 @@
         },
         {
           "path": "answers/questionnaires/gym-chain-review.md",
-          "text": "---\nkind: questionnaire\ntitle: Gym chain review\nstatus: answering\nrequester: A chain of gyms\nowner: ../../teams/trust.yaml\nreceived_on: 2026-11-23\nreply_by: 2026-12-11\nanswers_used:\n  - ../encryption.md\n  - ../single-sign-on.md\n  - ../data-location.md\n  - ../deleting-data.md\n  - ../backups.md\n---\n\n# Gym chain review\n\nMade up for the approved-answers-example pack: no such organisation, team or person exists.\n\n## What they asked for\n\nTwelve questions on security and privacy, in a form the gym chain sent by email. The chain is about to become a customer, and has\nsigned no confidentiality agreement.\n\n## Questions no answer covered\n\n- \"Does an outside firm test your app for weaknesses?\" The nearest is [Security tests](../security-tests.md), still a draft. Trust\n  is asked to finish it.\n- \"Who on your side can see our data?\" [Staff access](../staff-access.md) answers it under a confidentiality agreement alone,\n  which the chain has not signed. Legal is asked to send one.\n\n## What we sent\n"
+          "text": "---\nkind: questionnaire\ntitle: Gym chain review\nstatus: answering\nrequester: A chain of gyms\nowner: ../../teams/trust.yaml\nreceived_on: 2026-11-23\nreply_by: 2026-12-11\nanswers_used:\n  - ../encryption.md\n  - ../single-sign-on.md\n  - ../data-location.md\n  - ../deleting-data.md\n  - ../backups.md\n---\n\n# Gym chain review\n\nMade up for the approved-answers-example pack: no such organisation, team or person exists.\n\n## What they asked for\n\nTwelve questions on security and privacy, in a form the gym chain sent by email. The chain is about to become a customer, and has\nsigned no confidentiality agreement.\n\n## Questions no answer covered\n\n- \"Does an outside firm test your app for weaknesses?\" The nearest is [Security tests](../security-tests.md), still a draft, and\n  answered under a confidentiality agreement alone. Trust is asked to finish it.\n- \"Who on your side can see our data?\" [Staff access](../staff-access.md) answers it under a confidentiality agreement alone,\n  which the chain has not signed. Legal is asked to send one.\n\n## What we sent\n"
         },
         {
           "path": "answers/questionnaires/insurer-review.md",
-          "text": "---\nkind: questionnaire\ntitle: \"Insurer's review\"\nstatus: sent\nrequester: Our insurer\nowner: ../../teams/legal.yaml\nreceived_on: 2026-10-20\nreply_by: 2026-11-10\nsent_on: 2026-11-06\nanswers_used:\n  - ../encryption.md\n  - ../staff-access.md\n  - ../nightly-copies.md\n---\n\n# Insurer's review\n\nMade up for the approved-answers-example pack: no such organisation, team or person exists.\n\n## What they asked for\n\nTwenty questions our insurer asks each year before it renews our insurance.\n\n## Questions no answer covered\n\n- None.\n\n## What we sent\n\nSent on 2026-11-06 to the insurer's broker, by email, with the answers listed above and nothing apart from them. Nightly copies\nhas been withdrawn since: Backups takes its place, with copies every hour.\n"
+          "text": "---\nkind: questionnaire\ntitle: \"Insurer's review\"\nstatus: sent\nrequester: Our insurer\nowner: ../../teams/legal.yaml\nreceived_on: 2026-10-20\nreply_by: 2026-11-10\nsent_on: 2026-11-06\nanswers_used:\n  - ../encryption.md\n  - ../staff-access.md\n  - ../nightly-copies.md\n---\n\n# Insurer's review\n\nMade up for the approved-answers-example pack: no such organisation, team or person exists.\n\n## What they asked for\n\nTwenty questions our insurer asks each year before it renews our insurance, all on how data is kept safe: the three answers\nbelow cover them. The insurance contract binds the insurer to keep what we send to itself, as a confidentiality agreement would.\n\n## Questions no answer covered\n\n- None.\n\n## What we sent\n\nSent on 2026-11-06 to the insurer's broker, by email, with the answers listed above and nothing apart from them. Nightly copies\nhas been withdrawn since: Backups takes its place, with copies every hour.\n"
         },
         {
           "path": "answers/questionnaires/reseller-survey.md",
@@ -2072,7 +2072,7 @@
         },
         {
           "path": "answers/security-tests.md",
-          "text": "---\nkind: answer\ntitle: Security tests\nstatus: draft\ntopic: security\naudience: under-agreement\nowner: ../teams/trust.yaml\n---\n\n# Security tests\n\nMade up for the approved-answers-example pack: no such organisation, team or person exists.\n\n## The question\n\n- Does an outside firm test your app for weaknesses?\n- Also asked as: \"When was your last penetration test?\"\n\n## The answer\n\nAn outside firm tests the app once a year, and after each large change. We fix what it finds in the order of the harm it could do,\nand share a summary of its last report under a confidentiality agreement.\n\n## What it does not say\n\n- It does not share the report itself, nor name the firm.\n\n## What it rests on\n\n- The contract with the firm, once it is signed: Legal has it to read.\n"
+          "text": "---\nkind: answer\ntitle: Security tests\nstatus: draft\ntopic: security\naudience: under-agreement\nowner: ../teams/trust.yaml\n---\n\n# Security tests\n\nMade up for the approved-answers-example pack: no such organisation, team or person exists.\n\n## The question\n\n- Does an outside firm test your app for weaknesses?\n- Also asked as: \"When was your last penetration test?\"\n\n## The answer\n\nFrom January 2027, an outside firm tests the app once a year, and after each large change. We fix what it finds in the order of\nthe harm it could do, and share a summary of its last report under a confidentiality agreement.\n\n## What it does not say\n\n- It does not share the report itself, nor name the firm.\n\n## What it rests on\n\n- The contract with the firm, once it is signed: Legal has it to read.\n"
         },
         {
           "path": "answers/single-sign-on.md",
@@ -2080,7 +2080,7 @@
         },
         {
           "path": "answers/staff-access.md",
-          "text": "---\nkind: answer\ntitle: Staff access\nstatus: approved\ntopic: security\naudience: under-agreement\nowner: ../teams/trust.yaml\napproved_on: 2025-11-12\nreviewed_on: 2025-11-12\nnext_review: 2026-11-20\n---\n\n# Staff access\n\nMade up for the approved-answers-example pack: no such organisation, team or person exists.\n\n## The question\n\n- Who on your side can see our data?\n- Also asked as: \"Do your staff access customer data?\"\n\n## The answer\n\nFour people of Engineering may reach customer data, for one hour at a time, once another of them agrees. Each access is logged\nwith who, when and why, and Trust reads the log each month. Support sees what a customer shows them on a call, and nothing more.\n\n## What it does not say\n\n- It does not name the four people.\n- Do not use it to say that nobody ever sees a customer's data.\n\n## What it rests on\n\n- Our policy on access to customer data, kept by Trust.\n- The monthly reading of the access log, kept by Trust.\n"
+          "text": "---\nkind: answer\ntitle: Staff access\nstatus: approved\ntopic: security\naudience: under-agreement\nowner: ../teams/trust.yaml\napproved_on: 2025-11-12\nreviewed_on: 2025-11-12\nnext_review: 2026-11-20\n---\n\n# Staff access\n\nMade up for the approved-answers-example pack: no such organisation, team or person exists.\n\n## The question\n\n- Who on your side can see our data?\n- Also asked as: \"Do your staff access customer data?\"\n\n## The answer\n\nFour people of Engineering may reach customer data, for one hour at a time, once another of them agrees. Each access is logged\nwith who, when and why, and Trust reads the log each month. Customer success sees what a customer shows them on a call, and\nnothing more.\n\n## What it does not say\n\n- It does not name the four people.\n- Do not use it to say that nobody ever sees a customer's data.\n\n## What it rests on\n\n- Our policy on access to customer data, kept by Trust.\n- The monthly reading of the access log, kept by Trust.\n"
         },
         {
           "path": "answers/subprocessors.md",
@@ -2118,7 +2118,7 @@
     {
       "id": "architecture-example",
       "title": "Architecture, a made-up example",
-      "description": "A made-up online bookshop drawn with the architecture pack, for a demonstration or to see the pack filled before a team writes its own: ten components as they are today and as they are aimed at, four teams, quality scenarios, design documents and decisions. No such organisation, system or team exists. It needs the architecture pack, and comes with it.",
+      "description": "A made-up online bookshop drawn with the architecture pack, for a demonstration or to see the pack filled before a team writes its own: eleven components as they are today and as they are aimed at, four teams, quality scenarios, design documents and decisions. No such organisation, system or team exists. It needs the architecture pack, and comes with it.",
       "kinds": [
         "component",
         "quality-scenario",
@@ -2142,15 +2142,19 @@
         },
         {
           "path": "architecture/database-search.yaml",
-          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Database search\ntype: component\nstatus: retiring\ntechnology: SQL full-text search\nowner: ../teams/catalogue.yaml\nuses:\n  - book-database.yaml\ndescription: >-\n  The search the catalogue runs in its own database today. It goes once the search index answers every search. Made up for the\n  example.\n"
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Database search\ntype: component\nstatus: live\ntechnology: SQL full-text search\nowner: ../teams/catalogue.yaml\nuses:\n  - book-database.yaml\ndescription: >-\n  The search the catalogue runs in its own database today. Move search to a search index, in review, would retire it once the\n  index answers every search. Made up for the example.\n"
         },
         {
           "path": "architecture/mobile-app.yaml",
-          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Mobile app\ntype: container\nstatus: planned\ntechnology: Kotlin and Swift\nowner: ../teams/storefront.yaml\nuses:\n  - catalogue.yaml\n  - basket.yaml\n  - sign-in.yaml\ndescription: >-\n  An app to find a book, fill a basket and follow an order, on the APIs the web shop uses. Aimed at, not there yet. Made up for\n  the example.\n"
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Mobile app\ntype: container\nstatus: live\ntechnology: Kotlin and Swift\nowner: ../teams/storefront.yaml\nuses:\n  - catalogue.yaml\n  - basket.yaml\n  - sign-in.yaml\ndescription: >-\n  The bookshop's app, in beta since October with readers invited: it finds a book and signs a reader in, on the APIs the web shop\n  uses, and sends the reader to the web shop to pay. Open to all from the launch. Storefront answers for it, and its mobile team\n  builds it. Made up for the example.\n"
         },
         {
           "path": "architecture/orders-database.yaml",
           "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Orders database\ntype: container\nstatus: live\ntechnology: PostgreSQL\nowner: ../teams/checkout.yaml\ndescription: Where the basket keeps orders. Made up for the example.\n"
+        },
+        {
+          "path": "architecture/password-sign-in.yaml",
+          "text": "# Made up for the architecture-example pack: no such organisation, system or team exists.\nname: Password sign-in\ntype: component\nstatus: retiring\ntechnology: The web shop's own accounts and passwords\nowner: ../teams/platform.yaml\ndescription: >-\n  Where a person signed in before the identity provider. Switched off since November, and nothing uses it: it goes in December, as\n  the design that replaced it says. Made up for the example.\n"
         },
         {
           "path": "architecture/payment-provider.yaml",
@@ -2198,15 +2202,15 @@
         },
         {
           "path": "designs/a-mobile-app-on-the-same-apis.md",
-          "text": "---\nkind: design-document\ntitle: A mobile app on the same APIs\nstatus: draft\nowner: ../teams/storefront.yaml\nreviewers:\n  - ../teams/checkout.yaml\n  - ../teams/platform.yaml\ndecide_by: 2027-01-15\n---\n\n# A mobile app on the same APIs\n\nMade up for the architecture-example pack: no such organisation, system or team exists.\n\n## The problem\n\nPeople ask for an app on their phone, to follow an order and to hear when a book is back in stock. The web shop is the one way in\ntoday.\n\n## What we want, and what we do not\n\nAn app that finds a book, fills a basket and follows an order. Paying in the app is left out: it opens the payment provider's\npage, as the web shop does.\n\n## Options\n\n### An app on the APIs the web shop uses\n\nNothing new to run. The catalogue and the basket keep each version of their APIs for as long as an old app calls it.\n\n### An API of the app's own\n\nOne API shaped for the app, in front of the others. It costs a component more, and a second place to change when the catalogue\nchanges.\n\n## What we would do\n\n## What it touches and what could go wrong\n\n- The new [Mobile app](../architecture/mobile-app.yaml), the [Catalogue](../architecture/catalogue.yaml),\n  [Basket](../architecture/basket.yaml) and [Sign-in](../architecture/sign-in.yaml).\n- An app that is never updated keeps calling an old version of an API.\n\n## How it rolls out, and back\n\n## Open questions\n\n- How long an old version of an API is kept for the app. The catalogue and checkout teams answer.\n"
+          "text": "---\nkind: design-document\ntitle: A mobile app on the same APIs\nstatus: draft\nowner: ../teams/storefront.yaml\nreviewers:\n  - ../teams/catalogue.yaml\n  - ../teams/checkout.yaml\n  - ../teams/platform.yaml\ndecide_by: 2027-01-15\n---\n\n# A mobile app on the same APIs\n\nMade up for the architecture-example pack: no such organisation, system or team exists.\n\n## The problem\n\nThe app's beta calls the APIs the web shop uses: it was the quickest way to put it in readers' hands. From the launch, open to\neveryone, an app that is never updated keeps calling the version of an API it was built on, while the web shop changes those\nAPIs each month.\n\n## What we want, and what we do not\n\nAn app that finds a book, fills a basket, follows an order and pays, for everyone, from the launch. Paying keeps to the payment\nprovider: the app never sees a card's number, as\n[Card numbers stay with the payment provider](../decisions/card-numbers-stay-with-the-payment-provider.yaml) says.\n\n## Options\n\n### An app on the APIs the web shop uses\n\nAs the beta does. Nothing new to run. The catalogue and the basket keep each version of their APIs while an old app calls it.\n\n### An API of the app's own\n\nOne API shaped for the app, in front of the others. It costs a component more, and a second place to change when the catalogue\nchanges.\n\n## What we would do\n\n## What it touches and what could go wrong\n\n- The [Mobile app](../architecture/mobile-app.yaml), in beta, the [Catalogue](../architecture/catalogue.yaml),\n  [Basket](../architecture/basket.yaml) and [Sign-in](../architecture/sign-in.yaml).\n- An app that is never updated keeps calling an old version of an API.\n\n## How it rolls out, and back\n\n## Open questions\n\n- How long an old version of an API is kept for the app. The catalogue and checkout teams answer.\n"
         },
         {
           "path": "designs/move-search-to-a-search-index.md",
-          "text": "---\nkind: design-document\ntitle: Move search to a search index\nstatus: in-review\nowner: ../teams/catalogue.yaml\nreviewers:\n  - ../teams/storefront.yaml\n  - ../teams/platform.yaml\ndecide_by: 2026-12-11\n---\n\n# Move search to a search index\n\nMade up for the architecture-example pack: no such organisation, system or team exists.\n\n## The problem\n\nThe catalogue searches its own database. At the last winter sale, a search took four seconds at the peak, and people left the\nweb shop before they found a book.\n\n## What we want, and what we do not\n\nEvery search answers within 300 ms at the sales peak, as\n[Search answers at the sales peak](../architecture/quality-scenarios/search-at-the-sales-peak.yaml) says, by author, title and\nsubject. Suggestions while a person types are left out.\n\n## Options\n\n### A search index beside the book database\n\nThe catalogue writes each change of a book to a search index, and searches there. It costs one more store to run, and a few\nseconds before a new book can be found.\n\n### A larger book database\n\nNothing changes in the code. It costs twice the database each month, and the last sale says it would not be enough.\n\n### Doing nothing\n\nSearch stays slow at each sale, and fast the rest of the year.\n\n## What we would do\n\nThe search index: it answers the problem at the peak, and the delay before a new book is found is one people do not see.\n\n## What it touches and what could go wrong\n\n- [Catalogue](../architecture/catalogue.yaml), [Database search](../architecture/database-search.yaml) and the new\n  [Search index](../architecture/search-index.yaml).\n- [Search answers at the sales peak](../architecture/quality-scenarios/search-at-the-sales-peak.yaml).\n- The index could fall behind the database. The catalogue's chart of that delay would show it.\n\n## How it rolls out, and back\n\n1. Fill the index from the database, and keep both up to date.\n2. Send one search in ten to the index, then every search. Going back is one setting.\n3. Once the sale has passed, retire the database search.\n\n## Open questions\n\n- Who looks after the index at night, the platform team or the catalogue team. The platform team answers.\n"
+          "text": "---\nkind: design-document\ntitle: Move search to a search index\nstatus: in-review\nowner: ../teams/catalogue.yaml\nreviewers:\n  - ../teams/storefront.yaml\n  - ../teams/platform.yaml\ndecide_by: 2026-12-11\n---\n\n# Move search to a search index\n\nMade up for the architecture-example pack: no such organisation, system or team exists.\n\n## The problem\n\nThe catalogue searches its own database. At the last winter sale, a search took four seconds at the peak, and people left the\nweb shop before they found a book.\n\n## What we want, and what we do not\n\n95 searches in 100 answer within 300 ms at the sales peak, as\n[Search answers at the sales peak](../architecture/quality-scenarios/search-at-the-sales-peak.yaml) says, by author, title and\nsubject. Suggestions while a person types are left out.\n\n## Options\n\n### A search index beside the book database\n\nThe catalogue writes each change of a book to a search index, and searches there. It costs one more store to run, and a few\nseconds before a new book can be found.\n\n### A larger book database\n\nNothing changes in the code. It costs twice the database each month, and the last sale says it would not be enough.\n\n### Doing nothing\n\nSearch stays slow at each sale, and fast the rest of the year.\n\n## What we would do\n\nThe search index: it answers the problem at the peak, and the delay before a new book is found is one people do not see.\n\n## What it touches and what could go wrong\n\n- [Catalogue](../architecture/catalogue.yaml), [Database search](../architecture/database-search.yaml) and the new\n  [Search index](../architecture/search-index.yaml).\n- [Search answers at the sales peak](../architecture/quality-scenarios/search-at-the-sales-peak.yaml).\n- The index could fall behind the database. The catalogue's chart of that delay would show it.\n\n## How it rolls out, and back\n\n1. Fill the index from the database, and keep both up to date.\n2. Send one search in ten to the index, then every search. Going back is one setting.\n3. Once the sale has passed, retire the database search.\n\n## Open questions\n\n- Who looks after the index at night, the platform team or the catalogue team. The platform team answers.\n"
         },
         {
           "path": "designs/sign-in-through-an-identity-provider.md",
-          "text": "---\nkind: design-document\ntitle: Sign in through an identity provider\nstatus: accepted\nowner: ../teams/platform.yaml\nreviewers:\n  - ../teams/storefront.yaml\n  - ../teams/checkout.yaml\ndecide_by: 2026-09-25\ndecided_on: 2026-09-30\ndecisions:\n  - ../decisions/sign-in-goes-to-an-identity-provider.yaml\n---\n\n# Sign in through an identity provider\n\nMade up for the architecture-example pack: no such organisation, system or team exists.\n\n## The problem\n\nThe web shop keeps its own passwords, and its own way to reset them. The mobile app would need the same, a second time.\n\n## What we want, and what we do not\n\nOne place where a person signs in, for the web shop and the app. Moving the accounts of people who have not signed in for two\nyears is left out.\n\n## Options\n\n### An identity provider outside\n\nThe web shop and the app send a person there, and keep no password. It costs a service to pay for each month.\n\n### A sign-in service of our own\n\nOne service the platform team builds and runs. It costs a team's quarter, and the passwords stay ours to keep.\n\n## What we would do\n\nThe identity provider: no password is kept here, and the platform team runs nothing new.\n\n## What it touches and what could go wrong\n\n- The [Web shop](../architecture/web-shop.yaml), the planned [Mobile app](../architecture/mobile-app.yaml) and\n  [Sign-in](../architecture/sign-in.yaml).\n- If the provider stops, nobody signs in. People already signed in go on shopping.\n\n## How it rolls out, and back\n\n1. Offer the new sign-in beside the old one, for a month.\n2. Send everyone to the new one. The old one stays, switched off, for another month.\n\n## Open questions\n"
+          "text": "---\nkind: design-document\ntitle: Sign in through an identity provider\nstatus: accepted\nowner: ../teams/platform.yaml\nreviewers:\n  - ../teams/storefront.yaml\n  - ../teams/checkout.yaml\ndecide_by: 2026-09-25\ndecided_on: 2026-09-30\ndecisions:\n  - ../decisions/sign-in-goes-to-an-identity-provider.yaml\n---\n\n# Sign in through an identity provider\n\nMade up for the architecture-example pack: no such organisation, system or team exists.\n\n## The problem\n\nThe web shop keeps its own passwords, and its own way to reset them. The mobile app would need the same, a second time.\n\n## What we want, and what we do not\n\nOne place where a person signs in, for the web shop and the app. Moving the accounts of people who have not signed in for two\nyears is left out.\n\n## Options\n\n### An identity provider outside\n\nThe web shop and the app send a person there, and keep no password. It costs a service to pay for each month.\n\n### A sign-in service of our own\n\nOne service the platform team builds and runs. It costs a team's quarter, and the passwords stay ours to keep.\n\n## What we would do\n\nThe identity provider: no password is kept here, and the platform team runs nothing new.\n\n## What it touches and what could go wrong\n\n- The [Web shop](../architecture/web-shop.yaml), the planned [Mobile app](../architecture/mobile-app.yaml) and\n  [Sign-in](../architecture/sign-in.yaml), and the web shop's own [Password sign-in](../architecture/password-sign-in.yaml), which\n  it retires.\n- If the provider stops, nobody signs in. People already signed in go on shopping.\n\n## How it rolls out, and back\n\n1. Offer the new sign-in beside the old one, for a month.\n2. Send everyone to the new one. The old one stays, switched off, for another month.\n\n## Open questions\n\nNone left.\n"
         },
         {
           "path": "teams/catalogue.yaml",
@@ -2232,7 +2236,7 @@
     {
       "id": "audits-example",
       "title": "Audits, a made-up example",
-      "description": "A made-up cheese dairy in a valley, drawn with the audits pack, for a demonstration or to see the pack filled before an organisation records its own audits: nine audits of each type, planned, under way, reported, closed or cancelled; eight findings of each grade and in each status; three certificates and labels held or sought; and the teams, suppliers, actions, a decision and a risk they name. No such organisation, team or person exists. It needs the audits pack, and comes with it.",
+      "description": "A made-up cheese dairy in a valley, drawn with the audits pack, for a demonstration or to see the pack filled before an organisation records its own audits: nine audits, of each of the five types, planned, under way, reported, closed or cancelled; eight findings, of each grade and in each status; two labels and a mark, held or sought; and the teams, suppliers, actions, a decision and a risk they name. No such organisation, team or person exists. It needs the audits pack, and comes with it.",
       "kinds": [
         "audit",
         "finding",
@@ -2271,7 +2275,7 @@
         },
         {
           "path": "audits/attestations/organic-mark.yaml",
-          "text": "# Made up for the audits-example pack: no such organisation, team or person exists.\ntitle: Organic mark\nstatus: held\nscheme: Meadow organic mark, rules of 2026\nbody: Organic office\nsupplier: ../../suppliers/mark-office.yaml\nscope: The milk bought as organic, and the cheese made and sold from it\nnumber: EXAMPLE-0107\nowner: ../../teams/quality.yaml\nissued_on: 2026-05-20\nexpires_on: 2027-05-31\nnext_audit: 2027-04-15\n"
+          "text": "# Made up for the audits-example pack: no such organisation, team or person exists.\ntitle: Organic mark\nstatus: held\nscheme: Meadow organic mark, rules of 2026\nbody: Organic office\nsupplier: ../../suppliers/mark-office.yaml\nscope: The milk bought as organic, and the cheese made and sold from it\nnumber: EXAMPLE-0107\nowner: ../../teams/quality.yaml\nissued_on: 2026-05-20\nexpires_on: 2027-05-31\nnext_audit: 2027-04-15\naudits:\n  - ../organic-visit.yaml\n"
         },
         {
           "path": "audits/attestations/valley-label.yaml",
@@ -2283,7 +2287,7 @@
         },
         {
           "path": "audits/cellar-three.yaml",
-          "text": "# Made up for the audits-example pack: no such organisation, team or person exists.\ntitle: Cellar three\nstatus: cancelled\ntype: internal\nowner: ../teams/quality.yaml\nauditor: Quality team\nscope: >-\n  The new third cellar, before its first cheese. Cancelled: the cellar opens next year, and is audited then.\ncriteria: Our cleaning plan, version 4\nstarts_on: 2027-03-10\n"
+          "text": "# Made up for the audits-example pack: no such organisation, team or person exists.\ntitle: Cellar three\nstatus: cancelled\ntype: internal\nowner: ../teams/quality.yaml\nauditor: Quality team\nscope: >-\n  The new third cellar, before its first cheese. Cancelled: the cellar opens in the autumn of 2027, not in March, and is\n  audited then.\ncriteria: Our cleaning plan, version 4\nstarts_on: 2027-03-10\n"
         },
         {
           "path": "audits/findings/allergen-board.yaml",
@@ -2339,7 +2343,7 @@
         },
         {
           "path": "audits/traceability.yaml",
-          "text": "# Made up for the audits-example pack: no such organisation, team or person exists.\ntitle: Traceability\nstatus: planned\ntype: internal\nowner: ../teams/quality.yaml\nauditor: Packing team\nscope: >-\n  Three wheels picked at random, followed back to the milk they were made from, and forward to the shops that sold them.\ncriteria: Our traceability procedure, version 3\nteams:\n  - ../teams/milk-intake.yaml\n  - ../teams/cellar.yaml\nstarts_on: 2027-02-09\nends_on: 2027-02-10\n"
+          "text": "# Made up for the audits-example pack: no such organisation, team or person exists.\ntitle: Traceability\nstatus: planned\ntype: internal\nowner: ../teams/quality.yaml\nauditor: Packing team\nscope: >-\n  Three wheels picked at random, followed back through the cellars to the milk they were made from.\ncriteria: Our traceability procedure, version 3\nteams:\n  - ../teams/milk-intake.yaml\n  - ../teams/cellar.yaml\nstarts_on: 2027-02-09\nends_on: 2027-02-10\n"
         },
         {
           "path": "audits/upper-farm-visit.yaml",
@@ -2428,7 +2432,7 @@
         },
         {
           "path": "authority/delegations/roof-repairs.yaml",
-          "text": "# Made up for the authority-example pack: no such museum, group or person exists.\ntitle: Roof repairs\nstatus: ended\ntype: spend\nscope: Payments for the repair of the roof over the main hall.\nup_to: 60000\nholder_team: ../../teams/facilities.yaml\nholder_role: Head of facilities\ngiven_by: ../../teams/executive-team.yaml\nowner: ../../teams/executive-team.yaml\ndecision: ../../decisions/passing-on-2026.yaml\npassed_on_from: spend-the-budget.yaml\nstarts_on: 2026-02-04\nends_on: 2026-09-30\nnext_review: 2026-09-30\n"
+          "text": "# Made up for the authority-example pack: no such museum, group or person exists.\ntitle: Roof repairs\nstatus: ended\ntype: spend\nscope: Payments for the repair of the roof over the main hall.\nup_to: 60000\nholder_team: ../../teams/facilities.yaml\nholder_role: Head of facilities\ngiven_by: ../../teams/executive-team.yaml\nowner: ../../teams/executive-team.yaml\ndecision: ../../decisions/passing-on-2026.yaml\npassed_on_from: spend-the-budget.yaml\nstarts_on: 2026-02-04\nends_on: 2026-09-30\nnext_review: 2026-09-30\nconditions: >-\n  Each payment above 50000 is reported to the audit committee at its next meeting, as Spend the budget asks.\n"
         },
         {
           "path": "authority/delegations/seasonal-staff.yaml",
@@ -2436,7 +2440,7 @@
         },
         {
           "path": "authority/delegations/shop-purchases.yaml",
-          "text": "# Made up for the authority-example pack: no such museum, group or person exists.\ntitle: Shop purchases\nstatus: withdrawn\ntype: spend\nscope: Stock bought for the museum's shop.\nup_to: 5000\nholder_team: ../../teams/visitor-services.yaml\nholder_role: Head of visitor services\ngiven_by: ../../teams/executive-team.yaml\nowner: ../../teams/executive-team.yaml\ndecision: ../../decisions/passing-on-2026.yaml\npassed_on_from: spend-the-budget.yaml\nstarts_on: 2026-02-04\nends_on: 2026-10-14\nnext_review: 2026-12-31\nconditions: >-\n  Taken back on the 14th of October by the executive team, which gave it, once it gave the shop to a partner.\n"
+          "text": "# Made up for the authority-example pack: no such museum, group or person exists.\ntitle: Shop purchases\nstatus: withdrawn\ntype: spend\nscope: Stock bought for the museum's shop.\nup_to: 5000\nholder_team: ../../teams/visitor-services.yaml\nholder_role: Head of visitor services\ngiven_by: ../../teams/executive-team.yaml\nowner: ../../teams/executive-team.yaml\ndecision: ../../decisions/passing-on-2026.yaml\npassed_on_from: spend-the-budget.yaml\nstarts_on: 2026-02-04\nends_on: 2026-10-14\nnext_review: 2026-12-31\n"
         },
         {
           "path": "authority/delegations/sign-contracts.yaml",
@@ -2460,7 +2464,7 @@
         },
         {
           "path": "authority/mandates/acquisitions.md",
-          "text": "---\nkind: mandate\ntitle: Acquisitions\nstatus: in-force\ngroup: ../../teams/acquisitions.yaml\nowner: ../../teams/acquisitions.yaml\nanswers_to: trustees.md\ndecision: ../../decisions/committee-rules.yaml\nin_force_since: 2025-03-18\nnext_review: 2027-03-18\n---\n\n# Acquisitions\n\nMade up for the authority-example pack: no such museum, group or person exists.\n\n## What it may decide\n\n- The works of art bought for the collection, up to 120000 each, as the delegation Buy works of art says.\n- The gifts of works the museum accepts.\n- Above 120000, it proposes the purchase to the trustees.\n\n## Who sits on it\n\n- Two trustees, the director, the head of collections, and one curator in turn. The head of collections keeps the minutes.\n\n## How often it meets\n\n- Every two months. The director may call it within two days, for a sale at auction.\n\n## Quorum\n\n- Three members, a trustee among them.\n\n## How it decides\n\n- By a vote of the members who take part. The trustee who chairs it has the last word on a tie.\n- A member who has owned, sold or valued a work takes no part in the decision on it.\n\n## Whom it answers to\n\n- The trustees, at each of their meetings: each work bought or accepted, and what it cost.\n"
+          "text": "---\nkind: mandate\ntitle: Acquisitions\nstatus: in-force\ngroup: ../../teams/acquisitions.yaml\nowner: ../../teams/acquisitions.yaml\nanswers_to: trustees.md\ndecision: ../../decisions/committee-rules.yaml\nin_force_since: 2025-03-18\nnext_review: 2027-03-18\n---\n\n# Acquisitions\n\nMade up for the authority-example pack: no such museum, group or person exists.\n\n## What it may decide\n\n- The works of art bought for the collection, up to 120000 each since July 2025, as the delegation Buy works of art says.\n- The gifts of works the museum accepts.\n- Above 120000, it proposes the purchase to the trustees.\n\n## Who sits on it\n\n- Two trustees, the director, the head of collections, and one curator in turn. The head of collections keeps the minutes.\n\n## How often it meets\n\n- Every two months. The director may call it within two days, for a sale at auction.\n\n## Quorum\n\n- Three members, a trustee among them.\n\n## How it decides\n\n- By a vote of the members who take part. The trustee who chairs it has the last word on a tie.\n- A member who has owned, sold or valued a work takes no part in the decision on it.\n\n## Whom it answers to\n\n- The trustees, at each of their meetings: each work bought or accepted, and what it cost.\n"
         },
         {
           "path": "authority/mandates/audit-committee.md",
@@ -2550,7 +2554,7 @@
     {
       "id": "contracts-example",
       "title": "Contracts, a made-up example",
-      "description": "A made-up bakery drawn with the contracts pack, for a demonstration or to see the pack filled before a team writes its own: nine contracts in each status, each a page with its four parts, the four suppliers they buy from, five assessments of those suppliers, and four teams. It holds no signed copy. No such organisation, system or team exists. It needs the contracts pack, and comes with it.",
+      "description": "A made-up bakery drawn with the contracts pack, for a demonstration or to see the pack filled before a team writes its own: nine contracts, in each of the four statuses, each a page with its four parts, the four suppliers they buy from, five assessments of those suppliers, and four teams. It holds no signed copy. No such organisation, system or team exists. It needs the contracts pack, and comes with it.",
       "kinds": [
         "contract",
         "supplier-assessment",
@@ -2589,15 +2593,15 @@
         },
         {
           "path": "contracts/till-software.md",
-          "text": "---\nkind: contract\ntitle: Till software\ntype: purchase\nstatus: ending\ncounterparty: Till maker\nsupplier: ../suppliers/till-maker.yaml\nowner: ../teams/shops.yaml\nsigned_on: 2023-02-10\nstarts_on: 2023-03-01\nends_on: 2027-02-28\nrenewal: automatic\nnotice: Two months before the end, by email\ndecide_by: 2026-11-30\nyearly_amount: 3600\nkept_at: The office's cupboard of signed contracts\n---\n\n# Till software\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it covers\n\n- The software of the four shops' tills, and its updates.\n\n## What it asks of us\n\n- A payment each year, in March.\n\n## How it ends\n\n- The shops team gave notice in November 2026: it ends on 28 February 2027, once the new tills are in.\n\n## Who to ask\n\n- The shops' lead here, and the till maker's support desk.\n"
+          "text": "---\nkind: contract\ntitle: Till software\ntype: purchase\nstatus: ending\ncounterparty: Till maker\nsupplier: ../suppliers/till-maker.yaml\nowner: ../teams/shops.yaml\nsigned_on: 2023-02-10\nstarts_on: 2023-03-01\nends_on: 2027-02-28\nrenewal: automatic\nnotice: Two months before the end, by email\ndecide_by: 2026-12-28\nyearly_amount: 3600\nkept_at: The office's cupboard of signed contracts\n---\n\n# Till software\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it covers\n\n- The software of the four shops' tills, and its updates.\n\n## What it asks of us\n\n- A payment each year, in March.\n\n## How it ends\n\n- The shops team gave notice in November 2026: it ends on 28 February 2027, once the new tills are in.\n\n## Who to ask\n\n- The shops' lead here, and the till maker's support desk.\n"
         },
         {
           "path": "contracts/van-lease.md",
-          "text": "---\nkind: contract\ntitle: Van lease\ntype: lease\nstatus: in-force\ncounterparty: Van hire firm\nsupplier: ../suppliers/van-hire.yaml\nowner: ../teams/deliveries.yaml\nsigned_on: 2024-06-03\nstarts_on: 2024-07-01\nends_on: 2027-06-30\nrenewal: automatic\nnotice: Three months before the end, in writing\ndecide_by: 2027-03-31\nyearly_amount: 14400\nreplaces: old-van-lease.md\nkept_at: The office's cupboard of signed contracts\n---\n\n# Van lease\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it covers\n\n- Two delivery vans, serviced by the firm each spring, with a third van lent while one is in the garage.\n\n## What it asks of us\n\n- A payment each month, and no more than 30,000 kilometres a year for each van.\n\n## How it ends\n\n- It goes on by itself for a year at a time, unless the deliveries team says no by 31 March 2027.\n\n## Who to ask\n\n- The deliveries team here, and the firm's desk for leases.\n"
+          "text": "---\nkind: contract\ntitle: Van lease\ntype: lease\nstatus: in-force\ncounterparty: Van hire firm\nsupplier: ../suppliers/van-hire.yaml\nowner: ../teams/deliveries.yaml\nsigned_on: 2024-06-03\nstarts_on: 2024-07-01\nends_on: 2027-06-30\nrenewal: automatic\nnotice: Three months before the end, in writing\ndecide_by: 2027-03-31\nyearly_amount: 14400\nreplaces: old-van-lease.md\nkept_at: The office's cupboard of signed contracts\n---\n\n# Van lease\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it covers\n\n- Two delivery vans, serviced by the firm each spring.\n\n## What it asks of us\n\n- A payment each month, and no more than 30,000 kilometres a year for each van.\n\n## How it ends\n\n- It goes on by itself for a year at a time, unless the deliveries team says no by 31 March 2027.\n\n## Who to ask\n\n- The deliveries team here, and the firm's desk for leases.\n"
         },
         {
           "path": "suppliers/assessments/flour-mill-2025.md",
-          "text": "---\nkind: supplier-assessment\ntitle: Flour mill, 2025\nstatus: replaced\nsupplier: ../flour-mill.yaml\ncontract: ../../contracts/flour-supply.md\nowner: ../../teams/kitchen.yaml\ncriticality: high\nholds_information: false\noutcome: approved\nassessed_on: 2025-01-20\nnext_assessment: 2026-01-20\n---\n\n# Flour mill, 2025\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it does for us\n\n- The flour for every loaf. Without it, the kitchen bakes for two days on what is in store.\n\n## What it was asked, and what it showed\n\n- How it keeps its flour dry and clean: a visit to the mill on 14 January 2025.\n- What it does when a delivery is late: its answer by email on 16 January 2025.\n\n## What it lacks\n\n- Nothing the kitchen asks of a supplier this much rides on.\n\n## What we ask of it\n\n- Nothing beyond the contract.\n"
+          "text": "---\nkind: supplier-assessment\ntitle: Flour mill, 2025\nstatus: replaced\nsupplier: ../flour-mill.yaml\ncontract: ../../contracts/flour-supply.md\nowner: ../../teams/kitchen.yaml\ncriticality: high\nholds_information: false\noutcome: approved\nassessed_on: 2025-01-20\nnext_assessment: 2026-01-20\n---\n\n# Flour mill, 2025\n\nMade up for the contracts-example pack: no such organisation, system or team exists.\n\n## What it does for us\n\n- The flour for every loaf, as before this contract. Without it, the kitchen bakes for two days on what is in store.\n\n## What it was asked, and what it showed\n\n- How it keeps its flour dry and clean: a visit to the mill on 14 January 2025.\n- What it does when a delivery is late: its answer by email on 16 January 2025.\n\n## What it lacks\n\n- Nothing the kitchen asks of a supplier this much rides on.\n\n## What we ask of it\n\n- Nothing beyond the contract.\n"
         },
         {
           "path": "suppliers/assessments/flour-mill-2026.md",
@@ -2766,7 +2770,7 @@
         },
         {
           "path": "interfaces/waivers/tracking-errors.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\ntitle: Two error forms\nstatus: in-force\ninterface: ../catalogue/tracking-api.yaml\nrule: Errors have one form\nreason: >-\n  Two operations of the Tracking API still answer an error in the old form, which the mobile app reads. The new form comes once\n  the app's next version is out. Made up for the example.\nowner: ../../teams/tracking.yaml\nstarts_on: 2026-11-02\nexpires_on: 2027-02-26\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\ntitle: Two error forms\nstatus: in-force\ninterface: ../catalogue/tracking-api.yaml\nrule: Errors have one form\nreason: >-\n  Two operations of the Tracking API still answer an error in the old form, which the mobile app reads. The new form comes once\n  the app's next version is out. Made up for the example.\nowner: ../../teams/tracking.yaml\nstarts_on: 2026-11-16\nexpires_on: 2027-01-29\n"
         },
         {
           "path": "teams/billing.yaml",
@@ -2866,7 +2870,7 @@
         },
         {
           "path": "inventory/domains/example-com.yaml",
-          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: example.com\nstatus: live\nregistrar: ../../suppliers/domain-registrar.yaml\nzone_served_by: ../../suppliers/hosting-company.yaml\nowner: ../../teams/it-desk.yaml\nexpires_on: 2027-08-14\nrenewal: automatic\napplications:\n  - ../applications/web-shop.yaml\n  - ../applications/email.yaml\n  - ../applications/old-intranet.yaml\nnotes: The one domain of the example, reserved for documentation. Made up for the example.\n"
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: example.com\nstatus: live\nregistrar: ../../suppliers/domain-registrar.yaml\nzone_served_by: ../../suppliers/hosting-company.yaml\nowner: ../../teams/it-desk.yaml\nexpires_on: 2027-08-14\nrenewal: automatic\napplications:\n  - ../applications/web-shop.yaml\n  - ../applications/stock.yaml\n  - ../applications/email.yaml\n  - ../applications/old-intranet.yaml\nnotes: The one domain of the example, reserved for documentation. Made up for the example.\n"
         },
         {
           "path": "inventory/servers/db-01.yaml",
@@ -2898,7 +2902,7 @@
         },
         {
           "path": "suppliers/accounts-vendor.yaml",
-          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Accounts vendor\nstatus: current\nprovides: The accounting software, as a service.\nowner: ../teams/finance.yaml\ncontract_ends: 2027-12-31\nnotes: Made up for the example.\n"
+          "text": "# Made up for the inventory-example pack: no such organisation, system or team exists.\nname: Accounts vendor\nstatus: leaving\nprovides: The accounting software, as a service.\nowner: ../teams/finance.yaml\ncontract_ends: 2027-12-31\nnotes: It stops the accounting software at the end of 2027, and Finance is choosing who follows. Made up for the example.\n"
         },
         {
           "path": "suppliers/card-processor.yaml",
@@ -2962,7 +2966,7 @@
         },
         {
           "path": "legal-entities/filings/course-books-accounts-2026.yaml",
-          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Accounts 2026\nstatus: to-file\nentity: ../course-books.yaml\nfiled_with: The Norvale company register\nperiod: \"2026\"\ndue_by: 2027-03-31\nnotes: >-\n  Who prepares them is to be agreed with the publisher that holds the other shares.\n"
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Accounts 2026\nstatus: to-file\nentity: ../course-books.yaml\nfiled_with: The Norvale company register\nperiod: \"2026\"\ndue_by: 2027-06-30\nnotes: >-\n  Its year end is still to be agreed with the publisher that holds the other shares: this day holds for a year that ends on 31\n  December. Who prepares them is to be agreed too.\n"
         },
         {
           "path": "legal-entities/filings/course-books-audit-2026.yaml",
@@ -2986,7 +2990,7 @@
         },
         {
           "path": "legal-entities/filings/group-holding-return-2026.yaml",
-          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Annual return 2026\nstatus: to-file\nentity: ../group-holding.yaml\nfiled_with: The Norvale company register\nperiod: \"2026\"\ndue_by: 2026-12-15\nowner: ../../teams/group-legal.yaml\nnotes: >-\n  Its directors, its shares and its registered office, as they stand. Filed on line by Group legal.\n"
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Annual return 2026\nstatus: to-file\nentity: ../group-holding.yaml\nfiled_with: The Norvale company register\nperiod: \"2026\"\ndue_by: 2026-12-15\nowner: ../../teams/group-legal.yaml\nnotes: >-\n  Its directors, its shares and its registered office, as they stand. To be filed on line by Group legal.\n"
         },
         {
           "path": "legal-entities/filings/norvale-schools-accounts-2026.yaml",
@@ -2998,11 +3002,11 @@
         },
         {
           "path": "legal-entities/filings/online-classes-registration.yaml",
-          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Registration\nstatus: to-file\nentity: ../online-classes.yaml\nfiled_with: The Norvale company register\nperiod: \"forming\"\ndue_by: 2026-12-20\nowner: ../../teams/group-legal.yaml\nnotes: >-\n  Its articles, its first directors and its registered office, for the register to hold it from January.\n"
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Registration\nstatus: to-file\nentity: ../online-classes.yaml\nfiled_with: The Norvale company register\nperiod: its registration\ndue_by: 2026-12-20\nowner: ../../teams/group-legal.yaml\nnotes: >-\n  Its articles, its first directors and its registered office, for the register to hold it from January.\n"
         },
         {
           "path": "legal-entities/filings/summer-camps-final-accounts.yaml",
-          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Final accounts\nstatus: to-file\nentity: ../summer-camps.yaml\nfiled_with: The Estmark trade register\nperiod: \"closing\"\ndue_by: 2027-02-28\nowner: ../../teams/group-finance.yaml\nnotes: >-\n  The last accounts, up to the day it stopped trading, which the register asks for before it is struck off.\n"
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\ntitle: Final accounts\nstatus: to-file\nentity: ../summer-camps.yaml\nfiled_with: The Estmark trade register\nperiod: its closing\ndue_by: 2027-02-28\nowner: ../../teams/group-finance.yaml\nnotes: >-\n  The last accounts, up to the day it stopped trading, which the register asks for before it is struck off.\n"
         },
         {
           "path": "legal-entities/group-holding.yaml",
@@ -3026,7 +3030,7 @@
         },
         {
           "path": "legal-entities/summer-camps.yaml",
-          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\nname: Summer camps\nstatus: closing\nlegal_form: Private company\nregistered_in: Estmark\nregistration_number: EXAMPLE-E-0388\nregistered_office: 12 Mill Lane, Estmark\nowned_by: estmark-schools.yaml\nshare_held: 100\nincorporated_on: 2015-04-10\nyear_end: \"31 August\"\nowner: ../teams/group-finance.yaml\npurpose: >-\n  Ran the language camps of the summer. The board decided in September 2026 to close it: the schools run the camps now.\n"
+          "text": "# Made up for the legal-entities-example pack: no such organisation, entity, register or person exists.\nname: Summer camps\nstatus: closing\nlegal_form: Private company\nregistered_in: Estmark\nregistration_number: EXAMPLE-E-0388\nregistered_office: 12 Mill Lane, Estmark\nowned_by: estmark-schools.yaml\nshare_held: 100\nincorporated_on: 2015-04-10\nyear_end: \"31 August\"\nowner: ../teams/group-finance.yaml\npurpose: >-\n  Ran the language camps of the summer, and came under Estmark schools when that company was formed. The board decided in\n  September 2026 to close it: the schools run the camps now.\n"
         },
         {
           "path": "teams/group-finance.yaml",
@@ -3067,7 +3071,7 @@
         },
         {
           "path": "actions/reserve-account.yaml",
-          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Reserve account\nstatus: done\nowner: ../teams/treasury.yaml\ndue_on: 2026-11-15\ndone_on: 2026-11-12\ndetails: >-\n  Open the separate account for the reserve, and move two months of costs into it.\n"
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Reserve account\nstatus: done\nowner: ../teams/treasury.yaml\ndue_on: 2026-11-15\ndone_on: 2026-11-12\ndetails: >-\n  Open the separate account for the reserve, and move three months of costs into it.\n"
         },
         {
           "path": "actions/roof-survey.yaml",
@@ -3095,7 +3099,7 @@
         },
         {
           "path": "decisions/buy-panels-now.yaml",
-          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Buy panels now\nstatus: proposed\nowner: ../teams/solar-roof-group.yaml\ncontext: >-\n  Panel prices are expected to rise in the spring.\ndecision: >-\n  The group asks the board to order the panels in December, before the loan is signed.\n"
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: Buy panels now\nstatus: proposed\nowner: ../teams/solar-roof-group.yaml\ncontext: >-\n  Panel prices are expected to rise in the spring.\ndecision: >-\n  The group asks the board to order the panels in December, before the loan is signed. The board decides on 8 December.\n"
         },
         {
           "path": "decisions/cash-reserve.yaml",
@@ -3111,7 +3115,7 @@
         },
         {
           "path": "decisions/new-auditor.yaml",
-          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: New auditor\nstatus: accepted\ndecided_on: 2026-10-13\nowner: ../teams/board.yaml\ncontext: >-\n  The auditor of the last six years retires at the end of the year.\ndecision: >-\n  The board asks the finance committee to propose two firms, and chooses at its December meeting.\n"
+          "text": "# Made up for the meetings-example pack: no such organisation, group or person exists.\ntitle: New auditor\nstatus: accepted\ndecided_on: 2026-10-13\nowner: ../teams/board.yaml\ncontext: >-\n  The auditor of the last six years retires at the end of the year.\ndecision: >-\n  The board asks Treasury to propose two firms, and chooses at its December meeting.\n"
         },
         {
           "path": "decisions/pay-in-30-days.yaml",
@@ -3135,27 +3139,27 @@
         },
         {
           "path": "meetings/board-2026-11-10.md",
-          "text": "---\nkind: meeting\ntitle: Board, 10 Nov\nstatus: held\ngroup: ../teams/board.yaml\nowner: ../teams/board.yaml\nheld_on: 2026-11-10\nquorum: reached\ndecisions:\n  - ../decisions/loan-for-roof-two.yaml\nactions:\n  - ../actions/loan-offers.yaml\n  - ../actions/shares-campaign.yaml\nprevious: board-2026-10-13.md\nnext_on: 2026-12-08\n---\n\n# Board, 10 Nov\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- Six of the nine members. The quorum was reached.\n\n## What became of the last actions\n\n- Ask two banks: done.\n- Members letter: done.\n- Two audit firms: doing.\n\n## Agenda\n\n1. The minutes of 13 October.\n2. The loan for the second roof.\n3. What the solar roof group proposes.\n\n## What was decided\n\n- The minutes of 13 October, approved.\n- Loan for roof 2, by a vote: five for, one abstaining. Proposed until these minutes are approved.\n\n## What was asked of whom\n\n- Loan offers, of Treasury, by 4 December.\n- Shares campaign, of Volunteers, by 31 January.\n\n## Next meeting\n\n- 8 December. On its agenda: the auditor, and ordering the panels.\n"
+          "text": "---\nkind: meeting\ntitle: Board, 10 Nov\nstatus: held\ngroup: ../teams/board.yaml\nowner: ../teams/board.yaml\nheld_on: 2026-11-10\nquorum: reached\ndecisions:\n  - ../decisions/loan-for-roof-two.yaml\nactions:\n  - ../actions/loan-offers.yaml\n  - ../actions/shares-campaign.yaml\nprevious: board-2026-10-13.md\nnext_on: 2026-12-08\n---\n\n# Board, 10 Nov\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- Six of the nine members. The quorum was reached.\n\n## What became of the last actions\n\n- Ask two banks: done.\n- Members letter: done.\n- Two audit firms: doing.\n\n## Agenda\n\n1. The minutes of 13 October.\n2. The loan for the second roof.\n3. What the solar roof group proposes.\n\n## What was decided\n\n- The minutes of 13 October, approved.\n- Loan for roof 2, by a vote: five for, one abstaining. Proposed until these minutes are approved.\n- What the solar roof group proposes: School first, noted. The loan is for the school's roof.\n\n## What was asked of whom\n\n- Loan offers, of Treasury, by 4 December.\n- Shares campaign, of Volunteers, by 31 January.\n\n## Next meeting\n\n- 8 December. On its agenda: the auditor, and the loan offers.\n"
         },
         {
           "path": "meetings/board-2026-12-08.md",
-          "text": "---\nkind: meeting\ntitle: Board, 8 Dec\nstatus: planned\ngroup: ../teams/board.yaml\nowner: ../teams/board.yaml\nheld_on: 2026-12-08\nprevious: board-2026-11-10.md\n---\n\n# Board, 8 Dec\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n## What became of the last actions\n\n- Two audit firms: doing.\n- Loan offers: open.\n- Shares campaign: open.\n\n## Agenda\n\n1. The minutes of 10 November.\n2. The auditor, from the two firms proposed.\n3. Buy panels now, as the solar roof group asks.\n\n## What was decided\n\n## What was asked of whom\n\n## Next meeting\n\n- To be set on the day.\n"
+          "text": "---\nkind: meeting\ntitle: Board, 8 Dec\nstatus: planned\ngroup: ../teams/board.yaml\nowner: ../teams/board.yaml\nheld_on: 2026-12-08\nprevious: board-2026-11-10.md\n---\n\n# Board, 8 Dec\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n## What became of the last actions\n\n- Two audit firms: doing.\n- Loan offers: open.\n- Shares campaign: open.\n\n## Agenda\n\n1. The minutes of 10 November.\n2. The auditor, from the two firms Treasury proposes.\n3. The loan offers.\n4. Buy panels now, as the solar roof group asks.\n\n## What was decided\n\n## What was asked of whom\n\n## Next meeting\n\n- To be set on the day.\n"
         },
         {
           "path": "meetings/finance-2026-10-06.md",
-          "text": "---\nkind: meeting\ntitle: Finance, 6 Oct\nstatus: approved\ngroup: ../teams/finance-committee.yaml\nowner: ../teams/finance-committee.yaml\nheld_on: 2026-10-06\nquorum: reached\napproved_on: 2026-11-24\ndecisions:\n  - ../decisions/cash-reserve.yaml\nactions:\n  - ../actions/reserve-account.yaml\nnext_on: 2026-11-03\n---\n\n# Finance, 6 Oct\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- The four members: the treasurer, two members of the board and one member of the cooperative. The quorum, three, was reached.\n\n## What became of the last actions\n\n- None: the committee's first meeting of the year.\n\n## Agenda\n\n1. The cash at the end of August.\n2. A reserve.\n\n## What was decided\n\n- Cash reserve, by agreement.\n\n## What was asked of whom\n\n- Reserve account, of Treasury, by 15 November.\n\n## Next meeting\n\n- 3 November.\n"
+          "text": "---\nkind: meeting\ntitle: Finance, 6 Oct\nstatus: approved\ngroup: ../teams/finance-committee.yaml\nowner: ../teams/treasury.yaml\nheld_on: 2026-10-06\nquorum: reached\napproved_on: 2026-11-24\ndecisions:\n  - ../decisions/cash-reserve.yaml\nactions:\n  - ../actions/reserve-account.yaml\nnext_on: 2026-11-03\n---\n\n# Finance, 6 Oct\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- The four members: the treasurer, two members of the board and one member of the cooperative. The quorum, three, was reached.\n\n## What became of the last actions\n\n- None: the committee's first meeting since the summer.\n\n## Agenda\n\n1. The cash at the end of August.\n2. A reserve.\n\n## What was decided\n\n- Cash reserve, by agreement.\n\n## What was asked of whom\n\n- Reserve account, of Treasury, by 15 November.\n\n## Next meeting\n\n- 3 November.\n"
         },
         {
           "path": "meetings/finance-2026-11-03.md",
-          "text": "---\nkind: meeting\ntitle: Finance, 3 Nov\nstatus: held\ngroup: ../teams/finance-committee.yaml\nowner: ../teams/finance-committee.yaml\nheld_on: 2026-11-03\nquorum: not-reached\nprevious: finance-2026-10-06.md\nnext_on: 2026-11-24\n---\n\n# Finance, 3 Nov\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- Two of the four members. The quorum, three, was not reached: the committee met, and decided nothing.\n\n## What became of the last actions\n\n- Reserve account: doing.\n\n## Agenda\n\n1. The minutes of 6 October.\n2. How fast suppliers are paid.\n\n## What was decided\n\n- Nothing: the quorum was not reached. Both items go to the next meeting.\n\n## What was asked of whom\n\n- Nothing.\n\n## Next meeting\n\n- 24 November, set so that the quorum is reached.\n"
+          "text": "---\nkind: meeting\ntitle: Finance, 3 Nov\nstatus: held\ngroup: ../teams/finance-committee.yaml\nowner: ../teams/treasury.yaml\nheld_on: 2026-11-03\nquorum: not-reached\nprevious: finance-2026-10-06.md\nnext_on: 2026-11-24\n---\n\n# Finance, 3 Nov\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- Two of the four members. The quorum, three, was not reached: the committee met, and decided nothing.\n\n## What became of the last actions\n\n- Reserve account: doing.\n\n## Agenda\n\n1. The minutes of 6 October.\n2. How fast suppliers are paid.\n\n## What was decided\n\n- Nothing: the quorum was not reached. Both items go to the next meeting.\n\n## What was asked of whom\n\n- Nothing.\n\n## Next meeting\n\n- 24 November, set so that the quorum is reached.\n"
         },
         {
           "path": "meetings/finance-2026-11-24.md",
-          "text": "---\nkind: meeting\ntitle: Finance, 24 Nov\nstatus: held\ngroup: ../teams/finance-committee.yaml\nowner: ../teams/finance-committee.yaml\nheld_on: 2026-11-24\nquorum: reached\ndecisions:\n  - ../decisions/pay-in-30-days.yaml\nactions:\n  - ../actions/supplier-terms.yaml\nprevious: finance-2026-11-03.md\nnext_on: 2026-12-15\n---\n\n# Finance, 24 Nov\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- The four members. The quorum was reached.\n\n## What became of the last actions\n\n- Reserve account: done.\n\n## Agenda\n\n1. The minutes of 6 October.\n2. How fast suppliers are paid.\n\n## What was decided\n\n- The minutes of 6 October, approved.\n- Pay in 30 days, by agreement. Proposed until these minutes are approved.\n\n## What was asked of whom\n\n- Supplier terms, of Treasury, by 15 January.\n\n## Next meeting\n\n- 15 December.\n"
+          "text": "---\nkind: meeting\ntitle: Finance, 24 Nov\nstatus: held\ngroup: ../teams/finance-committee.yaml\nowner: ../teams/treasury.yaml\nheld_on: 2026-11-24\nquorum: reached\ndecisions:\n  - ../decisions/pay-in-30-days.yaml\nactions:\n  - ../actions/supplier-terms.yaml\nprevious: finance-2026-11-03.md\nnext_on: 2026-12-15\n---\n\n# Finance, 24 Nov\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n- The four members. The quorum was reached.\n\n## What became of the last actions\n\n- Reserve account: done.\n\n## Agenda\n\n1. The minutes of 6 October.\n2. How fast suppliers are paid.\n\n## What was decided\n\n- The minutes of 6 October, approved.\n- Pay in 30 days, by agreement. Proposed until these minutes are approved.\n\n## What was asked of whom\n\n- Supplier terms, of Treasury, by 15 January.\n\n## Next meeting\n\n- 15 December.\n"
         },
         {
           "path": "meetings/finance-2026-12-15.md",
-          "text": "---\nkind: meeting\ntitle: Finance, 15 Dec\nstatus: planned\ngroup: ../teams/finance-committee.yaml\nowner: ../teams/finance-committee.yaml\nheld_on: 2026-12-15\nprevious: finance-2026-11-24.md\n---\n\n# Finance, 15 Dec\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n## What became of the last actions\n\n- Supplier terms: open.\n\n## Agenda\n\n1. The minutes of 3 and 24 November.\n2. The budget of next year.\n\n## What was decided\n\n## What was asked of whom\n\n## Next meeting\n\n- To be set on the day.\n"
+          "text": "---\nkind: meeting\ntitle: Finance, 15 Dec\nstatus: planned\ngroup: ../teams/finance-committee.yaml\nowner: ../teams/treasury.yaml\nheld_on: 2026-12-15\nprevious: finance-2026-11-24.md\n---\n\n# Finance, 15 Dec\n\nMade up for the meetings-example pack: no such organisation, group or person exists.\n\n## Who took part\n\n## What became of the last actions\n\n- Supplier terms: open.\n\n## Agenda\n\n1. The minutes of 3 and 24 November.\n2. The budget of next year.\n\n## What was decided\n\n## What was asked of whom\n\n## Next meeting\n\n- To be set on the day.\n"
         },
         {
           "path": "meetings/solar-2026-10-20.md",
@@ -3219,11 +3223,11 @@
         },
         {
           "path": "objectives/key-results/beans-wasted.yaml",
-          "text": "# Made up for the objectives-example pack: no such organisation, team or person exists.\ntitle: Beans wasted\nstatus: measuring\nobjective: ../less-waste.yaml\nunit: kilos of roasted beans thrown away in the month\nbaseline: 140\ntarget: 70\ncurrent: 118\nmeasured_on: 2026-11-30\nmethod: >-\n  The bin of stale beans is weighed each Friday by the roastery, and the weights of the month added up.\n"
+          "text": "# Made up for the objectives-example pack: no such organisation, team or person exists.\ntitle: Beans wasted\nstatus: measuring\nobjective: ../less-waste.yaml\nowner: ../../teams/roastery.yaml\nunit: kilos of roasted beans thrown away in the month\nbaseline: 140\ntarget: 70\ncurrent: 118\nmeasured_on: 2026-11-30\nmethod: >-\n  The bin of stale beans is weighed each Friday by the roastery, and the weights of the month added up.\n"
         },
         {
           "path": "objectives/key-results/cafes-buying.yaml",
-          "text": "# Made up for the objectives-example pack: no such organisation, team or person exists.\ntitle: Cafés buying\nstatus: measuring\nobjective: ../cafes-buy-more.yaml\nunit: cafés that ordered in the month\nbaseline: 32\ntarget: 45\ncurrent: 38\nmeasured_on: 2026-11-30\nmethod: >-\n  The orders of the month in the accounts, counted by café, by the founders on the first Monday of each month.\n"
+          "text": "# Made up for the objectives-example pack: no such organisation, team or person exists.\ntitle: Cafés buying\nstatus: measuring\nobjective: ../cafes-buy-more.yaml\nunit: cafés that ordered in the month\nbaseline: 32\ntarget: 45\ncurrent: 38\nmeasured_on: 2026-11-30\nmethod: >-\n  The orders of the month in the accounts, counted by café, by the founders at the end of each month.\n"
         },
         {
           "path": "objectives/key-results/cards-in-use.yaml",
@@ -3235,7 +3239,7 @@
         },
         {
           "path": "objectives/key-results/packed-by-noon.yaml",
-          "text": "# Made up for the objectives-example pack: no such organisation, team or person exists.\ntitle: Packed by noon\nstatus: measuring\nobjective: ../pack-by-noon.yaml\nunit: per cent of the morning's orders packed by noon\nbaseline: 55\ntarget: 85\ncurrent: 70\nmeasured_on: 2026-11-30\nmethod: >-\n  The time each parcel is closed, from the label printer, read by dispatch each Friday.\n"
+          "text": "# Made up for the objectives-example pack: no such organisation, team or person exists.\ntitle: Packed by noon\nstatus: measuring\nobjective: ../pack-by-noon.yaml\nunit: per cent of the morning's orders packed by noon\nbaseline: 55\ntarget: 85\ncurrent: 70\nmeasured_on: 2026-11-30\nmethod: >-\n  The time each parcel is closed, from the label printer, read by dispatch at the end of each month.\n"
         },
         {
           "path": "objectives/key-results/roasted-to-order.yaml",
@@ -3259,7 +3263,7 @@
         },
         {
           "path": "objectives/loyalty-cards.yaml",
-          "text": "# Made up for the objectives-example pack: no such organisation, team or person exists.\ntitle: Loyalty cards\nstatus: missed\nowner: ../teams/web-shop.yaml\nstarts_on: 2026-01-01\nreach_by: 2026-06-30\nwhy: >-\n  Customers who come back to the shop counter could be thanked with a free bag.\noutcome: >-\n  120 cards were in use in June, not 300. Customers forgot their cards; a card kept by the web shop is proposed for later.\n"
+          "text": "# Made up for the objectives-example pack: no such organisation, team or person exists.\ntitle: Loyalty cards\nstatus: missed\nowner: ../teams/web-shop.yaml\nstarts_on: 2026-01-01\nreach_by: 2026-06-30\nwhy: >-\n  Customers who come back to the shop counter could be thanked with a free bag.\noutcome: >-\n  120 cards were in use in June, not 300. Customers forgot their cards; a card kept by the web shop may be proposed later.\n"
         },
         {
           "path": "objectives/market-stall.yaml",
@@ -3362,7 +3366,7 @@
         },
         {
           "path": "actions/paper-pick-lists.yaml",
-          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\ntitle: Paper pick lists\nstatus: open\nowner: ../teams/picking.yaml\ndue_on: 2027-01-08\ndetails: >-\n  Print the pick lists of a slot when the picking app is down, from the order service.\n"
+          "text": "# Made up for the operations-example pack: no such organisation, system or team exists.\ntitle: Paper pick lists\nstatus: open\nowner: ../teams/picking.yaml\ndue_on: 2027-01-08\ndetails: >-\n  When the rounds are made by hand, print each round's pick list from the order service, so that the pickers fill the crates\n  van by van.\n"
         },
         {
           "path": "actions/payments-alert.yaml",
@@ -3430,7 +3434,7 @@
         },
         {
           "path": "exercises/planner-down.md",
-          "text": "---\nkind: exercise\ntitle: Planner down\nstatus: held\ntype: tabletop\nheld_on: 2026-10-21\nowner: ../teams/delivery.yaml\nrunbooks:\n  - ../runbooks/routes-by-hand.md\nplans:\n  - ../continuity/no-route-planner.md\noutcome: failed\nactions:\n  - ../actions/print-zone-maps.yaml\n  - ../actions/route-steps.yaml\n  - ../actions/paper-pick-lists.yaml\n---\n\n# Planner down\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we try\n\n- Routes by hand and No route planner, around a table: the route planner stops at 06:00 on a Saturday.\n\n## Who takes part\n\n- The delivery lead and two drivers follow the runbook. One of the picking team plays the pickers.\n\n## What happened\n\n- The runbook had no steps yet: the team wrote them as it went.\n- Nobody had a map of the zones on paper. The first van would have left fifty minutes late.\n\n## What the runbooks missed\n\n- Its steps, the zone maps, and the pick lists the warehouse needs without the picking app.\n\n## Actions\n\n- Print zone maps, Route steps and Paper pick lists, named above.\n"
+          "text": "---\nkind: exercise\ntitle: Planner down\nstatus: held\ntype: tabletop\nheld_on: 2026-10-21\nowner: ../teams/delivery.yaml\nrunbooks:\n  - ../runbooks/routes-by-hand.md\nplans:\n  - ../continuity/no-route-planner.md\noutcome: failed\nactions:\n  - ../actions/print-zone-maps.yaml\n  - ../actions/route-steps.yaml\n  - ../actions/paper-pick-lists.yaml\n---\n\n# Planner down\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we try\n\n- Routes by hand and No route planner, around a table: the route planner stops at 06:00 on a Saturday.\n\n## Who takes part\n\n- The delivery lead and two drivers follow the runbook. One of the picking team plays the pickers.\n\n## What happened\n\n- The runbook had no steps yet: the team wrote them as it went.\n- Nobody had a map of the zones on paper. The first van would have left fifty minutes late.\n\n## What the runbooks missed\n\n- Its steps, the zone maps, and how the pickers learn which crates go in which van when the rounds are made by hand.\n\n## Actions\n\n- Print zone maps, Route steps and Paper pick lists, named above.\n"
         },
         {
           "path": "incidents/checkout-errors.md",
@@ -3450,7 +3454,7 @@
         },
         {
           "path": "incidents/routes-sent-late.md",
-          "text": "---\nkind: incident\ntitle: Routes sent late\nstatus: open\nseverity: significant\nstarted_on: 2026-11-27\nowner: ../teams/delivery.yaml\napplications:\n  - ../inventory/applications/route-planner.yaml\nreached: internal\n---\n\n# Routes sent late\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we see\n\n- The rounds of the morning slots reach the drivers' phones twenty minutes late, three days out of the last four.\n- No order has been delivered late so far: the drivers wait at the warehouse.\n\n## What we did, with times\n\n- 27 November, 06:50, the delivery team opens the incident. Its lead leads.\n- 06:55, the team sends the first rounds by hand, from the planner's screen.\n\n## Who was told\n\n- 27 November, 07:00, the picking team, so that crates wait for the vans.\n"
+          "text": "---\nkind: incident\ntitle: Routes sent late\nstatus: open\nseverity: significant\nstarted_on: 2026-11-24\nowner: ../teams/delivery.yaml\napplications:\n  - ../inventory/applications/route-planner.yaml\nreached: internal\n---\n\n# Routes sent late\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## What we see\n\n- The rounds of the morning slots reach the drivers' phones twenty minutes late, since 24 November, three days out of four.\n- No order has been delivered late so far: the drivers wait at the warehouse.\n\n## What we did, with times\n\n- 27 November, 06:50, the delivery team opens the incident. Its lead leads.\n- 06:55, the team sends the first rounds by hand, from the planner's screen.\n\n## Who was told\n\n- 27 November, 07:00, the picking team, so that crates wait for the vans.\n"
         },
         {
           "path": "incidents/shop-offline.md",
@@ -3482,7 +3486,7 @@
         },
         {
           "path": "postmortems/checkout-errors.md",
-          "text": "---\nkind: postmortem\ntitle: Checkout errors\nstatus: in-review\nincidents:\n  - ../incidents/checkout-errors.md\nowner: ../teams/shop.yaml\nheld_on: 2026-11-19\ndue_on: 2026-11-26\nactions:\n  - ../actions/retry-card-calls.yaml\n  - ../actions/payments-alert.yaml\nrunbooks:\n  - ../runbooks/pause-payments.md\n---\n\n# Checkout errors\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## Summary\n\n- For about seventy minutes, 1 payment in 6 failed, then 1 in 40 until the next morning, as the payment provider answered late\n  and the shop gave up too soon. The shop now waits longer, and will ask a second time before it shows an error.\n\n## Impact\n\n- 1,180 payments failed, on the busiest evening of the week. No money was taken for a failed payment.\n\n## Timeline\n\n- From the incident's page: 18:40 seen, 18:55 the provider says why, 19:10 errors fall, 09:30 the next day back to usual.\n\n## How we found out\n\n- The shop's chart of errors, forty minutes after the first failures. No alert fired.\n\n## What made it possible\n\n- The shop gave up after five seconds, a number set years ago and never read again.\n- Nothing warns the team when payments fail; a person has to look at the chart.\n\n## What helped, what got in the way\n\n- Helped: the provider's status page said which region was slow.\n- Got in the way: Pause payments was not needed, but nobody knew at first whether to follow it.\n\n## Actions\n\n- Retry card calls, and Payments alert, named above.\n\n## What we still do not know\n\n- Why only one region of the provider was slow. The shop team asks the provider.\n"
+          "text": "---\nkind: postmortem\ntitle: Checkout errors\nstatus: in-review\nincidents:\n  - ../incidents/checkout-errors.md\nowner: ../teams/shop.yaml\nheld_on: 2026-11-19\ndue_on: 2026-11-26\nactions:\n  - ../actions/retry-card-calls.yaml\n  - ../actions/payments-alert.yaml\n---\n\n# Checkout errors\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## Summary\n\n- For about seventy minutes, 1 payment in 6 failed, then 1 in 40 until the next morning, as the payment provider answered late\n  and the shop gave up too soon. The shop now waits longer, and will ask a second time before it shows an error.\n\n## Impact\n\n- 1,180 payments failed, on the busiest evening of the week. No money was taken for a failed payment.\n\n## Timeline\n\n- From the incident's page: 18:40 seen, 18:55 the provider says why, 19:10 errors fall, 09:30 the next day back to usual.\n\n## How we found out\n\n- The shop's chart of errors, forty minutes after the first failures. No alert fired.\n\n## What made it possible\n\n- The shop gave up after five seconds, a number set years ago and never read again.\n- Nothing warns the team when payments fail; a person has to look at the chart.\n\n## What helped, what got in the way\n\n- Helped: the provider's status page said which region was slow.\n- Got in the way: Pause payments was not needed, but nobody knew at first whether to follow it.\n\n## Actions\n\n- Retry card calls, and Payments alert, named above.\n\n## What we still do not know\n\n- Why only one region of the provider was slow. The shop team asks the provider.\n"
         },
         {
           "path": "postmortems/orders-disk-full.md",
@@ -3494,7 +3498,7 @@
         },
         {
           "path": "postmortems/shop-offline.md",
-          "text": "---\nkind: postmortem\ntitle: Shop offline\nstatus: published\nincidents:\n  - ../incidents/shop-offline.md\nowner: ../teams/hosting.yaml\nheld_on: 2026-10-08\ndue_on: 2026-10-16\npublished_on: 2026-10-15\nactions:\n  - ../actions/expiry-alert.yaml\n  - ../actions/auto-renew-certs.yaml\n---\n\n# Shop offline\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## Summary\n\n- For an hour, no browser would open the shop, as its certificate ran out. Certificates are now renewed by a tool, and the team\n  is warned thirty days before one runs out.\n\n## Impact\n\n- Nobody could order between 06:00 and 07:05, the first hour of the morning slots.\n\n## Timeline\n\n- From the incident's page: midnight the certificate runs out, 06:20 first message, 06:45 renewed, 07:05 open again.\n\n## How we found out\n\n- From a person who wrote to the support team, twenty minutes after the shop opened its slots.\n\n## What made it possible\n\n- The certificate was renewed by hand once a year, from a reminder in a calendar that had been deleted.\n\n## What helped, what got in the way\n\n- Helped: the steps to renew it were written in the hosting team's notes.\n- Got in the way: nobody on call that morning had the access to renew it.\n\n## Actions\n\n- Expiry alert, and Auto-renew certs, named above. Both are done.\n\n## What we still do not know\n\n- Nothing left open.\n"
+          "text": "---\nkind: postmortem\ntitle: Shop offline\nstatus: published\nincidents:\n  - ../incidents/shop-offline.md\nowner: ../teams/hosting.yaml\nheld_on: 2026-10-08\ndue_on: 2026-10-16\npublished_on: 2026-10-15\nactions:\n  - ../actions/expiry-alert.yaml\n  - ../actions/auto-renew-certs.yaml\n---\n\n# Shop offline\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## Summary\n\n- For an hour, no browser would open the shop, as its certificate ran out. Certificates are to be renewed by a tool, and the team\n  warned thirty days before one runs out.\n\n## Impact\n\n- Nobody could order between 06:00 and 07:05, the first hour of the morning slots.\n\n## Timeline\n\n- From the incident's page: midnight the certificate runs out, 06:20 first message, 06:45 renewed, 07:05 open again.\n\n## How we found out\n\n- From a person who wrote to the support team, twenty minutes after the shop opened its slots.\n\n## What made it possible\n\n- The certificate was renewed by hand once a year, from a reminder in a calendar that had been deleted.\n\n## What helped, what got in the way\n\n- Helped: the steps to renew it were written in the hosting team's notes.\n- Got in the way: nobody on call that morning had the access to renew it.\n\n## Actions\n\n- Expiry alert, by 23 October, and Auto-renew certs, by 30 October, named above.\n\n## What we still do not know\n\n- Nothing left open.\n"
         },
         {
           "path": "runbooks/grow-a-disk.md",
@@ -3510,7 +3514,7 @@
         },
         {
           "path": "runbooks/routes-by-hand.md",
-          "text": "---\nkind: runbook\ntitle: Routes by hand\nstatus: draft\napplications:\n  - ../inventory/applications/route-planner.yaml\nowner: ../teams/delivery.yaml\nused_when: The route planner sends no round thirty minutes before a slot.\ntwo_people: true\nnext_try: 2027-01-12\n---\n\n# Routes by hand\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## When to use it\n\n- The route planner sends no round thirty minutes before a slot. Not for one wrong round.\n\n## Before you start\n\n- The list of the slot's orders, from the order service. The printed zone maps. Tell the picking team.\n\n## Steps\n\n1. Sort the slot's orders by zone. Check: each order has one zone.\n2. Give each van one or two zones, never more than 18 stops. Check: no order is left.\n3. Send each driver their list. Check: each driver answers.\n\n## How to know it worked\n\n- Each van leaves within fifteen minutes of its time.\n\n## How to undo it\n\n- Nothing to undo. Once the planner works again, it plans the next slot.\n\n## When to stop\n\n- More than six vans for one slot: call the head of delivery, who may move orders to the next slot.\n"
+          "text": "---\nkind: runbook\ntitle: Routes by hand\nstatus: draft\napplications:\n  - ../inventory/applications/route-planner.yaml\nowner: ../teams/delivery.yaml\nused_when: The route planner sends no round thirty minutes before a slot.\ntwo_people: true\nnext_try: 2027-01-12\n---\n\n# Routes by hand\n\nMade up for the operations-example pack: no such organisation, system or team exists.\n\n## When to use it\n\n- The route planner sends no round thirty minutes before a slot. Not for one wrong round.\n\n## Before you start\n\n- The list of the slot's orders, from the order service. The printed zone maps. Tell the picking team.\n\n## Steps\n\n1. Sort the slot's orders by zone. Check: each order has one zone.\n2. Give each van one or two zones, never more than 18 stops. Check: no order is left.\n3. Send each driver their list. Check: each driver answers.\n\n## How to know it worked\n\n- Each van leaves within fifteen minutes of its time.\n\n## How to undo it\n\n- Nothing to undo. Once the planner works again, it plans the next slot.\n\n## When to stop\n\n- More than six vans for one slot: call the delivery lead, who may move orders to the next slot.\n"
         },
         {
           "path": "suppliers/cloud-host.yaml",
@@ -3554,11 +3558,11 @@
       "files": [
         {
           "path": "policies/delivery-times.md",
-          "text": "---\nkind: policy\ntitle: Delivery times\nstatus: in-force\nowner: ../teams/sales.yaml\napplies_to: Every customer who bought online, and the workshop that makes and sends the pieces\naudience: public\nin_force_since: 2025-01-06\nreviewed_on: 2025-12-15\nnext_review: 2026-12-15\n---\n\n# Delivery times\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\n## Why it exists\n\n- A customer plans around the day their furniture arrives. A day we cannot keep costs us more than a later day said plainly.\n\n## Who it applies to\n\n- Every order placed on the website, and the workshop and sales teams.\n\n## The rule\n\n- The website shows, for each piece, how many weeks it takes to make and send.\n- Sales tells the customer the day of delivery once the piece is made, at least five working days before.\n- Where a piece will be late, sales says so the day the workshop knows, with a new day.\n\n## When it cannot be followed\n\n- Where the carrier cannot keep its day, sales offers the customer the next free day, or their money back.\n\n## Who to ask\n\n- Sales, at sales@example.com.\n"
+          "text": "---\nkind: policy\ntitle: Delivery times\nstatus: in-force\nowner: ../teams/sales.yaml\napplies_to: Every customer who bought online, and the workshop and sales teams\naudience: public\nin_force_since: 2025-01-06\nreviewed_on: 2025-12-15\nnext_review: 2026-12-15\n---\n\n# Delivery times\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\n## Why it exists\n\n- A customer plans around the day their furniture arrives. A day we cannot keep costs us more than a later day said plainly.\n\n## Who it applies to\n\n- Every order placed on the website, and the workshop and sales teams.\n\n## The rule\n\n- The website shows, for each piece, how many weeks it takes to make and send.\n- Sales tells the customer the day of delivery once the piece is made, at least five working days before.\n- Where a piece will be late, sales says so the day the workshop knows, with a new day.\n\n## When it cannot be followed\n\n- Where the carrier cannot keep its day, sales offers the customer the next free day, or their money back.\n\n## Who to ask\n\n- Sales, at sales@example.com.\n"
         },
         {
           "path": "policies/exceptions/fair-cash.yaml",
-          "text": "# Made up for the policies-example pack: no such organisation, team or person exists.\ntitle: Fair cash\nstatus: in-force\npolicy: ../expenses.md\nfor_whom: The sales team at the December trade fair\nreason: >-\n  The fair takes cash only. Expenses over 200 are agreed after, within a week.\nowner: ../../teams/sales.yaml\nstarts_on: 2026-12-01\nexpires_on: 2026-12-12\n"
+          "text": "# Made up for the policies-example pack: no such organisation, team or person exists.\ntitle: Fair cash\nstatus: in-force\npolicy: ../expenses.md\nfor_whom: The sales team at the December trade fair\nreason: >-\n  At the fair, costs are paid in cash on the spot, before a team lead can be asked. Expenses over 200 are agreed after, within a\n  week.\nowner: ../../teams/sales.yaml\nstarts_on: 2026-12-01\nexpires_on: 2026-12-12\n"
         },
         {
           "path": "policies/exceptions/label-printer-login.yaml",
@@ -3582,7 +3586,7 @@
         },
         {
           "path": "policies/paper-expenses.md",
-          "text": "---\nkind: policy\ntitle: Paper expenses\nstatus: retired\nowner: ../teams/bookkeeping.yaml\napplies_to: Everyone who spent the workshop's money for their work\naudience: internal\nin_force_since: 2021-02-01\nreviewed_on: 2025-06-02\nreplaced_by: expenses.md\n---\n\n# Paper expenses\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\n## Why it exists\n\n- Money spent for the workshop came back to whoever spent it, on a paper form.\n\n## Who it applies to\n\n- Everyone who worked for the workshop.\n\n## The rule\n\n- Each expense was written on the paper form, with the receipt stapled to it, and handed to bookkeeping each month.\n\n## When it cannot be followed\n\n- A lost receipt was written on the form, and signed by the team lead.\n\n## Who to ask\n\n- Bookkeeping. Retired on 5 January 2026: Expenses replaces it.\n"
+          "text": "---\nkind: policy\ntitle: Paper expenses\nstatus: retired\nowner: ../teams/bookkeeping.yaml\napplies_to: Everyone who spent the workshop's money for their work\naudience: internal\nin_force_since: 2021-02-01\nreviewed_on: 2025-06-02\nreplaced_by: expenses.md\n---\n\n# Paper expenses\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\nRetired on 5 January 2026: Expenses replaces it.\n\n## Why it exists\n\n- Money spent for the workshop came back to whoever spent it, on a paper form.\n\n## Who it applies to\n\n- Everyone who worked for the workshop.\n\n## The rule\n\n- Each expense was written on the paper form, with the receipt stapled to it, and handed to bookkeeping each month.\n\n## When it cannot be followed\n\n- A lost receipt was written on the form, and signed by the team lead.\n\n## Who to ask\n\n- Bookkeeping.\n"
         },
         {
           "path": "policies/password-manager.md",
@@ -3594,7 +3598,7 @@
         },
         {
           "path": "policies/returns.md",
-          "text": "---\nkind: policy\ntitle: Returns\nstatus: in-force\nowner: ../teams/sales.yaml\napplies_to: Every customer who bought online, and the sales team that answers them\naudience: public\nin_force_since: 2024-04-01\nreviewed_on: 2026-02-03\nnext_review: 2027-02-01\n---\n\n# Returns\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\n## Why it exists\n\n- A customer who changes their mind should know, before they buy, what it costs them to send a piece of furniture back.\n\n## Who it applies to\n\n- Every order placed on the website. Not pieces made to measure: those are agreed one by one.\n\n## The rule\n\n- A customer may return a piece within 30 days of its delivery, unused and in its packaging.\n- The workshop collects it; the customer pays the collection, as the website shows before they buy.\n- The money comes back within 14 days of the piece reaching the workshop.\n\n## When it cannot be followed\n\n- Where a piece arrives damaged, the customer writes to sales within 7 days, with a photo, and pays nothing.\n- Any other case: sales asks for an exception.\n\n## Who to ask\n\n- Sales, at sales@example.com.\n"
+          "text": "---\nkind: policy\ntitle: Returns\nstatus: in-force\nowner: ../teams/sales.yaml\napplies_to: Every customer who bought online, and the sales and workshop teams\naudience: public\nin_force_since: 2024-04-01\nreviewed_on: 2026-02-03\nnext_review: 2027-02-01\n---\n\n# Returns\n\nMade up for the policies-example pack: no such organisation, team or person exists.\n\n## Why it exists\n\n- A customer who changes their mind should know, before they buy, what it costs them to send a piece of furniture back.\n\n## Who it applies to\n\n- Every order placed on the website. Not pieces made to measure: those are agreed one by one.\n\n## The rule\n\n- A customer may return a piece within 30 days of its delivery, unused and in its packaging.\n- The workshop collects it; the customer pays the collection, as the website shows before they buy.\n- The money comes back within 14 days of the piece reaching the workshop.\n\n## When it cannot be followed\n\n- Where a piece arrives damaged, the customer writes to sales within 7 days, with a photo, and pays nothing.\n- Any other case: sales asks for an exception.\n\n## Who to ask\n\n- Sales, at sales@example.com.\n"
         },
         {
           "path": "policies/workshop-safety.md",
@@ -3624,7 +3628,7 @@
     {
       "id": "portfolio-example",
       "title": "Portfolio, a made-up example",
-      "description": "A made-up bus company, drawn with the portfolio pack, for a demonstration or to see the pack filled before an organisation records its own projects: ten projects proposed, approved, running, done, stopped or declined, the three objectives they serve with a key result each, the eight decisions taken on them, and the five teams that sponsor and run them. No such organisation, team or person exists. It needs the portfolio pack, and comes with it and the objectives pack.",
+      "description": "A made-up bus company, drawn with the portfolio pack, for a demonstration or to see the pack filled before an organisation records its own projects: ten projects proposed, approved, running, done, stopped or declined, the three objectives they serve with a key result each, the nine decisions on them, one still proposed, and the five teams that sponsor and run them. No such organisation, team or person exists. It needs the portfolio pack, and comes with it and the objectives pack.",
       "kinds": [
         "project",
         "decision",
@@ -3636,7 +3640,7 @@
       "files": [
         {
           "path": "decisions/cash-free-go.yaml",
-          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Cash-free go\nstatus: accepted\ndecided_on: 2025-06-17\nowner: ../teams/executive.yaml\ncontext: >-\n  The proposal to stop taking cash on board, once each rider can pay by card or app.\ndecision: >-\n  Approved, with a budget of 90,000, to finish by 31 March 2026.\n"
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Cash-free go\nstatus: accepted\ndecided_on: 2025-06-17\nowner: ../teams/executive.yaml\ncontext: >-\n  The proposal to stop taking cash on board, once each rider can pay by card.\ndecision: >-\n  Approved, with a budget of 90,000, to finish by 31 March 2026.\n"
         },
         {
           "path": "decisions/electric-buses-go.yaml",
@@ -3648,7 +3652,7 @@
         },
         {
           "path": "decisions/no-new-office.yaml",
-          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: No new office\nstatus: accepted\ndecided_on: 2026-09-15\nowner: ../teams/executive.yaml\ncontext: >-\n  The proposal to move the offices to a new building beside the station.\ndecision: >-\n  Declined: the offices stay where they are, and the money goes to the electric buses.\n"
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: No new office\nstatus: accepted\ndecided_on: 2026-09-15\nowner: ../teams/executive.yaml\ncontext: >-\n  The proposal to move the offices to a new building beside the station.\ndecision: >-\n  Declined: the offices stay where they are.\n"
         },
         {
           "path": "decisions/rota-tool-go.yaml",
@@ -3661,6 +3665,10 @@
         {
           "path": "decisions/ticket-app-go.yaml",
           "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Ticket app go\nstatus: accepted\ndecided_on: 2025-12-09\nowner: ../teams/executive.yaml\ncontext: >-\n  The proposal for an app that sells tickets and shows where the buses are.\ndecision: >-\n  Approved, with a budget of 600,000, to finish by 30 November 2026.\n"
+        },
+        {
+          "path": "decisions/ticket-app-to-march.yaml",
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Ticket app to March\nstatus: proposed\nowner: ../teams/executive.yaml\ncontext: >-\n  The ticket app is past its day and past its budget: the payments part took twice what was planned, and the map of the buses\n  is not built yet.\ndecision: >-\n  Proposed for the review of 8 December: a budget of 720,000, to finish by 31 March 2027.\n"
         },
         {
           "path": "decisions/tram-study-stops.yaml",
@@ -3676,15 +3684,15 @@
         },
         {
           "path": "objectives/key-results/buses-on-time.yaml",
-          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Buses on time\nstatus: measuring\nobjective: ../fewer-late-buses.yaml\nunit: per cent of stops reached within two minutes of the timetable\nbaseline: 78\ntarget: 90\ncurrent: 76\nmeasured_on: 2026-11-30\nmethod: >-\n  The positions of the buses against the timetable, read by the network team each week.\n"
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Buses on time\nstatus: measuring\nobjective: ../fewer-late-buses.yaml\nowner: ../../teams/network.yaml\nunit: per cent of stops reached within two minutes of the timetable\nbaseline: 78\ntarget: 90\ncurrent: 76\nmeasured_on: 2026-11-30\nmethod: >-\n  The positions of the buses against the timetable, read by the network team each week.\n"
         },
         {
           "path": "objectives/key-results/diesel-burnt.yaml",
-          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Diesel burnt\nstatus: measuring\nobjective: ../cleaner-air.yaml\nunit: thousand litres of diesel a month\nbaseline: 210\ntarget: 150\ncurrent: 188\nmeasured_on: 2026-11-30\nmethod: >-\n  The fuel cards of the depots, added up by the depots team at the end of each month.\n"
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Diesel burnt\nstatus: measuring\nobjective: ../cleaner-air.yaml\nowner: ../../teams/depots.yaml\nunit: thousand litres of diesel a month\nbaseline: 210\ntarget: 150\ncurrent: 188\nmeasured_on: 2026-11-30\nmethod: >-\n  The fuel cards of the depots, added up by the depots team at the end of each month.\n"
         },
         {
           "path": "objectives/key-results/riders-a-week.yaml",
-          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Riders a week\nstatus: measuring\nobjective: ../more-riders.yaml\nunit: thousand rides a week\nbaseline: 48\ntarget: 56\ncurrent: 49\nmeasured_on: 2026-11-30\nmethod: >-\n  The rides counted at the doors of each bus, read by the network team each Monday.\n"
+          "text": "# Made up for the portfolio-example pack: no such organisation, team or person exists.\ntitle: Riders a week\nstatus: measuring\nobjective: ../more-riders.yaml\nowner: ../../teams/network.yaml\nunit: thousand rides a week\nbaseline: 48\ntarget: 56\ncurrent: 49\nmeasured_on: 2026-11-30\nmethod: >-\n  The rides counted at the doors of each bus, read by the network team each Monday.\n"
         },
         {
           "path": "objectives/more-riders.yaml",
@@ -3724,7 +3732,7 @@
         },
         {
           "path": "projects/ticket-app.md",
-          "text": "---\nkind: project\ntitle: Ticket app\nstatus: running\nsponsor: ../teams/fares.yaml\nowner: ../teams/rider-apps.yaml\nobjectives:\n  - ../objectives/more-riders.yaml\nvalue: 4\neffort: 3\nhealth: off-track\nbudget: 600000\nspent: 640000\nstarts_on: 2026-01-15\nfinish_by: 2026-11-30\nnext_review: 2026-12-08\ndecisions:\n  - ../decisions/ticket-app-go.yaml\n---\n\n# Ticket app\n\nMade up for the portfolio-example pack: no such organisation, team or person exists.\n\n## Why\n\n- Riders who cannot see where their bus is take the car, and one in four tickets is still bought on board.\n\n## What it delivers\n\n- An app that sells tickets and shows where each bus is. It leaves out season tickets, sold at the station.\n\n## What it brings\n\n- Two thousand more rides a week within a year of its launch, as the door counts show.\n\n## What it takes\n\n- The rider apps team for ten months, and a firm that builds apps. It is late: the payments part took twice what was planned.\n"
+          "text": "---\nkind: project\ntitle: Ticket app\nstatus: running\nsponsor: ../teams/fares.yaml\nowner: ../teams/rider-apps.yaml\nobjectives:\n  - ../objectives/more-riders.yaml\nvalue: 4\neffort: 3\nhealth: off-track\nbudget: 600000\nspent: 640000\nstarts_on: 2026-01-15\nfinish_by: 2026-11-30\nnext_review: 2026-12-08\ndecisions:\n  - ../decisions/ticket-app-go.yaml\n  - ../decisions/ticket-app-to-march.yaml\n---\n\n# Ticket app\n\nMade up for the portfolio-example pack: no such organisation, team or person exists.\n\n## Why\n\n- Riders who cannot see where their bus is take the car, and one in four tickets is still bought on board.\n\n## What it delivers\n\n- An app that sells tickets and shows where each bus is. It leaves out season tickets, sold at the station.\n\n## What it brings\n\n- Two thousand more rides a week within a year of its launch, as the door counts show.\n\n## What it takes\n\n- The rider apps team for ten months, and a firm that builds apps. It is late: the payments part took twice what was planned.\n"
         },
         {
           "path": "projects/tram-study.md",
@@ -3819,15 +3827,15 @@
         },
         {
           "path": "product/experiments/banner-installs.md",
-          "text": "---\nkind: experiment\ntitle: Banner installs\nstatus: planned\nowner: ../../teams/marketing.yaml\nmeasure: The installs of the app from the web shop on a phone, per thousand visits, with and without the banner, over four weeks.\nwrong_if: The banner adds fewer than two installs per thousand visits.\nstarts_on: 2027-01-25\nends_on: 2027-02-19\nfeatures:\n  - ../features/web-shop-banner.md\n---\n\n# Banner installs\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\n## What we believe\n\n- A banner on the web shop's pages on a phone brings more installs than the store page alone. It bears on\n  [Web shop banner](../features/web-shop-banner.md).\n\n## Why we think so\n\n- Most readers who installed the beta did so from the invitation, not from the store page. Other shops show such a banner, and\n  the team has no number of its own.\n\n## How we will know\n\n- Half the visits to the web shop from a phone show the banner, at random, and half do not. We count the installs that follow\n  each half, per thousand visits, over four weeks after the winter sale.\n- The belief is wrong if the banner adds fewer than two installs per thousand visits.\n\n## What we do on each result\n\n- Where it keeps the belief: the banner stays on every page.\n- Where it says the belief is wrong: the banner goes, and Marketing writes a new store page.\n- Where it says neither: the banner stays on the book pages alone, and the team measures again in the spring.\n\n## What happened\n\n- _Once it has run._\n\n## What we decided\n\n- _Once the result is read._\n"
+          "text": "---\nkind: experiment\ntitle: Banner installs\nstatus: planned\nowner: ../../teams/marketing.yaml\nmeasure: The installs of the app from the web shop on a phone, per thousand visits, with and without the banner, over four weeks.\nwrong_if: The banner adds fewer than two installs per thousand visits.\nstarts_on: 2027-03-29\nends_on: 2027-04-23\nfeatures:\n  - ../features/web-shop-banner.md\n---\n\n# Banner installs\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\n## What we believe\n\n- A banner on the web shop's pages on a phone brings more installs than the store page alone. It bears on\n  [Web shop banner](../features/web-shop-banner.md).\n\n## Why we think so\n\n- Most readers who installed the beta did so from the invitation, not from the store page. Other shops show such a banner, and\n  the team has no number of its own.\n\n## How we will know\n\n- Half the visits to the web shop from a phone show the banner, at random, and half do not. We count the installs that follow\n  each half, per thousand visits, over four weeks after the winter sale.\n- The belief is wrong if the banner adds fewer than two installs per thousand visits.\n\n## What we do on each result\n\n- Where it keeps the belief: the banner stays on every page.\n- Where it says the belief is wrong: the banner goes, and Marketing writes a new store page.\n- Where it says neither: the banner stays on the book pages alone, and the team measures again in the spring.\n\n## What happened\n\n- _Once it has run._\n\n## What we decided\n\n- _Once the result is read._\n"
         },
         {
           "path": "product/experiments/genres-first.md",
-          "text": "---\nkind: experiment\ntitle: Genres first\nstatus: done\nowner: ../../teams/mobile.yaml\nmeasure: >-\n  Of the readers who open the beta in its first three weeks, the share that opens it again within seven days, with and without\n  picking genres.\nwrong_if: Readers who pick genres come back no more often than those who do not, within two in a hundred.\nstarts_on: 2026-10-19\nends_on: 2026-11-06\noutcome: kept\nfeatures:\n  - ../features/pick-genres.md\ndecisions:\n  - ../../decisions/genres-at-sign-up.yaml\n---\n\n# Genres first\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\n## What we believe\n\n- Readers who pick the genres they read on the first start come back to the app more often. It bears on\n  [Pick genres](../features/pick-genres.md).\n\n## Why we think so\n\n- On the web shop, readers who follow a genre's page visit twice as often as the others. We do not know whether picking a genre\n  makes them come back, or whether readers who come back anyway pick one.\n\n## How we will know\n\n- Half the readers who open the beta for the first time are asked to pick genres, at random, and half are not. We count the share\n  of each half that opens the app again within seven days, over three weeks.\n- The belief is wrong if the first half comes back no more often than the second, within two in a hundred.\n\n## What we do on each result\n\n- Where it keeps the belief: every reader is asked for genres on the first start.\n- Where it says the belief is wrong: no reader is asked, and the first page shows what is new in all genres.\n- Where it says neither: every reader is asked, with a button to skip, and the team measures again at the launch.\n\n## What happened\n\n- 212 readers opened the beta in the three weeks. Of those asked to pick genres, 41 in 100 came back within seven days; of the\n  others, 29 in 100.\n- Nothing got in the way, but the halves are small: the team reads it again at the launch.\n\n## What we decided\n\n- Every reader is asked for genres on the first start: [Genres at sign-up](../../decisions/genres-at-sign-up.yaml).\n"
+          "text": "---\nkind: experiment\ntitle: Genres first\nstatus: done\nowner: ../../teams/mobile.yaml\nmeasure: >-\n  Of the readers who open the beta in its first three weeks, the share that opens it again within seven days, with and without\n  picking genres.\nwrong_if: Readers who pick genres come back no more often than those who do not, within two in a hundred.\nstarts_on: 2026-10-19\nends_on: 2026-11-06\noutcome: kept\nfeatures:\n  - ../features/pick-genres.md\ndecisions:\n  - ../../decisions/genres-at-sign-up.yaml\n---\n\n# Genres first\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\n## What we believe\n\n- Readers who pick the genres they read on the first start come back to the app more often. It bears on\n  [Pick genres](../features/pick-genres.md).\n\n## Why we think so\n\n- On the web shop, readers who follow a genre's page visit twice as often as the others. We do not know whether picking a genre\n  makes them come back, or whether readers who come back anyway pick one.\n\n## How we will know\n\n- Half the readers who open the beta for the first time are asked to pick genres, at random, and half are not. We count the share\n  of each half that opens the app again within seven days, over three weeks.\n- The belief is wrong if the first half comes back no more often than the second, within two in a hundred.\n\n## What we do on each result\n\n- Where it keeps the belief: every reader is asked for genres on the first start.\n- Where it says the belief is wrong: no reader is asked, and the first page shows what is new in all genres.\n- Where it says neither: every reader is asked, with a button to skip, and the team measures again at the launch.\n\n## What happened\n\n- 112 readers opened the beta in the three weeks. Of those asked to pick genres, 41 in 100 came back within seven days; of the\n  others, 29 in 100.\n- Nothing got in the way, but the halves are small: the team reads it again at the launch.\n\n## What we decided\n\n- Every reader is asked for genres on the first start: [Genres at sign-up](../../decisions/genres-at-sign-up.yaml).\n"
         },
         {
           "path": "product/experiments/gift-reminders.md",
-          "text": "---\nkind: experiment\ntitle: Gift reminders\nstatus: planned\nowner: ../../teams/marketing.yaml\nmeasure: Of the readers who save a birthday in the app, the share that orders a book within the week before it.\nwrong_if: Fewer than one reader in twenty who saves a birthday orders a book in the week before it.\nstarts_on: 2027-02-22\nends_on: 2027-03-26\n---\n\n# Gift reminders\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\n## What we believe\n\n- A gift buyer who is reminded of a birthday a week before it orders a book for it. No feature of the story map bears on it yet.\n\n## Why we think so\n\n- The web shop sells a third more books in the week before the days people give presents. Nobody has asked readers whether they\n  would save a birthday in an app.\n\n## How we will know\n\n- The app offers to save a birthday, with a name and a day, and sends a reminder a week before it. We count the readers who save\n  one, and those of them who order a book in the week before it, over five weeks.\n- The belief is wrong if fewer than one reader in twenty who saves a birthday orders a book in the week before it.\n\n## What we do on each result\n\n- Where it keeps the belief: a feature, Gift reminders, goes under Use it every day, in the book clubs release.\n- Where it says the belief is wrong: the app stops offering it, and the saved birthdays are deleted.\n- Where it says neither: the offer stays for those who saved a birthday, and no feature is planned.\n\n## What happened\n\n- _Once it has run._\n\n## What we decided\n\n- _Once the result is read._\n"
+          "text": "---\nkind: experiment\ntitle: Gift reminders\nstatus: planned\nowner: ../../teams/marketing.yaml\nmeasure: Of the readers who save a birthday in the app, the share that orders a book within the week before it.\nwrong_if: Fewer than one reader in twenty who saves a birthday orders a book in the week before it.\nstarts_on: 2027-02-22\nends_on: 2027-03-26\n---\n\n# Gift reminders\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\n## What we believe\n\n- A gift buyer who is reminded of a birthday a week before it orders a book for it. No feature of the story map bears on it yet.\n\n## Why we think so\n\n- The web shop sells a third more books in the week before the days people give presents. Nobody has asked readers whether they\n  would save a birthday in an app.\n\n## How we will know\n\n- The app offers to save a birthday, with a name and a day, and sends a reminder a week before it. We count the readers who save\n  one, and those of them who order a book in the week before it, over five weeks.\n- The belief is wrong if fewer than one reader in twenty who saves a birthday orders a book in the week before it.\n\n## What we do on each result\n\n- Where it keeps the belief: a feature, Gift reminders, goes under Order it, in the book clubs release.\n- Where it says the belief is wrong: the app stops offering it, and the saved birthdays are deleted.\n- Where it says neither: the offer stays for those who saved a birthday, and no feature is planned.\n\n## What happened\n\n- _Once it has run._\n\n## What we decided\n\n- _Once the result is read._\n"
         },
         {
           "path": "product/experiments/scan-in-shops.md",
@@ -3871,7 +3879,7 @@
         },
         {
           "path": "product/features/store-page.md",
-          "text": "---\nkind: feature\ntitle: Store page\nrank: g\nactivity: ../activities/install-the-app.yaml\nrelease: ../releases/beta.yaml\npriority: must\nsize: S\nstatus: shipped\nowner: ../../teams/marketing.yaml\n---\n\n# Store page\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThe app's page in each app store: what it does, five pictures of it, and a link from the web shop's help pages. People find the\napp there before they install it.\n"
+          "text": "---\nkind: feature\ntitle: Store page\nrank: g\nactivity: ../activities/install-the-app.yaml\nrelease: ../releases/beta.yaml\npriority: must\nsize: S\nstatus: shipped\nowner: ../../teams/marketing.yaml\n---\n\n# Store page\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThe app's page in each app store: what it does and five pictures of it. People find the app there before they install it. Until\nthe launch, only the readers invited reach it, from their invitation; from the launch, the web shop's help pages link to it.\n"
         },
         {
           "path": "product/features/track-an-order.md",
@@ -3951,7 +3959,7 @@
         },
         {
           "path": "questions/free-delivery-in-the-app.md",
-          "text": "---\nkind: question\ntitle: Free delivery too?\nstatus: open\nowner: ../teams/marketing.yaml\ndue: 2027-01-08\n---\n\n# Free delivery too?\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThe web shop delivers for free above an amount. Marketing wants to know whether a lower amount in the app would bring more\nreaders to install it, and what it would cost the bookshop. Banner installs may answer part of it.\n"
+          "text": "---\nkind: question\ntitle: Free delivery too?\nstatus: open\nowner: ../teams/marketing.yaml\ndue: 2027-01-08\n---\n\n# Free delivery too?\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThe web shop delivers for free above an amount. Marketing wants to know whether a lower amount in the app would bring more\nreaders to install it, and what it would cost the bookshop.\n"
         },
         {
           "path": "questions/lists-without-a-network.md",
@@ -3959,7 +3967,7 @@
         },
         {
           "path": "questions/which-phones-first.md",
-          "text": "---\nkind: question\ntitle: Which phones first?\nstatus: open\nowner: ../teams/mobile.yaml\ndue: 2026-12-10\n---\n\n# Which phones first?\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThe beta runs on phones of the last four years. Old phone tests will say how the app does on older ones; the team then says which\nphones the launch supports, and the store pages say so.\n"
+          "text": "---\nkind: question\ntitle: Which phones first?\nstatus: open\nowner: ../teams/mobile.yaml\ndue: 2026-12-18\n---\n\n# Which phones first?\n\nMade up for the product-example pack: no such organisation, product or team exists.\n\nThe beta runs on phones of the last four years. Old phone tests will say how the app does on older ones; the team then says which\nphones the launch supports, and the store pages say so.\n"
         },
         {
           "path": "questions/who-pays-the-store-fee.md",
@@ -3971,15 +3979,15 @@
         },
         {
           "path": "risks/few-installs.yaml",
-          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Few installs\nrank: n\ntype: business\nlikelihood: 3\nimpact: 5\nroam: owned\nowner: ../teams/marketing.yaml\ndue: 2027-03-26\ndescription: >-\n  Readers keep buying on the web shop from their phones and never install the app, so the launch changes nothing.\nresponse: >-\n  Banner installs tests the banner before the launch. The store page is written again if it says the banner brings nothing.\n"
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Few installs\nrank: n\ntype: business\nlikelihood: 3\nimpact: 5\nroam: owned\nowner: ../teams/marketing.yaml\ndue: 2027-04-30\ndescription: >-\n  Readers keep buying on the web shop from their phones and never install the app, so the launch changes nothing.\nresponse: >-\n  Banner installs tests the banner once the app is out, in April. The store page is written again if it says the banner brings\n  nothing.\n"
         },
         {
           "path": "risks/old-phones-slow.yaml",
-          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Old phones slow\nrank: k\ntype: technical\nlikelihood: 3\nimpact: 4\nroam: mitigated\nowner: ../teams/mobile.yaml\ndue: 2026-12-18\ndescription: >-\n  Search is slow on phones older than four years, which a third of the web shop's readers on a phone use.\nresponse: >-\n  Each story is tried on two older phones before it is done, and search keeps its results on the phone for a minute.\n"
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: Old phones slow\nrank: k\ntype: technical\nlikelihood: 3\nimpact: 4\nroam: owned\nowner: ../teams/mobile.yaml\ndue: 2026-12-18\ndescription: >-\n  Search is slow on phones older than four years, which a third of the web shop's readers on a phone use.\nresponse: >-\n  Each story is tried on two older phones before it is done, and search keeps its results on the phone for a minute.\n"
         },
         {
           "path": "risks/one-payments-dev.yaml",
-          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: One payments dev\nrank: r\ntype: people\nlikelihood: 2\nimpact: 4\nroam: accepted\nowner: ../teams/mobile.yaml\ndue: 2027-02-01\ndescription: >-\n  One developer of the team knows how the payment provider is called. Where they are away, paying in the app waits.\nresponse: >-\n  Accepted for the launch: the payment step is written in pairs, and its page says how it is called.\n"
+          "text": "# Made up for the product-example pack: no such organisation, product or team exists.\ntitle: One payments dev\nrank: r\ntype: people\nlikelihood: 2\nimpact: 4\nroam: accepted\nowner: ../teams/mobile.yaml\ndue: 2027-02-01\ndescription: >-\n  One developer of the team knows how the payment provider is called. Where they are away, paying in the app waits.\nresponse: >-\n  Accepted for the launch: paying in the app may wait while its one developer is away. A second learns it once the app is out.\n"
         },
         {
           "path": "risks/store-review-late.yaml",
@@ -4084,7 +4092,7 @@
         },
         {
           "path": "risks/storm-crossings.yaml",
-          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Storm crossings\nrank: i\ntype: business\nlikelihood: 4\nimpact: 2\nroam: accepted\nowner: ../teams/management.yaml\ndue: 2027-01-31\ndescription: >-\n  Storms cancel crossings on more days than a season usually has, and their fares are refunded.\nresponse: >-\n  A crossing cancelled for a storm is refunded in full, and the budget of the season holds twelve such days.\ndecisions:\n  - ../decisions/storm-refunds.yaml\n"
+          "text": "# Made up for the risks-example pack: no such organisation, team or person exists.\ntitle: Storm crossings\nrank: i\ntype: business\nlikelihood: 4\nimpact: 2\nroam: accepted\nowner: ../teams/management.yaml\ndue: 2027-01-31\ndescription: >-\n  Storms cancel crossings on more days than a season usually has, and their fares are refunded.\nresponse: >-\n  Lived with while management decides. The proposal: a crossing cancelled for a storm is refunded in full, and the budget of the\n  season holds twelve such days.\ndecisions:\n  - ../decisions/storm-refunds.yaml\n"
         },
         {
           "path": "risks/ticket-machines.yaml",
@@ -4118,7 +4126,7 @@
     {
       "id": "scoping-example",
       "title": "Scoping, a made-up example",
-      "description": "The made-up scoping of a new product of an online bookshop, just begun, drawn with the scoping pack, for a demonstration or to see the pack filled before a team writes its own: three workshops held or planned before the nine, a first vision and four success criteria from its kick-off, five roles and the five people who hold them, four rituals and a first way of working. No such organisation, product, team or person exists. It needs the scoping pack, and comes with it and the packs that pack needs.",
+      "description": "The made-up scoping of a new product of an online bookshop, just begun, drawn with the scoping pack, for a demonstration or to see the pack filled before a team writes its own: three workshops published, held or planned before the nine, a first vision and four success criteria from its kick-off, five roles and the five people who hold them, four of them in one team, four rituals and a first way of working. No such organisation, product, team or person exists. It needs the scoping pack, and comes with it and the packs that pack needs.",
       "kinds": [
         "workshop",
         "success-criterion",
@@ -4126,21 +4134,22 @@
         "ritual",
         "way-of-working",
         "vision",
-        "person"
+        "person",
+        "team"
       ],
       "views": [],
       "files": [
         {
           "path": "people/alex.yaml",
-          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Alex\nrole: Designer\nemail: alex@example.com\n"
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Alex\nrole: Designer\nemail: alex@example.com\nteam: ../teams/book-buy-back.yaml\n"
         },
         {
           "path": "people/kim.yaml",
-          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Kim\nrole: Developer\nemail: kim@example.com\n"
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Kim\nrole: Developer\nemail: kim@example.com\nteam: ../teams/book-buy-back.yaml\n"
         },
         {
           "path": "people/noor.yaml",
-          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Noor\nrole: Leads the scoping\nemail: noor@example.com\n"
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Noor\nrole: Leads the scoping\nemail: noor@example.com\nteam: ../teams/book-buy-back.yaml\n"
         },
         {
           "path": "people/robin.yaml",
@@ -4148,7 +4157,7 @@
         },
         {
           "path": "people/sam.yaml",
-          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Sam\nrole: Product owner of Book buy-back\nemail: sam@example.com\n"
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Sam\nrole: Product owner of Book buy-back\nemail: sam@example.com\nteam: ../teams/book-buy-back.yaml\n"
         },
         {
           "path": "product/book-buy-back.md",
@@ -4180,7 +4189,7 @@
         },
         {
           "path": "scoping/roles/developer.yaml",
-          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Developer\nrank: h\npurpose: Builds the product, and says what it costs\ndoes:\n  - Sizes the stories\n  - Draws the components with the architecture workshop\ndecides:\n  - How a story is built, and when it is done\nowes:\n  - A size for each story before the planning\npeople:\n  - ../../people/kim.yaml\n"
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Developer\nrank: h\npurpose: Builds the product, and says what it costs\ndoes:\n  - Sizes the stories\n  - Draws the components with the architecture workshop\ndecides:\n  - How a story is built\nowes:\n  - A size for each story at the planning\npeople:\n  - ../../people/kim.yaml\n"
         },
         {
           "path": "scoping/roles/product-owner.yaml",
@@ -4188,7 +4197,7 @@
         },
         {
           "path": "scoping/roles/scoping-lead.yaml",
-          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Scoping lead\nrank: f\npurpose: Runs the workshops, and writes up what each decides\ndoes:\n  - Plans each workshop, and invites those it needs\n  - Writes its minutes, and proposes what it decided\ndecides:\n  - The order and the length of the workshops\nowes:\n  - Minutes within two days of a workshop\npeople:\n  - ../../people/noor.yaml\n"
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Scoping lead\nrank: f\npurpose: Plans the workshops, and writes up what each decides\ndoes:\n  - Plans each workshop, and invites those it needs\n  - Writes its minutes, and proposes what it decided\ndecides:\n  - The order and the length of the workshops\nowes:\n  - Minutes within two days of a workshop\npeople:\n  - ../../people/noor.yaml\n"
         },
         {
           "path": "scoping/roles/sponsor.yaml",
@@ -4221,6 +4230,10 @@
         {
           "path": "scoping/workshops/warehouse-visit.md",
           "text": "---\nkind: workshop\ntitle: Warehouse visit\nrank: ar\nstatus: planned\nabout: How a returned book is sorted today, and what a used one would add\ngoal: See where a used book would be checked, priced and kept\nheld_on: 2026-12-07\nlength: An afternoon\nleader: ../../people/sam.yaml\ninvited: The product owner, a developer and the warehouse's lead\nbring: A box of twenty read books, to follow through the warehouse\nleaves: Notes for the workshops on the story map and on the architecture\n---\n\n# Warehouse visit\n\nMade up for the scoping-example pack: no such organisation, product, team or person exists.\n\n## Who took part\n\n## What was decided\n\n## What is still open\n"
+        },
+        {
+          "path": "teams/book-buy-back.yaml",
+          "text": "# Made up for the scoping-example pack: no such organisation, product, team or person exists.\nname: Book buy-back\nlead: Sam, its product owner\nemail: book-buy-back@example.com\n"
         }
       ],
       "needs": [
@@ -4246,7 +4259,7 @@
         },
         {
           "path": "catalogue/agreements/franchise-data.yaml",
-          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\ntitle: Franchise data\nlevel: ../levels/database-standard.yaml\nholder: A franchised hotel, made up for the example\nowner: ../../teams/data-team.yaml\nstatus: requested\nbeyond_the_level: The hotel would pay each quarter, not each month. Made up for the example.\n"
+          "text": "# Made up for the service-catalogue-example pack: no such organisation, system or team exists.\ntitle: Franchise data\nlevel: ../levels/database-standard.yaml\nholder: A franchised hotel, made up for the example\nowner: ../../teams/data-team.yaml\nstatus: requested\nbeyond_the_level: >-\n  The hotel is outside the group, and the database is offered within it alone: the data team decides first whether to offer it\n  to franchised hotels. The hotel would pay each quarter, not each month. Made up for the example.\n"
         },
         {
           "path": "catalogue/agreements/reservations-calls.yaml",
@@ -4310,11 +4323,11 @@
         },
         {
           "path": "catalogue/services/video-calls.md",
-          "text": "---\nkind: offering\ntitle: Video calls\nrank: e\nstatus: planned\nowner: ../../teams/service-desk.yaml\naudience: internal\nhow_to_ask: Not yet, until the service desk says it may be asked for\n---\n\n# Video calls\n\nMade up for the service-catalogue-example pack: no such organisation, system or team exists.\n\n## What it gives\n\nA room in each hotel set up for calls with the other hotels, and someone to call when it does not work.\n\n## What it does not give\n\nCalls with guests.\n\n## What it asks of a holder\n\nThe room, kept free for calls, and someone in the hotel who opens it.\n"
+          "text": "---\nkind: offering\ntitle: Video calls\nrank: e\nstatus: planned\nowner: ../../teams/service-desk.yaml\naudience: internal\nhow_to_ask: \"The service desk's request form: a room asked for now is among the first set up\"\n---\n\n# Video calls\n\nMade up for the service-catalogue-example pack: no such organisation, system or team exists.\n\n## What it gives\n\nA room in each hotel set up for calls with the other hotels, and someone to call when it does not work.\n\n## What it does not give\n\nCalls with guests.\n\n## What it asks of a holder\n\nThe room, kept free for calls, and someone in the hotel who opens it.\n"
         },
         {
           "path": "catalogue/services/web-hosting.md",
-          "text": "---\nkind: offering\ntitle: Web hosting\nrank: a\nstatus: offered\nowner: ../../teams/infrastructure.yaml\naudience: partners\nhow_to_ask: The infrastructure team's request form\ndelivered_by:\n  - ../../inventory/applications/web-servers.yaml\nnext_review: 2027-01-20\n---\n\n# Web hosting\n\nMade up for the service-catalogue-example pack: no such organisation, system or team exists.\n\n## What it gives\n\nA hotel's site, served from the group's web servers: set up, kept up to date, with its certificate renewed.\n\n## What it does not give\n\nThe pages themselves, and the photos on them: those stay the hotel's.\n\n## What it asks of a holder\n\nThe hotel's domain, and its pages and photos, sent as files the web servers can serve.\n"
+          "text": "---\nkind: offering\ntitle: Web hosting\nrank: a\nstatus: offered\nowner: ../../teams/infrastructure.yaml\naudience: internal\nhow_to_ask: The infrastructure team's request form\ndelivered_by:\n  - ../../inventory/applications/web-servers.yaml\nnext_review: 2027-01-20\n---\n\n# Web hosting\n\nMade up for the service-catalogue-example pack: no such organisation, system or team exists.\n\n## What it gives\n\nA site of a team of the group, served from the group's web servers: set up, kept up to date, with its certificate renewed.\n\n## What it does not give\n\nThe pages themselves, and the photos on them: those stay the holding team's.\n\n## What it asks of a holder\n\nThe site's domain, and its pages and photos, sent as files the web servers can serve.\n"
         },
         {
           "path": "inventory/applications/backup-store.yaml",
@@ -4386,7 +4399,7 @@
         },
         {
           "path": "designs/a-quick-code-lookup.md",
-          "text": "---\nkind: design-document\ntitle: A quick code lookup\nstatus: accepted\nowner: ../teams/gift-cards.yaml\nreviewers:\n  - ../teams/payments.yaml\ndecide_by: 2026-11-20\ndecided_on: 2026-11-18\n---\n\n# A quick code lookup\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\n## The problem\n\nThe payment page checks a code by reading every card of the ledger whose last four signs match it. On the busiest day of last\nyear's sale, a check took three seconds, and people left before they paid.\n\n## What we want, and what we do not\n\nA code is accepted or refused within one second, for 95 people in 100, as\n[Quick code check](../spec/requirements/quick-code-check.md) asks. How codes are made is left out.\n\n## Options\n\n### A lookup by a fingerprint of the code\n\nThe ledger keeps, beside each card, a fingerprint of its code, and finds a card by it. One more column, filled once for the cards\nsold already.\n\n### A copy of the cards sold this month\n\nFast for most cards and slow for the others, and a second copy of balances, which [One ledger](../spec/principles/one-ledger.md)\nrules out.\n\n### Doing nothing\n\nA check stays at three seconds on the busiest day.\n\n## What we would do\n\nThe lookup by a fingerprint: it is fast for every card, and the balance stays in the ledger alone.\n\n## What it touches and what could go wrong\n\nThe ledger and the payment page. A fingerprint made the wrong way would refuse good codes: the team would see refusals rise on the\nday it ships.\n\n## How it rolls out, and back\n\nFill in the fingerprints of the cards sold already, then check by fingerprint for one order in ten for a week, then for all.\nUndoing it is checking the old way again: the column stays, unread.\n\n## Open questions\n\nNone.\n"
+          "text": "---\nkind: design-document\ntitle: A quick code lookup\nstatus: accepted\nowner: ../teams/gift-cards.yaml\nreviewers:\n  - ../teams/payments.yaml\ndecide_by: 2026-11-20\ndecided_on: 2026-11-18\n---\n\n# A quick code lookup\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\n## The problem\n\nThe payment page checks a code by reading every card of the ledger whose last four signs match it. In a test at the load of the\nbusiest day of last year's sale, a check took three seconds: people would leave before they paid.\n\n## What we want, and what we do not\n\nA code is accepted or refused within one second, for 95 people in 100, as\n[Quick code check](../spec/requirements/quick-code-check.md) asks. How codes are made is left out.\n\n## Options\n\n### A lookup by a fingerprint of the code\n\nThe ledger keeps, beside each card, a fingerprint of its code, and finds a card by it. One more column, filled once for the cards\nsold already.\n\n### A copy of the cards sold this month\n\nFast for most cards and slow for the others, and a second copy of balances, which [One ledger](../spec/principles/one-ledger.md)\nrules out.\n\n### Doing nothing\n\nA check stays at three seconds on the busiest day.\n\n## What we would do\n\nThe lookup by a fingerprint: it is fast for every card, and the balance stays in the ledger alone.\n\n## What it touches and what could go wrong\n\nThe ledger and the payment page. A fingerprint made the wrong way would refuse good codes: the team would see refusals rise on the\nday it ships.\n\n## How it rolls out, and back\n\nFill in the fingerprints of the cards sold already, then check by fingerprint for one order in ten for a week, then for all.\nUndoing it is checking the old way again: the column stays, unread.\n\n## Open questions\n\nNone.\n"
         },
         {
           "path": "designs/several-cards-on-one-order.md",
@@ -4398,7 +4411,7 @@
         },
         {
           "path": "questions/refund-to-the-card-or-the-bank.md",
-          "text": "---\nkind: question\ntitle: Refund to the card or the bank?\nstatus: open\nowner: ../teams/gift-cards.yaml\ndue: 2027-01-15\n---\n\n# Refund to the card or the bank?\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nWhere an order paid in part with a card is returned, the support team refunds it by hand today. Nobody has said yet whether the\ncard's part goes back on the card or to the bank card.\n"
+          "text": "---\nkind: question\ntitle: Refund to the card or the bank?\nstatus: open\nowner: ../teams/gift-cards.yaml\ndue: 2027-01-15\n---\n\n# Refund to the card or the bank?\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nOnce cards pay for orders, the support team would refund by hand an order paid in part with a card and returned. Nobody has said\nyet whether the card's part goes back on the card or to the bank card.\n"
         },
         {
           "path": "questions/sold-outside-the-country.md",
@@ -4466,7 +4479,7 @@
         },
         {
           "path": "spec/requirements/pay-with-a-code.md",
-          "text": "---\nkind: requirement\ntitle: Pay with a code\nrank: g\ntype: functional\npriority: must\nstatus: doing\nmilestone: ../milestones/spend-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - On the web shop's payment page, a person types a card's code, and the order is paid from the card.\n  - A code that is wrong, spent or past its date is refused, with a line that says which.\nevidence:\n  - tests/gift-cards/pay-with-a-code.test.ts\n---\n\n# Pay with a code\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nThe reason a card is bought. Until this is done, a card can be sold and not spent.\n"
+          "text": "---\nkind: requirement\ntitle: Pay with a code\nrank: g\ntype: functional\npriority: must\nstatus: doing\nmilestone: ../milestones/spend-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - On the web shop's payment page, a person types a card's code, and the order is paid from the card.\n  - A code that is wrong, spent or past its date is refused, with a line that says which.\nevidence:\n  - tests/gift-cards/pay-with-a-code.test.ts\nquestions:\n  - ../../questions/how-long-is-a-card-valid.md\n---\n\n# Pay with a code\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nThe reason a card is bought. Until this is done, a card can be sold and not spent.\n"
         },
         {
           "path": "spec/requirements/quick-code-check.md",
@@ -4478,11 +4491,11 @@
         },
         {
           "path": "spec/requirements/refund-to-the-card.md",
-          "text": "---\nkind: requirement\ntitle: Refund to card\nrank: w\ntype: functional\npriority: should\nstatus: proposed\nmilestone: ../milestones/spend-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - Where an order paid with a card is returned, what the card paid goes back on the card.\nquestions:\n  - ../../questions/refund-to-the-card-or-the-bank.md\n---\n\n# Refund to card\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nAsked by the support team: today a returned order paid with a card is refunded by hand. Whether it goes back on the card or to the\nbank card is the open question.\n"
+          "text": "---\nkind: requirement\ntitle: Refund to card\nrank: w\ntype: functional\npriority: should\nstatus: proposed\nmilestone: ../milestones/spend-a-card.yaml\nowner: ../../teams/gift-cards.yaml\nacceptance:\n  - Where an order paid with a card is returned, what the card paid goes back on the card.\nquestions:\n  - ../../questions/refund-to-the-card-or-the-bank.md\n---\n\n# Refund to card\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nAsked by the support team: once cards pay for orders, a returned order paid with one would be refunded by hand. Whether it goes\nback on the card or to the bank card is the open question.\n"
         },
         {
           "path": "spec/requirements/several-cards.md",
-          "text": "---\nkind: requirement\ntitle: Several cards\nrank: y\ntype: functional\npriority: could\nstatus: proposed\nmilestone: ../milestones/spend-a-card.yaml\nowner: ../../teams/gift-cards.yaml\ndesign: ../../designs/several-cards-on-one-order.md\nacceptance:\n  - A person types two codes or more for one order, and each pays its part.\ndecisions:\n  - ../../decisions/one-code-per-order.yaml\n---\n\n# Several cards\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nAsked by three people who got two cards for the same birthday. Few orders would use it.\n"
+          "text": "---\nkind: requirement\ntitle: Several cards\nrank: y\ntype: functional\npriority: could\nstatus: proposed\nowner: ../../teams/gift-cards.yaml\ndesign: ../../designs/several-cards-on-one-order.md\nacceptance:\n  - A person types two codes or more for one order, and each pays its part.\ndecisions:\n  - ../../decisions/one-code-per-order.yaml\n---\n\n# Several cards\n\nMade up for the spec-driven-example pack: no such organisation, product or team exists.\n\nAsked by three people who got two cards for the same birthday. Few orders would use it.\n"
         },
         {
           "path": "spec/requirements/spend-in-the-app.md",
@@ -4532,7 +4545,7 @@
         },
         {
           "path": "openspec/changes/refund-on-cancel/proposal.md",
-          "text": "---\nowner: ../../../teams/hall-payments.yaml\ncapabilities:\n  - ../../specs/bookings/spec.md\n  - ../../specs/payments/spec.md\n---\n\n# Pay back a cancelled booking\n\n_Made up for the spec-folders example: no such sports hall or team exists._\n\nA member who cancels a day ahead or more pays nothing for the hour.\n\n## What changes\n\n- A booking cancelled a day ahead or more is paid back to the card it was paid with.\n\n## Still open\n\n- Whether a booking cancelled later is paid back in part.\n"
+          "text": "---\nowner: ../../../teams/hall-payments.yaml\ncapabilities:\n  - ../../specs/bookings/spec.md\n  - ../../specs/payments/spec.md\n---\n\n# Pay back a cancelled booking\n\n_Made up for the spec-folders example: no such sports hall or team exists._\n\nA member who cancels a day ahead or more pays nothing for the hour.\n\n## What changes\n\n- A member may cancel a booking from the bookings page, up to the hour it starts.\n- A booking cancelled a day ahead or more is paid back to the card it was paid with.\n\n## Still open\n\n- Whether a booking cancelled later is paid back in part.\n"
         },
         {
           "path": "openspec/changes/send-reminders/design.md",
@@ -4625,7 +4638,7 @@
       "files": [
         {
           "path": "actions/price-day-passes.yaml",
-          "text": "# Made up for the team-knowledge-example pack: no such organisation, team, system or person exists.\ntitle: Price day passes\nstatus: open\nowner: ../teams/gym-front-desks.yaml\ndue_on: 2026-12-16\ndetails: >-\n  Say what a day pass costs online, and how many each gym sells a day, before the managers decide.\n"
+          "text": "# Made up for the team-knowledge-example pack: no such organisation, team, system or person exists.\ntitle: Price day passes\nstatus: open\nowner: ../teams/gym-front-desks.yaml\ndue_on: 2026-12-14\ndetails: >-\n  Say what a day pass costs online, and how many each gym sells a day, before the managers decide.\n"
         },
         {
           "path": "actions/refund-date-email.yaml",
@@ -4633,7 +4646,7 @@
         },
         {
           "path": "decisions/day-passes-online.yaml",
-          "text": "# Made up for the team-knowledge-example pack: no such organisation, team, system or person exists.\ntitle: Day passes online\nstatus: proposed\nowner: ../teams/gym-front-desks.yaml\ncontext: >-\n  Day passes sell out at the desk on busy days, and climbers queue for nothing. Selling them in the booking app would show what\n  is left.\n"
+          "text": "# Made up for the team-knowledge-example pack: no such organisation, team, system or person exists.\ntitle: Day passes online\nstatus: proposed\nowner: ../teams/gym-managers.yaml\ncontext: >-\n  Day passes sell out at the desk on busy days, and climbers queue for nothing. Selling them in the booking app would show what\n  is left.\n"
         },
         {
           "path": "decisions/refund-date-in-the-email.yaml",
@@ -4645,7 +4658,7 @@
         },
         {
           "path": "decisions/update-scanners-by-day.yaml",
-          "text": "# Made up for the team-knowledge-example pack: no such organisation, team, system or person exists.\ntitle: Update scanners by day\nstatus: proposed\nowner: ../teams/gym-front-desks.yaml\ncontext: >-\n  The door scanners update at three in the morning and some stay offline until someone restarts them. Updating them at noon, with\n  staff at the desk, would catch it at once.\n"
+          "text": "# Made up for the team-knowledge-example pack: no such organisation, team, system or person exists.\ntitle: Update scanners by day\nstatus: proposed\nowner: ../teams/gym-managers.yaml\ncontext: >-\n  The door scanners update at three in the morning and some stay offline until someone restarts them. Updating them at noon, with\n  staff at the desk, would catch it at once.\n"
         },
         {
           "path": "glossary/day-pass.md",
@@ -4673,11 +4686,11 @@
         },
         {
           "path": "learnings/passes-sell-out.md",
-          "text": "---\nkind: learning\ntitle: Passes sell out\nstatus: proposed\nowner: ../teams/gym-front-desks.yaml\nlearned_on: 2026-11-28\nmeeting: ../meetings/bookings-2026-11-25.md\ndecisions:\n  - ../decisions/day-passes-online.yaml\n---\n\n# Passes sell out\n\nMade up for the team-knowledge-example pack: no such organisation, team, system or person exists.\n\n## What we learned\n\nOn a busy day, the desk sells its last day pass before noon, and climbers who came for one wait for nothing.\n\n## How we learned it\n\n- _What happened, when and where, and the pages it rests on, each as a link._\n\n## What we do since\n\nThe managers are asked whether to sell day passes online.\n\n## When it would stop holding\n"
+          "text": "---\nkind: learning\ntitle: Passes sell out\nstatus: proposed\nowner: ../teams/gym-front-desks.yaml\nlearned_on: 2026-11-24\nmeeting: ../meetings/bookings-2026-11-25.md\ndecisions:\n  - ../decisions/day-passes-online.yaml\n---\n\n# Passes sell out\n\nMade up for the team-knowledge-example pack: no such organisation, team, system or person exists.\n\n## What we learned\n\nOn a busy day, the desk sells its last day pass before noon, and climbers who came for one wait for nothing.\n\n## How we learned it\n\n- _What happened, when and where, and the pages it rests on, each as a link._\n\n## What we do since\n\nThe managers are asked whether to sell day passes online.\n\n## When it would stop holding\n"
         },
         {
           "path": "learnings/quiet-weekends.md",
-          "text": "---\nkind: learning\ntitle: Quiet weekends\nstatus: retired\nowner: ../teams/gym-bookings.yaml\nlearned_on: 2026-11-02\n---\n\n# Quiet weekends\n\nMade up for the team-knowledge-example pack: no such organisation, team, system or person exists.\n\n## What we learned\n\nWeekends ask no more of the booking app than weekdays: climbers spread over the day.\n\n## How we learned it\n\nA month of bookings in the summer, when it hardly rained.\n\n## What we do since\n\nNothing: Rainy Saturdays replaced it.\n\n## When it would stop holding\n\nWhen the weather turns. It did.\n"
+          "text": "---\nkind: learning\ntitle: Quiet weekends\nstatus: retired\nowner: ../teams/gym-bookings.yaml\nlearned_on: 2026-08-31\n---\n\n# Quiet weekends\n\nMade up for the team-knowledge-example pack: no such organisation, team, system or person exists.\n\n## What we learned\n\nWeekends ask no more of the booking app than weekdays: climbers spread over the day.\n\n## How we learned it\n\nA month of bookings in the summer, when it hardly rained.\n\n## What we do since\n\nNothing: Rainy Saturdays replaced it.\n\n## When it would stop holding\n\nWhen the weather turns. It did.\n"
         },
         {
           "path": "learnings/rainy-saturdays.md",
@@ -4685,7 +4698,7 @@
         },
         {
           "path": "learnings/refunds-take-a-week.md",
-          "text": "---\nkind: learning\ntitle: Refunds take a week\nstatus: agreed\nowner: ../teams/gym-bookings.yaml\nlearned_on: 2026-11-17\nmeeting: ../meetings/bookings-2026-11-18.md\ndecisions:\n  - ../decisions/refund-date-in-the-email.yaml\nrelated:\n  - rainy-saturdays.md\n---\n\n# Refunds take a week\n\nMade up for the team-knowledge-example pack: no such organisation, team, system or person exists.\n\n## What we learned\n\nMoney for a cancelled session comes back five working days after the cancellation, whatever the app says.\n\n## How we learned it\n\nThe front desks counted forty questions about refunds in two weeks, and the payment provider's own page says five days.\n\n## What we do since\n\nThe cancellation email says the day the money should be back.\n\n## When it would stop holding\n\nA payment provider that refunds at once.\n"
+          "text": "---\nkind: learning\ntitle: Refunds take a week\nstatus: agreed\nowner: ../teams/gym-bookings.yaml\nlearned_on: 2026-11-17\nmeeting: ../meetings/bookings-2026-11-18.md\ndecisions:\n  - ../decisions/refund-date-in-the-email.yaml\n---\n\n# Refunds take a week\n\nMade up for the team-knowledge-example pack: no such organisation, team, system or person exists.\n\n## What we learned\n\nMoney for a cancelled session comes back five working days after the cancellation, whatever the app says.\n\n## How we learned it\n\nThe front desks counted forty questions about refunds in two weeks, and the payment provider's own page says five days.\n\n## What we do since\n\nThe cancellation email says the day the money should be back.\n\n## When it would stop holding\n\nA payment provider that refunds at once.\n"
         },
         {
           "path": "learnings/scanners-at-night.md",
@@ -4701,11 +4714,11 @@
         },
         {
           "path": "meetings/bookings-2026-11-25.md",
-          "text": "---\nkind: meeting\ntitle: Bookings, 25 Nov\nstatus: held\ngroup: ../teams/gym-bookings.yaml\nowner: ../teams/gym-bookings.yaml\nheld_on: 2026-11-25\nquorum: reached\nprevious: bookings-2026-11-18.md\ndecisions:\n  - ../decisions/day-passes-online.yaml\nactions:\n  - ../actions/price-day-passes.yaml\nnext_on: 2026-12-02\n---\n\n# Bookings, 25 Nov\n\nMade up for the team-knowledge-example pack: no such organisation, team, system or person exists.\n\n## Who took part\n\nThe team's lead, two developers, and a front desk lead.\n\n## What became of the last actions\n\n- Add the refund date to the cancellation email: done.\n\n## Agenda\n\n1. The minutes of 18 November.\n2. Day passes that sell out.\n\n## What was decided\n\n- The minutes of 18 November are approved.\n- Selling day passes online is proposed to the gym managers.\n\n## What was asked of whom\n\n- Price day passes online, and count how many each gym sells a day: the front desks, by 16 December.\n\n## Next meeting\n\n2 December.\n"
+          "text": "---\nkind: meeting\ntitle: Bookings, 25 Nov\nstatus: held\ngroup: ../teams/gym-bookings.yaml\nowner: ../teams/gym-bookings.yaml\nheld_on: 2026-11-25\nquorum: reached\nprevious: bookings-2026-11-18.md\nactions:\n  - ../actions/price-day-passes.yaml\nnext_on: 2026-12-09\n---\n\n# Bookings, 25 Nov\n\nMade up for the team-knowledge-example pack: no such organisation, team, system or person exists.\n\n## Who took part\n\nThe team's lead, two developers, and a front desk lead.\n\n## What became of the last actions\n\n- Add the refund date to the cancellation email: done.\n\n## Agenda\n\n1. The minutes of 18 November.\n2. Day passes that sell out.\n\n## What was decided\n\n- The minutes of 18 November are approved.\n- Selling day passes online is proposed to the gym managers.\n\n## What was asked of whom\n\n- Price day passes online, and count how many each gym sells a day: the front desks, by 14 December.\n\n## Next meeting\n\n9 December.\n"
         },
         {
-          "path": "meetings/gym-managers-2026-12-09.md",
-          "text": "---\nkind: meeting\ntitle: Gym managers, 9 Dec\nstatus: planned\ngroup: ../teams/gym-managers.yaml\nowner: ../teams/gym-managers.yaml\nheld_on: 2026-12-09\n---\n\n# Gym managers, 9 Dec\n\nMade up for the team-knowledge-example pack: no such organisation, team, system or person exists.\n\n## Who took part\n\n## What became of the last actions\n\n## Agenda\n\n1. Day passes online, as the bookings team proposes.\n\n## What was decided\n\n## What was asked of whom\n\n## Next meeting\n"
+          "path": "meetings/gym-managers-2026-12-16.md",
+          "text": "---\nkind: meeting\ntitle: Gym managers, 16 Dec\nstatus: planned\ngroup: ../teams/gym-managers.yaml\nowner: ../teams/gym-managers.yaml\nheld_on: 2026-12-16\n---\n\n# Gym managers, 16 Dec\n\nMade up for the team-knowledge-example pack: no such organisation, team, system or person exists.\n\n## Who took part\n\n## What became of the last actions\n\n## Agenda\n\n1. Day passes online, as the bookings team proposes.\n2. Update scanners by day, as the front desks propose.\n\n## What was decided\n\n## What was asked of whom\n\n## Next meeting\n"
         },
         {
           "path": "runbooks/refund-a-double-booking.md",
