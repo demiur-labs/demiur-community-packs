@@ -53,10 +53,10 @@ gives it, so that one idea has one name:
 
 Some older kinds still differ: Release's and Iteration's `starts` and `ends`, Question's and Risk's `due`, Action's and
 Post-mortem's `due_on`, Meeting's `next_on`, Server's `commissioned`, `decommissioned` and `support_ends`, Supplier's
-`contract_ends`, Consumer's `since`, Retrospective's `team`, Exception's and Waiver's `owner`, which is the team that asked,
-Interface's and Policy's `replaced_by`, and Environment's choices of `updated`, which hold spaces. A change to one of them renames
-the field in its kind, its views and its pack's files and skills together, and says in its pull request what a space that has it
-already would change by hand.
+`contract_ends`, Consumer's `since`, Exception's and Waiver's `owner`, which is the team that asked, Interface's and Policy's
+`replaced_by`, and Environment's choices of `updated`, which hold spaces. A change to one of them renames the field in its kind,
+its views and its pack's files and skills together, and says in its pull request what a space that has it already would change by
+hand.
 
 ## Proposing a pack
 
