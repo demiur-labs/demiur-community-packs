@@ -77,6 +77,10 @@ under "Checked by": the path of a test or of a rule of the project's own checks,
 force, it also has the day the team agreed to it. A part that holds nothing but its line in italics is not written. A requirement
 that is done lists at least one file under "Proved by".
 
+A principle is also to change now and then: a proposed one within thirty days of its last change, one in force within a year, so
+that someone reads it again and says whether every change still needs to keep it. Past that, it reads overdue on its page, its
+card and its row, and the space's agenda lists it.
+
 ## Beside other packs
 
 - **Product:** a story says what one persona wants of a feature. A requirement says what must be true of the product, and what
