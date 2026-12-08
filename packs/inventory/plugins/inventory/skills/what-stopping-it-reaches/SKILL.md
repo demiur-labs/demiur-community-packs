@@ -30,8 +30,8 @@ the space expects, and they win over this page. This skill reads; it changes not
    may keep running without one of its servers, and a person decides whether it does.
 4. From each application found, go on: the applications that list it under `depends_on`, and so on, until none is left. Count
    each record once, and keep how it was reached: "depends on it", or "depends on" what was reached before.
-5. Leave out the applications, the servers and the clusters whose `status` is `retired`, and go no further from them. Say how
-   many you left out.
+5. Leave out the applications, the servers, the clusters, the domains and the certificates whose `status` is `retired`, and go no
+   further from them. Say how many you left out.
 6. Read the other files of `.demiur/kinds/` for a field that relates to one of these kinds, as a contract that names a supplier,
    and list the records that name what you found.
 
@@ -42,8 +42,8 @@ status, its tier and its owner, and the field that links it. Then the teams to t
 application first.
 
 Then what you could not tell: a relation that leads to no file, a record with no owner, an application that is live and depends on
-one that is retiring or retired, runs on a server or a cluster that is, or is bought from a supplier that is leaving or former,
-and a cluster that is live with a server that is retiring or retired. A dependency
-nobody recorded is not in the inventory: say that the list holds only what was recorded.
+one that is retiring or retired, runs on a server or a cluster that is, is led to by a domain or presents a certificate that is,
+or is bought from a supplier that is leaving or former, and a cluster that is live with a server that is retiring or retired. A
+dependency nobody recorded is not in the inventory: say that the list holds only what was recorded.
 
 Say what the records say depends on it. Never say that stopping it is safe, or that nothing else depends on it: a person decides.

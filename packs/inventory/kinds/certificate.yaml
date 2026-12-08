@@ -1,29 +1,48 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Certificate
 description: >-
-  A certificate that proves a name, as www.example.com, to those who reach it: what it is for, who answers for it, how it renews,
-  and the day it expires where a person renews it. Its record holds no key, and none of the certificate itself.
+  A certificate that proves a name, as www.example.com, to those who reach it: what it is for, who answers for it, where it is in
+  its life, how it renews, and the day it expires where a person renews it. Its record holds no key, and none of the certificate
+  itself.
 x-studio:
   plural: Certificates
   icon: key
   folder: inventory/certificates
   title: name
-  columns: [renewal, expires_on, owner]
+  columns: [status, renewal, expires_on, owner]
   ready:
     - filled: hosts
     - filled: owner
+      when: { status: [planned, live, retiring] }
     - filled: renewal
+      when: { status: [planned, live, retiring] }
+    - filled: expires_on
+      when: { renewal: [by-hand] }
+    - filled: expires_on
+      when: { status: [retiring] }
     - due: expires_on
+      when: { status: [live, retiring] }
   views:
     - { type: board, group: renewal, card: [owner, expires_on] }
     - type: table
 type: object
-required: [name]
+required: [name, status]
 properties:
   name:
     type: string
     title: Name
     description: What it is for, as a short name.
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned until it is issued, live while a name presents it, retiring once it is decided not to renew it again, retired once
+      nothing presents it.
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: live, title: Live }
+      - { const: retiring, title: Retiring }
+      - { const: retired, title: Retired }
   hosts:
     type: array
     title: Names
@@ -56,7 +75,8 @@ properties:
     title: Expires on
     description: >-
       Where it is renewed by hand, the day it expires: set the next one once it has renewed. Leave it empty where it renews by
-      itself, or the record would change each time it does.
+      itself, or the record would change each time it does. Once it is retiring, the day it expires, however it was renewed until
+      then: nothing renews it again.
   owner:
     type: string
     title: Owner

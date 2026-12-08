@@ -1,5 +1,6 @@
 # Made up for the inventory-example pack: no such organisation, system or team exists.
 name: example.com
+status: live
 registrar: ../../suppliers/domain-registrar.yaml
 zone_served_by: ../../suppliers/hosting-company.yaml
 owner: ../../teams/it-desk.yaml
