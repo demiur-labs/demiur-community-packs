@@ -3,6 +3,7 @@ kind: mandate
 title: Trustees
 status: in-force
 group: ../../teams/trustees.yaml
+owner: ../../teams/trustees.yaml
 in_force_since: 2024-05-01
 next_review: 2027-05-01
 ---

@@ -3,6 +3,7 @@ kind: mandate
 title: Acquisitions
 status: in-force
 group: ../../teams/acquisitions.yaml
+owner: ../../teams/acquisitions.yaml
 answers_to: trustees.md
 decision: ../../decisions/committee-rules.yaml
 in_force_since: 2025-03-18

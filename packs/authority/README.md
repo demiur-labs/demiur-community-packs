@@ -63,8 +63,8 @@ The delegations not ready: the first delegation, one past its end, and one that 
 
 1. Record each group that decides as a team of the space, where it is not one yet: the board, each committee, each steering
    group.
-2. Rename the first mandate to the group at the top, such as the board, name that group under Group, and fill in its six parts
-   with it.
+2. Rename the first mandate to the group at the top, such as the board, name that group under Group and the team that keeps its
+   rules under Owner, and fill in its six parts with it.
 3. Add a mandate for each group that answers to it, and name the first one under Answers to.
 4. Rename the first delegation to an authority a team holds here, from where the organisation writes it today, and say who gave
    it, up to how much and until when: its page lists what it still lacks to be ready.
@@ -72,10 +72,11 @@ The delegations not ready: the first delegation, one past its end, and one that 
 
 ## What makes a mandate or a delegation ready
 
-A mandate is ready once it names its group and its next review, and says what the group may decide, who sits on it, its quorum
-and how it decides; in force, it also has the day it was adopted. A delegation is ready once it says its type, its scope, the team
-that holds it, the group or team that gave it, the day it starts and its next review. While either is in force, a next review
-that has passed, or a delegation's end, makes it read overdue on its page, its card and its row, and the space's agenda lists it.
+A mandate is ready once it names its group, its owner and its next review, and says what the group may decide, who sits on it, its
+quorum and how it decides; in force, it also has the day it was adopted. A delegation is ready once it says its type, its scope,
+the team that holds it, the group or team that gave it, the day it starts and its next review. While either is in force, a next
+review that has passed, or a delegation's end, makes it read overdue on its page, its card and its row, and the space's agenda
+lists it.
 
 A delegation names the decision that gave it, where one was recorded, and the skill What authority leaves open lists a group that
 gives one with no mandate. The kind asks for neither, as a team may pass on part of its own authority with no decision of a group.
