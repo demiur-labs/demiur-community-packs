@@ -1,9 +1,9 @@
 title: Authority, a made-up example
 description: >-
   A made-up museum of a city, drawn with the authority pack, for a demonstration or to see the pack filled before an organisation
-  writes down who may decide what: the mandates of its trustees, two committees, its executive team and a group not yet adopted,
-  fourteen delegations to decide, sign or spend, given by the trustees or passed on by the director, in force, draft, withdrawn or
-  ended, seven decisions, among them those that adopted the mandates, gave the delegations or took one back, and the nine teams
-  that hold them or took a decision. No such organisation, group or person exists. It needs the authority pack, and comes with it.
+  writes down who may decide what: the mandates of its trustees, two committees, its executive team and a group not yet adopted;
+  fourteen delegations to decide, sign or spend, given by the trustees or passed on by the director, in each status; seven
+  decisions, among them those that adopted the mandates, gave the delegations or took one back; and the nine teams they name. No
+  such organisation, group or person exists. It needs the authority pack, and comes with it.
 needs: [authority]
 kinds: [mandate, delegation, decision, team]
