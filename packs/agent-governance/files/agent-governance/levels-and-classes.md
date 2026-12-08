@@ -37,6 +37,7 @@ Low, moderate, high and critical. Write here how the organisation tells one from
 | Highest level of autonomy allowed |     |          |      |          |
 | Who agrees before it goes live    |     |          |      |          |
 | How often it is reviewed          |     |          |      |          |
+| How often guardrails are tested   |     |          |      |          |
 | Tests before it goes live         |     |          |      |          |
 | Whether it needs a deputy         |     |          |      |          |
 

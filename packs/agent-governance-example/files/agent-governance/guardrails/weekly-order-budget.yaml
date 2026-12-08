@@ -1,5 +1,6 @@
 # Made up for the agent-governance-example pack: no such organisation, agent or person exists.
 name: Order budget
+status: in-use
 rule: >-
   The orders of a week stay under 2,000 in all; past that, each waits for a person.
 layer: tools
@@ -8,3 +9,4 @@ owner: ../../people/head-of-stock.yaml
 tests: >-
   The order that would pass 2,000 waits; the one before passes.
 tested_on: 2026-08-20
+next_test: 2027-02-20

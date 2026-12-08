@@ -1,6 +1,6 @@
 ---
 name: what-the-register-misses
-description: Lists what the register of AI agents of a space misses, from the files it holds, such as an agent with no owner, a review whose date has passed, a level above what its class allows, or an incident still open. Use when someone asks what is missing, what is late, or to read the register before a review.
+description: Lists what the register of AI agents of a space misses, from the files it holds, such as an agent with no owner, a review or a guardrail's test whose date has passed, a level above what its class allows, or an incident still open. Use when someone asks what is missing, what is late, or to read the register before a review.
 ---
 
 # What the register misses
@@ -14,11 +14,13 @@ this page. This skill reads those files; it changes nothing.
 
 1. Read the agents, the guardrails and the incidents: the files directly in each kind's folder, and any other file that says
    `kind:` with its id. The fields of a page are the properties at its top.
-2. Leave out the agents whose `status` is `retired`, unless someone asks about them.
-3. Hold what is left to the five questions below.
+2. Leave out the agents and the guardrails whose `status` is `retired`, unless someone asks about them.
+3. Hold what is left to the six questions below.
    - **Not ready.** A record misses what its kind expects of a ready one: a field with no value, a list with too few items, or
      no record that names it.
    - **Review that is late.** An agent's `next_review` is before today. Ask for today's date where you do not have it.
+   - **Test that is late.** A guardrail whose `status` is `in-use` and whose `next_test` is before today, with the agents that
+     name it.
    - **Level above what its class allows.** Read the table "What each class asks" of `agent-governance/levels-and-classes.md`,
      and its line for the highest level of autonomy allowed. List each agent whose `autonomy` is above the level its
      `risk_class` allows. Where that line is empty for a class, say so, and list nothing for that class.
