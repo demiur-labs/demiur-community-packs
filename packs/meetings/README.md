@@ -60,9 +60,10 @@ Minutes are worth their parts: the same six headings each time, from who took pa
 record added by its name starts with them below its properties, each with a line in italics that says what it holds, for a person
 to replace. Changing the parts of the kind changes the meetings added after, never minutes already written. A meeting needs its
 group and its day to be ready. Once it is held, its minutes are ready only once Who took part and What was decided are written,
-and the quorum is said. A part that holds nothing but its hint is not written: where a meeting decided nothing, its minutes say
-so there. Minutes held are also to change within thirty days of their last change, most often by being approved: past that,
-the meeting reads overdue on its page, its card and its row, and the space's agenda lists it.
+and the quorum is said; once approved, they also say the day they were. A part that holds nothing but its hint is not written:
+where a meeting decided nothing, its minutes say so there. Minutes held are also to change within thirty days of their last
+change, most often by being approved: past that, the meeting reads overdue on its page, its card and its row, and the space's
+agenda lists it.
 
 ## Beside other packs
 

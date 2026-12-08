@@ -30,6 +30,8 @@ properties:
   status:
     type: string
     title: Status
+    description: >-
+      Planned until the team works towards it, current while it does, closed once it no longer does.
     oneOf:
       - { const: planned, title: Planned }
       - { const: current, title: Current }

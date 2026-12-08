@@ -20,6 +20,8 @@ x-studio:
     - filled: severity
     - filled: started_on
     - filled: owner
+    - filled: resolved_on
+      when: { status: [resolved, closed] }
   views:
     - { type: board, group: status, since: true, card: [severity, owner] }
     - { type: timeline, start: started_on, end: resolved_on, card: [severity, owner] }

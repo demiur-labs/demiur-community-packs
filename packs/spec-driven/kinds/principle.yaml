@@ -26,6 +26,12 @@ x-studio:
     - atLeast: { field: checks, count: 1 }
     - written: The rule
     - written: Why
+    - filled: in_force_since
+      when: { status: [in-force] }
+    - fresh: P30D
+      when: { status: [proposed] }
+    - fresh: P12M
+      when: { status: [in-force] }
   views:
     - { type: board, group: status, since: true, card: [owner] }
 type: object

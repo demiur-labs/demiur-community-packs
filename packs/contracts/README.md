@@ -84,8 +84,9 @@ A contract's page is worth its parts: the same four headings in every one, from 
 them, and a contract added by its name starts with them below its properties, each with a line in italics that says what it
 holds, for a person to replace. Changing the parts of the kind changes the contracts added after, never one already written. A
 contract is ready only once What it asks of us and How it ends are written, as well as who it is with, its owner and, while it is
-in force, its date to decide by. A part that holds nothing but its hint is not written. A contract in force past that date reads
-overdue on its page, its card and its row, and the space's agenda lists it.
+in force, its date to decide by; while it is ending, the day it ends. A part that holds nothing but its hint is not written. A
+contract in force past its date to decide by, or ending past its last day, reads overdue on its page, its card and its row, and
+the space's agenda lists it.
 
 ## Assessing a supplier
 

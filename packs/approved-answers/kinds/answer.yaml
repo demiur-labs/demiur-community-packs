@@ -35,6 +35,8 @@ x-studio:
       when: { status: [draft] }
     - fresh: P12M
       when: { status: [approved] }
+    - filled: approved_on
+      when: { status: [approved] }
   views:
     - { type: board, group: topic, card: [audience, owner] }
     - { type: board, group: status, since: true, card: [topic, next_review] }

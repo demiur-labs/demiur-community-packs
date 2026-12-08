@@ -40,6 +40,8 @@ x-studio:
     - written: What we would do
     - due: decide_by
       when: { status: [draft, in-review] }
+    - filled: decided_on
+      when: { status: [accepted, declined] }
   views:
     - { type: board, group: status, since: true, card: [owner, decide_by] }
     - type: table

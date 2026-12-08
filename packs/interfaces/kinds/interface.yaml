@@ -13,6 +13,10 @@ x-studio:
     - filled: owner
     - filled: audience
     - filled: status
+    - filled: retires_on
+      when: { status: [deprecated] }
+    - due: retires_on
+      when: { status: [deprecated] }
   views:
     - { type: board, group: status, since: true, card: [owner, audience] }
     - { type: graph, edges: [replaced_by], links: [apis, events] }
@@ -77,10 +81,12 @@ properties:
     type: string
     format: date
     title: Deprecated on
+    description: The day those who use it were told it ends.
   retires_on:
     type: string
     format: date
     title: Retires on
+    description: The day it stops, once that is decided. Those who use it move before.
   replaced_by:
     type: string
     title: Replaced by

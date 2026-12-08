@@ -71,7 +71,8 @@ A design document is worth its parts: the same seven headings in every one, so t
 looking for them. The kind lists them, and a record added by its name starts with them below its properties, each with a line in
 italics that says what it holds, for a person to replace. Changing the parts of the kind changes the design documents added after,
 never one already written. A design document is ready only once The problem, Options and What we would do are written, as well as
-its owner, its reviewers and its day to decide by. A part that holds nothing but its hint is not written.
+its owner, its reviewers and its day to decide by, and, once accepted or declined, the day it was. A part that holds nothing but
+its hint is not written.
 
 ## Beside other packs
 

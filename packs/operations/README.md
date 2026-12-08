@@ -101,9 +101,10 @@ kind. Each kind lists its parts, and a record added by its name starts with them
 that says what it holds, for a person to replace. An incident starts with its three, with no such line. Changing the parts of a
 kind changes the pages added after, never a page already written. A page is ready only once the parts its kind asks for are
 written, as well as its properties: a post-mortem's Timeline and What made it possible; a runbook's Steps, How to undo it and When
-to stop; an exercise's What happened and What the runbooks missed; a change's Steps and How we go back; a continuity plan's Who
-decides, and who is told, and How we get back. A part that holds nothing but its hint is not written. An incident asks for none:
-its page is written while it runs.
+to stop; once it is held, an exercise's What happened and What the runbooks missed; a change's Steps and How we go back; a
+continuity plan's Who decides, and who is told, and How we get back. A part that holds nothing but its hint is not written. An
+incident asks for none: its page is written while it runs. A status that says something was done asks for its day: a post-mortem
+published, a change approved, an incident resolved or closed. A held exercise also has its outcome.
 
 A runbook is also to change now and then: a draft within thirty days of its last change, a runbook in use within a year, whatever
 its next try says. Past that, it reads overdue on its page, its card and its row, and the space's agenda lists it, as a try that

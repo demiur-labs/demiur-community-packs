@@ -59,7 +59,7 @@ A policy is worth its parts: the same five headings in every one, from why it ex
 policy added by its name starts with them below its properties, each with a line in italics that says what it holds, for a
 person to replace. Changing the parts of the kind changes the policies added after, never one already written. A policy is ready
 only once Why it exists and The rule are written, as well as its owner, who it applies to and, unless it is retired, its next
-review. A part that holds nothing but its hint is not written.
+review; in force, it also has the day it applies from. A part that holds nothing but its hint is not written.
 
 A policy is also to change now and then: a draft within thirty days of its last change, a policy in force within a year, whatever
 its next review says. Past that, it reads overdue on its page, its card and its row, and the space's agenda lists it, as a review

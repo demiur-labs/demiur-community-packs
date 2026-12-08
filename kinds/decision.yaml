@@ -14,6 +14,8 @@ x-studio:
     - filled: owner
     - filled: context
     - filled: decision
+    - filled: decided_on
+      when: { status: [accepted, rejected] }
   views:
     - type: table
     - { type: timeline, start: decided_on, card: [status] }

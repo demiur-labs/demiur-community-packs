@@ -81,9 +81,9 @@ The findings not ready: one past its day, one with no team and no day, and one a
   conclusion.
 - **A finding** names its audit, and has a grade and the team that answers for it. While open or answered, it has a day it is to
   be closed by: past it, the finding reads overdue on its page, its card and its row, and the space's agenda lists it. Once
-  answered, it names at least one action; once left as is, at least one decision.
+  answered, it names at least one action; once left as is, at least one decision; once closed, it has the day it was.
 - **An attestation** says who gave it, against what and for what scope, and the team that keeps it. While held, it has the day it
-  expires: past it, or past the day of the body's next audit, it reads overdue.
+  was given and the day it expires: past it, or past the day of the body's next audit, it reads overdue.
 
 A finding graded major or minor has a cause once it is answered, as How a finding is answered says, and the skill What the audits
 leave open lists one that does not. The kind does not ask for it, as its readiness counts on one field at a time and an

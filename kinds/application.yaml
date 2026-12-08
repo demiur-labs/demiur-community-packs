@@ -13,6 +13,10 @@ x-studio:
   ready:
     - filled: tier
     - filled: summary
+    - filled: retires_on
+      when: { status: [retiring] }
+    - due: retires_on
+      when: { status: [retiring] }
   views:
     - { type: board, group: status, since: true, card: [owner, tier] }
     - { type: graph, edges: [depends_on, runs_on, clusters] }

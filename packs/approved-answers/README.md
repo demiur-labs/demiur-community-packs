@@ -66,7 +66,8 @@ An answer is worth its parts: the question as people ask it, the answer in the w
 the pages it rests on. The kind lists them, and an answer added by its name starts with them below its properties, each with a
 line in italics that says what it holds, for a person to replace. Changing the parts of the kind changes the answers added
 after, never one already written. An answer is ready only once The question, The answer and What it rests on are written, as
-well as its topic, its owner, its audience and its next review. A part that holds nothing but its hint is not written.
+well as its topic, its owner, its audience and its next review, and, once approved, the day its words were. A part that holds
+nothing but its hint is not written.
 
 An approved answer past its next review reads overdue, on its page, its card and its row, and the space's agenda lists it. A
 questionnaire still to answer past the day it is due reads overdue the same way. So does an answer nobody changed for too long: a

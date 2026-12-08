@@ -38,6 +38,8 @@ x-studio:
     - written: What made it possible
     - due: due_on
       when: { status: [draft, in-review] }
+    - filled: published_on
+      when: { status: [published] }
   views:
     - { type: board, group: status, since: true, card: [owner, held_on] }
     - type: table
@@ -82,6 +84,7 @@ properties:
     type: string
     format: date
     title: Published on
+    description: The day those who took part agreed it says what happened.
   actions:
     type: array
     title: Actions

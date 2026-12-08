@@ -29,6 +29,10 @@ x-studio:
     - written: What it does not give
     - due: next_review
       when: { status: [offered] }
+    - filled: withdraws_on
+      when: { status: [withdrawing] }
+    - due: withdraws_on
+      when: { status: [withdrawing] }
   views:
     - { type: timeline, start: next_review, end: withdraws_on, card: [owner, status] }
     - type: table
