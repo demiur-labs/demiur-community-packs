@@ -3,5 +3,5 @@ name: Orders database
 type: container
 status: live
 technology: PostgreSQL
-team: ../teams/checkout.yaml
+owner: ../teams/checkout.yaml
 description: Where the basket keeps orders. Made up for the example.
