@@ -15,7 +15,7 @@ who it reaches.
   a board by status, and by interface in the view Who uses what; and Waiver, drawn on a timeline. A waiver starts in force; past
   the day it expires it reads overdue, and the space's agenda lists it, until a person sets it to ended. A deprecated interface
   has the day it retires, and reads overdue past it in the same way.
-- **A kind it shares:** the Team that owns an interface, and that is told before one changes.
+- **A kind it shares:** the Team that owns an interface, or a use of one, and that is told before one changes.
 - **Views:** on the space's home, the interfaces by status and who uses what; only as a tab of the Interfaces page, the
   interfaces on their way out.
 - **Pages:** How an interface changes, a checklist to follow or to change, and What we ask of an interface, the team's own rules,
