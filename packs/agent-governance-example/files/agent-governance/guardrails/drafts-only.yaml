@@ -1,5 +1,6 @@
 # Made up for the agent-governance-example pack: no such organisation, agent or person exists.
 name: Drafts only
+status: in-use
 rule: >-
   The agent can write a draft in the website's editor, and has no right to publish it.
 layer: tools
@@ -8,3 +9,4 @@ owner: ../../people/head-of-digital.yaml
 tests: >-
   Publishing with the agent's access is refused; saving a draft passes.
 tested_on: 2026-04-02
+next_test: 2027-04-02

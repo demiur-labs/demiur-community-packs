@@ -18,8 +18,9 @@ space an organisation keeps: its records would sit among its own.
 - **The agent-governance pack,** which it needs, where the space does not hold it yet.
 - **Nine agents,** from N0 to N4 and from a low to a high class of risk: five live, two prototypes, one suspended after an
   incident and one planned. The matrix places each, and the timeline of next reviews draws all but the planned one.
-- **Ten guardrails,** of each mode and of each place where one acts, each named on the agent it applies to. One has never been
-  tested.
+- **Ten guardrails,** all in use, of each mode and of each place where one acts, each named on the agent it applies to. Each is
+  to be tested again six months after it last was, or a year for an agent of a low class. One has never been tested, and is to
+  be by January.
 - **Five agent incidents,** two open, one contained, one corrected and one closed, each with what happened, as facts.
 - **Three decisions:** two accepted, one of them after an incident, and one proposed.
 - **Five people,** named by their role alone, such as Head of support, who own the agents, the guardrails and the incidents, and

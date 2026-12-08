@@ -12,8 +12,8 @@ a manager, a customer, an insurer or an auditor who asks what the agents do and 
 ## What it adds
 
 - **Kinds of its own:** Agent, a page drawn as a matrix by level of autonomy and class of risk; Guardrail, drawn as a board by
-  mode; and Agent incident, a page drawn as a board by status. An agent incident added by its name starts as open, unless
-  another status is chosen with the name.
+  mode; and Agent incident, a page drawn as a board by status. A guardrail added by its name starts as planned, and an agent
+  incident as open, unless another status is chosen with the name.
 - **Kinds it shares:** Decision, with the Person who owns a record and the Team they belong to.
 - **Views:** on the space's home, the agents by autonomy and risk and their next reviews on a timeline; only as a tab of the
   Agent incidents page, the agent incidents still open.
@@ -22,8 +22,8 @@ a manager, a customer, an insurer or an auditor who asks what the agents do and 
   first, below, as a checklist with links, and how an agent lives, drawn as a diagram.
 - **An agent plugin, `agent-governance`:** two skills a coding agent of the organisation may follow. Register an agent writes one
   line of the register with the status planned, and asks for what is missing. What the register misses lists an agent with no
-  owner, a review that is late, a level above what its class allows and an incident still open, and changes nothing. The Studio
-  runs neither.
+  owner, a review or a guardrail's test that is late, a level above what its class allows and an incident still open, and
+  changes nothing. The Studio runs neither.
 
 ## What it looks like
 
@@ -51,7 +51,12 @@ The agent incidents still open, contained or corrected, by status:
 1. Fill in Levels and classes with whoever answers for the organisation: how a class is told, and what each class asks.
 2. Record the people who will own an agent, then one line of the register for each agent in use, starting with the one that
    could do the most harm.
-3. Record one guardrail for that agent, and name it on the agent.
+3. Record one guardrail for that agent, and name it on the agent. Once it acts, set it in use, with the day it was tested and
+   the day it is to be tested again.
+
+A guardrail goes planned, in use and retired. One in use is ready once it has the day it was tested and the day of its next
+test: past that day, it reads overdue and the space's agenda lists it, until it is tested again or retired. A planned one asks
+neither, and a retired one asks for no agent to name it.
 
 ## Where it comes from
 
@@ -74,6 +79,7 @@ the organisation to fill in.
 
 - It reads no agent, no log and no running system: a line of the register is what a person wrote there, and a status is what
   someone set.
+- It runs no test of a guardrail: the day it was tested and the day of its next test are what a person wrote.
 - It holds no text of a law or a standard, and says nothing of what either asks. Where data is exposed, whoever answers for
   that in the organisation says what must be done.
 - It says what is filled, what is linked and what is missing, never that an agent is safe or an organisation well governed.

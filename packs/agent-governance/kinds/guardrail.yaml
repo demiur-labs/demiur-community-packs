@@ -1,30 +1,47 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Guardrail
 description: >-
-  A rule that applies to an agent whatever its model says: what it stops, where it acts, and whether it only reports or blocks.
-  Asking the model not to do something is not one.
+  A rule that applies to an agent whatever its model says: what it stops, where it acts, whether it only reports or blocks, and
+  when it is tested again. Asking the model not to do something is not one.
 x-studio:
   plural: Guardrails
   icon: shield
   folder: agent-governance/guardrails
   title: name
-  columns: [layer, mode, owner]
+  columns: [status, layer, mode, owner, next_test]
   ready:
     - filled: rule
     - filled: layer
     - filled: mode
     - filled: tested_on
+      when: { status: [in-use] }
+    - filled: next_test
+      when: { status: [in-use] }
+    - due: next_test
+      when: { status: [in-use] }
     - pointedBy: { kind: agent, field: guardrails }
+      when: { status: [planned, in-use] }
   views:
     - { type: board, title: By mode, group: mode, card: [layer, owner] }
     - { type: board, title: By layer, group: layer, card: [mode] }
+    - { type: timeline, start: next_test, card: [owner, mode] }
     - type: table
 type: object
-required: [name]
+required: [name, status]
 properties:
   name:
     type: string
     title: Name
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned while it is written and not yet in place, in use while it acts on an agent, observing or blocking, retired once it
+      applies to no agent.
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: in-use, title: In use }
+      - { const: retired, title: Retired }
   rule:
     type: string
     title: Rule
@@ -66,3 +83,11 @@ properties:
     type: string
     format: date
     title: Tested on
+    description: The last day its cases were run, and each passed or was stopped as it must be.
+  next_test:
+    type: string
+    format: date
+    title: Next test
+    description: >-
+      The day it is to be tested again, as Levels and classes says how often for the agents it applies to. Sooner where an agent's
+      model, instructions, tools or level of autonomy change.
