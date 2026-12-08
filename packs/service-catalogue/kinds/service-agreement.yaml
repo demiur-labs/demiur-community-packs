@@ -10,6 +10,7 @@ x-studio:
   title: title
   columns: [level, holder_team, holder, status, review_by]
   ready:
+    - filled: owner
     - filled: starts_on
     - filled: review_by
     - due: review_by
@@ -41,6 +42,12 @@ properties:
     type: string
     title: Held by (outside)
     description: The organisation that holds it, by its name, where it is outside. Never a private person.
+  owner:
+    type: string
+    title: Owner
+    description: >-
+      The team that gives the level and reads the agreement again with its holder: most often the team that owns the service.
+    x-kind: team
   status:
     type: string
     title: Status

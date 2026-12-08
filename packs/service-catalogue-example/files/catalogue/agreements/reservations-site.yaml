@@ -2,6 +2,7 @@
 title: Reservations site
 level: ../levels/web-hosting-standard.yaml
 holder_team: ../../teams/reservations.yaml
+owner: ../../teams/infrastructure.yaml
 status: active
 starts_on: 2025-04-01
 review_by: 2027-02-15

@@ -14,6 +14,7 @@ are what the space expects, and they win over this one.
 
 - The group, as a record of the space's teams, and the day it met. Where the group has no record, say so and stop: a person
   records it first.
+- The team that keeps the minutes, where it is not the group itself, such as a secretariat.
 - The group's meeting before this one, where the space holds it: read its actions, and what became of each.
 - Who took part, by their role in the group, and whether the quorum was reached, as the person says it.
 - The agenda, and the notes of what was decided and what was asked of whom, from the person.
@@ -34,6 +35,7 @@ kind: meeting
 title: Steering group, 4 March 2027
 status: held
 group: ../teams/steering-group.yaml
+owner: ../teams/steering-group.yaml
 held_on: 2027-03-04
 quorum: reached
 previous: steering-group-2027-02-04.md
@@ -74,8 +76,9 @@ The example is made up: no such organisation, group or meeting exists.
   changed them. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.
 - `status` is `held` only where the person says the group met, with the day; else it is `planned`. Never write `approved`: the
   group approves its own minutes.
-- `group`, `previous`, `decisions` and `actions` are the paths of their records, from the page's own folder. Leave `previous`
-  out where the space holds no meeting of the group before this one.
+- `group`, `owner`, `previous`, `decisions` and `actions` are the paths of their records, from the page's own folder. `owner` is
+  the group itself, unless the person names another team that keeps the minutes. Leave `previous` out where the space holds no
+  meeting of the group before this one.
 - Write who took part by their role in the group, unless the person says the group's rules ask for names.
 
 For each decision, one new record in the folder of the kind Decision, named after it, with the status `proposed`: a person sets

@@ -8,7 +8,7 @@ and delete it once it has served.
 - [ ] Record each group that decides as a team of the space, where it is not one yet: the board, each committee, each steering
       group.
 - [ ] Rename [the first mandate](../authority/mandates/a-first-mandate.md) to the group at the top, such as the board, name that
-      group under Group, and fill in its six parts with it.
+      group under Group and the team that keeps its rules under Owner, and fill in its six parts with it.
 - [ ] Add a mandate for each group that answers to it, and name the first one under Answers to.
 - [ ] Rename [the first delegation](../authority/delegations/a-first-delegation.yaml) to an authority a team holds here, from
       where the organisation writes it today, and say who gave it, up to how much and until when: its page lists what it still

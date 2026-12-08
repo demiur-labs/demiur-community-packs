@@ -2,7 +2,7 @@
 kind: retrospective
 title: After iteration 4
 status: held
-team: ../../teams/mobile.yaml
+owner: ../../teams/mobile.yaml
 held_on: 2026-11-27
 iteration: ../iterations/iteration-4.yaml
 actions:

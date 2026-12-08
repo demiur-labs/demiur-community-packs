@@ -57,7 +57,8 @@ The agreements to review, active or ending, on a timeline of the days to review 
 
 1. Fill in What each tier promises: the words the organisation gives its tiers or its plans, and what each target means.
 2. Record the service most teams use, and its levels, each with its tier and its targets.
-3. Record who holds each of its levels, as service agreements, each with the day to review it by.
+3. Record who holds each of its levels, as service agreements, each with the team that owns the service as its owner and the day
+   to review it by.
 
 A service's page lists its levels, and a level's page the agreements that hold it: each adds one with the service or the level
 already chosen. A service or a level added by its name starts as planned, and an agreement as requested, unless another status is
@@ -69,8 +70,9 @@ A service's page is worth its parts: the same three headings in every one, What 
 of a holder. The kind lists them, and a service added by its name starts with them below its properties, each with a line in
 italics that says what it holds, for a person to replace. Changing the parts of the kind changes the services added after, never
 one already written. A service is ready only once What it gives and What it does not give are written, as well as its owner, who
-it is for, how to ask for it and its next review. A part that holds nothing but its hint is not written. A service that is
-withdrawing, or an agreement that is ending, has the day it ends: past it, it reads overdue, and the space's agenda lists it.
+it is for, how to ask for it and its next review. A part that holds nothing but its hint is not written. An agreement is ready
+once it names its owner, the day it starts and the day to review it by. A service that is withdrawing, or an agreement that is
+ending, has the day it ends: past it, it reads overdue, and the space's agenda lists it.
 
 ## Tiers or plans
 

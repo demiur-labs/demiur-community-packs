@@ -2,7 +2,7 @@
 kind: retrospective
 title: After iteration 5
 status: planned
-team: ../../teams/mobile.yaml
+owner: ../../teams/mobile.yaml
 held_on: 2026-12-11
 iteration: ../iterations/iteration-5.yaml
 previous: after-iteration-4.md

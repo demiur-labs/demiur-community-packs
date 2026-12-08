@@ -1,6 +1,6 @@
 # Made up for the interfaces-example pack: no such organisation, system or team exists.
 name: Book seller
 interface: ../catalogue/booking-api-v1.yaml
-team: ../../teams/partner-desk.yaml
+owner: ../../teams/partner-desk.yaml
 status: active
 since: 2024-02-12

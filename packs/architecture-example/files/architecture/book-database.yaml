@@ -3,5 +3,5 @@ name: Book database
 type: container
 status: live
 technology: PostgreSQL, two nodes
-team: ../teams/catalogue.yaml
+owner: ../teams/catalogue.yaml
 description: Where the catalogue keeps its books. Made up for the example.

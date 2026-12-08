@@ -1,6 +1,6 @@
 # Made up for the interfaces-example pack: no such organisation, system or team exists.
 name: Old courier app
 interface: ../catalogue/parcel-events.yaml
-team: ../../teams/parcels.yaml
+owner: ../../teams/parcels.yaml
 status: stopped
 since: 2023-02-06

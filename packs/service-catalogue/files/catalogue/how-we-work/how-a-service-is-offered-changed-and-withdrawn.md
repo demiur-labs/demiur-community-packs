@@ -18,7 +18,8 @@ history of that record. [What each tier promises](../what-each-tier-promises.md)
 
 ## When someone takes a level
 
-- [ ] Record a service agreement with the status "requested": the level, and the team or the organisation that holds it.
+- [ ] Record a service agreement with the status "requested": the level, the team or the organisation that holds it, and as its
+      owner the team that owns the service.
 - [ ] Propose it. Who must approve a proposal that adds an agreement is the space's own rule: set it to the team that owns the
       service.
 - [ ] Once it is agreed, set it to "active", with the day it starts and the day to review it by.
