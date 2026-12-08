@@ -3,7 +3,7 @@ name: Database search
 type: component
 status: retiring
 technology: SQL full-text search
-team: ../teams/catalogue.yaml
+owner: ../teams/catalogue.yaml
 uses:
   - book-database.yaml
 description: >-

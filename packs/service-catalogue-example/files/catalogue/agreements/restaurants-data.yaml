@@ -2,4 +2,5 @@
 title: Restaurants data
 level: ../levels/database-standard.yaml
 holder_team: ../../teams/restaurants.yaml
+owner: ../../teams/data-team.yaml
 status: requested

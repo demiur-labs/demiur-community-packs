@@ -2,6 +2,7 @@
 title: Reservations data
 level: ../levels/database-premium.yaml
 holder_team: ../../teams/reservations.yaml
+owner: ../../teams/data-team.yaml
 status: active
 starts_on: 2024-11-04
 review_by: 2026-12-14

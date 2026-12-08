@@ -2,6 +2,7 @@
 title: Finance backups
 level: ../levels/file-backups-basic.yaml
 holder_team: ../../teams/finance-office.yaml
+owner: ../../teams/infrastructure.yaml
 status: ending
 starts_on: 2022-05-02
 review_by: 2027-01-11

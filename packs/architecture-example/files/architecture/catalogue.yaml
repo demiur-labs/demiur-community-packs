@@ -3,7 +3,7 @@ name: Catalogue
 type: container
 status: live
 technology: Go
-team: ../teams/catalogue.yaml
+owner: ../teams/catalogue.yaml
 uses:
   - book-database.yaml
   - database-search.yaml

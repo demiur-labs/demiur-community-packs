@@ -3,6 +3,7 @@ kind: meeting
 title: Gym managers, 9 Dec
 status: planned
 group: ../teams/gym-managers.yaml
+owner: ../teams/gym-managers.yaml
 held_on: 2026-12-09
 ---
 

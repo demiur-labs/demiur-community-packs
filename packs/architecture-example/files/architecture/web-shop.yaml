@@ -3,7 +3,7 @@ name: Web shop
 type: container
 status: live
 technology: TypeScript, pages drawn on the server
-team: ../teams/storefront.yaml
+owner: ../teams/storefront.yaml
 uses:
   - catalogue.yaml
   - basket.yaml

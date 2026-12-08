@@ -8,7 +8,8 @@ works, and delete it once it has served.
 - [ ] Fill in [What each tier promises](../catalogue/what-each-tier-promises.md): the words the organisation gives its tiers or
       its plans, and what each target means.
 - [ ] Record the service most teams use, and its levels, each with its tier and its targets.
-- [ ] Record who holds each of its levels, as service agreements, each with the day to review it by.
+- [ ] Record who holds each of its levels, as service agreements, each with the team that owns the service as its owner and the
+      day to review it by.
 
 ## How a service lives
 
