@@ -1,6 +1,6 @@
 title: Who uses what
 kind: consumer
-view: { type: board, group: interface, card: [team, status] }
+view: { type: board, group: interface, card: [owner, status] }
 filter: { status: [planned, active, moving] }
 home: true
 rank: n

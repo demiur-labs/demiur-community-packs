@@ -627,7 +627,7 @@
         },
         {
           "name": "who-uses-what",
-          "text": "title: Who uses what\nkind: consumer\nview: { type: board, group: interface, card: [team, status] }\nfilter: { status: [planned, active, moving] }\nhome: true\nrank: n\n"
+          "text": "title: Who uses what\nkind: consumer\nview: { type: board, group: interface, card: [owner, status] }\nfilter: { status: [planned, active, moving] }\nhome: true\nrank: n\n"
         }
       ],
       "files": [
@@ -647,7 +647,7 @@
       "ownKinds": [
         {
           "id": "consumer",
-          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Consumer\ndescription: >-\n  One use of an interface by an application, a team or a partner: what it uses of it, since when, and who to tell before the\n  interface changes. Declared by a person: nothing is read from a running system.\nx-studio:\n  plural: Consumers\n  icon: team\n  folder: interfaces/consumers\n  title: name\n  columns: [interface, team, status, since]\n  ready:\n    - filled: interface\n    - filled: team\n  views:\n    - { type: board, group: status, since: true, card: [interface, team] }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n    description: Who uses the interface, as a short name.\n  interface:\n    type: string\n    title: Interface\n    x-kind: interface\n  team:\n    type: string\n    title: Team\n    description: The team to tell before the interface changes.\n    x-kind: team\n  apis:\n    type: array\n    title: Of its APIs\n    description: What it uses of an API, as the whole description or each operation it calls.\n    items:\n      type: string\n      x-link: api\n  events:\n    type: array\n    title: Of its events\n    description: What it uses of the events, as the whole description or each channel it reads or writes.\n    items:\n      type: string\n      x-link: events\n  data_models:\n    type: array\n    title: Of its data models\n    description: What it uses of a data model, as the whole description or a place in it.\n    items:\n      type: string\n      x-link: data-model\n  status:\n    type: string\n    title: Status\n    description: >-\n      Planned before it starts, active while it uses the interface, moving on its way to another, stopped once it has left.\n    oneOf:\n      - { const: planned, title: Planned }\n      - { const: active, title: Active }\n      - { const: moving, title: Moving }\n      - { const: stopped, title: Stopped }\n  since:\n    type: string\n    format: date\n    title: Since\n"
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Consumer\ndescription: >-\n  One use of an interface by an application, a team or a partner: what it uses of it, since when, and who to tell before the\n  interface changes. Declared by a person: nothing is read from a running system.\nx-studio:\n  plural: Consumers\n  icon: team\n  folder: interfaces/consumers\n  title: name\n  columns: [interface, owner, status, since]\n  ready:\n    - filled: interface\n    - filled: owner\n  views:\n    - { type: board, group: status, since: true, card: [interface, owner] }\n    - type: table\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n    description: Who uses the interface, as a short name.\n  interface:\n    type: string\n    title: Interface\n    x-kind: interface\n  owner:\n    type: string\n    title: Owner\n    description: The team that answers for this use of the interface, and that is told before the interface changes.\n    x-kind: team\n  apis:\n    type: array\n    title: Of its APIs\n    description: What it uses of an API, as the whole description or each operation it calls.\n    items:\n      type: string\n      x-link: api\n  events:\n    type: array\n    title: Of its events\n    description: What it uses of the events, as the whole description or each channel it reads or writes.\n    items:\n      type: string\n      x-link: events\n  data_models:\n    type: array\n    title: Of its data models\n    description: What it uses of a data model, as the whole description or a place in it.\n    items:\n      type: string\n      x-link: data-model\n  status:\n    type: string\n    title: Status\n    description: >-\n      Planned before it starts, active while it uses the interface, moving on its way to another, stopped once it has left.\n    oneOf:\n      - { const: planned, title: Planned }\n      - { const: active, title: Active }\n      - { const: moving, title: Moving }\n      - { const: stopped, title: Stopped }\n  since:\n    type: string\n    format: date\n    title: Since\n"
         },
         {
           "id": "interface",
@@ -663,7 +663,7 @@
         "files": [
           {
             "path": "plugin.json",
-            "text": "{\n  \"$schema\": \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\",\n  \"name\": \"interfaces\",\n  \"version\": \"0.1.2\",\n  \"description\": \"Skills for a space that keeps a catalogue of its interfaces: catalogue one, and say who a change reaches.\",\n  \"license\": \"Apache-2.0\"\n}\n"
+            "text": "{\n  \"$schema\": \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\",\n  \"name\": \"interfaces\",\n  \"version\": \"0.1.3\",\n  \"description\": \"Skills for a space that keeps a catalogue of its interfaces: catalogue one, and say who a change reaches.\",\n  \"license\": \"Apache-2.0\"\n}\n"
           },
           {
             "path": "skills/catalogue-an-interface/SKILL.md",
@@ -671,7 +671,7 @@
           },
           {
             "path": "skills/who-a-change-reaches/SKILL.md",
-            "text": "---\nname: who-a-change-reaches\ndescription: Lists the interfaces a proposed change touches, the consumers that declared using them and the teams to tell, from the files it changes and the records that link them. Use when someone asks who uses an interface, who to tell before it changes, or who a change, a branch or a pull request reaches.\n---\n\n# Who a change reaches\n\nA proposal changes files. The catalogue says which of them describe an interface, and who declared using it: an interface links\nits descriptions, and a consumer links what it uses of them, down to an operation. Each is a record of a kind that a file of\n`.demiur/kinds/` describes: `interface.yaml`, `consumer.yaml`, `waiver.yaml`. Read those files first: their folders, their fields\nand their titles are what the space expects, and they win over this page. This skill reads; it changes nothing.\n\n## Steps\n\n1. List the files the proposal changes, against the branch it would join. The command below names `main`: where the proposal\n   joins another branch, as a pull request into `develop` does, name that one instead.\n\n   ```bash\n   git diff --name-only main...HEAD\n   ```\n\n   Where someone asks about one interface and no change, start from its record instead.\n\n2. For each changed file, find the interfaces that link it under `apis`, `events` or `data_models`. A link is a path from the\n   record's own folder, and may end with a place in the file, after `#`.\n3. For each interface found, read its `owner`, its `status`, and what it names under `replaced_by`.\n4. Find the consumers of each: those that name the interface, and those that link the changed file under `apis`, `events` or\n   `data_models`. Leave out those whose `status` is `stopped`.\n5. For each consumer, read the places it links in the changed file. Where the change touches lines of one of those places, say\n   so. Where you cannot tell from the change, say that instead.\n6. Read the waivers that name each interface, and keep those whose `status` is `in-force` and whose `expires_on` is today or\n   later. Ask for today's date where you do not have it.\n\n## What to say\n\nFor each interface the change touches: its name, its file, its owner and its status. Under it, each consumer with its team, what\nit declared using, and whether the change touches that. Then the teams to tell, each once. Then the waivers still running.\n\nThen what you could not tell: a changed description no interface links, a consumer that names no team, or a link that leads to no\nfile. A consumer nobody declared is not in the catalogue: say that the list holds only what was declared.\n\nSay who declared using what. Never say that a change breaks nobody, or that it is safe to publish: the review of the proposal\nsays what the change means for those who use the interface, and a person decides.\n"
+            "text": "---\nname: who-a-change-reaches\ndescription: Lists the interfaces a proposed change touches, the consumers that declared using them and the teams to tell, from the files it changes and the records that link them. Use when someone asks who uses an interface, who to tell before it changes, or who a change, a branch or a pull request reaches.\n---\n\n# Who a change reaches\n\nA proposal changes files. The catalogue says which of them describe an interface, and who declared using it: an interface links\nits descriptions, and a consumer links what it uses of them, down to an operation. Each is a record of a kind that a file of\n`.demiur/kinds/` describes: `interface.yaml`, `consumer.yaml`, `waiver.yaml`. Read those files first: their folders, their fields\nand their titles are what the space expects, and they win over this page. This skill reads; it changes nothing.\n\n## Steps\n\n1. List the files the proposal changes, against the branch it would join. The command below names `main`: where the proposal\n   joins another branch, as a pull request into `develop` does, name that one instead.\n\n   ```bash\n   git diff --name-only main...HEAD\n   ```\n\n   Where someone asks about one interface and no change, start from its record instead.\n\n2. For each changed file, find the interfaces that link it under `apis`, `events` or `data_models`. A link is a path from the\n   record's own folder, and may end with a place in the file, after `#`.\n3. For each interface found, read its `owner`, its `status`, and what it names under `replaced_by`.\n4. Find the consumers of each: those that name the interface, and those that link the changed file under `apis`, `events` or\n   `data_models`. Leave out those whose `status` is `stopped`. Read each one's `owner`: the team to tell.\n5. For each consumer, read the places it links in the changed file. Where the change touches lines of one of those places, say\n   so. Where you cannot tell from the change, say that instead.\n6. Read the waivers that name each interface, and keep those whose `status` is `in-force` and whose `expires_on` is today or\n   later. Ask for today's date where you do not have it.\n\n## What to say\n\nFor each interface the change touches: its name, its file, its owner and its status. Under it, each consumer with its owner, what\nit declared using, and whether the change touches that. Then the teams to tell, each once. Then the waivers still running.\n\nThen what you could not tell: a changed description no interface links, a consumer that names no owner, or a link that leads to\nno file. A consumer nobody declared is not in the catalogue: say that the list holds only what was declared.\n\nSay who declared using what. Never say that a change breaks nobody, or that it is safe to publish: the review of the proposal\nsays what the change means for those who use the interface, and a person decides.\n"
           }
         ]
       }
@@ -2702,59 +2702,59 @@
         },
         {
           "path": "interfaces/consumers/book-seller-on-invoices.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Book seller\ninterface: ../catalogue/invoice-export.yaml\nteam: ../../teams/partner-desk.yaml\nstatus: planned\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Book seller\ninterface: ../catalogue/invoice-export.yaml\nowner: ../../teams/partner-desk.yaml\nstatus: planned\n"
         },
         {
           "path": "interfaces/consumers/book-seller-on-v1.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Book seller\ninterface: ../catalogue/booking-api-v1.yaml\nteam: ../../teams/partner-desk.yaml\nstatus: active\nsince: 2024-02-12\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Book seller\ninterface: ../catalogue/booking-api-v1.yaml\nowner: ../../teams/partner-desk.yaml\nstatus: active\nsince: 2024-02-12\n"
         },
         {
           "path": "interfaces/consumers/courier-app-on-v2.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Courier app\ninterface: ../catalogue/booking-api-v2.yaml\nteam: ../../teams/parcels.yaml\nstatus: active\nsince: 2026-08-03\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Courier app\ninterface: ../catalogue/booking-api-v2.yaml\nowner: ../../teams/parcels.yaml\nstatus: active\nsince: 2026-08-03\n"
         },
         {
           "path": "interfaces/consumers/customer-emails-on-events.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Customer emails\ninterface: ../catalogue/parcel-events.yaml\nteam: ../../teams/tracking.yaml\nstatus: planned\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Customer emails\ninterface: ../catalogue/parcel-events.yaml\nowner: ../../teams/tracking.yaml\nstatus: planned\n"
         },
         {
           "path": "interfaces/consumers/depot-printers-on-labels.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Depot printers\ninterface: ../catalogue/label-files.yaml\nteam: ../../teams/parcels.yaml\nstatus: moving\nsince: 2022-11-14\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Depot printers\ninterface: ../catalogue/label-files.yaml\nowner: ../../teams/parcels.yaml\nstatus: moving\nsince: 2022-11-14\n"
         },
         {
           "path": "interfaces/consumers/garden-shop-on-tracking.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Garden shop\ninterface: ../catalogue/tracking-api.yaml\nteam: ../../teams/partner-desk.yaml\nstatus: active\nsince: 2025-03-17\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Garden shop\ninterface: ../catalogue/tracking-api.yaml\nowner: ../../teams/partner-desk.yaml\nstatus: active\nsince: 2025-03-17\n"
         },
         {
           "path": "interfaces/consumers/garden-shop-on-v1.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Garden shop\ninterface: ../catalogue/booking-api-v1.yaml\nteam: ../../teams/partner-desk.yaml\nstatus: moving\nsince: 2023-05-02\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Garden shop\ninterface: ../catalogue/booking-api-v1.yaml\nowner: ../../teams/partner-desk.yaml\nstatus: moving\nsince: 2023-05-02\n"
         },
         {
           "path": "interfaces/consumers/garden-shop-on-v2.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Garden shop\ninterface: ../catalogue/booking-api-v2.yaml\nteam: ../../teams/partner-desk.yaml\nstatus: planned\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Garden shop\ninterface: ../catalogue/booking-api-v2.yaml\nowner: ../../teams/partner-desk.yaml\nstatus: planned\n"
         },
         {
           "path": "interfaces/consumers/invoicing-on-events.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Invoicing\ninterface: ../catalogue/parcel-events.yaml\nteam: ../../teams/billing.yaml\nstatus: active\nsince: 2024-01-08\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Invoicing\ninterface: ../catalogue/parcel-events.yaml\nowner: ../../teams/billing.yaml\nstatus: active\nsince: 2024-01-08\n"
         },
         {
           "path": "interfaces/consumers/mobile-app-on-tracking.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Mobile app\ninterface: ../catalogue/tracking-api.yaml\nteam: ../../teams/tracking.yaml\nstatus: active\nsince: 2025-11-10\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Mobile app\ninterface: ../catalogue/tracking-api.yaml\nowner: ../../teams/tracking.yaml\nstatus: active\nsince: 2025-11-10\n"
         },
         {
           "path": "interfaces/consumers/old-courier-app-on-events.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Old courier app\ninterface: ../catalogue/parcel-events.yaml\nteam: ../../teams/parcels.yaml\nstatus: stopped\nsince: 2023-02-06\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Old courier app\ninterface: ../catalogue/parcel-events.yaml\nowner: ../../teams/parcels.yaml\nstatus: stopped\nsince: 2023-02-06\n"
         },
         {
           "path": "interfaces/consumers/our-web-site-on-tracking.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Our web site\ninterface: ../catalogue/tracking-api.yaml\nteam: ../../teams/tracking.yaml\nstatus: active\nsince: 2024-09-02\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Our web site\ninterface: ../catalogue/tracking-api.yaml\nowner: ../../teams/tracking.yaml\nstatus: active\nsince: 2024-09-02\n"
         },
         {
           "path": "interfaces/consumers/our-web-site-on-v2.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Our web site\ninterface: ../catalogue/booking-api-v2.yaml\nteam: ../../teams/parcels.yaml\nstatus: active\nsince: 2026-06-15\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Our web site\ninterface: ../catalogue/booking-api-v2.yaml\nowner: ../../teams/parcels.yaml\nstatus: active\nsince: 2026-06-15\n"
         },
         {
           "path": "interfaces/consumers/tracking-on-events.yaml",
-          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Tracking store\ninterface: ../catalogue/parcel-events.yaml\nteam: ../../teams/tracking.yaml\nstatus: active\nsince: 2024-01-08\n"
+          "text": "# Made up for the interfaces-example pack: no such organisation, system or team exists.\nname: Tracking store\ninterface: ../catalogue/parcel-events.yaml\nowner: ../../teams/tracking.yaml\nstatus: active\nsince: 2024-01-08\n"
         },
         {
           "path": "interfaces/moving-on/from-booking-api-v1.md",
