@@ -2,4 +2,5 @@
 title: Reservations calls
 level: ../levels/video-calls-standard.yaml
 holder_team: ../../teams/reservations.yaml
+owner: ../../teams/service-desk.yaml
 status: requested
