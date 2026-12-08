@@ -35,7 +35,8 @@ the two packs it needs:
 
 ![The space's home, with the workshops drawn as a board by status](../../previews/scoping/home.png)
 
-The workshops by status. The nine this pack writes are to plan; the example adds three of its own, held or planned before them:
+The workshops by status. The nine this pack writes are to plan; the example adds three of its own, published, held or planned
+before them:
 
 ![The workshops, as a board by status](../../previews/scoping/workshops.png)
 

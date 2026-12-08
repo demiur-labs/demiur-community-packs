@@ -18,7 +18,7 @@ is not for a space a team keeps: its records would sit among the team's own.
 - **Thirteen objectives:**
   - Three of the organisation for its year, from July to June: one on track, one at risk, and one off track and past its review.
   - Five of three teams for the quarter, each supporting one of the three: two on track, one at risk, one off track, and one with
-    no health and no key result yet.
+    no health, no key result and no day of review yet.
   - Two proposed for the next quarter, one of them with no day to reach it by.
   - Two of the last half-year, one reached and one missed, each with its outcome, and one of the quarter, dropped.
 - **Nine key results:** seven being measured, one of which does not say how it is measured, one reached and one missed.

@@ -1,7 +1,7 @@
 # Made up for the inventory-example pack: no such organisation, system or team exists.
 name: Accounts vendor
-status: current
+status: leaving
 provides: The accounting software, as a service.
 owner: ../teams/finance.yaml
 contract_ends: 2027-12-31
-notes: Made up for the example.
+notes: It stops the accounting software at the end of 2027, and Finance is choosing who follows. Made up for the example.

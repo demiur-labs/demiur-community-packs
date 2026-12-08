@@ -4,6 +4,7 @@ title: A mobile app on the same APIs
 status: draft
 owner: ../teams/storefront.yaml
 reviewers:
+  - ../teams/catalogue.yaml
   - ../teams/checkout.yaml
   - ../teams/platform.yaml
 decide_by: 2027-01-15
@@ -15,19 +16,21 @@ Made up for the architecture-example pack: no such organisation, system or team 
 
 ## The problem
 
-People ask for an app on their phone, to follow an order and to hear when a book is back in stock. The web shop is the one way in
-today.
+The app's beta calls the APIs the web shop uses: it was the quickest way to put it in readers' hands. From the launch, open to
+everyone, an app that is never updated keeps calling the version of an API it was built on, while the web shop changes those
+APIs each month.
 
 ## What we want, and what we do not
 
-An app that finds a book, fills a basket and follows an order. Paying in the app is left out: it opens the payment provider's
-page, as the web shop does.
+An app that finds a book, fills a basket, follows an order and pays, for everyone, from the launch. Paying keeps to the payment
+provider: the app never sees a card's number, as
+[Card numbers stay with the payment provider](../decisions/card-numbers-stay-with-the-payment-provider.yaml) says.
 
 ## Options
 
 ### An app on the APIs the web shop uses
 
-Nothing new to run. The catalogue and the basket keep each version of their APIs for as long as an old app calls it.
+As the beta does. Nothing new to run. The catalogue and the basket keep each version of their APIs while an old app calls it.
 
 ### An API of the app's own
 
@@ -38,7 +41,7 @@ changes.
 
 ## What it touches and what could go wrong
 
-- The new [Mobile app](../architecture/mobile-app.yaml), the [Catalogue](../architecture/catalogue.yaml),
+- The [Mobile app](../architecture/mobile-app.yaml), in beta, the [Catalogue](../architecture/catalogue.yaml),
   [Basket](../architecture/basket.yaml) and [Sign-in](../architecture/sign-in.yaml).
 - An app that is never updated keeps calling an old version of an API.
 

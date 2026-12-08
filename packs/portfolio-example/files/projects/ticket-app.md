@@ -16,6 +16,7 @@ finish_by: 2026-11-30
 next_review: 2026-12-08
 decisions:
   - ../decisions/ticket-app-go.yaml
+  - ../decisions/ticket-app-to-march.yaml
 ---
 
 # Ticket app

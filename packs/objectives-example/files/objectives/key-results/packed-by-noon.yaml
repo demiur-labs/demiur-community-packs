@@ -8,4 +8,4 @@ target: 85
 current: 70
 measured_on: 2026-11-30
 method: >-
-  The time each parcel is closed, from the label printer, read by dispatch each Friday.
+  The time each parcel is closed, from the label printer, read by dispatch at the end of each month.

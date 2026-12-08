@@ -10,3 +10,5 @@ owner: ../../teams/quality.yaml
 issued_on: 2026-05-20
 expires_on: 2027-05-31
 next_audit: 2027-04-15
+audits:
+  - ../organic-visit.yaml

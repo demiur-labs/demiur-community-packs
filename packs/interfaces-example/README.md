@@ -37,6 +37,9 @@ description, and its interfaces and consumers link none. The page of a descripti
 that lead to it, is not shown, and the interfaces' graph draws only what replaces what. In a team's space, link each record to the
 descriptions the space holds.
 
+Its two waivers each name a rule, as a team would write it on the page What we ask of an interface. The example leaves that page
+as the interfaces pack writes it, with a hint under each heading, so the rules the waivers name are not on it.
+
 ## Taking it out
 
 Delete the files it wrote, which its folder [`files/`](files/) lists at the same paths, and

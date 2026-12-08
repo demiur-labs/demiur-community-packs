@@ -7,5 +7,5 @@ reason: >-
   Two operations of the Tracking API still answer an error in the old form, which the mobile app reads. The new form comes once
   the app's next version is out. Made up for the example.
 owner: ../../teams/tracking.yaml
-starts_on: 2026-11-02
-expires_on: 2027-02-26
+starts_on: 2026-11-16
+expires_on: 2027-01-29

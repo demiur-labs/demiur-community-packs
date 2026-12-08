@@ -11,7 +11,7 @@ starts_on: 2023-03-01
 ends_on: 2027-02-28
 renewal: automatic
 notice: Two months before the end, by email
-decide_by: 2026-11-30
+decide_by: 2026-12-28
 yearly_amount: 3600
 kept_at: The office's cupboard of signed contracts
 ---

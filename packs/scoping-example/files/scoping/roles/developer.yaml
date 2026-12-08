@@ -6,8 +6,8 @@ does:
   - Sizes the stories
   - Draws the components with the architecture workshop
 decides:
-  - How a story is built, and when it is done
+  - How a story is built
 owes:
-  - A size for each story before the planning
+  - A size for each story at the planning
 people:
   - ../../people/kim.yaml

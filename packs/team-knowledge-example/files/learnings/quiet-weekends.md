@@ -3,7 +3,7 @@ kind: learning
 title: Quiet weekends
 status: retired
 owner: ../teams/gym-bookings.yaml
-learned_on: 2026-11-02
+learned_on: 2026-08-31
 ---
 
 # Quiet weekends

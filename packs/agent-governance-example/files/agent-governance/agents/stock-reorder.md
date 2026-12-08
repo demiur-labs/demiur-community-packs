@@ -15,7 +15,7 @@ autonomy: N3
 guardrails:
   - ../guardrails/weekly-order-budget.yaml
   - ../guardrails/log-every-order.yaml
-tests: 40 cases, run on 2026-08-20, one order rounded wrong
+tests: 41 cases, run on 2026-09-14, one order rounded wrong
 status: live
 live_since: 2026-02-16
 next_review: 2027-01-19
@@ -30,3 +30,4 @@ Made up for the agent-governance-example pack: no such organisation, agent or pe
 
 - Lists the parts below their level in each shop. N0.
 - Orders them from the usual supplier, within the week's budget. N3: the stock team is told of each order, and may cancel it.
+- Asks a person before an order of ten times the usual number of a part. N2.

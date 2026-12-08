@@ -30,7 +30,7 @@ Made up for the product-example pack: no such organisation, product or team exis
 
 ## What we do on each result
 
-- Where it keeps the belief: a feature, Gift reminders, goes under Use it every day, in the book clubs release.
+- Where it keeps the belief: a feature, Gift reminders, goes under Order it, in the book clubs release.
 - Where it says the belief is wrong: the app stops offering it, and the saved birthdays are deleted.
 - Where it says neither: the offer stays for those who saved a birthday, and no feature is planned.
 

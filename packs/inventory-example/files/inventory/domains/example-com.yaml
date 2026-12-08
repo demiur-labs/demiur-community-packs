@@ -8,6 +8,7 @@ expires_on: 2027-08-14
 renewal: automatic
 applications:
   - ../applications/web-shop.yaml
+  - ../applications/stock.yaml
   - ../applications/email.yaml
   - ../applications/old-intranet.yaml
 notes: The one domain of the example, reserved for documentation. Made up for the example.

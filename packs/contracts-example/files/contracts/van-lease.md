@@ -23,7 +23,7 @@ Made up for the contracts-example pack: no such organisation, system or team exi
 
 ## What it covers
 
-- Two delivery vans, serviced by the firm each spring, with a third van lent while one is in the garage.
+- Two delivery vans, serviced by the firm each spring.
 
 ## What it asks of us
 

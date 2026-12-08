@@ -44,7 +44,7 @@ Made up for the product-example pack: no such organisation, product or team exis
 
 ## What happened
 
-- 212 readers opened the beta in the three weeks. Of those asked to pick genres, 41 in 100 came back within seven days; of the
+- 112 readers opened the beta in the three weeks. Of those asked to pick genres, 41 in 100 came back within seven days; of the
   others, 29 in 100.
 - Nothing got in the way, but the halves are small: the team reads it again at the launch.
 

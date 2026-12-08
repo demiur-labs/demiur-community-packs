@@ -5,7 +5,7 @@ type: internal
 owner: ../teams/quality.yaml
 auditor: Packing team
 scope: >-
-  Three wheels picked at random, followed back to the milk they were made from, and forward to the shops that sold them.
+  Three wheels picked at random, followed back through the cellars to the milk they were made from.
 criteria: Our traceability procedure, version 3
 teams:
   - ../teams/milk-intake.yaml

@@ -2,6 +2,7 @@
 title: Diesel burnt
 status: measuring
 objective: ../cleaner-air.yaml
+owner: ../../teams/depots.yaml
 unit: thousand litres of diesel a month
 baseline: 210
 target: 150

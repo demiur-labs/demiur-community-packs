@@ -2,6 +2,7 @@
 title: Buses on time
 status: measuring
 objective: ../fewer-late-buses.yaml
+owner: ../../teams/network.yaml
 unit: per cent of stops reached within two minutes of the timetable
 baseline: 78
 target: 90

@@ -2,6 +2,7 @@
 title: Beans wasted
 status: measuring
 objective: ../less-waste.yaml
+owner: ../../teams/roastery.yaml
 unit: kilos of roasted beans thrown away in the month
 baseline: 140
 target: 70

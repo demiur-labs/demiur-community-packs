@@ -15,8 +15,9 @@ for a space a team keeps: its records would sit among the team's own.
 ## What it adds
 
 - **The risks pack,** which it needs, where the space does not hold it yet.
-- **Eleven risks,** across the six types: three owned, one of them past its day; two mitigated; three accepted; one
-  resolved; and two that nobody has taken in hand yet, one of them not scored and with no team.
+- **Eleven risks,** across the six types: three owned, one of them past its day; two mitigated; three accepted, one of them while
+  the decision that accepts it is still proposed; one resolved; and two that nobody has taken in hand yet, one of them not scored
+  and with no team.
 - **Four decisions** taken by its management on the risks: two that accept a risk, one proposed and not yet agreed, and one
   rejected, which chose another response.
 - **Five actions** that the responses ask of a team: two done, one under way, one open and past its day, and one ahead.

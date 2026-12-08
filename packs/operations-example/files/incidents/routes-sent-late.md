@@ -3,7 +3,7 @@ kind: incident
 title: Routes sent late
 status: open
 severity: significant
-started_on: 2026-11-27
+started_on: 2026-11-24
 owner: ../teams/delivery.yaml
 applications:
   - ../inventory/applications/route-planner.yaml
@@ -16,7 +16,7 @@ Made up for the operations-example pack: no such organisation, system or team ex
 
 ## What we see
 
-- The rounds of the morning slots reach the drivers' phones twenty minutes late, three days out of the last four.
+- The rounds of the morning slots reach the drivers' phones twenty minutes late, since 24 November, three days out of four.
 - No order has been delivered late so far: the drivers wait at the warehouse.
 
 ## What we did, with times

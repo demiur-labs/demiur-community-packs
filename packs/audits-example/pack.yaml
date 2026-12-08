@@ -1,8 +1,8 @@
 title: Audits, a made-up example
 description: >-
   A made-up cheese dairy in a valley, drawn with the audits pack, for a demonstration or to see the pack filled before an
-  organisation records its own audits: nine audits of each type, planned, under way, reported, closed or cancelled; eight
-  findings of each grade and in each status; three certificates and labels held or sought; and the teams, suppliers, actions, a
+  organisation records its own audits: nine audits, of each of the five types, planned, under way, reported, closed or cancelled;
+  eight findings, of each grade and in each status; two labels and a mark, held or sought; and the teams, suppliers, actions, a
   decision and a risk they name. No such organisation, team or person exists. It needs the audits pack, and comes with it.
 needs: [audits]
 kinds: [audit, finding, attestation, action, decision, risk, team, supplier]

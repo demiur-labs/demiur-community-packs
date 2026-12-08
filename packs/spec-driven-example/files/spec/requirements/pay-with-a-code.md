@@ -12,6 +12,8 @@ acceptance:
   - A code that is wrong, spent or past its date is refused, with a line that says which.
 evidence:
   - tests/gift-cards/pay-with-a-code.test.ts
+questions:
+  - ../../questions/how-long-is-a-card-valid.md
 ---
 
 # Pay with a code

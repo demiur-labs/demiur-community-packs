@@ -35,7 +35,7 @@ Made up for the operations-example pack: no such organisation, system or team ex
 
 ## What the runbooks missed
 
-- Its steps, the zone maps, and the pick lists the warehouse needs without the picking app.
+- Its steps, the zone maps, and how the pickers learn which crates go in which van when the rounds are made by hand.
 
 ## Actions
 

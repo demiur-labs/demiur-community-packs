@@ -3,7 +3,7 @@ kind: learning
 title: Passes sell out
 status: proposed
 owner: ../teams/gym-front-desks.yaml
-learned_on: 2026-11-28
+learned_on: 2026-11-24
 meeting: ../meetings/bookings-2026-11-25.md
 decisions:
   - ../decisions/day-passes-online.yaml

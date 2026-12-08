@@ -18,8 +18,8 @@ Made up for the approved-answers-example pack: no such organisation, team or per
 
 ## The answer
 
-An outside firm tests the app once a year, and after each large change. We fix what it finds in the order of the harm it could do,
-and share a summary of its last report under a confidentiality agreement.
+From January 2027, an outside firm tests the app once a year, and after each large change. We fix what it finds in the order of
+the harm it could do, and share a summary of its last report under a confidentiality agreement.
 
 ## What it does not say
 

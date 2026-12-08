@@ -16,7 +16,7 @@ a team keeps: its records would sit among the team's own.
 
 - **The contracts pack,** which it needs, where the space does not hold it yet.
 - **Nine contracts,** each a page with the four parts of the pack's first contract, in each status: a café partnership and the
-  secrecy of recipes, drafts; flour, the shops' insurance, two vans and a shop's lease, in force, on the timeline of the
+  secrecy of recipes, drafts; flour, the shops' insurance, the vans' lease and a shop's lease, in force, on the timeline of the
   contracts to decide on; the tills' software and a sale to a supermarket, ending; and an old lease of vans, ended, which the
   lease in force replaces.
 - **Four suppliers,** a flour mill, a van hire firm, an insurer and a till maker, that the contracts buy from. The till maker is

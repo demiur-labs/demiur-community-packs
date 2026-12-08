@@ -18,14 +18,15 @@ space a team keeps: its records would sit among the team's own.
 - **The spec-driven pack,** which it needs, where the space does not hold it yet.
 - **Three milestones:** Buy a card, closed; Spend a card, current; and Cards in the app, planned. Each says what it brings and
   how the team knows it is reached.
-- **Fourteen requirements** under them, by priority: three done, each with the files that prove it, two doing, four planned,
-  four proposed and one dropped. Each says what makes it done, and its page why it is asked.
+- **Fourteen requirements,** by priority, all under the milestones but Several cards, which waits until the cards in the app are
+  reached: three done, each with the files that prove it, two doing, four planned, four proposed and one dropped. Each says what
+  makes it done, and its page why it is asked.
 - **Four principles:** Whole cents, One ledger and Keyboard alone, in force, and Plain words, proposed. The last two hold in the
   web shop and the app alone. Each says how a change is checked against it; One ledger rests on a decision.
 - **Two design documents:** A quick code lookup, accepted, which the requirement Quick code check names; and Several cards on one
   order, in review, which the requirement Several cards names, and which would undo the proposed decision One code per order.
-- **Three decisions,** two accepted and one proposed, and **three questions,** two of them open. Two requirements each name one;
-  the third, whether cards are sold outside the country, is named by none yet.
+- **Three decisions,** two accepted and one proposed, and **three questions,** two of them open. Three requirements name two of
+  them; the third, whether cards are sold outside the country, is named by none yet.
 - **Two teams:** Gift cards, that owns them, and Payments, that reviews the design documents.
 
 Each record says that it is made up: a YAML record on its first line, a page under its title. The files a requirement lists under
@@ -49,3 +50,5 @@ of its milestones, principles, design documents, decisions, questions or teams.
 - It holds no test, report or code: what proves a requirement is a path someone wrote, which nothing here reads.
 - It does not rename or fill the spec-driven pack's own milestones or its first principle: an example never writes at a path its
   pack writes, and links none of them, as a team may have renamed them.
+- Its dates were chosen in November 2026. A question's day and a design's day to decide by are then in the past for whoever
+  reads it later.

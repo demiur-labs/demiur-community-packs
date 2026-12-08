@@ -17,5 +17,5 @@ questions:
 
 Made up for the spec-driven-example pack: no such organisation, product or team exists.
 
-Asked by the support team: today a returned order paid with a card is refunded by hand. Whether it goes back on the card or to the
-bank card is the open question.
+Asked by the support team: once cards pay for orders, a returned order paid with one would be refunded by hand. Whether it goes
+back on the card or to the bank card is the open question.

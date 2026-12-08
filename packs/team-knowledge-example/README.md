@@ -16,7 +16,7 @@ space a team keeps: its records would sit among its own.
 
 - **The team knowledge pack,** which it needs, where the space does not hold it yet, with its rules for agents where the space has
   none.
-- **Six learnings** of the bookings and front desk teams, from the first days of November to the first days of December: three
+- **Six learnings** of the bookings and front desk teams, from the end of the summer to the first days of December: three
   agreed, two proposed, one of them not ready as How we learned it is not written, and one retired, which a later learning
   replaces.
 - **Four decisions:** two accepted, each linked from the learning that led to it, and two proposed, for the gym managers to take.
@@ -30,10 +30,12 @@ space a team keeps: its records would sit among its own.
 Each record says that it is made up: a YAML record on its first line, a page under its title. The first learning, the first term
 and the pack's two pages stay as the team knowledge pack writes them. The people of each team are named by their role. The
 space's library gives this example no part of its own beside the team knowledge pack: its file,
-`.demiur/packs/team-knowledge-example.yaml`, says `shows: team-knowledge`.
+`.demiur/packs/team-knowledge-example.yaml`, says `shows: team-knowledge`. Where that file lacks the line, as one an older Studio
+wrote, the library lists the kinds the example fills a second time, under its own title: add the line.
 
-Freshness is counted from each file's last change in the space's history: in a space that has just added the example, every
-record changed that day, and none reads overdue until its time has passed.
+Freshness is counted from each file's last change in the space's history: in a space that has just added the example, every record
+changed that day, and none reads overdue until its time has passed. So it is with the scorecard Decisions read again, which the
+pack brings: it asks each of the two accepted decisions to change within a year, and both meet it until a year has passed.
 
 ## Taking it out
 

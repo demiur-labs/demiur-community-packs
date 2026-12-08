@@ -10,8 +10,6 @@ due_on: 2026-11-26
 actions:
   - ../actions/retry-card-calls.yaml
   - ../actions/payments-alert.yaml
-runbooks:
-  - ../runbooks/pause-payments.md
 ---
 
 # Checkout errors

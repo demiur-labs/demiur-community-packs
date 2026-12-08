@@ -13,6 +13,7 @@ A member who cancels a day ahead or more pays nothing for the hour.
 
 ## What changes
 
+- A member may cancel a booking from the bookings page, up to the hour it starts.
 - A booking cancelled a day ahead or more is paid back to the card it was paid with.
 
 ## Still open
