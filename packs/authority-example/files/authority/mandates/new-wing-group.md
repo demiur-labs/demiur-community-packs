@@ -3,6 +3,7 @@ kind: mandate
 title: New wing group
 status: draft
 group: ../../teams/new-wing-group.yaml
+owner: ../../teams/new-wing-group.yaml
 answers_to: executive-team.md
 next_review: 2027-08-01
 ---

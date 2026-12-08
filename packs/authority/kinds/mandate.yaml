@@ -31,6 +31,7 @@ x-studio:
       hint: The group named under Answers to, what this one reports to it and how often. Empty for the group at the top.
   ready:
     - filled: group
+    - filled: owner
     - filled: next_review
     - written: What it may decide
     - written: Who sits on it
@@ -63,6 +64,13 @@ properties:
     type: string
     title: Group
     description: The group these rules are for, as a team of the space. Its meetings name the same team.
+    x-kind: team
+  owner:
+    type: string
+    title: Owner
+    description: >-
+      The team that keeps these rules and their review up to date: the group itself, or a team that serves it, such as a
+      secretariat.
     x-kind: team
   answers_to:
     type: string
