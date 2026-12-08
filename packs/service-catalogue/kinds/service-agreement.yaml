@@ -14,6 +14,10 @@ x-studio:
     - filled: review_by
     - due: review_by
       when: { status: [active] }
+    - filled: ends_on
+      when: { status: [ending] }
+    - due: ends_on
+      when: { status: [ending] }
   views:
     - { type: board, group: status, since: true, card: [level, review_by] }
     - type: table
@@ -60,6 +64,7 @@ properties:
     type: string
     format: date
     title: Ends on
+    description: The last day it binds, once that is decided.
   beyond_the_level:
     type: string
     title: Beyond the level

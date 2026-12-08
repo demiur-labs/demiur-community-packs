@@ -21,6 +21,8 @@ x-studio:
       when: { status: [held] }
     - due: next_audit
       when: { status: [held] }
+    - filled: issued_on
+      when: { status: [held] }
   views:
     - { type: board, group: status, since: true, card: [body, expires_on] }
     - type: table

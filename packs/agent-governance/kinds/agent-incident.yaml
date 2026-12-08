@@ -16,6 +16,10 @@ x-studio:
     - filled: severity
     - filled: detected_on
     - filled: owner
+    - filled: correction
+      when: { status: [corrected, closed] }
+    - filled: closed_on
+      when: { status: [closed] }
   views:
     - { type: board, group: status, since: true, card: [agent, severity] }
     - { type: timeline, start: detected_on, end: closed_on, card: [agent, severity] }
@@ -41,6 +45,9 @@ properties:
   status:
     type: string
     title: Status
+    description: >-
+      Open while the agent may still do it again, contained once it is stopped or held back, corrected once what made it possible
+      is repaired and a test catches it, closed once what follows from it is recorded.
     oneOf:
       - { const: open, title: Open }
       - { const: contained, title: Contained }
@@ -54,6 +61,7 @@ properties:
     type: string
     format: date
     title: Closed on
+    description: The day it was closed.
   owner:
     type: string
     title: Owner

@@ -73,9 +73,9 @@ The experiments planned or running, on a timeline of the days each runs, and the
 ## The parts of an experiment and of a retrospective
 
 An experiment is worth what was settled before it ran: what is measured, the result that would say the belief is wrong, and
-what the team does on each result. The first two are properties, and an experiment is not ready without them. The rest is in
-its six parts, the same in every experiment. A retrospective is worth what the team tries next: once held, it is not ready
-without an action, and its five parts start with what became of the last ones.
+what the team does on each result. The first two are properties, and an experiment is not ready without them, nor, once done,
+without its outcome. The rest is in its six parts, the same in every experiment. A retrospective is worth what the team tries
+next: once held, it is not ready without an action, and its five parts start with what became of the last ones.
 
 Each kind lists its parts, and a record added by its name starts with them below its properties, each with a line in italics that
 says what it holds, for a person to replace. Changing the parts of a kind changes the pages added after, never one already

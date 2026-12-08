@@ -35,6 +35,8 @@ x-studio:
     - filled: ends_on
     - written: What we believe
     - written: What we do on each result
+    - filled: outcome
+      when: { status: [done] }
   views:
     - { type: board, group: status, since: true, card: [owner, outcome] }
     - type: table

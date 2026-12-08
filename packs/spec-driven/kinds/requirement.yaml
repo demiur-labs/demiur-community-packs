@@ -16,6 +16,8 @@ x-studio:
     - filled: priority
     - filled: milestone
     - atLeast: { field: acceptance, count: 1 }
+    - atLeast: { field: evidence, count: 1 }
+      when: { status: [done] }
   views:
     - { type: map, columns: milestone, lanes: [priority], card: [status] }
     - { type: board, group: status, since: true, card: [milestone, priority] }

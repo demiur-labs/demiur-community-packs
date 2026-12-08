@@ -27,7 +27,11 @@ x-studio:
     - filled: owner
     - filled: held_on
     - written: What happened
+      when: { status: [held] }
     - written: What the runbooks missed
+      when: { status: [held] }
+    - filled: outcome
+      when: { status: [held] }
   views:
     - { type: timeline, start: held_on, card: [type, outcome] }
     - { type: board, group: outcome, card: [type, held_on] }

@@ -20,6 +20,8 @@ x-studio:
       when: { status: [prototype, live, suspended] }
     - due: next_review
       when: { status: [prototype, live, suspended] }
+    - filled: live_since
+      when: { status: [live, suspended] }
   views:
     - { type: matrix, x: autonomy, y: risk_class, levels: [10, 15], card: [owner] }
     - { type: board, title: By autonomy, group: autonomy, card: [owner, risk_class] }
@@ -105,6 +107,10 @@ properties:
   status:
     type: string
     title: Status
+    description: >-
+      Planned while it is a need, a prototype while it is built and tried on data that names nobody, live while it works for
+      the organisation, suspended while it is stopped until whoever its class names lets it go on, retired once nobody needs it
+      and its access is taken away. Left empty where nobody has said.
     oneOf:
       - { const: planned, title: Planned }
       - { const: prototype, title: Prototype }
@@ -115,6 +121,7 @@ properties:
     type: string
     format: date
     title: Live since
+    description: The day it first went live.
   next_review:
     type: string
     format: date

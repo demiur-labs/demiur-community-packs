@@ -39,6 +39,8 @@ x-studio:
       when: { status: [held, approved] }
     - fresh: P30D
       when: { status: [held] }
+    - filled: approved_on
+      when: { status: [approved] }
   views:
     - { type: board, group: status, since: true, card: [group, held_on] }
     - type: table

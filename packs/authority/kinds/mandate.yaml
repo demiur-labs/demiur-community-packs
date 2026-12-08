@@ -38,6 +38,8 @@ x-studio:
     - written: How it decides
     - due: next_review
       when: { status: [in-force] }
+    - filled: in_force_since
+      when: { status: [in-force] }
   views:
     - { type: board, group: status, since: true, card: [group, next_review] }
     - type: table
@@ -78,6 +80,7 @@ properties:
     type: string
     format: date
     title: In force since
+    description: The day the group it answers to adopted it.
   next_review:
     type: string
     format: date

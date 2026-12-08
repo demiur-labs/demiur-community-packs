@@ -36,6 +36,8 @@ x-studio:
     - filled: window
     - written: Steps
     - written: How we go back
+    - filled: approved_on
+      when: { status: [approved] }
   views:
     - { type: board, group: status, since: true, card: [risk, starts_on] }
     - type: table
@@ -100,6 +102,7 @@ properties:
     type: string
     format: date
     title: Approved on
+    description: The day it was approved, where its risk asks for it.
   runbooks:
     type: array
     title: Runbooks

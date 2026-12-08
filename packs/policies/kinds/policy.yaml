@@ -34,6 +34,8 @@ x-studio:
       when: { status: [draft] }
     - fresh: P12M
       when: { status: [in-force] }
+    - filled: in_force_since
+      when: { status: [in-force] }
   views:
     - { type: board, group: status, since: true, card: [owner, next_review] }
     - { type: timeline, start: next_review, card: [owner] }
@@ -72,6 +74,7 @@ properties:
     type: string
     format: date
     title: In force since
+    description: The day people had to follow it from.
   reviewed_on:
     type: string
     format: date

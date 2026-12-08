@@ -41,6 +41,9 @@ gives it, so that one idea has one name:
   overdue, and the space's agenda lists it.
 - Readiness asks a record only what its status needs. A `filled` or a `written` that a planned, ended or retired record cannot
   meet takes a `when` as well: `- filled: quorum` and `when: { status: [held, approved] }`.
+- A status that says something was done asks for the day it was, or for what came of it: `- filled: decided_on` and
+  `when: { status: [accepted, rejected] }`, or `- filled: outcome` and `when: { status: [done] }`. A status that says a record has
+  a day to end, as retiring or ending, asks for that day and is `due` by it.
 - `replaces` is on the new record, and names the record it replaces: one link where a record takes the place of one alone, as a
   contract or a design document does, and a list where a merge may make one take the place of several, as a team, a decision or
   a delegation may. The old record's page lists what replaces it.

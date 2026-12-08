@@ -64,7 +64,8 @@ An application, a server or a cluster added by its name starts as planned, and a
 chosen with the name. The page that adds an application offers the space's teams as its owner: one added without an owner lacks a
 field its kind asks for, and the health page lists it until it has one. A cluster added by its name has no type and no owner: its
 card and its kind's page say it is not ready until both are filled. A server is ready once it has an owner and, while it is live
-or retiring, the last day it is supported: past that day, it reads overdue and the space's agenda lists it.
+or retiring, the last day it is supported: past that day, it reads overdue and the space's agenda lists it. An application that is
+retiring has the day it stops, and reads overdue past it in the same way.
 
 ## Applications and servers the space already holds
 
@@ -110,9 +111,9 @@ they expire, and only those are on the timeline.
 - It is no place for what comes and goes by itself, as a container, or a machine a service starts and stops in a cluster: the
   tool that makes them knows them better.
 - It holds no password, no key, no token, and no computer or phone given to a person.
-- It renews nothing and sends nobody a reminder that a day is near: a domain or a certificate past the day it expires, or a
-  server past the end of its support, reads overdue and the space's agenda lists it, and a timeline shows each day beside
-  today's.
+- It renews nothing and sends nobody a reminder that a day is near: a domain or a certificate past the day it expires, a server
+  past the end of its support, or an application past the day it was to stop, reads overdue and the space's agenda lists it, and
+  a timeline shows each day beside today's.
 - The graph on the home draws 120 records at most, servers and clusters included, and says how many more there are.
 - It follows no published framework for keeping such a register, and copies none of their text.
 - It says what is filled, what is linked and what is missing, never that the inventory is complete or that stopping something is

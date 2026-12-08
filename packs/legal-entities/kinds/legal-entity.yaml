@@ -22,6 +22,8 @@ x-studio:
       when: { status: [active] }
     - fresh: P12M
       when: { status: [active] }
+    - filled: dissolved_on
+      when: { status: [dissolved] }
   views:
     - { type: board, group: status, since: true, card: [registered_in, owner] }
     - type: table

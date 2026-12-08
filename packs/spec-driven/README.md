@@ -73,8 +73,9 @@ among them:
 A principle is a page with four parts: The rule, Why, What keeping it looks like, and When it may be set aside. The kind lists
 them, and a principle added by its name starts with them below its properties, each with a line in italics that says what it
 holds, for a person to replace. A principle is ready once The rule and Why are written, it has an owner, and at least one line
-under "Checked by": the path of a test or of a rule of the project's own checks, or a question whoever reads a change asks. A part
-that holds nothing but its line in italics is not written.
+under "Checked by": the path of a test or of a rule of the project's own checks, or a question whoever reads a change asks; in
+force, it also has the day the team agreed to it. A part that holds nothing but its line in italics is not written. A requirement
+that is done lists at least one file under "Proved by".
 
 ## Beside other packs
 

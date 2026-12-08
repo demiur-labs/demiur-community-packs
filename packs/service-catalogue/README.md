@@ -69,7 +69,8 @@ A service's page is worth its parts: the same three headings in every one, What 
 of a holder. The kind lists them, and a service added by its name starts with them below its properties, each with a line in
 italics that says what it holds, for a person to replace. Changing the parts of the kind changes the services added after, never
 one already written. A service is ready only once What it gives and What it does not give are written, as well as its owner, who
-it is for, how to ask for it and its next review. A part that holds nothing but its hint is not written.
+it is for, how to ask for it and its next review. A part that holds nothing but its hint is not written. A service that is
+withdrawing, or an agreement that is ending, has the day it ends: past it, it reads overdue, and the space's agenda lists it.
 
 ## Tiers or plans
 

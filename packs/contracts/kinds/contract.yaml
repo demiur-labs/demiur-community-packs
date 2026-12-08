@@ -30,6 +30,10 @@ x-studio:
     - written: How it ends
     - due: decide_by
       when: { status: [in-force] }
+    - filled: ends_on
+      when: { status: [ending] }
+    - due: ends_on
+      when: { status: [ending] }
   views:
     - { type: board, group: status, since: true, card: [counterparty, decide_by] }
     - { type: timeline, start: starts_on, end: ends_on, card: [counterparty, renewal] }

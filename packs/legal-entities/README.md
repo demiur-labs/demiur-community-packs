@@ -74,7 +74,7 @@ The entities not ready: the first entity, one with no year end, and one active e
 
 - **An entity** has a status, a legal form, where it is registered, a year end and a team. Once registered, it has its number.
   While it is active, at least one filing names it, and its file has changed within the last year: an entity nobody has read
-  again for longer is not ready.
+  again for longer is not ready. Once dissolved, it has the day the register stopped holding it.
 - **A filing** names its entity, who it is filed with and its team, and, unless it is not needed, the day it is due by. While it
   is to file, past that day, it reads overdue on its page, its card and its row, and the space's agenda lists it. Once filed, it
   has the day it was filed.
