@@ -3,7 +3,7 @@ name: Basket
 type: container
 status: live
 technology: Java
-team: ../teams/checkout.yaml
+owner: ../teams/checkout.yaml
 uses:
   - orders-database.yaml
   - payment-provider.yaml

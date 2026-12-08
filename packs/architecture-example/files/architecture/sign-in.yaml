@@ -3,5 +3,5 @@ name: Sign-in
 type: external
 status: live
 technology: An identity provider outside, reached at id.example.com
-team: ../teams/platform.yaml
+owner: ../teams/platform.yaml
 description: Where a person signs in. The web shop keeps no password. Made up for the example.
