@@ -15,6 +15,7 @@ x-studio:
     - filled: scope
     - filled: holder_team
     - filled: given_by
+    - filled: owner
     - filled: starts_on
     - filled: next_review
     - due: ends_on
@@ -80,6 +81,13 @@ properties:
     description: >-
       The group or team that gave it, which holds the authority it gives: a group by its mandate, a team by a delegation of its
       own.
+    x-kind: team
+  owner:
+    type: string
+    title: Owner
+    description: >-
+      The team that keeps it and its review up to date: most often the group or team that gave it, which reads it again at its
+      next review.
     x-kind: team
   decision:
     type: string

@@ -16,7 +16,8 @@ win over this page.
 - Up to how much, as a number in the organisation's own currency, or that it sets no amount.
 - The team that holds it, as a record of the space's teams, and the role in that team where it is one person's. A role, never a
   name.
-- The group or team that gives it, as a record of the space's teams.
+- The group or team that gives it, as a record of the space's teams, and the team that keeps it and its review up to date, where
+  it is another.
 - The day it starts, its last day where it has one, and the day it is read again.
 - Where the team that gives it passes on part of a delegation of its own: which one.
 
@@ -51,6 +52,7 @@ up_to: 40000
 holder_team: ../../teams/deliveries.yaml
 holder_role: Head of deliveries
 given_by: ../../teams/management.yaml
+owner: ../../teams/management.yaml
 starts_on: 2027-01-01
 next_review: 2027-12-31
 conditions: >-
@@ -60,8 +62,8 @@ conditions: >-
 The example is made up: no such organisation, team or delegation exists.
 
 - `status` is `draft`, whatever the person says: the delegation is in force once whoever gives it agrees, and a person sets it so.
-- `holder_team` and `given_by` are paths of the teams' records, from the delegation's own folder. Read the space's kind Team for
-  where its records are.
+- `holder_team`, `given_by` and `owner` are paths of the teams' records, from the delegation's own folder. Read the space's kind
+  Team for where its records are. `owner` is the team that gives it, unless the person names another that keeps it.
 - `up_to` is a number alone: no currency, no spaces, no separator of thousands. Leave it out where it sets no amount.
 - `ends_on`, `passed_on_from`, `may_pass_on`, `decision` and `conditions` are left out, unless the person gave them.
 - Where it takes the place of another delegation, name that one under `replaces`, and say that a person sets it to ended once
