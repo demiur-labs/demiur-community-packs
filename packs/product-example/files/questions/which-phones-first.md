@@ -3,7 +3,7 @@ kind: question
 title: Which phones first?
 status: open
 owner: ../teams/mobile.yaml
-due: 2026-12-10
+due: 2026-12-18
 ---
 
 # Which phones first?

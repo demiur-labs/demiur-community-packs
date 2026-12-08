@@ -22,7 +22,7 @@ a space a team keeps: its records would sit among the team's own.
   out.
 - **Seven agreements:** three requested, one of them by a franchised hotel outside the group; two active and one ending, on the
   timeline of the agreements to review; and one ended, which neither view draws.
-- **Three applications** that deliver the services, which each service's page names.
+- **Three applications** that deliver the services, which the pages of the three services in use name.
 - **Six teams:** Infrastructure, Data team and Service desk, which own the services; Reservations, Restaurants and Finance office,
   which hold their levels.
 

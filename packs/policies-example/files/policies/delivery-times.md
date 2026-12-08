@@ -3,7 +3,7 @@ kind: policy
 title: Delivery times
 status: in-force
 owner: ../teams/sales.yaml
-applies_to: Every customer who bought online, and the workshop that makes and sends the pieces
+applies_to: Every customer who bought online, and the workshop and sales teams
 audience: public
 in_force_since: 2025-01-06
 reviewed_on: 2025-12-15

@@ -1,7 +1,7 @@
 title: Architecture, a made-up example
 description: >-
   A made-up online bookshop drawn with the architecture pack, for a demonstration or to see the pack filled before a team writes
-  its own: ten components as they are today and as they are aimed at, four teams, quality scenarios, design documents and
+  its own: eleven components as they are today and as they are aimed at, four teams, quality scenarios, design documents and
   decisions. No such organisation, system or team exists. It needs the architecture pack, and comes with it.
 needs: [architecture]
 kinds: [component, quality-scenario, design-document, decision, team]

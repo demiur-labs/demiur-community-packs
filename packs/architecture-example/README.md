@@ -15,9 +15,9 @@ space a team keeps: its records would sit among the team's own.
 ## What it adds
 
 - **The architecture pack,** which it needs, where the space does not hold it yet.
-- **Ten components:** a web shop, a catalogue and its book database, a basket and its orders database, card payments and a
-  sign-in outside, all live; a database search, retiring; and a mobile app and a search index, planned. Today and Target draw
-  each.
+- **Eleven components:** a web shop and a mobile app in beta, a catalogue with its book database and its database search, a
+  basket and its orders database, card payments and a sign-in outside, all live; the web shop's old password sign-in, retiring;
+  and a search index, planned. Today and Target draw each.
 - **Four teams,** Storefront, Catalogue, Checkout and Platform, that own the components, the design documents and the decisions.
 - **Four quality scenarios,** one each for availability, performance, security and usability, each with its measure and where it
   is read.

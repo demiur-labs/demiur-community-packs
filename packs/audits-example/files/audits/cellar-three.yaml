@@ -5,6 +5,7 @@ type: internal
 owner: ../teams/quality.yaml
 auditor: Quality team
 scope: >-
-  The new third cellar, before its first cheese. Cancelled: the cellar opens next year, and is audited then.
+  The new third cellar, before its first cheese. Cancelled: the cellar opens in the autumn of 2027, not in March, and is
+  audited then.
 criteria: Our cleaning plan, version 4
 starts_on: 2027-03-10

@@ -21,7 +21,8 @@ a space an organisation keeps: its records would sit among its own.
 - **Eight decisions** the meetings took: five accepted, in minutes the group approved, and three proposed, in minutes still to
   approve.
 - **Ten actions** the meetings asked of three teams, Treasury, Works and Volunteers: three done, and seven open or doing.
-- **Six teams:** the three groups, and the three teams they ask things of.
+- **Six teams:** the three groups, and the three teams they ask things of. Treasury also keeps the finance committee's minutes
+  and sees them approved, as a meeting's owner.
 
 Each record says that it is made up: a YAML record on its first line, a page under its title. The first meeting and the page How a
 meeting is minuted stay as the meetings pack writes them: the timeline lists the first meeting under it, with no day. The people

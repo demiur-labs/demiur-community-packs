@@ -21,7 +21,7 @@ team keeps: its records would sit among the team's own.
 - **A first draft of the vision,** Book buy-back, its manifesto in four parts and a note or two in each area, and **four success
   criteria** of that vision, each scored now, in a year and in two.
 - **Five roles,** Sponsor, Product owner, Scoping lead, Developer and Designer, and **five people** who hold them, known by a
-  first name alone.
+  first name alone. Four of them form **a team,** Book buy-back; the sponsor belongs to none of the example's.
 - **Four rituals:** a weekly scoping review, a daily stand-up, and a planning and a review each iteration.
 - **A first way of working,** with its method, its board's columns and what makes a story ready and done.
 
@@ -41,8 +41,8 @@ belong to.
 ## Taking it out
 
 Delete the files it wrote, which its folder [`files/`](files/) lists at the same paths, and `.demiur/packs/scoping-example.yaml`.
-The scoping pack, and the packs it needs, stay. Change first any record of the team's own that names one of its people, roles or
-its vision.
+The scoping pack, and the packs it needs, stay. Change first any record of the team's own that names one of its people, roles, its
+team or its vision.
 
 ## What it does not do
 

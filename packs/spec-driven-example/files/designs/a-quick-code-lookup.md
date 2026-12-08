@@ -15,8 +15,8 @@ Made up for the spec-driven-example pack: no such organisation, product or team 
 
 ## The problem
 
-The payment page checks a code by reading every card of the ledger whose last four signs match it. On the busiest day of last
-year's sale, a check took three seconds, and people left before they paid.
+The payment page checks a code by reading every card of the ledger whose last four signs match it. In a test at the load of the
+busiest day of last year's sale, a check took three seconds: people would leave before they paid.
 
 ## What we want, and what we do not
 

@@ -2,3 +2,4 @@
 name: Alex
 role: Designer
 email: alex@example.com
+team: ../teams/book-buy-back.yaml

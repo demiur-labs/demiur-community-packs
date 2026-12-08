@@ -4,7 +4,7 @@ rank: k
 type: technical
 likelihood: 3
 impact: 4
-roam: mitigated
+roam: owned
 owner: ../teams/mobile.yaml
 due: 2026-12-18
 description: >-

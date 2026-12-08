@@ -22,7 +22,8 @@ Made up for the approved-answers-example pack: no such organisation, team or per
 ## The answer
 
 Four people of Engineering may reach customer data, for one hour at a time, once another of them agrees. Each access is logged
-with who, when and why, and Trust reads the log each month. Support sees what a customer shows them on a call, and nothing more.
+with who, when and why, and Trust reads the log each month. Customer success sees what a customer shows them on a call, and
+nothing more.
 
 ## What it does not say
 

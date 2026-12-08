@@ -12,7 +12,8 @@ stopped: The stock team, on 8 September, by cancelling the order within the hour
 informed: The head of stock
 cause: data
 correction: >-
-  The stock count of one shop held a typing error. The agent now asks a person where an order is ten times the usual one.
+  The stock count of one shop held a typing error. The guardrail Order budget now holds an order of ten times the usual number
+  of a part for a person, and a test case checks it.
 outcome: kept
 ---
 

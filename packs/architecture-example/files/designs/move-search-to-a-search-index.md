@@ -20,7 +20,7 @@ web shop before they found a book.
 
 ## What we want, and what we do not
 
-Every search answers within 300 ms at the sales peak, as
+95 searches in 100 answer within 300 ms at the sales peak, as
 [Search answers at the sales peak](../architecture/quality-scenarios/search-at-the-sales-peak.yaml) says, by author, title and
 subject. Suggestions while a person types are left out.
 

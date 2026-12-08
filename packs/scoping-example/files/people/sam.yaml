@@ -2,3 +2,4 @@
 name: Sam
 role: Product owner of Book buy-back
 email: sam@example.com
+team: ../teams/book-buy-back.yaml

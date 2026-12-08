@@ -5,7 +5,6 @@ rank: y
 type: functional
 priority: could
 status: proposed
-milestone: ../milestones/spend-a-card.yaml
 owner: ../../teams/gift-cards.yaml
 design: ../../designs/several-cards-on-one-order.md
 acceptance:

@@ -22,9 +22,9 @@ space an organisation keeps: its records would sit among its own.
   to be tested again six months after it last was, or a year for an agent of a low class. One has never been tested, and is to
   be by January.
 - **Five agent incidents,** two open, one contained, one corrected and one closed, each with what happened, as facts.
-- **Three decisions:** two accepted, one of them after an incident, and one proposed.
-- **Five people,** named by their role alone, such as Head of support, who own the agents, the guardrails and the incidents, and
-  **four teams,** Support, Finance desk, Stock and Digital.
+- **Three decisions:** two accepted, one of them after an incident, and one proposed after another.
+- **Five people,** named by their role alone, such as Head of support: four own the agents, the guardrails and the incidents, and
+  the register keeper stands in for the owner of Support chat. **Four teams,** Support, Finance desk, Stock and Digital.
 
 Each record says that it is made up: a YAML record on its first line, a page under its title. The four pages of
 `agent-governance/` stay as the agent-governance pack writes them. The space's library gives this example no part of its own
@@ -43,4 +43,5 @@ that names one of its people or teams.
 - It holds no record of a real organisation, agent or person. Its people have no name, and its numbers are made up too.
 - It brings no kind, view or plugin of its own: they are the agent-governance pack's.
 - It says nothing of whether an agent is placed where it should be: the classes and the levels are the made-up shops' own.
-- Its dates were chosen in November 2026. A day of review is then in the past for whoever reads it later.
+- Its dates were chosen in November 2026, and the guardrails' next tests in December 2026. A day of review or of a test is then
+  in the past for whoever reads it later.

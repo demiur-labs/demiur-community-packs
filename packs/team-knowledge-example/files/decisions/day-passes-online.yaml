@@ -1,7 +1,7 @@
 # Made up for the team-knowledge-example pack: no such organisation, team, system or person exists.
 title: Day passes online
 status: proposed
-owner: ../teams/gym-front-desks.yaml
+owner: ../teams/gym-managers.yaml
 context: >-
   Day passes sell out at the desk on busy days, and climbers queue for nothing. Selling them in the booking app would show what
   is left.

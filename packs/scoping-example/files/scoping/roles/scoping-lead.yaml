@@ -1,7 +1,7 @@
 # Made up for the scoping-example pack: no such organisation, product, team or person exists.
 name: Scoping lead
 rank: f
-purpose: Runs the workshops, and writes up what each decides
+purpose: Plans the workshops, and writes up what each decides
 does:
   - Plans each workshop, and invites those it needs
   - Writes its minutes, and proposes what it decided

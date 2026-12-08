@@ -14,6 +14,8 @@ replaced_by: expenses.md
 
 Made up for the policies-example pack: no such organisation, team or person exists.
 
+Retired on 5 January 2026: Expenses replaces it.
+
 ## Why it exists
 
 - Money spent for the workshop came back to whoever spent it, on a paper form.
@@ -32,4 +34,4 @@ Made up for the policies-example pack: no such organisation, team or person exis
 
 ## Who to ask
 
-- Bookkeeping. Retired on 5 January 2026: Expenses replaces it.
+- Bookkeeping.

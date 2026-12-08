@@ -16,7 +16,7 @@ Made up for the authority-example pack: no such museum, group or person exists.
 
 ## What it may decide
 
-- The works of art bought for the collection, up to 120000 each, as the delegation Buy works of art says.
+- The works of art bought for the collection, up to 120000 each since July 2025, as the delegation Buy works of art says.
 - The gifts of works the museum accepts.
 - Above 120000, it proposes the purchase to the trustees.
 

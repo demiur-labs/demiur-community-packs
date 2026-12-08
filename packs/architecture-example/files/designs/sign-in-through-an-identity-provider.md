@@ -42,7 +42,8 @@ The identity provider: no password is kept here, and the platform team runs noth
 ## What it touches and what could go wrong
 
 - The [Web shop](../architecture/web-shop.yaml), the planned [Mobile app](../architecture/mobile-app.yaml) and
-  [Sign-in](../architecture/sign-in.yaml).
+  [Sign-in](../architecture/sign-in.yaml), and the web shop's own [Password sign-in](../architecture/password-sign-in.yaml), which
+  it retires.
 - If the provider stops, nobody signs in. People already signed in go on shopping.
 
 ## How it rolls out, and back
@@ -51,3 +52,5 @@ The identity provider: no password is kept here, and the platform team runs noth
 2. Send everyone to the new one. The old one stays, switched off, for another month.
 
 ## Open questions
+
+None left.

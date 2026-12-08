@@ -44,5 +44,5 @@ actions, decisions or risks.
 - It brings no kind, view or plugin of its own: they are the audits pack's.
 - It fills in neither how audits are planned nor how findings are answered: those pages are the pack's, and an organisation's own
   to write.
-- Its dates were chosen in December 2026. A day a finding, an action or an attestation is due by is then in the past for whoever
-  reads it later.
+- Its dates were chosen in December 2026. A day a finding, an action or an attestation is due by, and the last day of the audit
+  under way, are then in the past for whoever reads it later.

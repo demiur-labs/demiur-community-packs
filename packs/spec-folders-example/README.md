@@ -25,8 +25,12 @@ It is not for a space a team keeps: its folders would sit among the team's own.
 - **Two archived changes** in `openspec/changes/archive/`: Book by the hour and Pay by card, each with its tasks done.
 - **Two teams:** Hall bookings and Hall payments, that own them.
 
-Both layouts sit in one space here, to show the four kinds; a team keeps the one its tool writes. Each spec, change and team says
-that it is made up: a page under its title, a team on its first line. So do the plans, tasks and designs beside them.
+Both layouts sit in one space here, to show the four kinds; a team keeps the one its tool writes. Each tells the hall's bookings
+as its own tool would, so the two are not one history: paying by card, archived as done on one side, is still being built on the
+other. Each spec, change and team says that it is made up: a page under its title, a team on its first line. So do the plans,
+tasks and designs beside them. The space's library gives this example no part of its own beside the spec-folders pack: its file,
+`.demiur/packs/spec-folders-example.yaml`, says `shows: spec-folders`. Where that file lacks the line, as one an older Studio
+wrote, the library lists the kinds the example fills a second time, under its own title: add the line.
 
 ## Taking it out
 

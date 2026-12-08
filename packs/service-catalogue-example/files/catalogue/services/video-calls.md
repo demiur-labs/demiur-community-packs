@@ -5,7 +5,7 @@ rank: e
 status: planned
 owner: ../../teams/service-desk.yaml
 audience: internal
-how_to_ask: Not yet, until the service desk says it may be asked for
+how_to_ask: "The service desk's request form: a room asked for now is among the first set up"
 ---
 
 # Video calls

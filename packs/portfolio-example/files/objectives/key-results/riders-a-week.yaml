@@ -2,6 +2,7 @@
 title: Riders a week
 status: measuring
 objective: ../more-riders.yaml
+owner: ../../teams/network.yaml
 unit: thousand rides a week
 baseline: 48
 target: 56

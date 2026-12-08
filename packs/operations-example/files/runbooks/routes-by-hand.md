@@ -38,4 +38,4 @@ Made up for the operations-example pack: no such organisation, system or team ex
 
 ## When to stop
 
-- More than six vans for one slot: call the head of delivery, who may move orders to the next slot.
+- More than six vans for one slot: call the delivery lead, who may move orders to the next slot.

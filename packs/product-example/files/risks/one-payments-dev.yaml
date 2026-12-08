@@ -10,4 +10,4 @@ due: 2027-02-01
 description: >-
   One developer of the team knows how the payment provider is called. Where they are away, paying in the app waits.
 response: >-
-  Accepted for the launch: the payment step is written in pairs, and its page says how it is called.
+  Accepted for the launch: paying in the app may wait while its one developer is away. A second learns it once the app is out.

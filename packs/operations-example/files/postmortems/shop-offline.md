@@ -19,8 +19,8 @@ Made up for the operations-example pack: no such organisation, system or team ex
 
 ## Summary
 
-- For an hour, no browser would open the shop, as its certificate ran out. Certificates are now renewed by a tool, and the team
-  is warned thirty days before one runs out.
+- For an hour, no browser would open the shop, as its certificate ran out. Certificates are to be renewed by a tool, and the team
+  warned thirty days before one runs out.
 
 ## Impact
 
@@ -45,7 +45,7 @@ Made up for the operations-example pack: no such organisation, system or team ex
 
 ## Actions
 
-- Expiry alert, and Auto-renew certs, named above. Both are done.
+- Expiry alert, by 23 October, and Auto-renew certs, by 30 October, named above.
 
 ## What we still do not know
 

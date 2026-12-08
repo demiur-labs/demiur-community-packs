@@ -1,7 +1,7 @@
 # Made up for the architecture-example pack: no such organisation, system or team exists.
 name: Mobile app
 type: container
-status: planned
+status: live
 technology: Kotlin and Swift
 owner: ../teams/storefront.yaml
 uses:
@@ -9,5 +9,6 @@ uses:
   - basket.yaml
   - sign-in.yaml
 description: >-
-  An app to find a book, fill a basket and follow an order, on the APIs the web shop uses. Aimed at, not there yet. Made up for
-  the example.
+  The bookshop's app, in beta since October with readers invited: it finds a book and signs a reader in, on the APIs the web shop
+  uses, and sends the reader to the web shop to pay. Open to all from the launch. Storefront answers for it, and its mobile team
+  builds it. Made up for the example.

@@ -5,8 +5,8 @@ status: planned
 owner: ../../teams/marketing.yaml
 measure: The installs of the app from the web shop on a phone, per thousand visits, with and without the banner, over four weeks.
 wrong_if: The banner adds fewer than two installs per thousand visits.
-starts_on: 2027-01-25
-ends_on: 2027-02-19
+starts_on: 2027-03-29
+ends_on: 2027-04-23
 features:
   - ../features/web-shop-banner.md
 ---

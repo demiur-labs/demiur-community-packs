@@ -3,7 +3,7 @@ kind: policy
 title: Returns
 status: in-force
 owner: ../teams/sales.yaml
-applies_to: Every customer who bought online, and the sales team that answers them
+applies_to: Every customer who bought online, and the sales and workshop teams
 audience: public
 in_force_since: 2024-04-01
 reviewed_on: 2026-02-03

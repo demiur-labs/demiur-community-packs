@@ -19,7 +19,8 @@ Made up for the approved-answers-example pack: no such organisation, team or per
 
 ## What they asked for
 
-Twenty questions our insurer asks each year before it renews our insurance.
+Twenty questions our insurer asks each year before it renews our insurance, all on how data is kept safe: the three answers
+below cover them. The insurance contract binds the insurer to keep what we send to itself, as a confidentiality agreement would.
 
 ## Questions no answer covered
 

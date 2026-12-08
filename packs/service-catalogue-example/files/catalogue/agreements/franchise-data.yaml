@@ -4,4 +4,6 @@ level: ../levels/database-standard.yaml
 holder: A franchised hotel, made up for the example
 owner: ../../teams/data-team.yaml
 status: requested
-beyond_the_level: The hotel would pay each quarter, not each month. Made up for the example.
+beyond_the_level: >-
+  The hotel is outside the group, and the database is offered within it alone: the data team decides first whether to offer it
+  to franchised hotels. The hotel would pay each quarter, not each month. Made up for the example.

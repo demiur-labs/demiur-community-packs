@@ -4,7 +4,8 @@ status: in-force
 policy: ../expenses.md
 for_whom: The sales team at the December trade fair
 reason: >-
-  The fair takes cash only. Expenses over 200 are agreed after, within a week.
+  At the fair, costs are paid in cash on the spot, before a team lead can be asked. Expenses over 200 are agreed after, within a
+  week.
 owner: ../../teams/sales.yaml
 starts_on: 2026-12-01
 expires_on: 2026-12-12

@@ -18,7 +18,7 @@ Made up for the contracts-example pack: no such organisation, system or team exi
 
 ## What it does for us
 
-- The flour for every loaf. Without it, the kitchen bakes for two days on what is in store.
+- The flour for every loaf, as before this contract. Without it, the kitchen bakes for two days on what is in store.
 
 ## What it was asked, and what it showed
 

@@ -4,4 +4,5 @@ status: open
 owner: ../teams/picking.yaml
 due_on: 2027-01-08
 details: >-
-  Print the pick lists of a slot when the picking app is down, from the order service.
+  When the rounds are made by hand, print each round's pick list from the order service, so that the pickers fill the crates
+  van by van.

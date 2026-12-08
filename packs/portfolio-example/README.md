@@ -21,7 +21,8 @@ is not for a space a team keeps: its records would sit among the team's own.
   - Three running: one on track, one at risk, and one off track, past its day and past its budget.
   - One done, one stopped and one declined, each with its decision, and the first two with their outcome.
 - **Three objectives** of the company, each with one key result: one that no project approved or running serves.
-- **Eight decisions** taken on the projects, one for each project approved, running or ended.
+- **Nine decisions** on the projects: one taken for each project approved, running or ended, and one proposed, that would give
+  the ticket app more time and more money.
 - **Five teams,** Depots, Executive, Fares, Network and Rider apps, that sponsor and run the projects.
 
 Each project says that it is made up under its title, and each other record on its first line. The first project, the first

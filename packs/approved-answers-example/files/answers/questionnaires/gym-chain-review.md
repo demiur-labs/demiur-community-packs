@@ -25,8 +25,8 @@ signed no confidentiality agreement.
 
 ## Questions no answer covered
 
-- "Does an outside firm test your app for weaknesses?" The nearest is [Security tests](../security-tests.md), still a draft. Trust
-  is asked to finish it.
+- "Does an outside firm test your app for weaknesses?" The nearest is [Security tests](../security-tests.md), still a draft, and
+  answered under a confidentiality agreement alone. Trust is asked to finish it.
 - "Who on your side can see our data?" [Staff access](../staff-access.md) answers it under a confidentiality agreement alone,
   which the chain has not signed. Legal is asked to send one.
 

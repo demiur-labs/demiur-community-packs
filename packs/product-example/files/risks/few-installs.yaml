@@ -6,8 +6,9 @@ likelihood: 3
 impact: 5
 roam: owned
 owner: ../teams/marketing.yaml
-due: 2027-03-26
+due: 2027-04-30
 description: >-
   Readers keep buying on the web shop from their phones and never install the app, so the launch changes nothing.
 response: >-
-  Banner installs tests the banner before the launch. The store page is written again if it says the banner brings nothing.
+  Banner installs tests the banner once the app is out, in April. The store page is written again if it says the banner brings
+  nothing.
