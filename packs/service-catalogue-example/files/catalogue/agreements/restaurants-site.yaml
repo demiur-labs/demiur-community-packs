@@ -2,6 +2,7 @@
 title: Restaurants site
 level: ../levels/web-hosting-basic.yaml
 holder_team: ../../teams/restaurants.yaml
+owner: ../../teams/infrastructure.yaml
 status: ended
 starts_on: 2023-06-05
 ends_on: 2026-08-31
