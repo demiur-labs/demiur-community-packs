@@ -14,7 +14,7 @@ without reading every meeting.
 
 - **Kinds it shares, made for it:** Meeting, a page drawn as a board by status. A meeting added by its name starts as planned,
   unless another status is chosen with the name; its quorum starts empty, and once it is held the meeting is not ready without
-  it.
+  it. Its owner is the team that keeps the minutes: the group itself, or a team that serves it.
 - **Kinds it shares:** the Decision a meeting takes, which starts as proposed, and the Action it asks of a team, which starts as
   open, with the Team each group is.
 - **Views, each on the space's home:** the meetings by date, on a timeline, and the minutes still to approve, by group.
