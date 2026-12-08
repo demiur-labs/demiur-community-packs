@@ -10,7 +10,7 @@ x-studio:
   icon: record
   folder: product/retrospectives
   title: title
-  columns: [status, team, held_on, iteration, release]
+  columns: [status, owner, held_on, iteration, release]
   page: true
   parts:
     - title: What became of what we tried
@@ -25,7 +25,7 @@ x-studio:
     - title: What we try next
       hint: Two or three things to try, each an action of the space with its team and its day, named in the properties above.
   ready:
-    - filled: team
+    - filled: owner
     - filled: held_on
     - atLeast: { field: actions, count: 1 }
       when: { status: [held] }
@@ -34,7 +34,7 @@ x-studio:
     - written: What we try next
       when: { status: [held] }
   views:
-    - { type: timeline, start: held_on, card: [team, iteration, release] }
+    - { type: timeline, start: held_on, card: [owner, iteration, release] }
     - type: table
 type: object
 required: [title, status]
@@ -50,10 +50,10 @@ properties:
       - { const: planned, title: Planned }
       - { const: held, title: Held }
       - { const: cancelled, title: Cancelled }
-  team:
+  owner:
     type: string
-    title: Team
-    description: The team that looks back on its own work.
+    title: Owner
+    description: The team that looks back on its own work, and follows what it tries next.
     x-kind: team
   held_on:
     type: string

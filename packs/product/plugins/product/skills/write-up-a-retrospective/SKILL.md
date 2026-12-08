@@ -30,7 +30,7 @@ One new page, named after what it looks back on in lowercase words joined by hyp
 kind: retrospective
 title: After the spring release
 status: held
-team: ../../teams/shop.yaml
+owner: ../../teams/shop.yaml
 held_on: 2027-04-02
 release: ../releases/spring.yaml
 actions:
@@ -65,8 +65,8 @@ The example is made up: no such organisation, product or team exists.
 - Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these five, unless the space
   changed them. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.
 - `status` is `held` only where the person says the team met, with the day; else it is `planned`.
-- `team`, `iteration`, `release`, `previous` and `actions` are the paths of their records, from the page's own folder. Read the
-  space's kinds for where they are. Where one has no record, leave it out and say so.
+- `owner`, the team that looks back, `iteration`, `release`, `previous` and `actions` are the paths of their records, from the
+  page's own folder. Read the space's kinds for where they are. Where one has no record, leave it out and say so.
 - Group what the team said under the parts. Write it as the team's, never as what one person said.
 
 For each thing the team tries next, one new record in the folder of the kind Action, named after it, with the status `open`, the
