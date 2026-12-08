@@ -10,8 +10,9 @@ A team that builds or integrates a system, and whoever reviews what a change to 
 
 ## What it adds
 
-- **Kinds of its own:** Component, drawn as a graph and as a board by status; Environment, drawn as cards and as a board by
-  how often it is updated, in the order a change goes through them; and Quality scenario, drawn as a board by quality.
+- **Kinds of its own:** Component, with the team that owns it, drawn as a graph and as a board by status; Environment, drawn as
+  cards and as a board by how often it is updated, in the order a change goes through them; and Quality scenario, drawn as a
+  board by quality.
 - **Kinds it shares:** Design document, a page drawn as a board by status, and Decision, with the Team that owns each record.
   A design document added by its name starts as a draft; a decision, as proposed.
 - **Views:** on the space's home, the graph of components, and the design documents still to decide on, on a timeline of the
@@ -59,7 +60,8 @@ The design documents to decide on, on a timeline of the days to decide by. One w
 ## What to do first
 
 1. Fill in Context and scope: it says which components are yours and which are outside.
-2. Record three components and what each uses. Link the APIs each offers to their descriptions, where the space holds them.
+2. Record three components, the team that owns each and what each uses. Link the APIs each offers to their descriptions, where
+   the space holds them.
 3. Give each component a status: live where it is there today, planned where it is aimed at. Today and Target draw each.
 4. Rename the three environments to those the team has, and say what is tested in each and with which data.
 5. Write one quality scenario for what worries the team most, with a number someone can read.

@@ -25,7 +25,7 @@ and their titles are what the space expects, and they win over this page. This s
    record's own folder, and may end with a place in the file, after `#`.
 3. For each interface found, read its `owner`, its `status`, and what it names under `replaced_by`.
 4. Find the consumers of each: those that name the interface, and those that link the changed file under `apis`, `events` or
-   `data_models`. Leave out those whose `status` is `stopped`.
+   `data_models`. Leave out those whose `status` is `stopped`. Read each one's `owner`: the team to tell.
 5. For each consumer, read the places it links in the changed file. Where the change touches lines of one of those places, say
    so. Where you cannot tell from the change, say that instead.
 6. Read the waivers that name each interface, and keep those whose `status` is `in-force` and whose `expires_on` is today or
@@ -33,11 +33,11 @@ and their titles are what the space expects, and they win over this page. This s
 
 ## What to say
 
-For each interface the change touches: its name, its file, its owner and its status. Under it, each consumer with its team, what
+For each interface the change touches: its name, its file, its owner and its status. Under it, each consumer with its owner, what
 it declared using, and whether the change touches that. Then the teams to tell, each once. Then the waivers still running.
 
-Then what you could not tell: a changed description no interface links, a consumer that names no team, or a link that leads to no
-file. A consumer nobody declared is not in the catalogue: say that the list holds only what was declared.
+Then what you could not tell: a changed description no interface links, a consumer that names no owner, or a link that leads to
+no file. A consumer nobody declared is not in the catalogue: say that the list holds only what was declared.
 
 Say who declared using what. Never say that a change breaks nobody, or that it is safe to publish: the review of the proposal
 says what the change means for those who use the interface, and a person decides.

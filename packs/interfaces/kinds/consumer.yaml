@@ -8,12 +8,12 @@ x-studio:
   icon: team
   folder: interfaces/consumers
   title: name
-  columns: [interface, team, status, since]
+  columns: [interface, owner, status, since]
   ready:
     - filled: interface
-    - filled: team
+    - filled: owner
   views:
-    - { type: board, group: status, since: true, card: [interface, team] }
+    - { type: board, group: status, since: true, card: [interface, owner] }
     - type: table
 type: object
 required: [name]
@@ -26,10 +26,10 @@ properties:
     type: string
     title: Interface
     x-kind: interface
-  team:
+  owner:
     type: string
-    title: Team
-    description: The team to tell before the interface changes.
+    title: Owner
+    description: The team that answers for this use of the interface, and that is told before the interface changes.
     x-kind: team
   apis:
     type: array

@@ -1,5 +1,5 @@
 # Made up for the interfaces-example pack: no such organisation, system or team exists.
 name: Book seller
 interface: ../catalogue/invoice-export.yaml
-team: ../../teams/partner-desk.yaml
+owner: ../../teams/partner-desk.yaml
 status: planned

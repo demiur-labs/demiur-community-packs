@@ -66,6 +66,12 @@ properties:
     title: Group
     description: The group that meets, as a team of the space.
     x-kind: team
+  owner:
+    type: string
+    title: Owner
+    description: >-
+      The team that keeps the minutes and sees them approved: the group itself, or a team that serves it, such as a secretariat.
+    x-kind: team
   held_on:
     type: string
     format: date

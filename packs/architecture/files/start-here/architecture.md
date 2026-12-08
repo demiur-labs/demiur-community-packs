@@ -6,7 +6,8 @@ works, and delete it once it has served.
 ## What to do first
 
 - [ ] Fill in [Context and scope](../architecture/context-and-scope.md): it says which components are yours and which are outside.
-- [ ] Record three components and what each uses. Link the APIs each offers to their descriptions, where the space holds them.
+- [ ] Record three components, the team that owns each and what each uses. Link the APIs each offers to their descriptions,
+      where the space holds them.
 - [ ] Give each component a status: live where it is there today, planned where it is aimed at. The views Today and Target draw
       each.
 - [ ] Rename the three environments, [Development](../architecture/environments/development.yaml),

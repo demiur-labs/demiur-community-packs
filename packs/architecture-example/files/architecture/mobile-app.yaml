@@ -3,7 +3,7 @@ name: Mobile app
 type: container
 status: planned
 technology: Kotlin and Swift
-team: ../teams/storefront.yaml
+owner: ../teams/storefront.yaml
 uses:
   - catalogue.yaml
   - basket.yaml
