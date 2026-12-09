@@ -12,15 +12,7 @@ x-studio:
   title: title
   columns: [status, owner, learned_on]
   page: true
-  parts:
-    - title: What we learned
-      hint: The learning in a sentence or two, as someone who was not there would need it.
-    - title: How we learned it
-      hint: What happened, when and where, and the pages it rests on, each as a link.
-    - title: What we do since
-      hint: What changed because of it, such as a decision, a runbook or a habit, or that nothing has yet.
-    - title: When it would stop holding
-      hint: What would make it untrue, for whoever reads it again.
+  template: ../../templates/learning.md
   ready:
     - filled: owner
     - filled: learned_on

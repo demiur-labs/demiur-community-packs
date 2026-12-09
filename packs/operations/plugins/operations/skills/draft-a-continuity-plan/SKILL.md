@@ -70,8 +70,9 @@ The shop shows that orders are paused, and support takes urgent orders by phone.
 
 The example is made up: no such organisation, system or team exists.
 
-- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these six, unless the space
-  changed them. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.
+- Keep the kind's parts, in their order, with their titles as headings: these six, unless the space changed them. They are the
+  headings of level 2 of the template its `x-studio.template` names, or its `x-studio.parts` where it names none. Write no tip of
+  the template, nor any part's hint, into the page. Where a part was not given, leave its heading with nothing under it.
 - `status` is always `draft`: those who answer for the organisation set it in force.
 - `tried_on` and `next_try` are left out: an exercise sets the first, and a person the second. Say that the plan is not ready
   without them.

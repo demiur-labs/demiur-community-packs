@@ -11,13 +11,7 @@ x-studio:
   title: title
   columns: [requester, status, owner, reply_by]
   page: true
-  parts:
-    - title: What they asked for
-      hint: The questions, or where they are, such as a form or a file, and anything asked beside them.
-    - title: Questions no answer covered
-      hint: Each question no approved answer covers, the nearest answer if there is one, and the team asked to write one.
-    - title: What we sent
-      hint: The day it was sent, to whom, and anything said apart from the approved answers.
+  template: ../../templates/questionnaire.md
   ready:
     - filled: requester
     - filled: owner

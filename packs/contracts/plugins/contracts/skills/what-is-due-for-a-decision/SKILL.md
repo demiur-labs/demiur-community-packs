@@ -22,7 +22,7 @@ assessment, leave out what this page says of assessments. This skill reads those
    - **Decision that is near.** A contract's `status` is `in-force` and its `decide_by` is within the next sixty days, or
      within what the person asked. Say of each whether its `renewal` is `automatic`: with no decision, such a contract goes on.
    - **In force, and not ready.** A contract whose `status` is `in-force` misses what its kind expects of a ready one: a field
-     with no value, or a part of its page, which `written` names, that holds nothing but its hint.
+     with no value, or a part of its page, which `written` names, that holds nothing but its template's tip or its hint.
    - **End that has passed.** A contract's `ends_on` is before today and its `status` is `in-force` or `ending`: it ended, it
      went on, or its page is late. A person says which.
    - **Supplier that is gone.** A contract names a supplier by a path that leads to no record.

@@ -55,11 +55,12 @@ it holds moves with the day: drawn on 2026-12-05, it held two, and the review th
 
 ## The parts of a policy
 
-A policy is worth its parts: the same five headings in every one, from why it exists to who to ask. The kind lists them, and a
-policy added by its name starts with them below its properties, each with a line in italics that says what it holds, for a
-person to replace. Changing the parts of the kind changes the policies added after, never one already written. A policy is ready
-only once Why it exists and The rule are written, as well as its owner, who it applies to and, unless it is retired, its next
-review; in force, it also has the day it applies from. A part that holds nothing but its hint is not written.
+A policy is worth its parts: the same five headings in every one, from why it exists to who to ask. The kind's
+[template](kinds/policy.md) holds them, and a policy added by its name starts as that page: its properties, then each part under
+its heading with a tip that says what it holds, for a person to replace. Changing the template, which a space keeps as
+`templates/policy.md`, changes the policies added after, never one already written. A policy is ready only once Why it exists and
+The rule are written, as well as its owner, who it applies to and, unless it is retired, its next review; in force, it also has
+the day it applies from. A part that holds nothing but its tip is not written.
 
 A policy is also to change now and then: a draft within thirty days of its last change, a policy in force within a year, whatever
 its next review says. Past that, it reads overdue on its page, its card and its row, and the space's agenda lists it, as a review
@@ -86,8 +87,8 @@ its parts are what makes it ready: the page of the policy lists those it still l
 
 - It holds no policy: the rules are the organisation's to write. It carries no text of a law or a standard, and says nothing of
   what either asks.
-- It fills in no part of a policy: one added by its name starts with its five parts, holding nothing but a line in italics that
-  says what each is for.
+- It fills in no part of a policy: one added by its name starts with its five parts, holding nothing but a tip that says what each
+  is for.
 - It names no approver: whoever approves the proposal that changes a policy agrees to it, as the space's own rules of approval
   say.
 - It sends nobody a reminder that a review is late: a policy past its next review reads overdue and the space's agenda lists it,

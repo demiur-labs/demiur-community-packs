@@ -27,7 +27,7 @@ expects, and they win over this page. This skill reads those files; it changes n
    `.demiur/kinds/principle.yaml` describes them. Keep those whose `status` is `in-force`, and hold each to two questions.
    - **Nothing checks it.** `checks` is empty or left out.
    - **Not ready.** It misses what its kind expects of a ready one: a field with no value, or a part with nothing under its
-     heading but the line in italics a new page starts with.
+     heading but what a new page starts with there: its template's tip, or a line in italics.
 
 ## What to say
 

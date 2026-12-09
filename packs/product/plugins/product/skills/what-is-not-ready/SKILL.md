@@ -16,8 +16,8 @@ Read each kind file first: what it says wins over this page, and a kind that say
 - `atLeast: { field: <field>, count: <n> }`: that field is a list of at least so many items.
 - `pointedBy: { kind: <kind>, field: <field> }`: at least one record of that kind names this one in that field.
 - `written: <part>`: the page has a heading of level 2 with that part's title, and something written under it before the next
-  heading of level 1 or 2. The part's hint, as the kind writes it under `x-studio.parts`, and headings below level 2 are not
-  something written.
+  heading of level 1 or 2. What the kind's template writes under that heading, as its tip, is not something written, nor is the
+  part's hint where the kind lists `x-studio.parts` instead, nor are headings below level 2.
 - `due: <field>`: the date in that field is today or later, or the field is empty. A date before today is overdue: say since
   when. Ask for today's date where you do not have it.
 - `fresh: <time>`: the record's file changed within that time, as `P2M` for two months, counted from its last change in the

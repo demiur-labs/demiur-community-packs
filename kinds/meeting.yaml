@@ -12,22 +12,7 @@ x-studio:
   title: title
   columns: [group, held_on, status, quorum]
   page: true
-  parts:
-    - title: Who took part
-      hint: >-
-        Each member of the group, by role, and whether they were there; anyone invited, and why. Whether the quorum was reached.
-    - title: What became of the last actions
-      hint: "Each action the meeting before asked for: done, dropped or still open. Empty the first time."
-    - title: Agenda
-      hint: Each item, in the order it was taken.
-    - title: What was decided
-      hint: >-
-        Each decision, and how it was taken, by agreement or by a vote, as the group's rules ask. Each is a decision of the space,
-        named above.
-    - title: What was asked of whom
-      hint: Each thing asked of a team, with its day, as an action of the space named above.
-    - title: Next meeting
-      hint: Its day, and what is already on its agenda.
+  template: ../../templates/meeting.md
   ready:
     - filled: group
     - filled: held_on

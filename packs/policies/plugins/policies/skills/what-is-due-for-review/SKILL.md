@@ -19,8 +19,8 @@ files; it changes nothing.
 3. Hold what is left to the five questions below. Ask for today's date where you do not have it.
    - **Review that is late.** A policy's `next_review` is before today.
    - **Review that is near.** A policy's `next_review` is within the next thirty days, or within what the person asked.
-   - **In force, and not ready.** A policy whose `status` is `in-force` misses what its kind expects of a ready one: a field
-     with no value, or a part of its page, which `written` names, that holds nothing but its hint.
+   - **In force, and not ready.** A policy whose `status` is `in-force` misses what its kind expects of a ready one: a field with
+     no value, or a part of its page, which `written` names, that holds nothing but its template's tip or its hint.
    - **Exception past its date.** An exception in force whose `expires_on` is before today, with the policy it names.
    - **Exception to a policy that is gone.** An exception in force that names a policy whose `status` is `retired`, or a path
      that leads to no page.

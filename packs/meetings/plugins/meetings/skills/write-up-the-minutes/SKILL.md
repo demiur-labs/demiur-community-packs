@@ -24,9 +24,9 @@ say whether the quorum was reached, leave `quorum` out and say that the minutes 
 
 ## What to write
 
-One page, named after the group and the day in lowercase words joined by hyphens, as `meetings/steering-group-2027-03-04.md`.
-The space's page on minutes has a meeting added as planned before the group meets, so look for that page first. Where it is
-there, fill it in: keep its properties and what a person wrote under its parts, write what the person gave in place of a part's
+One page, named after the group and the day in lowercase words joined by hyphens, as `meetings/steering-group-2027-03-04.md`. The
+space's page on minutes has a meeting added as planned before the group meets, so look for that page first. Where it is there,
+fill it in: keep its properties and what a person wrote under its parts, write what the person gave in place of a part's tip or
 hint, and set its status as below. Where it is not, write a new one:
 
 ```markdown
@@ -72,8 +72,9 @@ The chair, the head of sales and the head of product. The head of finance sent a
 
 The example is made up: no such organisation, group or meeting exists.
 
-- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these six, unless the space
-  changed them. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.
+- Keep the kind's parts, in their order, with their titles as headings: these six, unless the space changed them. They are the
+  headings of level 2 of the template its `x-studio.template` names, or its `x-studio.parts` where it names none. Write no tip of
+  the template, nor any part's hint, into the page. Where a part was not given, leave its heading with nothing under it.
 - `status` is `held` only where the person says the group met, with the day; else it is `planned`. Never write `approved`: the
   group approves its own minutes.
 - `group`, `owner`, `previous`, `decisions` and `actions` are the paths of their records, from the page's own folder. `owner` is

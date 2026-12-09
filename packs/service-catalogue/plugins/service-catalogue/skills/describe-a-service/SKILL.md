@@ -7,9 +7,9 @@ description: Writes one service of the catalogue as a page of the kind Offering,
 
 A service is one page in the folder of the kind Offering, and each of its levels one record of the kind Service level. Both are
 described by files of `.demiur/kinds/`: `offering.yaml` and `service-level.yaml`. Read them first: their folders, their fields,
-their titles, the choices of a tier, the parts of a service's page under `x-studio.parts` and what each says under
-`x-studio.ready` are what the space expects, and they win over this page. Read the page `what-each-tier-promises.md` too, where
-the space holds it: it says what each tier means here.
+their titles, the choices of a tier, the parts of a service's page, the headings of level 2 of the template `offering.yaml` names
+under `x-studio.template`, and what each says under `x-studio.ready` are what the space expects, and they win over this page. Read
+the page `what-each-tier-promises.md` too, where the space holds it: it says what each tier means here.
 
 ## What to ask for
 
@@ -78,9 +78,10 @@ The example is made up: no such organisation or service exists.
   where their records are.
 - The status of the service and of each level is always `planned`: a person says when they are offered.
 - `next_review` is left out: a person sets it once the service is offered. Say that the service is not ready without it.
-- Write the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings, in the person's words or
-  your own, each short. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it,
-  and say that the service is not ready while a part its kind names under `written` is empty.
+- Write the kind's parts, in their order, with their titles as headings, in the person's words or your own, each short: the
+  headings of level 2 of the template its `x-studio.template` names, or its `x-studio.parts` where it names none. Write no tip of
+  the template, nor any part's hint, into the page. Where a part was not given, leave its heading with nothing under it, and say
+  that the service is not ready while a part its kind names under `written` is empty.
 
 ## What not to do
 

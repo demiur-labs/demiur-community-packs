@@ -20,8 +20,8 @@ expects, and they win over this page. This skill reads those files; it changes n
    - **Review that is late.** An approved answer's `next_review` is before today.
    - **Review that is near.** An approved answer's `next_review` is within the next thirty days, or within what the person
      asked.
-   - **Approved, and not ready.** An answer whose `status` is `approved` misses what its kind expects of a ready one: a field
-     with no value, or a part of its page, which `written` names, that holds nothing but its hint.
+   - **Approved, and not ready.** An answer whose `status` is `approved` misses what its kind expects of a ready one: a field with
+     no value, or a part of its page, which `written` names, that holds nothing but its template's tip or its hint.
    - **Questionnaire past its day.** A questionnaire whose `status` is `received` or `answering`, and whose `reply_by` is before
      today.
    - **Questionnaire that leans on an answer gone.** A questionnaire whose `status` is `received` or `answering` lists, in

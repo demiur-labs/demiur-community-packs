@@ -68,8 +68,9 @@ The share of orders placed from the order history, across everyone who orders ov
 
 The example is made up: no such organisation, product or team exists.
 
-- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these six, unless the space
-  changed them. Write no part's hint into the page. Leave "What happened" and "What we decided" with nothing under them.
+- Keep the kind's parts, in their order, with their titles as headings: these six, unless the space changed them. They are the
+  headings of level 2 of the template its `x-studio.template` names, or its `x-studio.parts` where it names none. Write no tip of
+  the template, nor any part's hint, into the page. Leave "What happened" and "What we decided" with nothing under them.
 - `status` is always `planned`: a person sets it running once it starts, and done once its result is read.
 - `owner` and `features` are the paths of their records, from the page's own folder. Read the space's kinds for where they are.
   Where one has no record, leave it out and say so.

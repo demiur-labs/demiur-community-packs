@@ -86,8 +86,9 @@ The example is made up: no such organisation, team or questionnaire exists.
 - `status` is always `answering`: a person says when it is sent.
 - `answers_used` lists each answer given in a reply, once.
 - `received_on` is the day the person says it came. Leave it out where they did not say.
-- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings. Leave "What we sent" with
-  nothing under it. Write no part's hint into the page, and do not copy the replies into it: they are the answers' own words, and
+- Keep the kind's parts, in their order, with their titles as headings: the headings of level 2 of the template its
+  `x-studio.template` names, or its `x-studio.parts` where it names none. Leave "What we sent" with nothing under it. Write no tip
+  of the template, nor any part's hint, into the page, and do not copy the replies into it: they are the answers' own words, and
   their files hold them.
 
 ## What not to do

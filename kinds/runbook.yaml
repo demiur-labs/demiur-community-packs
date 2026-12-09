@@ -11,19 +11,7 @@ x-studio:
   title: title
   columns: [status, owner, tried_on, next_try]
   page: true
-  parts:
-    - title: When to use it
-      hint: The alert, the sign or the request that calls for it, and when not to use it.
-    - title: Before you start
-      hint: The access it needs and where that is kept, what to have open, and who to tell that you start.
-    - title: Steps
-      hint: "Each thing to do, numbered and in order, and after each its check: what you see once it worked."
-    - title: How to know it worked
-      hint: What shows that the operation is done, and where to look.
-    - title: How to undo it
-      hint: The steps that put things back as they were, or that it cannot be undone.
-    - title: When to stop
-      hint: What says it is going wrong, and who to call then, by role.
+  template: ../../templates/runbook.md
   ready:
     - atLeast: { field: applications, count: 1 }
     - filled: owner

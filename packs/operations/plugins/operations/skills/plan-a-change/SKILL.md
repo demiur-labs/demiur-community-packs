@@ -73,8 +73,9 @@ Where the counts differ, or by 22:30: point the shop back at the old server, and
 
 The example is made up: no such organisation, system or team exists.
 
-- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these six, unless the space
-  changed them. Write no part's hint into the page. Leave "What happened" with nothing under it.
+- Keep the kind's parts, in their order, with their titles as headings: these six, unless the space changed them. They are the
+  headings of level 2 of the template its `x-studio.template` names, or its `x-studio.parts` where it names none. Write no tip of
+  the template, nor any part's hint, into the page. Leave "What happened" with nothing under it.
 - `status` is always `planned`: a person approves it, makes it, and says how it went.
 - `ends_on` is left out where the change starts and ends the same day.
 - `risk` and `approved_by` are left out: a person chooses the risk, and the table says who approves. Say that the change is not

@@ -11,15 +11,7 @@ x-studio:
   title: title
   columns: [topic, status, audience, owner, next_review]
   page: true
-  parts:
-    - title: The question
-      hint: The question as people ask it, and the other ways it comes.
-    - title: The answer
-      hint: What we say, in the words we send, short enough to paste into a form.
-    - title: What it does not say
-      hint: What this answer must not be used to claim, and the questions near it that it does not answer.
-    - title: What it rests on
-      hint: The pages that make it true, such as a policy, a contract or a service, each as a link.
+  template: ../../templates/answer.md
   ready:
     - filled: topic
     - filled: owner

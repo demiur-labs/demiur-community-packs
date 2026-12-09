@@ -18,8 +18,8 @@ the space expects, and they win over this page. This skill reads those files; it
 2. Leave out the incidents whose `status` is `closed`, the runbooks and the continuity plans that are `retired`, the exercises
    and the changes that are `cancelled`, and the actions that are `done` or `dropped`, unless someone asks about them.
 3. Hold what is left to the questions below. Ask for today's date where you do not have it.
-   - **Not ready.** A record misses what its kind expects of a ready one: a field with no value, a list with too few items, or
-     a part of its page, which `written` names, that holds nothing but its hint.
+   - **Not ready.** A record misses what its kind expects of a ready one: a field with no value, a list with too few items, or a
+     part of its page, which `written` names, that holds nothing but its template's tip or its hint.
    - **Incident with no post-mortem.** An incident that is `resolved`, with no post-mortem that names it under `incidents`. Read
      the table "What each severity means here" of `operations/how-an-incident-is-run.md`: list only the severities it says get
      a post-mortem. Where that column is empty, list every such incident, and say that the table is empty.

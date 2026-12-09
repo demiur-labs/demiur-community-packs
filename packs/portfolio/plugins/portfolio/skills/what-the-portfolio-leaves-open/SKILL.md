@@ -19,7 +19,7 @@ This skill reads those files; it changes nothing.
    about one sponsor or one objective, keep its projects alone.
 3. Hold what is left to the questions below. Ask for today's date where you do not have it.
    - **Not ready.** A project that misses what its kind expects of a ready one: a field with no value, a part that holds nothing
-     but its hint, a list with too few, or a day that has passed.
+     but its template's tip or its hint, a list with too few, or a day that has passed.
    - **Running, past its day.** A project that is `running`, whose `finish_by` is before today.
    - **Past its budget.** A project whose `spent` is above its `budget`. Give both numbers, and the difference.
    - **Approved, with no decision accepted.** A project that is `approved` or `running`, that names no decision whose status is

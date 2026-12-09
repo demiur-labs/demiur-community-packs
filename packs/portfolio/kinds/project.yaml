@@ -12,15 +12,7 @@ x-studio:
   title: title
   columns: [status, sponsor, owner, health, budget, finish_by]
   page: true
-  parts:
-    - title: Why
-      hint: The problem or the chance, and why it is worth doing now rather than later.
-    - title: What it delivers
-      hint: What will exist at the end that does not today, and what it leaves out on purpose.
-    - title: What it brings
-      hint: The benefits expected, how the organisation will know it got them, and by when.
-    - title: What it takes
-      hint: The people, the money and the time it asks for, and what waits or stops while it runs.
+  template: ../../templates/project.md
   ready:
     - filled: sponsor
     - filled: owner

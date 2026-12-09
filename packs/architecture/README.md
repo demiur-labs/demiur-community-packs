@@ -70,11 +70,12 @@ The design documents to decide on, on a timeline of the days to decide by. One w
 ## The parts of a design document
 
 A design document is worth its parts: the same seven headings in every one, so that a reviewer compares the options instead of
-looking for them. The kind lists them, and a record added by its name starts with them below its properties, each with a line in
-italics that says what it holds, for a person to replace. Changing the parts of the kind changes the design documents added after,
-never one already written. A design document is ready only once The problem, Options and What we would do are written, as well as
-its owner, its reviewers and its day to decide by, and, once accepted or declined, the day it was. A part that holds nothing but
-its hint is not written.
+looking for them. The kind's [template](../../kinds/design-document.md) holds them, and a record added by its name starts as that
+page: its properties, then each part under its heading with a tip that says what it holds, for a person to replace. Changing the
+template, which a space keeps as `templates/design-document.md`, changes the design documents added after, never one already
+written. A design document is ready only once The problem, Options and What we would do are written, as well as its owner, its
+reviewers and its day to decide by, and, once accepted or declined, the day it was. A part that holds nothing but its tip is not
+written.
 
 ## Beside other packs
 

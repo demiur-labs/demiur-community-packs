@@ -12,15 +12,7 @@ x-studio:
   rank: rank
   columns: [status, owner, in_force_since]
   page: true
-  parts:
-    - title: The rule
-      hint: What every change does, or never does, in one sentence someone could check against the code.
-    - title: Why
-      hint: What goes wrong in the product without it, in a sentence or two.
-    - title: What keeping it looks like
-      hint: One change that keeps it and one that does not, each in a sentence or two.
-    - title: When it may be set aside
-      hint: Where it does not hold, and who agrees before a change sets it aside.
+  template: ../../templates/principle.md
   ready:
     - filled: owner
     - atLeast: { field: checks, count: 1 }

@@ -71,8 +71,9 @@ Nothing changes in the services. How many files there are stays unknown.
 
 The example is made up: no such organisation, system or team exists.
 
-- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these seven, unless the space
-  changed them. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.
+- Keep the kind's parts, in their order, with their titles as headings: these seven, unless the space changed them. They are the
+  headings of level 2 of the template its `x-studio.template` names, or its `x-studio.parts` where it names none. Write no tip of
+  the template, nor any part's hint, into the page. Where a part was not given, leave its heading with nothing under it.
 - `status` is always `draft`: the team puts it in review, and the reviewers decide.
 - `owner` and `reviewers` are the paths of team records, from the page's own folder. Read the space's kind Team for where they
   are. Where a team has no record, leave it out and say so.

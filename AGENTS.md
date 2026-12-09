@@ -10,9 +10,11 @@ The repository is a library of kinds and packs for Demiur Studio, held as YAML a
 
 ```text
 kinds/<id>.yaml              a kind any pack may name, or a space may add alone
+kinds/<id>.md                its template, for a kind of pages: the page each of its documents starts as
 packs/<id>/pack.yaml         a pack: its title, its area, its description, its kinds in the order shown, the packs it needs
 packs/<id>/README.md         who the pack is for, what to do first, what it does not do
 packs/<id>/kinds/*.yaml      kinds that come with this pack alone
+packs/<id>/kinds/*.md        their templates
 packs/<id>/views/*.yaml      the views it saves
 packs/<id>/scorecards/*.yaml what it asks of the records of one kind, rule by rule: no owner, nothing set aside
 packs/<id>/files/**          what it starts a space with: records, and pages of Markdown

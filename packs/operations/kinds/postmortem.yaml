@@ -11,24 +11,7 @@ x-studio:
   title: title
   columns: [status, owner, held_on, due_on]
   page: true
-  parts:
-    - title: Summary
-      hint: What happened, what it did, and what the team will change, in three sentences.
-    - title: Impact
-      hint: "Who it reached, how, and for how long: people who use the service, customers, data, money, as far as it is known."
-    - title: Timeline
-      hint: Each thing seen or done, with its time, from the first sign to the end. Start from the incident's page.
-    - title: How we found out
-      hint: Who or what saw it first, and how long after it started.
-    - title: What made it possible
-      hint: >-
-        Each condition in how things work that let it happen, or let it last: a step, a tool, a check, a habit. No person's name.
-    - title: What helped, what got in the way
-      hint: What made the response faster, and what slowed it down.
-    - title: Actions
-      hint: Each thing to do, as an action of the space, named in the properties above.
-    - title: What we still do not know
-      hint: Each question left open, and the team that looks into it.
+  template: ../../templates/postmortem.md
   ready:
     - atLeast: { field: incidents, count: 1 }
     - filled: owner
