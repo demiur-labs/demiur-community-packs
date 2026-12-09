@@ -20,7 +20,7 @@ expects, and they win over this page. This skill reads those files; it changes n
    - **Past its end.** A delegation `in-force` whose `ends_on` is before today.
    - **Past its review.** A delegation or a mandate `in-force` whose `next_review` is before today.
    - **Not ready.** A delegation or a mandate that misses what its kind expects of a ready one: a field with no value, or a part
-     of its page that holds nothing but its hint.
+     of its page that holds nothing but its template's tip or its hint.
    - **A group with no mandate.** A team that gives a delegation `in-force` without passing on one of its own, or that a meeting
      names as its group, and that no mandate `in-force` names as its group.
    - **Passed on beyond its source.** A delegation `in-force` whose `passed_on_from` leads to one that is not `in-force`, or that

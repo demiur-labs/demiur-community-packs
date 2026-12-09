@@ -80,13 +80,13 @@ outcome. The van hire firm's is past. The till maker, refused, has no next day, 
 
 ## The parts of a contract
 
-A contract's page is worth its parts: the same four headings in every one, from what it covers to who to ask. The kind lists
-them, and a contract added by its name starts with them below its properties, each with a line in italics that says what it
-holds, for a person to replace. Changing the parts of the kind changes the contracts added after, never one already written. A
-contract is ready only once What it asks of us and How it ends are written, as well as who it is with, its owner and, while it is
-in force, its date to decide by; while it is ending, the day it ends. A part that holds nothing but its hint is not written. A
-contract in force past its date to decide by, or ending past its last day, reads overdue on its page, its card and its row, and
-the space's agenda lists it.
+A contract's page is worth its parts: the same four headings in every one, from what it covers to who to ask. The kind's
+[template](kinds/contract.md) holds them, and a contract added by its name starts as that page: its properties, then each part
+under its heading with a tip that says what it holds, for a person to replace. Changing the template, which a space keeps as
+`templates/contract.md`, changes the contracts added after, never one already written. A contract is ready only once What it asks
+of us and How it ends are written, as well as who it is with, its owner and, while it is in force, its date to decide by; while it
+is ending, the day it ends. A part that holds nothing but its tip is not written. A contract in force past its date to decide by,
+or ending past its last day, reads overdue on its page, its card and its row, and the space's agenda lists it.
 
 ## Assessing a supplier
 
@@ -124,8 +124,8 @@ contract holds the dates: leave that field empty, or take it out of the space's 
   their own words.
 - It is no place for a contract with an employee or with a private person: the history of a space keeps what was once written
   there.
-- It fills in no part of a contract: one added by its name starts with its four parts, holding nothing but a line in italics that
-  says what each is for.
+- It fills in no part of a contract: one added by its name starts with its four parts, holding nothing but a tip that says what
+  each is for.
 - It works out no date. The date to decide by is the one a person recorded, and is theirs to set again once it has passed.
 - It asks no question of a supplier and grades none: the questions are the organisation's to write, and an outcome is its
   decision, never a judgment of the supplier's worth.

@@ -64,8 +64,9 @@ The example is made up: no such organisation or policy exists.
 - `audience` is `public` where anyone may read it, `internal` where the organisation's people alone do. Leave it out where the
   person did not say.
 - `in_force_since`, `reviewed_on` and `next_review` are left out. Say that the policy is not ready without a date of review.
-- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings, each short, in the person's
-  words. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.
+- Keep the kind's parts, in their order, with their titles as headings, each short, in the person's words: the headings of level 2
+  of the template its `x-studio.template` names, or its `x-studio.parts` where it names none. Write no tip of the template, nor
+  any part's hint, into the page. Where a part was not given, leave its heading with nothing under it.
 
 ## What not to do
 

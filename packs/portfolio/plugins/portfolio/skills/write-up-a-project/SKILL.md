@@ -67,8 +67,9 @@ The example is made up: no such organisation, team, objective or project exists.
 - `status` is `proposed`: whoever the page names decides, and a decision says so.
 - `budget`, `health`, `starts_on`, `finish_by`, `next_review`, `decisions` and `outcome` are left out: they come once it is
   approved. Where the person gives what it would cost, write it in What it takes.
-- Keep the parts the kind lists under `x-studio.parts`, in its order, with their titles as headings: these four, unless the space
-  changed them. Write no part's hint into the page. Where a part was not given, leave its heading with nothing under it.
+- Keep the kind's parts, in their order, with their titles as headings: these four, unless the space changed them. They are the
+  headings of level 2 of the template its `x-studio.template` names, or its `x-studio.parts` where it names none. Write no tip of
+  the template, nor any part's hint, into the page. Where a part was not given, leave its heading with nothing under it.
 
 ## What not to do
 

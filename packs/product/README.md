@@ -77,10 +77,12 @@ what the team does on each result. The first two are properties, and an experime
 without its outcome. The rest is in its six parts, the same in every experiment. A retrospective is worth what the team tries
 next: once held, it is not ready without an action, and its five parts start with what became of the last ones.
 
-Each kind lists its parts, and a record added by its name starts with them below its properties, each with a line in italics that
-says what it holds, for a person to replace. Changing the parts of a kind changes the pages added after, never one already
-written. An experiment is ready only once What we believe and What we do on each result are written; a retrospective that is
-held, once What got in the way and What we try next are. A part that holds nothing but its hint is not written.
+Each of the two has a template that holds its parts, [experiment](../../kinds/experiment.md) and
+[retrospective](../../kinds/retrospective.md), and a record added by its name starts as that page: its properties, then each part
+under its heading with a tip that says what it holds, for a person to replace. Changing a template, which a space keeps as
+`templates/<kind>.md`, changes the pages added after, never one already written. An experiment is ready only once What we believe
+and What we do on each result are written; a retrospective that is held, once What got in the way and What we try next are. A part
+that holds nothing but its tip is not written.
 
 ## Beside other packs
 

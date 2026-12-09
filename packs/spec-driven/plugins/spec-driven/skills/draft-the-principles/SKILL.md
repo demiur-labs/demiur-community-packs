@@ -33,8 +33,9 @@ reads each one, changes it, and sets it in force. It writes principle pages and 
      none does, the question whoever reads a change would ask;
    - `applies_to`: the folders it holds in, where it does not hold in the whole space;
    - `decisions`: the accepted decisions it rests on, each by its path from the principle's own folder;
-   - its parts, in the order the kind lists them, each heading followed by what the project says, in your own words. Where the
-     project does not say why a rule holds, write so under that part, for a person to fill.
+   - its parts, in their order, the headings of level 2 of the template its `x-studio.template` names, or its `x-studio.parts`
+     where it names none, each heading followed by what the project says, in your own words. Where the project does not say why a
+     rule holds, write so under that part, for a person to fill.
 
    ```yaml
    ---

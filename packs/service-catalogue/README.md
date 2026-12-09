@@ -68,12 +68,13 @@ chosen with the name. A level's tier starts empty: it is a person's to choose.
 ## The parts of a service
 
 A service's page is worth its parts: the same three headings in every one, What it gives, What it does not give and What it asks
-of a holder. The kind lists them, and a service added by its name starts with them below its properties, each with a line in
-italics that says what it holds, for a person to replace. Changing the parts of the kind changes the services added after, never
-one already written. A service is ready only once What it gives and What it does not give are written, as well as its owner, who
-it is for, how to ask for it and its next review. A part that holds nothing but its hint is not written. An agreement is ready
-once it names its owner, the day it starts and the day to review it by. A service that is withdrawing, or an agreement that is
-ending, has the day it ends: past it, it reads overdue, and the space's agenda lists it.
+of a holder. The kind's [template](kinds/offering.md) holds them, and a service added by its name starts as that page: its
+properties, then each part under its heading with a tip that says what it holds, for a person to replace. Changing the template,
+which a space keeps as `templates/offering.md`, changes the services added after, never one already written. A service is ready
+only once What it gives and What it does not give are written, as well as its owner, who it is for, how to ask for it and its next
+review. A part that holds nothing but its tip is not written. An agreement is ready once it names its owner, the day it starts and
+the day to review it by. A service that is withdrawing, or an agreement that is ending, has the day it ends: past it, it reads
+overdue, and the space's agenda lists it.
 
 ## Tiers or plans
 
@@ -111,8 +112,8 @@ private person.
 
 - It measures nothing: a target is what was promised, and nothing says whether it was met.
 - It bills nothing: a price is a number as it was written, in no currency and for its own period, and no view adds prices up.
-- It fills in no part of a service: one added by its name starts with its three parts, holding nothing but a line in italics that
-  says what each is for.
+- It fills in no part of a service: one added by its name starts with its three parts, holding nothing but a tip that says what
+  each is for.
 - It takes no request: How to ask for it says where a request goes.
 - It sends nobody a reminder that a day is near: a service or an agreement past its day to review reads overdue and the space's
   agenda lists it, a timeline shows each day beside today's, and the skill lists those that have passed.

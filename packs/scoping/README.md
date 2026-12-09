@@ -56,8 +56,9 @@ before the one this pack writes, still empty:
 ## The parts of a workshop's minutes
 
 A workshop's page holds its minutes under the same three headings in every one: who took part, what was decided and what is still
-open. The kind lists them, and a workshop added by its name starts with them, each with a line in italics that says what it
-holds, for a person to replace. What a workshop decides is written in the records it is about: its minutes say which.
+open. The kind's [template](kinds/workshop.md) holds them, and a workshop added by its name starts as that page, each part under
+its heading with a tip that says what it holds, for a person to replace. What a workshop decides is written in the records it is
+about: its minutes say which.
 
 ## Beside other packs
 

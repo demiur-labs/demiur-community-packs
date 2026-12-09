@@ -62,12 +62,12 @@ The answers to review within thirty days, as a table:
 
 ## The parts of an answer
 
-An answer is worth its parts: the question as people ask it, the answer in the words that are sent, what it does not say, and
-the pages it rests on. The kind lists them, and an answer added by its name starts with them below its properties, each with a
-line in italics that says what it holds, for a person to replace. Changing the parts of the kind changes the answers added
-after, never one already written. An answer is ready only once The question, The answer and What it rests on are written, as
-well as its topic, its owner, its audience and its next review, and, once approved, the day its words were. A part that holds
-nothing but its hint is not written.
+An answer is worth its parts: the question as people ask it, the answer in the words that are sent, what it does not say, and the
+pages it rests on. The kind's [template](kinds/answer.md) holds them, and an answer added by its name starts as that page: its
+properties, then each part under its heading with a tip that says what it holds, for a person to replace. Changing the template,
+which a space keeps as `templates/answer.md`, changes the answers added after, never one already written. An answer is ready only
+once The question, The answer and What it rests on are written, as well as its topic, its owner, its audience and its next review,
+and, once approved, the day its words were. A part that holds nothing but its tip is not written.
 
 An approved answer past its next review reads overdue, on its page, its card and its row, and the space's agenda lists it. A
 questionnaire still to answer past the day it is due reads overdue the same way. So does an answer nobody changed for too long: a
@@ -94,8 +94,8 @@ it: it says what was agreed, and the skill that answers a questionnaire keeps to
 
 - It holds no answer: what the organisation says is its own to write. It carries no text of a law, a standard or a framework,
   and no questionnaire of one, and says nothing of what any of them asks.
-- It fills in no part of an answer: one added by its name starts with its four parts, holding nothing but a line in italics that
-  says what each is for.
+- It fills in no part of an answer: one added by its name starts with its four parts, holding nothing but a tip that says what
+  each is for.
 - It sends nothing: a questionnaire is answered and sent by a person, outside the space.
 - It names no approver: whoever approves the proposal that changes an answer agrees to it, as the space's own rules of approval
   say.
