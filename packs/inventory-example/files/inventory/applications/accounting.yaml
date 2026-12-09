@@ -9,4 +9,12 @@ owner: ../../teams/finance.yaml
 supplier: ../../suppliers/accounts-vendor.yaml
 depends_on:
   - card-payments.yaml
+deployments:
+  - environment: ../../environments/prod.yaml
+    address: https://accounts.example.com
+links:
+  - label: contract
+    address: https://docs.example.com/suppliers/accounts-vendor/contract
+  - label: data-protection-record
+    address: https://docs.example.com/privacy/accounting
 retires_on: 2027-12-31

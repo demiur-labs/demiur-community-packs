@@ -2,7 +2,6 @@
 name: staging-01
 status: live
 hostname: staging-01.example.com
-environment: staging
 cores: 4
 memory_gb: 16
 virtual: true
@@ -10,4 +9,6 @@ commissioned: 2024-03-04
 support_ends: 2028-03-31
 owner: ../../teams/online.yaml
 supplier: ../../suppliers/hosting-company.yaml
-notes: Where the web shop is tried before it goes out. Made up for the example.
+notes: >-
+  Where a change to the web shop, the stock or the delivery tracker is tried before it goes out, and where the warehouse's new
+  people learn the stock: it serves Qualification and Training both, so it names no environment. Made up for the example.

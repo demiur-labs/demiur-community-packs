@@ -7,5 +7,21 @@ owner: ../../teams/warehouse.yaml
 depends_on:
   - stock.yaml
   - email.yaml
-clusters:
-  - ../clusters/apps.yaml
+deployments:
+  - environment: ../../environments/qual.yaml
+    servers:
+      - ../servers/staging-01.yaml
+    address: https://track.qual.example.com
+  - environment: ../../environments/prod.yaml
+    clusters:
+      - ../clusters/apps.yaml
+    address: https://track.example.com
+components:
+  - name: Tracker pages
+    repository: https://git.example.com/bicycles/delivery-tracker
+    technology: Kotlin
+links:
+  - label: architecture-blueprint
+    address: https://docs.example.com/delivery-tracker/architecture
+  - label: issue-tracker
+    address: https://issues.example.com/tracker

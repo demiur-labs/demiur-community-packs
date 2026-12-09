@@ -2,7 +2,7 @@
 name: web-01
 status: live
 hostname: web-01.example.com
-environment: production
+environment: ../../environments/prod.yaml
 cores: 4
 memory_gb: 16
 virtual: true

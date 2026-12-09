@@ -4,4 +4,8 @@ summary: The shop before the present one. It stopped once every order had moved.
 status: retired
 tier: standard
 owner: ../../teams/online.yaml
+components:
+  - name: Old shop
+    repository: https://git.example.com/bicycles/old-shop
+    technology: PHP
 retires_on: 2026-06-30

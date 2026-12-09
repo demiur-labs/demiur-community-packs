@@ -4,5 +4,30 @@ summary: What the warehouse holds, part by part, and what is reserved for an ord
 status: live
 tier: critical
 owner: ../../teams/warehouse.yaml
-clusters:
-  - ../clusters/stock-db.yaml
+deployments:
+  - environment: ../../environments/qual.yaml
+    servers:
+      - ../servers/staging-01.yaml
+    address: https://stock.qual.example.com
+  - environment: ../../environments/prod.yaml
+    servers:
+      - ../servers/web-01.yaml
+    clusters:
+      - ../clusters/stock-db.yaml
+    address: https://stock.example.com
+  - environment: ../../environments/training.yaml
+    servers:
+      - ../servers/staging-01.yaml
+    address: https://stock.training.example.com
+components:
+  - name: Stock service
+    repository: https://git.example.com/bicycles/stock
+    technology: Python
+links:
+  - label: runbook
+    address: https://docs.example.com/stock/runbook
+  - label: recovery-plan
+    title: Restoring the stock's database
+    address: https://docs.example.com/stock/restore
+  - label: dashboard
+    address: https://dashboards.example.com/stock

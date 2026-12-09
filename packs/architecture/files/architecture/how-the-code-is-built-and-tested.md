@@ -1,8 +1,8 @@
 # How the code is built and tested
 
 What the team agrees on, from a change written on a laptop to the same change running in production. Each environment it goes
-through is a record of the kind Environment, in `architecture/environments/`, in the order a change meets them. Change this page
-where the team changes how it works, and say why in the proposal.
+through is a record of the kind Environment, in `environments/`, in the order a change meets them. Change this page where the team
+changes how it works, and say why in the proposal.
 
 ## How code is written
 

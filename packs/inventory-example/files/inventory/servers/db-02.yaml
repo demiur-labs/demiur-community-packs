@@ -2,7 +2,7 @@
 name: db-02
 status: live
 hostname: db-02.example.com
-environment: production
+environment: ../../environments/prod.yaml
 cores: 8
 memory_gb: 64
 virtual: false

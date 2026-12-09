@@ -1,15 +1,18 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Environment
 description: >-
-  A place where the system runs: what it is for, what is tested there, with which data, who uses it and how often it is updated.
-  In the order a change goes through them, from the first to production.
+  A place where software runs, set apart for one purpose: development, test, production, and any other a team keeps, as a hotfix,
+  a training or a demonstration environment. What it is for, what is tested there, with which data, who uses it, how often it is
+  updated and who answers for it, in the order a change goes through them, from the first to production. A component names the
+  environments it runs in; an application, each one it is deployed to, with the servers and the clusters that host it there; a
+  server or a cluster, the one it serves. Use it for each environment the organisation keeps, once for all its systems.
 x-studio:
   plural: Environments
-  icon: server
-  folder: architecture/environments
+  icon: place
+  folder: environments
   title: name
   rank: rank
-  columns: [purpose, tests, data, updated]
+  columns: [purpose, tests, data, updated, owner]
   ready:
     - filled: purpose
     - filled: tests
@@ -27,13 +30,14 @@ properties:
   rank:
     type: string
     title: Place
+    description: Its place in the order a change goes through the environments, from the first to production.
   purpose:
     type: string
     title: What it is for
   tests:
     type: string
     title: What is tested there
-    description: The kinds of test that run there, in a few words, as unit tests, end to end, load.
+    description: The kinds of test that run there, in a few words, as unit tests, end to end, load. None, where nothing is.
   data:
     type: string
     title: With which data
@@ -50,12 +54,11 @@ properties:
       - { const: each day, title: Each day }
       - { const: each release, title: Each release }
       - { const: by hand, title: By hand }
-  components:
-    type: array
-    title: What runs there
-    items:
-      type: string
-      x-kind: component
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it, and that agrees to a change to how it is kept.
+    x-kind: team
   notes:
     type: string
     title: Notes

@@ -8,4 +8,8 @@ uses:
   - book-database.yaml
   - database-search.yaml
   - search-index.yaml
+environments:
+  - ../environments/development.yaml
+  - ../environments/test.yaml
+  - ../environments/production.yaml
 description: Every book the shop sells, its price and whether it is in stock, and the search across them. Made up for the example.

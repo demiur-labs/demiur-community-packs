@@ -5,3 +5,15 @@ status: live
 tier: critical
 owner: ../../teams/finance.yaml
 supplier: ../../suppliers/card-processor.yaml
+deployments:
+  - environment: ../../environments/qual.yaml
+    address: https://sandbox.payments.example.com
+  - environment: ../../environments/prod.yaml
+    address: https://payments.example.com
+links:
+  - label: contract
+    address: https://docs.example.com/suppliers/card-processor/contract
+  - label: status-page
+    address: https://status.payments.example.com
+  - label: support-queue
+    address: https://help.payments.example.com

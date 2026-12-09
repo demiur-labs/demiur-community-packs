@@ -1,0 +1,12 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Training
+rank: t
+purpose: Where the warehouse's new people learn the stock before they use it for real.
+tests: None
+data: Made up, a warehouse of fifty parts, set back each Monday.
+users:
+  - The warehouse's new people, and whoever trains them
+updated: by hand
+owner: ../teams/warehouse.yaml
+notes: >-
+  Kept from March to October, when the warehouse takes on people for the season. Made up for the example.

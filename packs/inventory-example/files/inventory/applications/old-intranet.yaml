@@ -4,6 +4,13 @@ summary: The pages each team kept on a machine in the office. The team wiki repl
 status: retiring
 tier: internal
 owner: ../../teams/it-desk.yaml
-runs_on:
-  - ../servers/intranet-01.yaml
+deployments:
+  - environment: ../../environments/prod.yaml
+    servers:
+      - ../servers/intranet-01.yaml
+    address: https://intranet.example.com
+components:
+  - name: Intranet pages
+    repository: https://git.example.com/bicycles/intranet
+    technology: PHP
 retires_on: 2027-03-31

@@ -7,9 +7,13 @@ and delete it once it has served.
 
 - [ ] Fill in [What the inventory keeps](../inventory/what-the-inventory-keeps.md): what is recorded here, what is left to other
       tools, and what each tier means.
-- [ ] Record the three applications that matter most, the team that owns each, and what each depends on. Where one runs on a
-      server the organisation keeps, record the server; on a cluster, record the cluster, its type and its servers; where it is
-      bought as a service, name its supplier.
+- [ ] Record the environments the organisation keeps, in `environments/`, each with its place in the order a change goes
+      through them: as Development, Qualification and Production, and a hotfix, a training or a demonstration environment where
+      it keeps one. Where the space holds environments already, keep those.
+- [ ] Record the three applications that matter most, the team that owns each, and what each depends on. On each one's page, add
+      a row to its deployments for each environment it is deployed to, with the servers or the clusters that host it there:
+      record a server, or a cluster with its type and its servers, where the space has none yet. Where it is bought as a
+      service, name its supplier.
 - [ ] Record the domains the organisation holds, each live, with the day it expires.
 
 ## How an application lives

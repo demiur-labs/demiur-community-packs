@@ -2,7 +2,8 @@
 
 A scoping takes a team from an idea of a product to the first stories it builds, in a few weeks, through nine workshops. Each is
 one page of the kind Workshop, in `scoping/workshops/`, in the order they are held. What each decides is written where it
-belongs: the vision, the personas and the story map in `product/`, the components and the environments in `architecture/`.
+belongs: the vision, the personas and the story map in `product/`, the components in `architecture/` and the environments in
+`environments/`.
 
 ## Before the first workshop
 

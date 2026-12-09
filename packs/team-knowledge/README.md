@@ -17,9 +17,9 @@ reads what a person approved.
 - **Kinds it shares:** Decision, which starts as proposed; Term, a page drawn as a board by status and as a graph of related
   terms, which starts as proposed; Runbook, a page drawn as a board by status, which starts as a draft; and Meeting, a page drawn
   as a board by status, which starts as planned. With them, the Action a meeting asks for and the Team that answers for each
-  record; and, as a runbook acts on applications, the Application with the kinds it names: the Server and the Cluster it runs on,
-  with the Location of a server, and the Supplier it is bought from, with the Person to call there. A space that has the
-  inventory has those already.
+  record; and, as a runbook acts on applications, the Application with the kinds it names: the Environment it is deployed to,
+  the Server and the Cluster that host it there, with the Location of a server, and the Supplier it is bought from, with the
+  Person to call there. A space that has the inventory has those already.
 - **What agents may change:** the file `.demiur/agents.yaml`, written where the space has none, which says kind by kind and
   folder by folder what the team lets its agents add, change or never touch, and why. It names no account.
 - **A scorecard, Decisions read again:** the file `.demiur/scorecards/decisions-read-again.yaml`, written where the space has

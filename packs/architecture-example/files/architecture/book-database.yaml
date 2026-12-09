@@ -4,4 +4,8 @@ type: container
 status: live
 technology: PostgreSQL, two nodes
 owner: ../teams/catalogue.yaml
+environments:
+  - ../environments/development.yaml
+  - ../environments/test.yaml
+  - ../environments/production.yaml
 description: Where the catalogue keeps its books. Made up for the example.

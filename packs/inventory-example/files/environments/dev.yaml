@@ -1,0 +1,11 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Development
+rank: d
+purpose: Where a developer of the online or the warehouse team tries a change on their own machine, before it is merged.
+tests: Unit tests
+data: Made up, twenty bicycles and their parts.
+users:
+  - The developers of Online and Warehouse
+updated: each change
+owner: ../teams/online.yaml
+notes: Nothing of the organisation's own runs there, so no application names it. Made up for the example.
