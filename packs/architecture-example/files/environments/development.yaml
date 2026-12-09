@@ -1,0 +1,11 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: Development
+rank: c
+purpose: Where a developer tries a change on their own machine before it is merged.
+tests: Unit tests
+data: Made up, a hundred books written for the tests.
+users:
+  - The developers of each team
+updated: each change
+owner: ../teams/platform.yaml
+notes: Made up for the example.

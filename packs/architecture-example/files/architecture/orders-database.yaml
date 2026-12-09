@@ -4,4 +4,8 @@ type: container
 status: live
 technology: PostgreSQL
 owner: ../teams/checkout.yaml
+environments:
+  - ../environments/development.yaml
+  - ../environments/test.yaml
+  - ../environments/production.yaml
 description: Where the basket keeps orders. Made up for the example.

@@ -1,8 +1,8 @@
 title: Inventory, a made-up example
 description: >-
   A made-up maker of bicycles drawn with the inventory pack, for a demonstration or to see the pack filled before a team writes
-  its own: nine applications in each status, what each depends on, seven servers, two clusters, one domain, four certificates, one
-  of them retiring, five suppliers and five teams, one of which has ended. No such organisation, system or team exists. It needs
-  the inventory pack, and comes with it.
+  its own: nine applications in each status, what each depends on, where each is deployed, its code and its links, four
+  environments, seven servers, two clusters, one domain, four certificates, one of them retiring, five suppliers and five teams,
+  one of which has ended. No such organisation, system or team exists. It needs the inventory pack, and comes with it.
 needs: [inventory]
-kinds: [application, server, cluster, domain, certificate, supplier, team]
+kinds: [application, environment, server, cluster, domain, certificate, supplier, team]

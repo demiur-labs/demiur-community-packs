@@ -1,8 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Component
 description: >-
-  A part of the system, as an application, a service, a store or a system outside, with what it uses, the APIs it offers and
-  whether it is there today or aimed at. Drawn as a graph.
+  A part of the system, as an application, a service, a store or a system outside, with what it uses, the APIs it offers, the
+  environments it runs in and whether it is there today or aimed at. Drawn as a graph.
 x-studio:
   plural: Components
   icon: server
@@ -62,6 +62,13 @@ properties:
     items:
       type: string
       x-link: api
+  environments:
+    type: array
+    title: Runs in
+    description: The environments it runs in. Each environment's page lists the components that name it.
+    items:
+      type: string
+      x-kind: environment
   description:
     type: string
     title: Description

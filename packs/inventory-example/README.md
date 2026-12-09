@@ -17,9 +17,15 @@ a team keeps: its records would sit among the team's own.
 - **The inventory pack,** which it needs, where the space does not hold it yet.
 - **Nine applications,** in each status: a web shop, the stock, card payments and email, live; accounting and an old intranet,
   retiring; a team wiki and a delivery tracker, planned; and an old web shop, retired. What depends on what draws all but the
-  retired one, with what each depends on and the servers and the clusters it runs on.
+  retired one, with what each depends on. On each one's page, its deployments: the web shop in qualification and production, the
+  stock in training as well, and the services bought, card payments, email and accounting, with an address and no server. The
+  applications the organisation builds name their components, each with its repository, and most give links: a runbook, a
+  dashboard for each environment, a contract.
+- **Four environments,** in their order: Development, where nothing of the organisation's own is deployed, Qualification,
+  Production and Training, which the warehouse keeps for its new people in the season.
 - **Seven servers:** a web server, a staging server and the two machines of a planned cluster at a hosting company, and two
-  database servers and the old intranet's machine in the organisation's own rooms.
+  database servers and the old intranet's machine in the organisation's own rooms. The staging server serves Qualification and
+  Training both, and names no environment: the board of servers by environment draws it under none.
 - **Two clusters:** apps, a Kubernetes cluster that is planned, where one server is in the control plane and among the worker
   nodes both, and where the team wiki and the delivery tracker are to run; and stock-db, a PostgreSQL primary and its replica,
   worker nodes alone, that holds the stock.
@@ -43,7 +49,8 @@ teams or suppliers.
 
 ## What it does not do
 
-- It holds no record of a real organisation, system or person. Its hosts are in `example.com`, which is kept for examples.
+- It holds no record of a real organisation, system or person. Its hosts and its links are in `example.com`, which is kept for
+  examples, and lead nowhere.
 - It holds no key, no password and nothing of a certificate itself, as the inventory pack never does.
 - It brings no kind, view, page or plugin of its own: they are the inventory pack's.
 - Its dates were chosen in November 2026. A day a certificate expires is then in the past for whoever reads it later.

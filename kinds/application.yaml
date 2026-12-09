@@ -2,8 +2,10 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Application
 description: >-
   Software the organisation runs or uses, its own or bought as a service: who owns it, how much it matters, where it is in its
-  life, what it needs to work, and the servers and the clusters it runs on. Use it for each piece of software a team answers for,
-  and a server for each machine it runs on.
+  life, what it needs to work, each environment it is deployed to with the servers and the clusters that host it there, the
+  components its code is made of, each with its repository, and links to what is written about it elsewhere. Use it for each
+  piece of software a team answers for, a server for each machine it runs on, and an environment for each place it is deployed
+  to.
 x-studio:
   plural: Applications
   icon: box
@@ -19,7 +21,7 @@ x-studio:
       when: { status: [retiring] }
   views:
     - { type: board, group: status, since: true, card: [owner, tier] }
-    - { type: graph, edges: [depends_on, runs_on, clusters] }
+    - { type: graph, edges: [depends_on] }
     - type: table
 type: object
 required: [name, owner, status]
@@ -68,31 +70,100 @@ properties:
     items:
       type: string
       x-kind: application
-  runs_on:
+  deployments:
     type: array
-    title: Runs on
+    title: Deployments
     description: >-
-      The servers it runs on, where the space keeps them. One that runs on a cluster names the cluster, under Runs on clusters,
-      and not its servers. Software bought as a service names none.
+      A row for each environment it is deployed to, with the servers or the clusters that host it there and its address. One on a
+      cluster names the cluster, not its servers; one bought as a service, no server.
     items:
-      type: string
-      x-kind: server
-  clusters:
+      type: object
+      required: [environment]
+      properties:
+        environment:
+          type: string
+          title: Environment
+          x-kind: environment
+        servers:
+          type: array
+          title: Servers
+          description: The servers that host it there.
+          items:
+            type: string
+            x-kind: server
+        clusters:
+          type: array
+          title: Clusters
+          description: The clusters that run it there, or hold its data or its messages.
+          items:
+            type: string
+            x-kind: cluster
+        address:
+          type: string
+          format: uri
+          title: Address
+          description: Where people reach it there. Empty for a batch, which nobody reaches.
+  components:
     type: array
-    title: Runs on clusters
+    title: Components
     description: >-
-      The clusters it runs on, where the space keeps them: a Kubernetes cluster that runs it, or a database or a Kafka cluster
-      that holds its data or its messages. It may run on servers as well, named under Runs on.
+      The parts its code is made of, as a web front, an API or a batch, each with its repository. Empty for software the
+      organisation does not build.
     items:
-      type: string
-      x-kind: cluster
+      type: object
+      required: [name]
+      properties:
+        name:
+          type: string
+          title: Name
+        repository:
+          type: string
+          format: uri
+          title: Repository
+          description: The address where its code is kept.
+        technology:
+          type: string
+          title: Technology
+          description: What it is written in or built with, in a few words.
+  links:
+    type: array
+    title: Links
+    description: >-
+      What is written about it elsewhere, each under a label of one list, so that every application's links read alike. Where two
+      take one label, their titles say which is which.
+    items:
+      type: object
+      required: [label, address]
+      properties:
+        label:
+          type: string
+          title: Label
+          oneOf:
+            - { const: architecture-blueprint, title: Architecture blueprint }
+            - { const: api-description, title: API description }
+            - { const: runbook, title: Runbook }
+            - { const: recovery-plan, title: Recovery plan }
+            - { const: dashboard, title: Dashboard }
+            - { const: logs, title: Logs }
+            - { const: status-page, title: Status page }
+            - { const: issue-tracker, title: Issue tracker }
+            - { const: support-queue, title: Support queue }
+            - { const: build-pipeline, title: Build pipeline }
+            - { const: user-guide, title: User guide }
+            - { const: security-review, title: Security review }
+            - { const: data-protection-record, title: Data protection record }
+            - { const: contract, title: Contract }
+            - { const: other, title: Other }
+        title:
+          type: string
+          title: Title
+          description: What it is, where its label is not enough, as the environment a dashboard watches.
+        address:
+          type: string
+          format: uri
+          title: Address
   retires_on:
     type: string
     format: date
     title: Retires on
     description: The day it is to stop, once that is decided.
-  repository:
-    type: string
-    format: uri
-    title: Repository
-    description: The address where its code is kept. Empty for software the organisation does not build.

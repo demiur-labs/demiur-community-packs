@@ -18,6 +18,8 @@ space a team keeps: its records would sit among the team's own.
 - **Eleven components:** a web shop and a mobile app in beta, a catalogue with its book database and its database search, a
   basket and its orders database, card payments and a sign-in outside, all live; the web shop's old password sign-in, retiring;
   and a search index, planned. Today and Target draw each.
+- **Three environments,** Development, Test and Production, in that order, each with what is tested there and with which data.
+  The components the bookshop runs name those they run in.
 - **Four teams,** Storefront, Catalogue, Checkout and Platform, that own the components, the design documents and the decisions.
 - **Four quality scenarios,** one each for availability, performance, security and usability, each with its measure and where it
   is read.
@@ -25,11 +27,10 @@ space a team keeps: its records would sit among the team's own.
   accepted.
 - **Three decisions:** two accepted and one proposed.
 
-Each record says that it is made up: a YAML record on its first line, a page under its title. The pages and the three environments
-of the architecture pack stay as that pack writes them. The space's library gives this example no part of its own beside the
-architecture pack: its file, `.demiur/packs/architecture-example.yaml`, says `shows: architecture`. Where that file lacks the
-line, as one an older Studio wrote, the library lists the kinds the example fills a second time, under its own title: add the
-line.
+Each record says that it is made up: a YAML record on its first line, a page under its title. The pages of the architecture pack
+stay as that pack writes them. The space's library gives this example no part of its own beside the architecture pack: its file,
+`.demiur/packs/architecture-example.yaml`, says `shows: architecture`. Where that file lacks the line, as one an older Studio
+wrote, the library lists the kinds the example fills a second time, under its own title: add the line.
 
 ## What it lacks
 

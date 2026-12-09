@@ -10,9 +10,9 @@ works, and delete it once it has served.
       where the space holds them.
 - [ ] Give each component a status: live where it is there today, planned where it is aimed at. The views Today and Target draw
       each.
-- [ ] Rename the three environments, [Development](../architecture/environments/development.yaml),
-      [Test](../architecture/environments/test.yaml) and [Production](../architecture/environments/production.yaml), to those the
-      team has, and say what is tested in each and with which data.
+- [ ] Record the environments the team has, as Development, Test and Production, each with its place in the order a change goes
+      through them, and say what is tested in each and with which data. Name under Runs in the environments each component runs
+      in.
 - [ ] Write one quality scenario for what worries the team most, with a number someone can read.
 - [ ] Fill in the table of [How a design is reviewed](../architecture/how-a-design-is-reviewed.md): who reviews what, and how long
       they have.

@@ -8,4 +8,8 @@ uses:
   - catalogue.yaml
   - basket.yaml
   - sign-in.yaml
+environments:
+  - ../environments/development.yaml
+  - ../environments/test.yaml
+  - ../environments/production.yaml
 description: The pages where a person finds a book, fills a basket and pays. Made up for the example.

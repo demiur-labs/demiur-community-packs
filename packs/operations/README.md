@@ -21,9 +21,10 @@ as every other of its kind, so that a reader who did not write it finds what the
   starts at the first of its statuses: an incident as open, a post-mortem, a runbook and a continuity plan as a draft, an
   exercise and a change as planned, an action as open. Its other fields start empty: a new incident is in the column with no
   severity until someone gives it one, and a new action in the column with no team.
-- **Kinds it shares:** the Application an incident stops or a runbook acts on, with the kinds an application names: the Server
-  and the Cluster it runs on, with the Location of a server, and the Supplier it is bought from, with the Person to call there;
-  and the Team that owns each record. A space that has the inventory has them already.
+- **Kinds it shares:** the Application an incident stops or a runbook acts on, with the kinds an application names: the
+  Environment it is deployed to, the Server and the Cluster that host it there, with the Location of a server, and the Supplier
+  it is bought from, with the Person to call there; and the Team that owns each record. A space that has the inventory has them
+  already.
 - **A scorecard, Changes approved:** the file `.demiur/scorecards/changes-approved.yaml`, written where the space has none, which
   asks each change of high risk that is approved, done or rolled back to name the team that approved it, and the day. It names no
   team that keeps it: the team adds its own.

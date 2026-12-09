@@ -14,7 +14,8 @@ teams that hold its levels; and whoever asks what was promised to whom: a manage
 - **Kinds of its own:** Offering, one service as a page of three parts, drawn on a timeline of its reviews; Service level, one
   level of one service, drawn as a board by service; Service agreement, who holds a level, drawn as a board by status.
 - **Kinds it shares:** the Team that owns a service or holds a level, and the Application that delivers a service, which brings
-  the Server and the Cluster it runs on and its Supplier, with the Person to call there and the Location of a server.
+  the Environment it is deployed to, the Server and the Cluster that host it there and its Supplier, with the Person to call
+  there and the Location of a server.
 - **Views:** on the space's home, the catalogue, a map of the levels with the services across and the tiers down, and the services
   by status; only as tabs of the Service agreements page, who holds which level, and the agreements to review, on a timeline.
 - **Pages:** What each tier promises, to fill in, and How a service is offered, changed and withdrawn, a checklist to follow or to
@@ -102,7 +103,7 @@ private person.
   never mistaken for a kind that keeps the software a team deploys, which another pack may bring.
 - **Inventory:** an offering names the applications that deliver it, as records of the shared kind Application. With the
   inventory pack, the skill What a level rests on reads where each of those applications is in its life, and when the support
-  of the servers it runs on ends, those of its clusters included.
+  of the servers it is deployed to ends, those of its clusters included.
 - **Contracts:** an agreement signed with an organisation outside is a contract too. The agreement says which level it holds;
   the contract, where the space holds that pack, says what was signed.
 

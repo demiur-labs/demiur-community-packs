@@ -5,3 +5,11 @@ status: live
 tier: standard
 owner: ../../teams/it-desk.yaml
 supplier: ../../suppliers/mail-provider.yaml
+deployments:
+  - environment: ../../environments/prod.yaml
+    address: https://mail.example.com
+links:
+  - label: user-guide
+    address: https://docs.example.com/email/getting-started
+  - label: status-page
+    address: https://status.mail.example.com

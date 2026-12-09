@@ -8,12 +8,15 @@ retired.
 ## What is kept
 
 - _The applications that count: the organisation's own, those it buys as a service, those one team alone uses._
+- _The environments the organisation keeps, and what each is for: which are kept for good, which for a time, as a training._
 - _The servers that are recorded, the clusters they make up, and the servers left to the tool that starts them._
+- _The links each application gives, and the labels the organisation adds to the list, as one for its own tool._
 - _The domains the organisation holds, and the certificates it records._
 
 ## What is left to other tools
 
 - _What comes and goes by itself, as a container, or a machine a service starts and stops: which tool knows it, and who to ask._
+- _The version of each application that runs in each environment: which tool deploys it, and where it says so._
 - _The certificates a tool renews by itself: which tool, and where it says what it renewed._
 
 ## What is never written here

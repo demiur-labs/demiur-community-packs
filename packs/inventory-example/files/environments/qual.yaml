@@ -1,0 +1,12 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Qualification
+rank: k
+purpose: Where a change is tried with the applications it works with, before it goes to production.
+tests: End to end, and a person's check of the shop's pages before each release.
+data: Copied from production each month, with the names and the addresses of customers masked.
+users:
+  - The developers of Online and Warehouse
+  - Whoever checks a release
+updated: each day
+owner: ../teams/online.yaml
+notes: Made up for the example.

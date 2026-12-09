@@ -1,0 +1,12 @@
+# Made up for the inventory-example pack: no such organisation, system or team exists.
+name: Production
+rank: p
+purpose: Where customers choose a bicycle and pay for it, and the warehouse sends it.
+tests: None, beyond a check of the shop's pages after each release.
+data: Real.
+users:
+  - Customers
+  - Every team
+updated: each release
+owner: ../teams/it-desk.yaml
+notes: Made up for the example.

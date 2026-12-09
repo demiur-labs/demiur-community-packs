@@ -56,11 +56,9 @@ properties:
     type: string
     title: Environment
     description: >-
-      What it serves, as a server says it: production, staging or development. Empty where it serves more than one.
-    oneOf:
-      - { const: production, title: Production }
-      - { const: staging, title: Staging }
-      - { const: development, title: Development }
+      The environment it serves, chosen among the space's, as a server says it. Empty where it serves more than one: the
+      deployments of each application it runs say in which.
+    x-kind: environment
   owner:
     type: string
     title: Owner

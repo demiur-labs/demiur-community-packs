@@ -1,0 +1,12 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: Test
+rank: k
+purpose: Where each change merged is tried with the others, before a release.
+tests: End to end, and load before each release
+data: Copied from production each week, with the names and the addresses of readers masked.
+users:
+  - The developers of each team
+  - Whoever reviews a release
+updated: each change
+owner: ../teams/platform.yaml
+notes: Made up for the example.

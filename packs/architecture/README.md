@@ -10,16 +10,15 @@ A team that builds or integrates a system, and whoever reviews what a change to 
 
 ## What it adds
 
-- **Kinds of its own:** Component, with the team that owns it, drawn as a graph and as a board by status; Environment, drawn as
-  cards and as a board by how often it is updated, in the order a change goes through them; and Quality scenario, drawn as a
-  board by quality.
-- **Kinds it shares:** Design document, a page drawn as a board by status, and Decision, with the Team that owns each record.
-  A design document added by its name starts as a draft; a decision, as proposed.
+- **Kinds of its own:** Component, with the team that owns it and the environments it runs in, drawn as a graph and as a board
+  by status; and Quality scenario, drawn as a board by quality.
+- **Kinds it shares:** Environment, drawn as cards and as a board by how often it is updated, in the order a change goes through
+  them; Design document, a page drawn as a board by status; and Decision, with the Team that owns each record. A design document
+  added by its name starts as a draft; a decision, as proposed.
 - **Views:** on the space's home, the graph of components, and the design documents still to decide on, on a timeline of the
   days to decide by; only as tabs of their kinds' pages, the board of quality scenarios, and the graph of components as it is
   Today, those live or retiring, and as it is aimed at, the Target, those live or planned.
-- **Records to rename:** a first design document, with the seven parts every design document has; and three environments,
-  Development, Test and Production, in that order.
+- **A record to rename:** a first design document, with the seven parts every design document has.
 - **Pages:** Context and scope, Constraints, How a decision is taken, How a design is reviewed, and How the code is built and
   tested, each to fill in or to change.
 - **A page to start with:** Start with the architecture, at `start-here/architecture.md`: the steps of What to do first, below, as
@@ -63,7 +62,8 @@ The design documents to decide on, on a timeline of the days to decide by. One w
 2. Record three components, the team that owns each and what each uses. Link the APIs each offers to their descriptions, where
    the space holds them.
 3. Give each component a status: live where it is there today, planned where it is aimed at. Today and Target draw each.
-4. Rename the three environments to those the team has, and say what is tested in each and with which data.
+4. Record the environments the team has, in the order a change goes through them, and say what is tested in each and with
+   which data. Name under Runs in the environments each component runs in.
 5. Write one quality scenario for what worries the team most, with a number someone can read.
 6. Fill in the table of How a design is reviewed: who reviews what, and how long they have.
 
@@ -80,7 +80,9 @@ its hint is not written.
 
 - **Inventory:** a component says how a system is made; an application of the inventory says what the organisation runs, who
   owns it and what stops with it. One thing may be both, kept in each pack's terms: neither names a kind of the other, so that
-  each pack comes alone. Link a component's description to the application's record where it helps.
+  each pack comes alone. Link a component's description to the application's record where it helps. Both name the same
+  environments, in `environments/`: a space that holds both keeps one list, where a component names those it runs in and an
+  application those it is deployed to.
 - **Interfaces:** who produces and uses an API is the interfaces pack's. Both packs link the same descriptions.
 - **Scoping:** it needs this pack. Its workshop on the architecture leaves components with a status, the environments, and the
   page on how the code is built and tested.

@@ -2,7 +2,7 @@
 name: intranet-01
 status: retiring
 hostname: intranet-01.example.com
-environment: production
+environment: ../../environments/prod.yaml
 cores: 2
 memory_gb: 8
 virtual: false

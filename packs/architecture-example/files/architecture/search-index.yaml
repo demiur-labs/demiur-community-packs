@@ -4,6 +4,8 @@ type: container
 status: planned
 technology: A search engine
 owner: ../teams/catalogue.yaml
+environments:
+  - ../environments/development.yaml
 description: >-
   A store kept for search alone, which the catalogue writes each change of a book to. Aimed at, not there yet. Made up for the
   example.

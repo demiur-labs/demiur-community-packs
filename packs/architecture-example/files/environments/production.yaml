@@ -1,0 +1,11 @@
+# Made up for the architecture-example pack: no such organisation, system or team exists.
+name: Production
+rank: t
+purpose: Where readers find a book, fill a basket and pay.
+tests: None, beyond a check of the pages after each release.
+data: Real.
+users:
+  - Readers
+updated: each release
+owner: ../teams/platform.yaml
+notes: Made up for the example.

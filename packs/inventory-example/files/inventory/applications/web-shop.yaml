@@ -7,5 +7,32 @@ owner: ../../teams/online.yaml
 depends_on:
   - stock.yaml
   - card-payments.yaml
-runs_on:
-  - ../servers/web-01.yaml
+deployments:
+  - environment: ../../environments/qual.yaml
+    servers:
+      - ../servers/staging-01.yaml
+    address: https://shop.qual.example.com
+  - environment: ../../environments/prod.yaml
+    servers:
+      - ../servers/web-01.yaml
+    address: https://shop.example.com
+components:
+  - name: Shop pages
+    repository: https://git.example.com/bicycles/shop-pages
+    technology: TypeScript
+  - name: Shop API
+    repository: https://git.example.com/bicycles/shop-api
+    technology: Java
+links:
+  - label: architecture-blueprint
+    address: https://docs.example.com/web-shop/architecture
+  - label: runbook
+    address: https://docs.example.com/web-shop/runbook
+  - label: dashboard
+    title: Production
+    address: https://dashboards.example.com/web-shop-production
+  - label: dashboard
+    title: Qualification
+    address: https://dashboards.example.com/web-shop-qualification
+  - label: issue-tracker
+    address: https://issues.example.com/shop

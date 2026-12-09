@@ -2,7 +2,7 @@
 name: stock-db
 type: postgresql
 status: live
-environment: production
+environment: ../../environments/prod.yaml
 owner: ../../teams/it-desk.yaml
 workers:
   - ../servers/db-01.yaml

@@ -2,7 +2,7 @@
 name: k8s-02
 status: planned
 hostname: k8s-02.example.com
-environment: production
+environment: ../../environments/prod.yaml
 cores: 8
 memory_gb: 32
 virtual: true

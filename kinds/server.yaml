@@ -21,7 +21,7 @@ x-studio:
     - { type: board, group: environment, sum: cores, card: [owner, cores] }
     - { type: timeline, start: commissioned, end: support_ends, card: [owner, environment] }
 type: object
-required: [name, status, environment]
+required: [name, status]
 properties:
   name:
     type: string
@@ -45,12 +45,9 @@ properties:
     type: string
     title: Environment
     description: >-
-      What it serves. Production for the people who use the organisation's systems, staging for trying a change before it reaches
-      them, development for building it.
-    oneOf:
-      - { const: production, title: Production }
-      - { const: staging, title: Staging }
-      - { const: development, title: Development }
+      The environment it serves, chosen among the space's, as production for the people who use the organisation's systems. Empty
+      where it serves more than one: the deployments of each application it hosts say in which.
+    x-kind: environment
   cores:
     type: integer
     title: Cores

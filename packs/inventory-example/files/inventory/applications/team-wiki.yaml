@@ -6,5 +6,11 @@ tier: internal
 owner: ../../teams/it-desk.yaml
 depends_on:
   - email.yaml
-clusters:
-  - ../clusters/apps.yaml
+deployments:
+  - environment: ../../environments/prod.yaml
+    clusters:
+      - ../clusters/apps.yaml
+    address: https://wiki.example.com
+links:
+  - label: user-guide
+    address: https://docs.example.com/team-wiki/how-to-write-a-page

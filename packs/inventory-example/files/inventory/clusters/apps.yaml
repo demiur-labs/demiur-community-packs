@@ -2,7 +2,7 @@
 name: apps
 type: kubernetes
 status: planned
-environment: production
+environment: ../../environments/prod.yaml
 owner: ../../teams/it-desk.yaml
 control_plane:
   - ../servers/k8s-01.yaml
