@@ -42,10 +42,12 @@ product, architecture, operations and governance, then by id.
 
 ```text
 kinds/<id>.yaml      # a kind, which several packs may share
+kinds/<id>.md        # its template, for a kind of pages: the page each of its documents starts as
 packs/<id>/
   pack.yaml          # its title, its area, its description, its kinds in the order the library shows them, the packs it needs
   README.md          # who it is for, what to do first, what it does not do: it stays here
   kinds/*.yaml       # kinds of its own, which come with it alone
+  kinds/*.md         # their templates
   views/*.yaml       # saved views, each copied to the space's .demiur/views/
   scorecards/*.yaml  # what a team asks of the records of its kinds, each copied to the space's .demiur/scorecards/
   files/**           # what it starts a space with, at the same paths in the space: records, and pages of Markdown
@@ -135,8 +137,7 @@ x-studio:
     - { type: board, group: environment, card: [owner] }
   # rank: place               # a field of one line of text that orders its records, as cards moved by hand
   # page: true                # its records are pages of Markdown, their fields the page's properties
-  # parts:                    # for a kind of pages: the headings a page added by its name starts with
-  #   - { title: When to use it, hint: The sign that says this is the one to follow. }
+  # template: ../../templates/server.md  # for a kind of pages: server.md beside this file, the page a new one starts as
   # file: spec.md             # its records are folders directly in its folder, each holding a file of this name
 type: object
 required: [name]
@@ -154,10 +155,20 @@ or a graph, each named by the fields it is drawn by. A board that says `since: t
 its column, and each column its oldest card, from its record's history: the library's boards by status say it. A field may also
 link a file of the space, or a place in one such as an operation of an API, with `x-link`.
 
-A kind of pages may list its parts, at most twelve, in order: a title each, of at most 80 characters, and a hint, one line of at
-most 240 that says what the part holds. A page added by its name starts with them below its properties, each title a heading and
-each hint a line in italics, for a person to replace. A page already written keeps its parts as they are. Give a kind of pages its
-parts where every page of it has the same headings, and a first page that shows them.
+A kind of pages may have a template: the page each of its documents starts as, `<id>.md` beside the kind's file, which the kind
+names under `x-studio` as `template: ../../templates/<id>.md`, the place adding the kind writes it in a space. It reads on GitHub
+as a document of its kind will, and Obsidian's Templates plugin can take it as it is.
+
+- Its properties are the kind's fields, in their order, after `kind:` and the kind's id. The field that names a document holds
+  `'{{title}}'`, a required status its first choice, where a page added by its name starts, a list `[]`, and every other field
+  nothing, for a person to fill.
+- Its headings of level 2 are the kind's parts, twelve at most, in order, each of at most 80 characters. Under each, a `> [!TIP]`
+  callout says what the part holds, for a person to replace: GitHub and Obsidian both draw it.
+- Its only variables are Obsidian's `{{title}}`, `{{date}}` and `{{time}}`, a date or a time always with a format of numbers, as
+  `{{date:YYYY-MM-DD}}`. Nothing in it is run.
+
+A page already written keeps its parts as they are. Give a kind of pages a template where every page of it has the same headings,
+and a first page that shows them. A kind that has a template lists no `parts:`: its parts are its template's headings.
 
 A kind may say `file:`, one name of a file, as `spec.md`: its records are then the folders directly in its folder that hold a file
 of that name, and that file is each one's record, as a coding agent's tool keeps a spec. The rest of each folder goes with its
@@ -187,8 +198,8 @@ any pack may name it. A kind of a pack's own folder comes with that pack alone: 
 Anyone may propose one, by hand or through a coding agent. [`CONTRIBUTING.md`](CONTRIBUTING.md) says how, and
 [`AGENTS.md`](AGENTS.md) says it to an agent. In short:
 
-1. For a kind, add one file to `kinds/`, named after it in lowercase letters, digits and hyphens. Give it a `title`, a
-   `description` that says when to use it, and a title for each field.
+1. For a kind, add one file to `kinds/`, named after it in lowercase letters, digits and hyphens, and, for a kind of pages, its
+   template beside it. Give it a `title`, a `description` that says when to use it, and a title for each field.
 2. For a pack, add a folder to `packs/` with its `pack.yaml`, its `README.md`, the kinds that are its own, its views, and what it
    starts a space with: each file under `files/` is a record of one of the pack's kinds, which reads with no problem, or a page
    of Markdown. A pack names, or leans on, every kind it holds.

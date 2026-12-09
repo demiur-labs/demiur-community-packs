@@ -17,8 +17,14 @@ Add one file to `kinds/`, named after the kind in lowercase letters, digits and 
 Give it a `title`, a `description` that says when to use it, and a `title` for each field. Its id must be new to the whole
 library, the kinds of `packs/*/kinds/` included.
 
+A kind of pages whose documents all have the same headings has a template beside it, `kinds/<id>.md` for `kinds/<id>.yaml`,
+which it names as `template: ../../templates/<id>.md` under `x-studio`: the page each of its documents starts as, its fields as
+properties and its parts as headings of level 2, each with a `> [!TIP]` that says what the part holds.
+[What a kind file holds](README.md#what-a-kind-file-holds) says what it holds, and
+[`kinds/design-document.md`](kinds/design-document.md) is one to follow.
+
 A kind of `kinds/` may be added to a space alone, and any pack may name it. A kind that one pack alone needs goes in that pack's
-own `kinds/` folder instead.
+own `kinds/` folder instead, with its template.
 
 ## Naming a kind's fields
 

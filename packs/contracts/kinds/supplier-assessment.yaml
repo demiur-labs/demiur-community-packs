@@ -12,15 +12,7 @@ x-studio:
   title: title
   columns: [supplier, criticality, status, outcome, next_assessment, owner]
   page: true
-  parts:
-    - title: What it does for us
-      hint: What the supplier does or holds for the organisation, and what would stop if it stopped.
-    - title: What it was asked, and what it showed
-      hint: The questions put to it, and the answers, documents or visits it gave, each with its date.
-    - title: What it lacks
-      hint: What falls short of what the organisation asks of a supplier on which this much rides, in the team's own words.
-    - title: What we ask of it
-      hint: The conditions on which the organisation buys from it, by when each is to be met, and how the team checks.
+  template: ../../templates/supplier-assessment.md
   ready:
     - filled: supplier
     - filled: owner

@@ -11,13 +11,7 @@ x-studio:
   rank: rank
   columns: [status, held_on, leader, about]
   page: true
-  parts:
-    - title: Who took part
-      hint: Each person there, by role, and anyone invited who could not come.
-    - title: What was decided
-      hint: Each thing the workshop settled, and the record it is written in, as a draft its people propose.
-    - title: What is still open
-      hint: What the workshop did not settle, and the workshop or the person who takes it up.
+  template: ../../templates/workshop.md
   ready:
     - filled: held_on
     - filled: leader

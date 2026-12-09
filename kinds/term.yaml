@@ -12,13 +12,7 @@ x-studio:
   title: title
   columns: [status, owner, also_called]
   page: true
-  parts:
-    - title: What it means
-      hint: The meaning the organisation gives it, in a sentence or two.
-    - title: What it does not mean
-      hint: The meanings it is mistaken for here, and the term to use for each.
-    - title: An example
-      hint: One sentence that uses it as the organisation means it.
+  template: ../../templates/term.md
   ready:
     - filled: owner
     - written: What it means

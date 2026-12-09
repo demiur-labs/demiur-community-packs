@@ -10,17 +10,7 @@ x-studio:
   title: title
   columns: [owner, status, next_review]
   page: true
-  parts:
-    - title: Why it exists
-      hint: What goes wrong without it, in a sentence or two.
-    - title: Who it applies to
-      hint: Who must follow it, and who it does not concern.
-    - title: The rule
-      hint: What people do, and what they do not, each in one sentence someone could check.
-    - title: When it cannot be followed
-      hint: What to do then, and how an exception is asked for.
-    - title: Who to ask
-      hint: The team that answers for it, and how to reach it.
+  template: ../../templates/policy.md
   ready:
     - filled: owner
     - filled: applies_to

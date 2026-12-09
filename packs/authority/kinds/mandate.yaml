@@ -12,23 +12,7 @@ x-studio:
   title: title
   columns: [group, answers_to, status, next_review]
   page: true
-  parts:
-    - title: What it may decide
-      hint: >-
-        Each matter it decides, and up to how much; each it only proposes to the group it answers to. What it gives on to a team
-        is a delegation of the space.
-    - title: Who sits on it
-      hint: Each member by role, never by name; who chairs it, who keeps its minutes, and who may take part without a vote.
-    - title: How often it meets
-      hint: How often it meets, and who may call a meeting between.
-    - title: Quorum
-      hint: How many members, or which roles, must take part for it to decide. Its meetings are read against this.
-    - title: How it decides
-      hint: >-
-        By agreement or by a vote; the majority a vote needs; who has the last word on a tie; whether it may decide in writing
-        between meetings; what a member with an interest in the matter does.
-    - title: Whom it answers to
-      hint: The group named under Answers to, what this one reports to it and how often. Empty for the group at the top.
+  template: ../../templates/mandate.md
   ready:
     - filled: group
     - filled: owner
