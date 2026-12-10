@@ -14,8 +14,8 @@ what a proposal is read against. An agent reads [`AGENTS.md`](AGENTS.md) too.
 ## Proposing a kind
 
 Add one file to `kinds/`, named after the kind in lowercase letters, digits and hyphens: `kinds/server.yaml` is the kind `server`.
-Give it a `title`, a `description` that says when to use it, and a `title` for each field. Its id must be new to the whole
-library, the kinds of `packs/*/kinds/` included.
+Give it a `title`, a `description` that says when to use it, and a `title` for each field, and the same
+[in French](#in-french). Its id must be new to the whole library, the kinds of `packs/*/kinds/` included.
 
 A kind of pages whose documents all have the same headings has a template beside it, `kinds/<id>.md` for `kinds/<id>.yaml`,
 which it names as `template: ../../templates/<id>.md` under `x-studio`: the page each of its documents starts as, its fields as
@@ -68,9 +68,10 @@ hand.
 
 Add a folder to `packs/`, named after the pack:
 
-- `pack.yaml`: its title; under `area:`, the area of work it is for, one of `product`, `architecture`, `operations` and
-  `governance`, which the Studio groups the library's packs by; its description; the kinds it adds in the order the library shows
-  them; and, under `needs:`, the packs it leans on. A pack with no area, or with another word, is shown under "More packs".
+- `pack.yaml`: its title and its description, each [in French](#in-french) too; under `area:`, the area of work it is for, one of
+  `product`, `architecture`, `operations` and `governance`, which the Studio groups the library's packs by; the kinds it adds in
+  the order the library shows them; and, under `needs:`, the packs it leans on. A pack with no area, or with another word, is
+  shown under "More packs".
 - `README.md`: who it is for, what to do first, and what it does not do. It stays here: it is not copied to a space.
 - `kinds/`: the kinds that are its own.
 - `views/`: the views it saves, each copied to the space's `.demiur/views/`. A view that says `home: true` is on the space's home,
@@ -80,6 +81,7 @@ Add a folder to `packs/`, named after the pack:
   on that view rather than on one of the packs it needs. Put two of its views on the home at most: its main view, and the one
   ranked next. A space that holds several packs names every view on its home. Every view is also a tab of its kind's page, after
   the kind's own views and in the same order: a pack's other views are there, a click away, and not in the space's library.
+  Each gives its title [in French](#in-french) too.
 - `scorecards/`, four at most: what a team asks of the records of one kind, each copied to the space's `.demiur/scorecards/`
   where the space has no file there. A scorecard names a `title`, a `description`, a `kind` the pack adds or leans on, or that a
   pack it needs adds, a `filter` read as a view's, and `rules`, each one of a kind's readiness expectations with a `title`. It
@@ -139,6 +141,24 @@ wanted the same.
 - No word that sells or promises. Say what is filled, what is linked and what is missing.
 - Prose wrapped at 130 characters, YAML indented by two spaces. [`.editorconfig`](.editorconfig) sets both for most editors.
 - Example records are fictional, and say so. Hosts are in `example.com`.
+
+## In French
+
+The files are in English. What a person reads of a kind, a view or a pack is in French too, under `translations`, as
+[What a kind file holds](README.md#what-a-kind-file-holds) shows: the title, the plural and the description of a kind; the title
+and the description of each field, and the title of each choice; the title of each view; the title and the description of a pack.
+
+- Change both together: a pull request that changes a word in English changes it in French. If you write no French, leave the new
+  word out of `translations` and say so in the pull request: the Studio then shows the English one.
+- Give an idea the French word the library already gives it: `owner` is Responsable, `status` Statut, a record une fiche, a space
+  un espace, a runbook une procédure, a release une livraison, a story un récit, a design document un document de conception.
+- A choice agrees with its kind: une décision is Acceptée, un risque Accepté.
+- Plain words, short sentences and the present tense, as in English. Use the typographic apostrophe, `’`, and a space that does
+  not break before `:`, `;`, `?`, `!` and `»`, and after `«`.
+- A pack's description holds 600 characters at most in each language, and the Studio leaves out a longer one. French runs longer:
+  say less.
+- Name a pack by its French title, as its card does. Name a page of it by its own title, in English, between `«` and `»`: pages are
+  not translated.
 
 ## Before you open a pull request
 
