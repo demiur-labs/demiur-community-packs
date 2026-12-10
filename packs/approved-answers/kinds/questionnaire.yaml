@@ -26,12 +26,22 @@ x-studio:
     - { type: board, group: status, since: true, card: [requester, reply_by] }
     - { type: timeline, start: received_on, end: reply_by, card: [requester, owner] }
     - type: table
+  translations:
+    fr:
+      title: Questionnaire
+      plural: Questionnaires
+      description: >-
+        Une série de questions envoyée par quelqu’un de l’extérieur, à laquelle répondre pour une date : la revue de sécurité d’un
+        client, la liste d’un auditeur ou un appel d’offres. Qui a demandé, l’équipe qui répond, pour quand, les réponses
+        approuvées dont il a été rempli, et les questions qu’aucune réponse ne couvrait. Sa page garde ce qui a été demandé et ce
+        qui a été envoyé.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -43,28 +53,53 @@ properties:
       - { const: answering, title: Answering }
       - { const: sent, title: Sent }
       - { const: declined, title: Declined }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Reçu à son arrivée, en cours pendant que l’équipe le remplit, envoyé une fois parti, décliné si l’organisation a
+            choisi de ne pas y répondre.
+          choices: { received: Reçu, answering: En cours, sent: Envoyé, declined: Décliné }
   requester:
     type: string
     title: Asked by
     description: Who sent it, by the name the organisation knows them by, such as a customer, an auditor or a buyer.
+    x-studio:
+      translations:
+        fr:
+          title: Demandé par
+          description: Qui l’a envoyé, par le nom que l’organisation lui connaît, comme un client, un auditeur ou un acheteur.
   owner:
     type: string
     title: Owner
     description: The team that answers it, and sends it.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui y répond, et qui l’envoie.
   received_on:
     type: string
     format: date
     title: Received on
+    x-studio: { translations: { fr: { title: Reçu le } } }
   reply_by:
     type: string
     format: date
     title: Reply by
     description: The day by which they expect the answers.
+    x-studio:
+      translations:
+        fr:
+          title: Répondre avant le
+          description: Le jour pour lequel les réponses sont attendues.
   sent_on:
     type: string
     format: date
     title: Sent on
+    x-studio: { translations: { fr: { title: Envoyé le } } }
   answers_used:
     type: array
     title: Answers used
@@ -72,3 +107,8 @@ properties:
     items:
       type: string
       x-kind: answer
+    x-studio:
+      translations:
+        fr:
+          title: Réponses utilisées
+          description: Les réponses approuvées dont il a été rempli.

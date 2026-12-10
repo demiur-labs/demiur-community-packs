@@ -4,5 +4,14 @@ description: >-
   its own minutes: eleven meetings of its board, its finance committee and its solar roof group, approved, held, planned and one
   cancelled, with the decisions they took and the actions they asked of three teams. No such organisation, group or person
   exists. It needs the meetings pack, and comes with it.
+translations:
+  fr:
+    title: Réunions, un exemple inventé
+    description: >-
+      Une coopérative d’énergie inventée, dessinée avec le pack Réunions, pour une démonstration ou pour voir le pack rempli avant
+      qu’un groupe écrive ses comptes rendus : onze réunions de son conseil, de son comité des finances et de son groupe des toits
+      solaires, approuvées, tenues, prévues et une annulée, avec les décisions qu’ils ont prises et les actions qu’ils ont
+      demandées à trois équipes. Aucune organisation, aucun groupe, aucune personne de ce genre n’existe. Il a besoin du pack
+      Réunions, et vient avec lui.
 needs: [meetings]
 kinds: [meeting, decision, action, team]

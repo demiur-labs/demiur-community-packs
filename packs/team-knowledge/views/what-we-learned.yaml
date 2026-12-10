@@ -1,4 +1,5 @@
 title: What we learned
+translations: { fr: { title: Ce que nous avons appris } }
 kind: learning
 view: { type: timeline, start: learned_on, card: [owner, status] }
 filter: { status: [proposed, agreed] }

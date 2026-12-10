@@ -1,4 +1,5 @@
 title: When attestations expire
+translations: { fr: { title: Quand les attestations expirent } }
 kind: attestation
 view: { type: timeline, start: expires_on, card: [body, next_audit] }
 filter: { status: [held] }

@@ -18,6 +18,14 @@ x-studio:
   views:
     - { type: board, group: service, card: [tier, availability, price] }
     - type: table
+  translations:
+    fr:
+      title: Niveau de service
+      plural: Niveaux de service
+      description: >-
+        Un niveau d’une offre, comme un palier ou une formule : ce qu’il promet, sous la forme de cibles qu’une personne peut
+        comparer à ce qui s’est passé, ce qu’il coûte, et si l’on peut encore le choisir. Qui en bénéficie est dit par un accord
+        de service.
 type: object
 required: [name, service, status]
 properties:
@@ -25,13 +33,21 @@ properties:
     type: string
     title: Name
     description: The level as people ask for it, with its service's name, as "Managed database, premium".
+    x-studio:
+      translations:
+        fr:
+          title: Nom
+          description: >-
+            Le niveau comme les gens le demandent, avec le nom de son service, comme « Base de données gérée, premium ».
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   service:
     type: string
     title: Service
     x-kind: offering
+    x-studio: { translations: { fr: { title: Service } } }
   tier:
     type: string
     title: Tier
@@ -42,6 +58,14 @@ properties:
       - { const: basic, title: Basic }
       - { const: standard, title: Standard }
       - { const: premium, title: Premium }
+    x-studio:
+      translations:
+        fr:
+          title: Palier
+          description: >-
+            Où il se place parmi les paliers ou les formules de l’organisation. Renommez les choix dans le fichier de ce type avec
+            les mots de l’organisation, et dites ce que chacun veut dire sur la page des paliers.
+          choices: { basic: Essentiel, standard: Standard, premium: Premium }
   status:
     type: string
     title: Status
@@ -53,12 +77,27 @@ properties:
       - { const: offered, title: Offered }
       - { const: closed, title: Closed }
       - { const: withdrawn, title: Withdrawn }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévu jusqu’à ce qu’on puisse le choisir, proposé tant qu’on le peut, fermé une fois que ceux qui en bénéficient le
+            gardent mais que personne de nouveau ne peut le choisir, retiré une fois que plus personne n’en bénéficie.
+          choices: { planned: Prévu, offered: Proposé, closed: Fermé, withdrawn: Retiré }
   availability:
     type: number
     title: Availability (%)
     description: The share of the time it is promised to work, as 99.9, over the period the page of tiers names.
     minimum: 0
     maximum: 100
+    x-studio:
+      translations:
+        fr:
+          title: Disponibilité (%)
+          description: >-
+            La part du temps pendant laquelle il est promis qu’il marche, comme 99,9, sur la période que nomme la page des
+            paliers.
   support_hours:
     type: string
     title: Support hours
@@ -67,16 +106,35 @@ properties:
       - { const: business-hours, title: Business hours }
       - { const: extended-hours, title: Extended hours }
       - { const: at-any-hour, title: At any hour }
+    x-studio:
+      translations:
+        fr:
+          title: Heures de support
+          description: Quand quelqu’un répond. La page des paliers dit ce que chacune veut dire pour l’organisation.
+          choices: { business-hours: Heures ouvrées, extended-hours: Heures étendues, at-any-hour: À toute heure }
   first_response_hours:
     type: number
     title: First response (hours)
     description: How long, at most, before someone answers a request or a failure, in hours counted within the support hours.
     minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Première réponse (heures)
+          description: >-
+            Combien de temps, au plus, avant que quelqu’un réponde à une demande ou à une panne, en heures comptées dans les
+            heures de support.
   restore_hours:
     type: number
     title: Restore within (hours)
     description: How long, at most, before it works again after a failure, in hours counted within the support hours.
     minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Rétabli en (heures)
+          description: >-
+            Combien de temps, au plus, avant qu’il remarche après une panne, en heures comptées dans les heures de support.
   price:
     type: number
     title: Price
@@ -84,6 +142,13 @@ properties:
       What it costs for one period, as a number in the organisation's own currency or unit, as it is written: it knows no
       currency and no tax.
     minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Prix
+          description: >-
+            Ce qu’il coûte pour une période, comme un nombre dans la monnaie ou l’unité de l’organisation, tel qu’il est écrit :
+            il ne connaît ni monnaie ni taxe.
   price_period:
     type: string
     title: Per
@@ -91,9 +156,18 @@ properties:
       - { const: month, title: Month }
       - { const: year, title: Year }
       - { const: once, title: Once }
+    x-studio:
+      translations:
+        fr:
+          title: Par
+          choices: { month: Mois, year: An, once: Une fois }
   includes:
     type: string
     title: What it adds
     description: What it gives beyond the level below it, in a few lines.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Ce qu’il ajoute
+          description: Ce qu’il donne de plus que le niveau en dessous, en quelques lignes.

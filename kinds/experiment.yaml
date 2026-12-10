@@ -24,12 +24,22 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [owner, outcome] }
     - type: table
+  translations:
+    fr:
+      title: Expérimentation
+      plural: Expérimentations
+      description: >-
+        Le test d’une chose que l’équipe croit des gens qui utilisent le produit, fixé avant de commencer : ce qui est mesuré, le
+        résultat qui dirait que cette croyance est fausse, et ce que fait l’équipe selon le résultat. Sa page contient la
+        croyance, pourquoi l’équipe y tient et ce qui s’est passé. À utiliser avant de construire ce dont l’équipe n’est pas sûre
+        que cela en vaille la peine.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -41,30 +51,64 @@ properties:
       - { const: running, title: Running }
       - { const: done, title: Done }
       - { const: stopped, title: Stopped }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévue jusqu’à ce qu’elle commence, en cours pendant qu’elle recueille son résultat, terminée une fois le résultat lu,
+            arrêtée si elle finit avant son jour, et la page dit pourquoi.
+          choices: { planned: Prévue, running: En cours, done: Terminée, stopped: Arrêtée }
   owner:
     type: string
     title: Owner
     description: The team that runs it and reads its result.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui la mène et lit son résultat.
   measure:
     type: string
     title: Measure
     description: What is counted, where, across how many people or how many days.
+    x-studio:
+      translations:
+        fr:
+          title: Mesure
+          description: Ce qui est compté, où, sur combien de personnes ou combien de jours.
   wrong_if:
     type: string
     title: Wrong if
     description: >-
       The result that would say the belief is wrong, written before it starts and not changed while it runs.
+    x-studio:
+      translations:
+        fr:
+          title: Fausse si
+          description: >-
+            Le résultat qui dirait que la croyance est fausse, écrit avant de commencer et inchangé pendant qu’elle tourne.
   starts_on:
     type: string
     format: date
     title: Starts on
     description: The day it starts collecting.
+    x-studio:
+      translations:
+        fr:
+          title: Commence le
+          description: Le jour où elle commence à recueillir.
   ends_on:
     type: string
     format: date
     title: Ends on
     description: The day it stops collecting, set before it starts.
+    x-studio:
+      translations:
+        fr:
+          title: Finit le
+          description: Le jour où elle cesse de recueillir, fixé avant de commencer.
   outcome:
     type: string
     title: Outcome
@@ -74,6 +118,14 @@ properties:
       - { const: kept, title: Kept }
       - { const: wrong, title: Wrong }
       - { const: inconclusive, title: Inconclusive }
+    x-studio:
+      translations:
+        fr:
+          title: Issue
+          description: >-
+            Si le résultat a confirmé la croyance, l’a démentie, ou ne dit ni l’un ni l’autre. Vide tant qu’elle n’est pas
+            terminée.
+          choices: { kept: Confirmée, wrong: Démentie, inconclusive: Non concluante }
   features:
     type: array
     title: Features
@@ -81,6 +133,11 @@ properties:
     items:
       type: string
       x-kind: feature
+    x-studio:
+      translations:
+        fr:
+          title: Fonctionnalités
+          description: Les fonctionnalités qu’elle concerne, chacune une fonctionnalité de l’espace.
   decisions:
     type: array
     title: Decisions
@@ -88,3 +145,8 @@ properties:
     items:
       type: string
       x-kind: decision
+    x-studio:
+      translations:
+        fr:
+          title: Décisions
+          description: Ce que l’équipe a décidé d’après son résultat, chaque fois une décision de l’espace.

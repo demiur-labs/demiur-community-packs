@@ -1,4 +1,5 @@
 title: Who answers to whom
+translations: { fr: { title: Qui rend compte à qui } }
 kind: mandate
 view: { type: tree, parent: answers_to, card: [status, next_review] }
 home: true

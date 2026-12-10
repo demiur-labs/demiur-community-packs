@@ -1,4 +1,5 @@
 title: Who holds which level
+translations: { fr: { title: Qui bénéficie de quel niveau } }
 kind: service-agreement
 view: { type: board, group: level, card: [holder_team, holder, review_by] }
 filter: { status: [requested, active, ending] }

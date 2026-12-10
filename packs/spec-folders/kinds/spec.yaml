@@ -16,6 +16,15 @@ x-studio:
     - holds: tasks.md
   views:
     - { type: board, group: status, since: true, card: [owner] }
+  translations:
+    fr:
+      title: Spec
+      plural: Specs
+      description: >-
+        Un changement d’un produit, écrit avant d’être construit et gardé dans un dossier à lui directement dans specs : le
+        spec.md du dossier est la fiche, et le plan.md, le tasks.md et tout autre fichier écrit à côté l’accompagnent. À utiliser
+        si l’outil d’un agent de code garde chaque spec dans specs/<numéro>-<nom>/. Une spec est prête une fois que son dossier
+        contient son plan et ses tâches.
 type: object
 properties:
   status:
@@ -28,8 +37,21 @@ properties:
       - { const: draft, title: Draft }
       - { const: building, title: Building }
       - { const: shipped, title: Shipped }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Où en est la spec, pour une équipe qui l’écrit dans les propriétés en haut de spec.md. Un outil qui n’écrit pas de
+            propriétés le laisse vide, et la spec est dessinée sous « Sans valeur ».
+          choices: { draft: Brouillon, building: En construction, shipped: Livrée }
   owner:
     type: string
     title: Owner
     description: The team that answers for the spec.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond de la spec.

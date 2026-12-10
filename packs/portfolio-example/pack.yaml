@@ -4,5 +4,14 @@ description: >-
   records its own projects: ten projects proposed, approved, running, done, stopped or declined, the three objectives they serve
   with a key result each, the nine decisions on them, one still proposed, and the five teams that sponsor and run them. No such
   organisation, team or person exists. It needs the portfolio pack, and comes with it and the objectives pack.
+translations:
+  fr:
+    title: Portefeuille de projets, un exemple inventé
+    description: >-
+      Une compagnie de bus inventée, dessinée avec le pack Portefeuille de projets, pour une démonstration ou pour voir le pack
+      rempli avant de noter ses propres projets : dix projets proposés, approuvés, en cours, terminés, arrêtés ou refusés, les
+      trois objectifs qu’ils servent avec un résultat clé chacun, les neuf décisions prises à leur sujet, dont une encore
+      proposée, et les cinq équipes qui les parrainent et les mènent. Aucune organisation, équipe ou personne de ce genre
+      n’existe. Il a besoin du pack Portefeuille de projets, et vient avec lui et le pack Objectifs.
 needs: [portfolio]
 kinds: [project, decision, objective, key-result, team]

@@ -4,5 +4,13 @@ description: >-
   own: six incidents, four post-mortems, four runbooks, four exercises, five changes, three continuity plans and the actions they
   give, with four teams, six applications and two suppliers. No such organisation, system or team exists. It needs the operations
   pack, and comes with it.
+translations:
+  fr:
+    title: Exploitation, un exemple inventé
+    description: >-
+      Une épicerie en ligne inventée, dessinée avec le pack Exploitation, pour une démonstration ou pour voir le pack rempli avant
+      d’écrire le sien : six incidents, quatre post-mortems, quatre procédures, quatre exercices, cinq changements, trois plans de
+      continuité et les actions qui en sortent, avec quatre équipes, six applications et deux fournisseurs. Aucune organisation,
+      aucun système, aucune équipe de ce genre n’existe. Il a besoin du pack Exploitation, et vient avec lui.
 needs: [operations]
 kinds: [incident, postmortem, runbook, exercise, change, continuity-plan, action, application, supplier, team]

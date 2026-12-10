@@ -5,4 +5,13 @@ description: >-
   roadmap, iterations, the experiments that test what the team believes, the retrospectives that look back on its work, risks,
   decisions and questions. It starts with an empty vision, three activities, two releases, a first experiment and a first
   retrospective, for the team to rename.
+translations:
+  fr:
+    title: Produit
+    description: >-
+      Un produit gardé comme des fichiers : sa vision, les gens pour qui il est, une carte des récits avec ses activités et ses
+      fonctionnalités, des récits, des livraisons sur une feuille de route, des itérations, les expérimentations qui testent ce
+      que croit l’équipe, les rétrospectives qui regardent son travail, des risques, des décisions et des questions. Il commence
+      par une vision vide, trois activités, deux livraisons, une première expérimentation et une première rétrospective, que
+      l’équipe renomme.
 kinds: [vision, persona, activity, feature, story, release, iteration, experiment, retrospective, risk, decision, question]

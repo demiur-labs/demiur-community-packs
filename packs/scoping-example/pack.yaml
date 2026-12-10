@@ -5,5 +5,14 @@ description: >-
   four success criteria from its kick-off, five roles and the five people who hold them, four of them in one team, four rituals
   and a first way of working. No such organisation, product, team or person exists. It needs the scoping pack, and comes with it
   and the packs that pack needs.
+translations:
+  fr:
+    title: Cadrage, un exemple inventé
+    description: >-
+      Le cadrage inventé d’un nouveau produit d’une librairie en ligne, à peine commencé, dessiné avec le pack Cadrage, pour une
+      démonstration ou pour voir le pack rempli avant d’écrire le sien : trois ateliers publiés, tenus ou prévus avant les neuf,
+      une première vision et quatre critères de réussite, cinq rôles et les cinq personnes qui les tiennent, quatre rituels et une
+      première façon de travailler. Aucune organisation, équipe ou personne de ce genre n’existe. Il a besoin du pack Cadrage, et
+      vient avec lui et les packs dont celui-ci a besoin.
 needs: [scoping]
 kinds: [workshop, success-criterion, role, ritual, way-of-working, vision, person, team]

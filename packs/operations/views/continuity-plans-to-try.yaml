@@ -1,4 +1,5 @@
 title: Continuity plans to try
+translations: { fr: { title: Plans de continuité à essayer } }
 kind: continuity-plan
 view: { type: timeline, start: next_try, card: [owner, longest_wait] }
 filter: { status: [draft, in-force] }

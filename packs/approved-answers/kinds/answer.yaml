@@ -35,12 +35,22 @@ x-studio:
     - { type: board, group: audience, card: [topic, owner] }
     - { type: timeline, start: next_review, card: [owner] }
     - type: table
+  translations:
+    fr:
+      title: Réponse
+      plural: Réponses
+      description: >-
+        Ce que l’organisation dit, chaque fois de la même façon, à une question qu’on lui pose sans cesse : dans la revue de
+        sécurité d’un client, la liste d’un auditeur, un appel d’offres ou au support. Sa page contient la question et la réponse,
+        écrite une fois, tenue par une équipe, approuvée par une proposition et relue à une date. À utiliser pour une réponse
+        envoyée à l’extérieur plus d’une fois.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -49,6 +59,14 @@ properties:
       - { const: draft, title: Draft }
       - { const: approved, title: Approved }
       - { const: withdrawn, title: Withdrawn }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Brouillon jusqu’à ce qu’elle soit approuvée, approuvée tant qu’on peut l’envoyer, retirée une fois qu’on ne le peut
+            plus.
+          choices: { draft: Brouillon, approved: Approuvée, withdrawn: Retirée }
   topic:
     type: string
     title: Topic
@@ -59,6 +77,14 @@ properties:
       - { const: privacy, title: Privacy }
       - { const: continuity, title: Continuity }
       - { const: company, title: Company }
+    x-studio:
+      translations:
+        fr:
+          title: Sujet
+          description: >-
+            Sur quoi porte la question, ce qui regroupe les réponses dans leur tableau. Remplacez les choix par ceux de
+            l’organisation.
+          choices: { security: Sécurité, privacy: Vie privée, continuity: Continuité, company: Entreprise }
   audience:
     type: string
     title: Audience
@@ -70,26 +96,51 @@ properties:
       - { const: customers, title: Customers }
       - { const: under-agreement, title: Under agreement }
       - { const: internal, title: Internal }
+    x-studio:
+      translations:
+        fr:
+          title: Destinataires
+          description: >-
+            Qui peut la recevoir : tout le monde ; un client, ou quelqu’un sur le point de le devenir ; seulement quelqu’un qui a
+            d’abord signé un accord de confidentialité ; ou les seules personnes de l’organisation.
+          choices: { public: Public, customers: Clients, under-agreement: Sous accord, internal: Interne }
   owner:
     type: string
     title: Owner
     description: The team that answers for it, and that reads it again.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, et qui la relit.
   approved_on:
     type: string
     format: date
     title: Approved on
     description: The day its present words were approved. A review that changes no word leaves it as it is.
+    x-studio:
+      translations:
+        fr:
+          title: Approuvée le
+          description: Le jour où ses mots actuels ont été approuvés. Une revue qui ne change aucun mot le laisse tel quel.
   reviewed_on:
     type: string
     format: date
     title: Last reviewed on
+    x-studio: { translations: { fr: { title: Dernière revue le } } }
   next_review:
     type: string
     format: date
     title: Next review
+    x-studio: { translations: { fr: { title: Prochaine revue } } }
   replaces:
     type: string
     title: Replaces
     description: The answer this one takes the place of, which is then withdrawn.
     x-kind: answer
+    x-studio:
+      translations:
+        fr:
+          title: Remplace
+          description: La réponse dont celle-ci prend la place, qui est alors retirée.

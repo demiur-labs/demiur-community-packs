@@ -1,4 +1,5 @@
 title: Questionnaires to answer
+translations: { fr: { title: Questionnaires à remplir } }
 kind: questionnaire
 view: { type: timeline, start: received_on, end: reply_by, card: [requester, owner] }
 filter: { status: [received, answering] }

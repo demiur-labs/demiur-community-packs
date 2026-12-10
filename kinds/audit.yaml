@@ -21,12 +21,22 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [type, starts_on] }
     - type: table
+  translations:
+    fr:
+      title: Audit
+      plural: Audits
+      description: >-
+        Un regard sur la façon dont l’organisation travaille, porté par quelqu’un qui n’a pas fait le travail : qui regarde, quoi,
+        par rapport à quoi, quand, et ce qu’il en conclut. À utiliser pour un audit fait par l’organisation elle-même, par un
+        client ou par un organisme extérieur, pour l’audit d’un fournisseur et pour la visite d’une autorité. Ce qu’il a trouvé,
+        ce sont des constats, chacun dans une fiche qui le nomme.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -39,6 +49,14 @@ properties:
       - { const: reported, title: Reported }
       - { const: closed, title: Closed }
       - { const: cancelled, title: Cancelled }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévu jusqu’à ce qu’il commence, en cours pendant que l’auditeur regarde, rapporté une fois que l’organisation a le
+            rapport, clos une fois chacun de ses constats clos ou laissé en l’état, annulé s’il n’a pas lieu, en disant pourquoi.
+          choices: { planned: Prévu, under-way: En cours, reported: Rapporté, closed: Clos, cancelled: Annulé }
   type:
     type: string
     title: Type
@@ -52,6 +70,20 @@ properties:
       - { const: external, title: By an outside body }
       - { const: supplier, title: Of a supplier }
       - { const: authority, title: By an authority }
+    x-studio:
+      translations:
+        fr:
+          title: Type
+          description: >-
+            Qui audite qui. Interne si des gens de l’organisation auditent un travail qui n’est pas le leur ; par un client ou par
+            un organisme extérieur s’ils auditent l’organisation, l’organisme étant là pour un certificat ou un label ; d’un
+            fournisseur si l’organisation en audite un ; par une autorité si elle l’inspecte.
+          choices:
+            internal: Interne
+            customer: Par un client
+            external: Par un organisme extérieur
+            supplier: D’un fournisseur
+            authority: Par une autorité
   owner:
     type: string
     title: Owner
@@ -59,12 +91,26 @@ properties:
       The team that answers for it on the organisation's side: it agrees its dates and scope, receives the report and follows
       what it found.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: >-
+            L’équipe qui en répond du côté de l’organisation : elle convient des dates et du périmètre, reçoit le rapport et suit
+            ce qu’il a trouvé.
   auditor:
     type: string
     title: Auditor
     description: >-
       Who audits: the team of the organisation, or the firm, the customer, the body or the authority, by its name. Name no
       person.
+    x-studio:
+      translations:
+        fr:
+          title: Auditeur
+          description: >-
+            Qui audite : l’équipe de l’organisation, ou le cabinet, le client, l’organisme ou l’autorité, par son nom. Ne nommez
+            personne.
   scope:
     type: string
     title: Scope
@@ -72,12 +118,24 @@ properties:
       What it looks at, and what it leaves out: the teams, the places, the work and the period.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Périmètre
+          description: >-
+            Ce qu’il regarde et ce qu’il laisse de côté : les équipes, les lieux, le travail et la période.
   criteria:
     type: string
     title: Criteria
     description: >-
       What the work is held to: the policies, the contracts, the standards or the laws, by the names and the versions the
       organisation gives them.
+    x-studio:
+      translations:
+        fr:
+          title: Critères
+          description: >-
+            Ce à quoi le travail est comparé : les politiques, les contrats, les normes ou les lois, par les noms et les versions
+            que l’organisation leur donne.
   teams:
     type: array
     title: Teams audited
@@ -85,6 +143,11 @@ properties:
     items:
       type: string
       x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Équipes auditées
+          description: Les équipes dont il regarde le travail.
   suppliers:
     type: array
     title: Suppliers audited
@@ -92,16 +155,31 @@ properties:
     items:
       type: string
       x-kind: supplier
+    x-studio:
+      translations:
+        fr:
+          title: Fournisseurs audités
+          description: Les fournisseurs dont il regarde le travail, si l’organisation en audite un.
   starts_on:
     type: string
     format: date
     title: Starts on
     description: The first day the auditor looks, or the day of a visit.
+    x-studio:
+      translations:
+        fr:
+          title: Commence le
+          description: Le premier jour où l’auditeur regarde, ou le jour d’une visite.
   ends_on:
     type: string
     format: date
     title: Ends on
     description: The last day the auditor looks. Empty for a visit of one day.
+    x-studio:
+      translations:
+        fr:
+          title: Finit le
+          description: Le dernier jour où l’auditeur regarde. Vide pour une visite d’un jour.
   conclusion:
     type: string
     title: Conclusion
@@ -110,12 +188,28 @@ properties:
       kept, a supplier kept on, a next visit.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Conclusion
+          description: >-
+            Ce que le rapport conclut, en quelques lignes et avec les mots de l’auditeur, et ce qui s’ensuit pour l’organisation :
+            un certificat gardé, un fournisseur conservé, une prochaine visite.
   report:
     type: string
     title: Report
     description: The report, where the space holds it as a PDF.
     x-link: pdf
+    x-studio:
+      translations:
+        fr:
+          title: Rapport
+          description: Le rapport, si l’espace le garde en PDF.
   kept_at:
     type: string
     title: Kept at
     description: Where the report is kept, where the space does not hold it.
+    x-studio:
+      translations:
+        fr:
+          title: Gardé à
+          description: Où le rapport est gardé, si l’espace ne l’a pas.

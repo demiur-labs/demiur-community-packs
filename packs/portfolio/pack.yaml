@@ -6,5 +6,14 @@ description: >-
   bring and take, its budget and how it goes, drawn as a matrix of value and effort on the space's home, with the decisions taken
   at each stage. It needs the objectives pack, and comes with it. It starts with a first project to rename and two pages to fill
   in: how a project is chosen, and how a project is followed.
+translations:
+  fr:
+    title: Portefeuille de projets
+    description: >-
+      Les projets parmi lesquels l’organisation choisit : chacun avec pourquoi, ce qu’il livre, ce qu’il apporte et ce qu’il
+      demande, l’équipe qui le parraine et celle qui le mène, les objectifs qu’il sert, son budget et où il en est, dessinés comme
+      une matrice de la valeur et de l’effort, avec les décisions prises à chaque étape. Il a besoin du pack Objectifs, et vient
+      avec lui. Il commence par un premier projet à renommer et deux pages à remplir : comment un projet est choisi, et comment un
+      projet est suivi.
 needs: [objectives]
 kinds: [project, decision]

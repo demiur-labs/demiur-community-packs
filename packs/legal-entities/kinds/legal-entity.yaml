@@ -27,6 +27,15 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [registered_in, owner] }
     - type: table
+  translations:
+    fr:
+      title: Entité juridique
+      plural: Entités juridiques
+      description: >-
+        Une société, une association ou un autre organisme propre à l’organisation et inscrit à un registre : sa forme juridique,
+        où elle est immatriculée et sous quel numéro, quelle entité du groupe la détient et à quelle hauteur, quand finit son
+        exercice, et l’équipe qui tient ses dossiers. À utiliser pour chaque entité du groupe, pour que ce que chacune dépose soit
+        suivi et que le groupe soit dessiné comme un arbre.
 type: object
 required: [name]
 properties:
@@ -34,6 +43,11 @@ properties:
     type: string
     title: Name
     description: Its name, as the register writes it, or a short name the group uses.
+    x-studio:
+      translations:
+        fr:
+          title: Nom
+          description: Son nom, comme le registre l’écrit, ou un nom court qu’emploie le groupe.
   status:
     type: string
     title: Status
@@ -45,61 +59,130 @@ properties:
       - { const: active, title: Active }
       - { const: closing, title: Being closed }
       - { const: dissolved, title: Dissolved }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            En création jusqu’à ce que le registre l’inscrive, active tant qu’elle exerce ou agit, en fermeture une fois que le
+            groupe a décidé de la fermer, dissoute une fois que le registre ne l’inscrit plus.
+          choices: { forming: En création, active: Active, closing: En fermeture, dissolved: Dissoute }
   legal_form:
     type: string
     title: Legal form
     description: Its legal form, as the register writes it.
+    x-studio:
+      translations:
+        fr:
+          title: Forme juridique
+          description: Sa forme juridique, comme le registre l’écrit.
   registered_in:
     type: string
     title: Registered in
     description: The country, or the state, whose register holds it.
+    x-studio:
+      translations:
+        fr:
+          title: Immatriculée en
+          description: Le pays, ou l’État, dont le registre l’inscrit.
   registration_number:
     type: string
     title: Registration number
     description: Its number in that register.
+    x-studio:
+      translations:
+        fr:
+          title: Numéro d’immatriculation
+          description: Son numéro dans ce registre.
   registered_office:
     type: string
     title: Registered office
     description: Its registered address, as the register writes it.
+    x-studio:
+      translations:
+        fr:
+          title: Siège social
+          description: L’adresse de son siège, comme le registre l’écrit.
   owned_by:
     type: string
     title: Owned by
     description: The entity of the group that holds most of its shares. Empty for the entity at the top of the group.
     x-kind: legal-entity
+    x-studio:
+      translations:
+        fr:
+          title: Détenue par
+          description: L’entité du groupe qui détient la plupart de ses parts. Vide pour l’entité en haut du groupe.
   share_held:
     type: number
     title: Share held
     description: The share of it, in per cent, that the entity it is owned by holds.
     minimum: 0
     maximum: 100
+    x-studio:
+      translations:
+        fr:
+          title: Part détenue
+          description: La part, en pour cent, que détient l’entité qui la possède.
   incorporated_on:
     type: string
     format: date
     title: Incorporated on
     description: The day the register first held it.
+    x-studio:
+      translations:
+        fr:
+          title: Immatriculée le
+          description: Le jour où le registre l’a inscrite pour la première fois.
   dissolved_on:
     type: string
     format: date
     title: Dissolved on
     description: The day the register stopped holding it.
+    x-studio:
+      translations:
+        fr:
+          title: Dissoute le
+          description: Le jour où le registre a cessé de l’inscrire.
   year_end:
     type: string
     title: Year end
     description: The last day of its financial year, as a day and a month, as "31 December".
+    x-studio:
+      translations:
+        fr:
+          title: Fin d’exercice
+          description: Le dernier jour de son exercice comptable, comme un jour et un mois, par exemple « 31 décembre ».
   board:
     type: string
     title: Who acts for it
     description: >-
       Its board, or the officers who sign for it, by their roles. Keep their names in the register the law asks for, and say
       here where it is kept.
+    x-studio:
+      translations:
+        fr:
+          title: Qui agit pour elle
+          description: >-
+            Son conseil, ou les dirigeants qui signent pour elle, par leurs rôles. Gardez leurs noms dans le registre que la loi
+            demande, et dites ici où il est gardé.
   owner:
     type: string
     title: Owner
     description: The team that keeps its records, and sees that what it must file is filed.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui tient ses dossiers, et veille à ce que ce qu’elle doit déposer le soit.
   purpose:
     type: string
     title: What it is for
     description: What it does for the group, in a few lines, and why it is a separate entity.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: À quoi elle sert
+          description: Ce qu’elle fait pour le groupe, en quelques lignes, et pourquoi c’est une entité distincte.

@@ -27,12 +27,21 @@ x-studio:
   views:
     - { type: board, group: grade, card: [status, owner] }
     - type: table
+  translations:
+    fr:
+      title: Constat
+      plural: Constats
+      description: >-
+        Ce qu’un audit a trouvé : un travail en dessous de ce qui en est attendu, ou qui pourrait être meilleur, combien cela
+        pèse, l’équipe qui en répond, pourquoi c’est arrivé et ce qui est fait, pour quand. À utiliser pour chaque point d’un
+        rapport, une fiche par point, pour que chacun soit suivi jusqu’à sa clôture.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -44,11 +53,25 @@ properties:
       - { const: answered, title: Answered }
       - { const: closed, title: Closed }
       - { const: left-as-is, title: Left as is }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Ouvert jusqu’à ce que l’équipe qui en répond convienne de la cause et de ce qu’il faut faire, répondu ensuite, clos
+            une fois vérifié que ce qui a été fait fonctionne, laissé en l’état si ceux qui le peuvent décident de ne rien
+            changer, et une décision le dit.
+          choices: { open: Ouvert, answered: Répondu, closed: Clos, left-as-is: Laissé en l’état }
   audit:
     type: string
     title: Audit
     description: The audit that found it.
     x-kind: audit
+    x-studio:
+      translations:
+        fr:
+          title: Audit
+          description: L’audit qui l’a trouvé.
   grade:
     type: string
     title: Grade
@@ -61,17 +84,39 @@ properties:
       - { const: minor, title: Minor }
       - { const: observation, title: Observation }
       - { const: improvement, title: To improve }
+    x-studio:
+      translations:
+        fr:
+          title: Gravité
+          description: >-
+            Combien il pèse, comme le rapport le classe. Majeur s’il met en jeu ce que l’audit décide, mineur si une chose
+            demandée n’est pas faite, ou pas chaque fois, observation s’il pourrait devenir un écart, à améliorer si le travail
+            pourrait être meilleur. Si l’auditeur emploie d’autres mots, la page « How a finding is answered » dit à quoi chacun
+            correspond.
+          choices: { major: Majeur, minor: Mineur, observation: Observation, improvement: À améliorer }
   reference:
     type: string
     title: Reference
     description: >-
       Where in the audit's criteria it falls short: the part of a policy, a contract or a standard, by the reference the report
       gives.
+    x-studio:
+      translations:
+        fr:
+          title: Référence
+          description: >-
+            Sur quel point des critères de l’audit il est en défaut : la partie d’une politique, d’un contrat ou d’une norme, par
+            la référence que donne le rapport.
   owner:
     type: string
     title: Owner
     description: The team that answers for it, finds why it happened and sees that it is done.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, cherche pourquoi c’est arrivé et veille à ce que ce soit fait.
   close_by:
     type: string
     format: date
@@ -79,17 +124,33 @@ properties:
     description: >-
       The day by which it is to be closed, as the auditor asks or How a finding is answered sets for its grade. Where the auditor
       asks for an answer first, say by when in the description.
+    x-studio:
+      translations:
+        fr:
+          title: À clore avant le
+          description: >-
+            Le jour pour lequel il doit être clos, comme l’auditeur le demande ou comme la page « How a finding is answered » le
+            fixe selon sa gravité. Si l’auditeur demande d’abord une réponse, dites pour quand dans la description.
   closed_on:
     type: string
     format: date
     title: Closed on
     description: The day it was closed, or left as is.
+    x-studio:
+      translations:
+        fr:
+          title: Clos le
+          description: Le jour où il a été clos, ou laissé en l’état.
   description:
     type: string
     title: What was found
     description: What the auditor saw, where and how often, in the report's words or the team's.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Ce qui a été trouvé
+          description: Ce que l’auditeur a vu, où et combien de fois, avec les mots du rapport ou ceux de l’équipe.
   cause:
     type: string
     title: Cause
@@ -97,6 +158,11 @@ properties:
       Why it happened, once the team has looked into it: not only what went wrong, but what let it.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Cause
+          description: >-
+            Pourquoi c’est arrivé, une fois que l’équipe a cherché : pas seulement ce qui a mal tourné, mais ce qui l’a permis.
   actions:
     type: array
     title: Actions
@@ -104,6 +170,11 @@ properties:
     items:
       type: string
       x-kind: action
+    x-studio:
+      translations:
+        fr:
+          title: Actions
+          description: Ce qui est fait, chaque fois une action de l’espace avec son équipe et son jour.
   decisions:
     type: array
     title: Decisions
@@ -111,6 +182,11 @@ properties:
     items:
       type: string
       x-kind: decision
+    x-studio:
+      translations:
+        fr:
+          title: Décisions
+          description: La décision de le laisser en l’état, par ceux qui le peuvent, ou de choisir ce qui est fait.
   risks:
     type: array
     title: Risks
@@ -119,3 +195,10 @@ properties:
     items:
       type: string
       x-kind: risk
+    x-studio:
+      translations:
+        fr:
+          title: Risques
+          description: >-
+            Les risques qu’il touche, chacun un risque de l’espace : un constat peut en rendre un plus probable, ou en montrer un
+            que personne n’avait noté.

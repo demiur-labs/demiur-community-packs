@@ -1,4 +1,5 @@
 title: Architecture
+translations: { fr: { title: Architecture } }
 kind: component
 view: { type: graph, edges: [uses], links: [apis] }
 home: true

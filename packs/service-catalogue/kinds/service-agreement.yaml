@@ -22,6 +22,14 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [level, review_by] }
     - type: table
+  translations:
+    fr:
+      title: Accord de service
+      plural: Accords de service
+      description: >-
+        Qui bénéficie d’un niveau d’une offre, une équipe de l’organisation ou une organisation extérieure, depuis quand, et le
+        jour où le relire. La personne qui en a convenu est celle qui a approuvé la proposition qui l’a ajouté. Rien ne le
+        mesure : il dit ce qui a été convenu.
 type: object
 required: [title, level, status]
 properties:
@@ -29,25 +37,47 @@ properties:
     type: string
     title: Title
     description: Who holds what, as "Shop team, managed database premium".
+    x-studio:
+      translations:
+        fr:
+          title: Titre
+          description: Qui bénéficie de quoi, comme « Équipe Boutique, base de données gérée premium ».
   level:
     type: string
     title: Level
     x-kind: service-level
+    x-studio: { translations: { fr: { title: Niveau } } }
   holder_team:
     type: string
     title: Held by (team)
     description: The team that holds it, where it is one of the organisation's own.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Bénéficiaire (équipe)
+          description: L’équipe qui en bénéficie, si c’est l’une de celles de l’organisation.
   holder:
     type: string
     title: Held by (outside)
     description: The organisation that holds it, by its name, where it is outside. Never a private person.
+    x-studio:
+      translations:
+        fr:
+          title: Bénéficiaire (extérieur)
+          description: L’organisation qui en bénéficie, par son nom, si elle est extérieure. Jamais un particulier.
   owner:
     type: string
     title: Owner
     description: >-
       The team that gives the level and reads the agreement again with its holder: most often the team that owns the service.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: >-
+            L’équipe qui donne le niveau et relit l’accord avec son bénéficiaire : le plus souvent celle qui répond du service.
   status:
     type: string
     title: Status
@@ -58,28 +88,56 @@ properties:
       - { const: active, title: Active }
       - { const: ending, title: Ending }
       - { const: ended, title: Ended }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Demandé jusqu’à ce qu’il soit convenu, actif tant qu’il engage, en fin d’accord une fois que sa fin a un jour, terminé
+            une fois qu’il n’engage plus.
+          choices: { requested: Demandé, active: Actif, ending: En fin d’accord, ended: Terminé }
   starts_on:
     type: string
     format: date
     title: Starts on
+    x-studio: { translations: { fr: { title: Commence le } } }
   review_by:
     type: string
     format: date
     title: Review by
     description: The day to read it again with its holder, and ask whether the level is still the right one.
+    x-studio:
+      translations:
+        fr:
+          title: À revoir avant le
+          description: Le jour où le relire avec son bénéficiaire, et se demander si le niveau est encore le bon.
   ends_on:
     type: string
     format: date
     title: Ends on
     description: The last day it binds, once that is decided.
+    x-studio:
+      translations:
+        fr:
+          title: Finit le
+          description: Le dernier jour où il engage, une fois que c’est décidé.
   beyond_the_level:
     type: string
     title: Beyond the level
     description: What was agreed that the level does not say, in a few lines. Empty where the level says it all.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Au-delà du niveau
+          description: Ce qui a été convenu et que le niveau ne dit pas, en quelques lignes. Vide si le niveau dit tout.
   agreed_in:
     type: string
     title: Agreed in
     description: The page that records what was agreed, where the space holds one.
     x-link: document
+    x-studio:
+      translations:
+        fr:
+          title: Convenu dans
+          description: La page qui note ce qui a été convenu, si l’espace en garde une.

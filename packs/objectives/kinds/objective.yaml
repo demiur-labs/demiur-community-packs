@@ -27,12 +27,21 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [owner, reach_by] }
     - type: table
+  translations:
+    fr:
+      title: Objectif
+      plural: Objectifs
+      description: >-
+        Ce que l’organisation, ou l’une de ses équipes, entend atteindre pour un jour donné, en quelques mots, avec les résultats
+        clés qui montreront qu’il est atteint. À utiliser pour chaque objectif d’une période : ceux de toute l’organisation, et
+        ceux d’une équipe, chacun nommant l’objectif qu’il soutient.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -45,11 +54,24 @@ properties:
       - { const: reached, title: Reached }
       - { const: missed, title: Missed }
       - { const: dropped, title: Dropped }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Proposé jusqu’à ce que ceux qui le fixent soient d’accord, convenu tant qu’on y travaille, atteint ou manqué une fois
+            son jour venu et ses résultats clés lus, abandonné s’il l’est avant son jour, en disant pourquoi.
+          choices: { proposed: Proposé, agreed: Convenu, reached: Atteint, missed: Manqué, dropped: Abandonné }
   owner:
     type: string
     title: Owner
     description: The team that answers for it, reads its key results at each review, and says how it goes.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, lit ses résultats clés à chaque revue et dit où il en est.
   supports:
     type: string
     title: Supports
@@ -57,6 +79,13 @@ properties:
       The objective of the organisation, or of a larger team, that this one serves. Empty for an objective of the whole
       organisation.
     x-kind: objective
+    x-studio:
+      translations:
+        fr:
+          title: Soutient
+          description: >-
+            L’objectif de l’organisation, ou d’une équipe plus grande, que celui-ci sert. Vide pour un objectif de toute
+            l’organisation.
   health:
     type: string
     title: Health
@@ -67,27 +96,55 @@ properties:
       - { const: on-track, title: On track }
       - { const: at-risk, title: At risk }
       - { const: off-track, title: Off track }
+    x-studio:
+      translations:
+        fr:
+          title: Santé
+          description: >-
+            Comment il avance tant qu’il est convenu, d’après ce que son responsable lit de ses résultats clés à chaque revue. En
+            bonne voie s’il devrait être atteint à son jour, à risque s’il pourrait ne pas l’être, en difficulté s’il ne le sera
+            pas sans que quelque chose change.
+          choices: { on-track: En bonne voie, at-risk: À risque, off-track: En difficulté }
   starts_on:
     type: string
     format: date
     title: Starts on
     description: The first day of its period.
+    x-studio:
+      translations:
+        fr:
+          title: Commence le
+          description: Le premier jour de sa période.
   reach_by:
     type: string
     format: date
     title: Reach by
     description: The last day of its period, by which it is to be reached.
+    x-studio:
+      translations:
+        fr:
+          title: À atteindre avant le
+          description: Le dernier jour de sa période, pour lequel il doit être atteint.
   next_review:
     type: string
     format: date
     title: Next review
     description: The day its owner next reads its key results and says how it goes.
+    x-studio:
+      translations:
+        fr:
+          title: Prochaine revue
+          description: Le prochain jour où son responsable lit ses résultats clés et dit où il en est.
   why:
     type: string
     title: Why
     description: Why it matters now, in a few lines, and what it leaves out on purpose.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Pourquoi
+          description: Pourquoi il compte maintenant, en quelques lignes, et ce qu’il laisse de côté exprès.
   outcome:
     type: string
     title: Outcome
@@ -96,3 +153,9 @@ properties:
       of it.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Issue
+          description: >-
+            Une fois son jour venu : jusqu’où est allé chaque résultat clé, ce qui a aidé et ce qui a gêné, et ce que la période
+            suivante en garde.

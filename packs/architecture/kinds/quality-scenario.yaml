@@ -18,12 +18,20 @@ x-studio:
   views:
     - { type: board, group: quality, card: [measure] }
     - type: table
+  translations:
+    fr:
+      title: Scénario de qualité
+      plural: Scénarios de qualité
+      description: >-
+        Une qualité que le système doit garder, dite comme une situation, avec ce qui se passe, ce que le système doit alors faire
+        et comment c’est mesuré. Dessiné comme un tableau par qualité.
 type: object
 required: [name]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   quality:
     type: string
     title: Quality
@@ -34,24 +42,46 @@ properties:
       - { const: usability, title: Usability }
       - { const: maintainability, title: Maintainability }
       - { const: operability, title: Operability }
+    x-studio:
+      translations:
+        fr:
+          title: Qualité
+          choices:
+            availability: Disponibilité
+            performance: Performance
+            security: Sécurité
+            usability: Facilité d’usage
+            maintainability: Maintenabilité
+            operability: Exploitabilité
   happens:
     type: string
     title: What happens
     description: The situation, in one or two sentences, with who or what causes it and how often.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Ce qui se passe
+          description: La situation, en une phrase ou deux, avec qui ou quoi la provoque et à quelle fréquence.
   must:
     type: string
     title: What the system must do
     x-studio:
       long: true
+      translations: { fr: { title: Ce que le système doit faire } }
   measure:
     type: string
     title: How it is measured
     description: A number and where it is read, so that anyone can say whether the system kept it.
+    x-studio:
+      translations:
+        fr:
+          title: Comment c’est mesuré
+          description: Un nombre et où il se lit, pour que chacun puisse dire si le système l’a tenu.
   components:
     type: array
     title: Components it bears on
     items:
       type: string
       x-kind: component
+    x-studio: { translations: { fr: { title: Composants concernés } } }

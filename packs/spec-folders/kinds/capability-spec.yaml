@@ -11,6 +11,14 @@ x-studio:
   file: spec.md
   page: true
   columns: [owner]
+  translations:
+    fr:
+      title: Spec de capacité
+      plural: Specs de capacité
+      description: >-
+        Ce que fait aujourd’hui une capacité d’un produit, gardé dans un dossier à elle directement dans openspec/specs : le
+        spec.md du dossier est la fiche. Une proposition de changement dit comment elle la modifierait ; une fois le changement
+        archivé, la spec dit ce que le changement a rendu vrai. Sa page liste les changements qui la nomment.
 type: object
 properties:
   owner:
@@ -18,3 +26,8 @@ properties:
     title: Owner
     description: The team that answers for the capability.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond de la capacité.

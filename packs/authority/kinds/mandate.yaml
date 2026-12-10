@@ -28,12 +28,22 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [group, next_review] }
     - type: table
+  translations:
+    fr:
+      title: Mandat
+      plural: Mandats
+      description: >-
+        Les règles d’un groupe qui décide pour l’organisation, comme un conseil, un comité ou un groupe de pilotage, sous la forme
+        d’une page que chacun peut lire : ce qu’il peut décider, qui y siège par rôle, à quel rythme il se réunit, son quorum,
+        comment il décide et à qui il rend compte. Le groupe est une équipe de l’espace, et ses réunions et ses décisions nomment
+        cette équipe. À utiliser si un groupe décide de plus de choses que l’une de ses équipes ne le peut seule.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -44,11 +54,24 @@ properties:
       - { const: draft, title: Draft }
       - { const: in-force, title: In force }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Brouillon jusqu’à ce que le groupe à qui il rend compte l’adopte, en vigueur tant que le groupe travaille selon lui,
+            retiré une fois que le groupe prend fin ou qu’un mandat plus récent prend sa place.
+          choices: { draft: Brouillon, in-force: En vigueur, retired: Retiré }
   group:
     type: string
     title: Group
     description: The group these rules are for, as a team of the space. Its meetings name the same team.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Groupe
+          description: Le groupe pour qui sont ces règles, comme une équipe de l’espace. Ses réunions nomment la même équipe.
   owner:
     type: string
     title: Owner
@@ -56,6 +79,13 @@ properties:
       The team that keeps these rules and their review up to date: the group itself, or a team that serves it, such as a
       secretariat.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: >-
+            L’équipe qui tient ces règles à jour, avec leur revue : le groupe lui-même, ou une équipe à son service, comme un
+            secrétariat.
   answers_to:
     type: string
     title: Answers to
@@ -63,21 +93,43 @@ properties:
       The mandate of the group this one answers to, such as the board's for one of its committees. Empty for the group at the top
       of the space, which answers to no group the space holds.
     x-kind: mandate
+    x-studio:
+      translations:
+        fr:
+          title: Rend compte à
+          description: >-
+            Le mandat du groupe à qui celui-ci rend compte, comme celui du conseil pour l’un de ses comités. Vide pour le groupe
+            en haut de l’espace, qui ne rend compte à aucun groupe de l’espace.
   decision:
     type: string
     title: Adopted by
     description: The decision that adopted these rules, where the group that adopted them recorded one.
     x-kind: decision
+    x-studio:
+      translations:
+        fr:
+          title: Adopté par
+          description: La décision qui a adopté ces règles, si le groupe qui les a adoptées en a noté une.
   in_force_since:
     type: string
     format: date
     title: In force since
     description: The day the group it answers to adopted it.
+    x-studio:
+      translations:
+        fr:
+          title: En vigueur depuis
+          description: Le jour où le groupe à qui il rend compte l’a adopté.
   next_review:
     type: string
     format: date
     title: Next review
     description: The day the group, and the group it answers to, read these rules again.
+    x-studio:
+      translations:
+        fr:
+          title: Prochaine revue
+          description: Le jour où le groupe, et celui à qui il rend compte, relisent ces règles.
   replaces:
     type: array
     title: Replaces
@@ -85,3 +137,8 @@ properties:
     items:
       type: string
       x-kind: mandate
+    x-studio:
+      translations:
+        fr:
+          title: Remplace
+          description: Les mandats dont celui-ci prend la place. Passez chacun d’eux à retiré.

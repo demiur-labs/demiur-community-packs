@@ -25,12 +25,23 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [owner, learned_on] }
     - type: table
+  translations:
+    fr:
+      title: Apprentissage
+      plural: Apprentissages
+      description: >-
+        Une chose qu’une équipe a découverte et veut garder, sous la forme d’une page que chaque lecteur de l’espace peut lire :
+        ce qu’elle a appris, comment et quand, ce qu’elle fait autrement depuis, et ce qui ferait que cela ne vaille plus. À
+        utiliser pour ce qu’un incident, une expérimentation, un projet, une revue ou une longue recherche a appris, dès que
+        quelqu’un devrait sinon le retrouver. Ce que l’équipe a choisi ensuite est une décision, et un mot dont elle est convenue
+        est un terme, chacun dans une fiche à lui.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -41,16 +52,34 @@ properties:
       - { const: proposed, title: Proposed }
       - { const: agreed, title: Agreed }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Proposé jusqu’à ce que l’équipe qui en répond convienne qu’il vaut, convenu tant que c’est le cas, retiré une fois
+            qu’il ne vaut plus ou qu’un apprentissage plus récent prend sa place.
+          choices: { proposed: Proposé, agreed: Convenu, retired: Retiré }
   owner:
     type: string
     title: Owner
     description: The team that answers for it, and that reads it again.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, et qui le relit.
   learned_on:
     type: string
     format: date
     title: Learned on
     description: The day the team found it out, or the last day of what taught it.
+    x-studio:
+      translations:
+        fr:
+          title: Appris le
+          description: Le jour où l’équipe l’a découvert, ou le dernier jour de ce qui l’a appris.
   decisions:
     type: array
     title: Decisions
@@ -58,11 +87,21 @@ properties:
     items:
       type: string
       x-kind: decision
+    x-studio:
+      translations:
+        fr:
+          title: Décisions
+          description: Les décisions auxquelles il a mené, chacune une décision de l’espace.
   meeting:
     type: string
     title: Meeting
     description: The meeting where it was told or agreed, where there was one.
     x-kind: meeting
+    x-studio:
+      translations:
+        fr:
+          title: Réunion
+          description: La réunion où il a été raconté ou convenu, s’il y en a eu une.
   related:
     type: array
     title: Related
@@ -70,6 +109,11 @@ properties:
     items:
       type: string
       x-kind: learning
+    x-studio:
+      translations:
+        fr:
+          title: Apprentissages liés
+          description: Les apprentissages que le lecteur de celui-ci devrait lire aussi.
   replaces:
     type: array
     title: Replaces
@@ -77,3 +121,8 @@ properties:
     items:
       type: string
       x-kind: learning
+    x-studio:
+      translations:
+        fr:
+          title: Remplace
+          description: Les apprentissages antérieurs dont celui-ci prend la place. Passez chacun d’eux à retiré.

@@ -1,4 +1,5 @@
 title: Findings not ready
+translations: { fr: { title: Constats pas prêts } }
 kind: finding
 view: { type: table }
 notReady: true

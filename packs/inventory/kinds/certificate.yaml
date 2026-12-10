@@ -25,6 +25,14 @@ x-studio:
   views:
     - { type: board, group: renewal, card: [owner, expires_on] }
     - type: table
+  translations:
+    fr:
+      title: Certificat
+      plural: Certificats
+      description: >-
+        Un certificat qui prouve un nom, comme www.example.com, à ceux qui y accèdent : à quoi il sert, qui en répond, où il en
+        est dans sa vie, comment il se renouvelle, et le jour où il expire si une personne le renouvelle. Sa fiche ne contient
+        aucune clé, et rien du certificat lui-même.
 type: object
 required: [name, status]
 properties:
@@ -32,6 +40,11 @@ properties:
     type: string
     title: Name
     description: What it is for, as a short name.
+    x-studio:
+      translations:
+        fr:
+          title: Nom
+          description: À quoi il sert, par un nom court.
   status:
     type: string
     title: Status
@@ -43,21 +56,44 @@ properties:
       - { const: live, title: Live }
       - { const: retiring, title: Retiring }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévu jusqu’à ce qu’il soit émis, en service tant qu’un nom le présente, en fin de vie une fois décidé de ne plus le
+            renouveler, retiré une fois que rien ne le présente.
+          choices: { planned: Prévu, live: En service, retiring: En fin de vie, retired: Retiré }
   hosts:
     type: array
     title: Names
     description: The names it proves, as www.example.com.
     items:
       type: string
+    x-studio:
+      translations:
+        fr:
+          title: Noms
+          description: Les noms qu’il prouve, comme www.example.com.
   domain:
     type: string
     title: Domain
     description: The domain its names are under.
     x-kind: domain
+    x-studio:
+      translations:
+        fr:
+          title: Domaine
+          description: Le domaine dont dépendent ses noms.
   issuer:
     type: string
     title: Issued by
     description: Who issues it, by their name.
+    x-studio:
+      translations:
+        fr:
+          title: Émis par
+          description: Qui l’émet, par son nom.
   renewal:
     type: string
     title: Renewal
@@ -65,10 +101,21 @@ properties:
     oneOf:
       - { const: automatic, title: Automatic }
       - { const: by-hand, title: By hand }
+    x-studio:
+      translations:
+        fr:
+          title: Renouvellement
+          description: Automatique si un outil ou un service le renouvelle tout seul, à la main si une personne doit le faire.
+          choices: { automatic: Automatique, by-hand: À la main }
   renewed_by:
     type: string
     title: Renewed by
     description: The tool or the service that renews it, by its name, where it renews by itself.
+    x-studio:
+      translations:
+        fr:
+          title: Renouvelé par
+          description: L’outil ou le service qui le renouvelle, par son nom, s’il se renouvelle tout seul.
   expires_on:
     type: string
     format: date
@@ -77,11 +124,24 @@ properties:
       Where it is renewed by hand, the day it expires: set the next one once it has renewed. Leave it empty where it renews by
       itself, or the record would change each time it does. Once it is retiring, the day it expires, however it was renewed until
       then: nothing renews it again.
+    x-studio:
+      translations:
+        fr:
+          title: Expire le
+          description: >-
+            S’il est renouvelé à la main, le jour où il expire : fixez le suivant une fois qu’il est renouvelé. Laissez vide s’il
+            se renouvelle tout seul, sinon la fiche changerait chaque fois. Une fois en fin de vie, le jour où il expire, quelle
+            qu’ait été la façon de le renouveler jusque-là : plus rien ne le renouvelle.
   owner:
     type: string
     title: Owner
     description: The team that answers for it, and that renews it where it is renewed by hand.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, et qui le renouvelle s’il l’est à la main.
   applications:
     type: array
     title: Used by
@@ -89,3 +149,8 @@ properties:
     items:
       type: string
       x-kind: application
+    x-studio:
+      translations:
+        fr:
+          title: Utilisé par
+          description: Les applications qui le présentent.

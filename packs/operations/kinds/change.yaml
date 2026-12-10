@@ -26,12 +26,23 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [risk, starts_on] }
     - type: table
+  translations:
+    fr:
+      title: Changement
+      plural: Changements
+      description: >-
+        Un changement prévu sur ce que l’organisation fait tourner, écrit avant d’être fait, pour ceux qui doivent en convenir et
+        ceux qu’il peut toucher : ce qui change et pourquoi, quand, tout ce qui pourrait mal tourner, les étapes et comment
+        vérifier chacune, et comment revenir en arrière. À utiliser si un changement est fait à la main, ou par un outil à qui
+        l’équipe ne fait pas encore confiance pour le défaire. Sa page a chaque fois les mêmes parties, pour que la personne qui
+        le fait la nuit trouve le chemin du retour.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -44,6 +55,14 @@ properties:
       - { const: done, title: Done }
       - { const: rolled-back, title: Rolled back }
       - { const: cancelled, title: Cancelled }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévu jusqu’à ce que ceux qui doivent en convenir l’aient fait, approuvé ensuite, fait une fois réalisé et vérifié,
+            défait si l’équipe est revenue en arrière, annulé s’il n’a pas été fait.
+          choices: { planned: Prévu, approved: Approuvé, done: Fait, rolled-back: Défait, cancelled: Annulé }
   risk:
     type: string
     title: Risk
@@ -52,6 +71,14 @@ properties:
       - { const: low, title: Low }
       - { const: medium, title: Medium }
       - { const: high, title: High }
+    x-studio:
+      translations:
+        fr:
+          title: Risque
+          description: >-
+            Tout ce qui pourrait mal tourner, et à quel point il est difficile à défaire, selon le sens que la page de l’espace
+            sur les changements donne à chaque niveau.
+          choices: { low: Faible, medium: Moyen, high: Élevé }
   applications:
     type: array
     title: Applications
@@ -59,35 +86,69 @@ properties:
     items:
       type: string
       x-kind: application
+    x-studio:
+      translations:
+        fr:
+          title: Applications
+          description: Ce qu’il change, chaque fois une application de l’espace.
   owner:
     type: string
     title: Owner
     description: The team that makes it, and that takes it back where it goes wrong.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui le fait, et qui revient en arrière s’il tourne mal.
   starts_on:
     type: string
     format: date
     title: Starts on
+    x-studio: { translations: { fr: { title: Commence le } } }
   ends_on:
     type: string
     format: date
     title: Ends on
     description: The last day of its window, where it lasts more than a day.
+    x-studio:
+      translations:
+        fr:
+          title: Finit le
+          description: Le dernier jour de son créneau, s’il dure plus d’un jour.
   window:
     type: string
     title: Window
     description: >-
       The hours it is made in, with their time zone, and the latest time it is done or taken back, as agreed before it starts.
+    x-studio:
+      translations:
+        fr:
+          title: Créneau
+          description: >-
+            Les heures pendant lesquelles il est fait, avec leur fuseau horaire, et l’heure limite pour le finir ou revenir en
+            arrière, convenue avant de commencer.
   approved_by:
     type: string
     title: Approved by
     description: The team that agreed to it, where its risk asks for one, as the space's page on changes says.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Approuvé par
+          description: >-
+            L’équipe qui en a convenu, si son risque en demande une, comme le dit la page de l’espace sur les changements.
   approved_on:
     type: string
     format: date
     title: Approved on
     description: The day it was approved, where its risk asks for it.
+    x-studio:
+      translations:
+        fr:
+          title: Approuvé le
+          description: Le jour où il a été approuvé, si son risque le demande.
   runbooks:
     type: array
     title: Runbooks
@@ -95,6 +156,11 @@ properties:
     items:
       type: string
       x-kind: runbook
+    x-studio:
+      translations:
+        fr:
+          title: Procédures
+          description: Les procédures qu’il suit, ou celle qui permet de revenir en arrière.
   incidents:
     type: array
     title: Incidents
@@ -102,3 +168,8 @@ properties:
     items:
       type: string
       x-kind: incident
+    x-studio:
+      translations:
+        fr:
+          title: Incidents
+          description: Tout incident qu’il a causé, ou auquel il répond.

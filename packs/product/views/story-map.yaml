@@ -1,4 +1,5 @@
 title: Story map
+translations: { fr: { title: Carte des récits } }
 kind: feature
 view: { type: map, columns: activity, lanes: [release, priority], card: [size, status] }
 home: true

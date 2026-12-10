@@ -5,4 +5,12 @@ description: >-
   once as a page: who answers for it, who may receive it, whether it is approved and when it is next read again; and the
   questionnaires answered from them, each with who asked, by when, and the questions no answer covered. It starts with one answer
   to rename and a page on how an answer is approved.
+translations:
+  fr:
+    title: Réponses approuvées
+    description: >-
+      Les réponses que l’organisation donne sans cesse, aux revues de sécurité, aux auditeurs, aux appels d’offres et au support,
+      chacune écrite une fois comme une page : qui en répond, qui peut la recevoir, si elle est approuvée et quand elle est
+      relue ; et les questionnaires qui en sont remplis, chacun avec qui a demandé, pour quand, et les questions qu’aucune réponse
+      ne couvrait. Il commence par une réponse à renommer et une page sur la façon d’approuver une réponse.
 kinds: [answer, questionnaire]

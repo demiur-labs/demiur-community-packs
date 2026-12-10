@@ -1,4 +1,5 @@
 title: What may be decided, signed or spent
+translations: { fr: { title: 'Ce qui peut être décidé, signé ou dépensé' } }
 kind: delegation
 view: { type: board, group: type, card: [holder_team, up_to] }
 filter: { status: [in-force] }

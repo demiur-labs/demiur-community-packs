@@ -1,4 +1,5 @@
 title: Actions to do, by team
+translations: { fr: { title: 'Actions à faire, par équipe' } }
 kind: action
 view: { type: board, group: owner, card: [due_on, status] }
 filter: { status: [open, doing] }

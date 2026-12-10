@@ -4,4 +4,12 @@ description: >-
   The parts of a system, what each uses and the APIs it offers, drawn as a graph on the space's home and as it is today and as
   it is aimed at, with the environments it runs in, the qualities it must keep, the design documents written before a change is
   built and the decisions behind it. Each component links the descriptions of APIs the space already holds.
+translations:
+  fr:
+    title: Architecture
+    description: >-
+      Les parties d’un système, ce que chacune utilise et les API qu’elle offre, dessinées comme un graphe sur l’accueil de
+      l’espace, telles qu’elles sont aujourd’hui et telles qu’elles sont visées, avec les environnements où il tourne, les
+      qualités qu’il doit garder, les documents de conception écrits avant qu’un changement soit construit et les décisions qui
+      l’expliquent. Chaque composant renvoie aux descriptions d’API que l’espace garde déjà.
 kinds: [component, environment, quality-scenario, design-document, decision]

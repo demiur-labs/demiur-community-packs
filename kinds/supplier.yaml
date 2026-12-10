@@ -15,12 +15,21 @@ x-studio:
     - filled: provides
     - due: contract_ends
       when: { status: [current] }
+  translations:
+    fr:
+      title: Fournisseur
+      plural: Fournisseurs
+      description: >-
+        Une entreprise à qui l’organisation achète, avec qui appeler, et quand finit son contrat si l’espace ne garde pas de
+        contrats : avec le pack des contrats, chaque contrat a ses propres dates. À utiliser pour chaque entreprise avec laquelle
+        une équipe traite, pour que la prochaine personne qui l’appelle sache à qui s’adresser.
 type: object
 required: [name, status]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   status:
     type: string
     title: Status
@@ -31,25 +40,53 @@ properties:
       - { const: current, title: Current }
       - { const: leaving, title: Leaving }
       - { const: former, title: Former }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Actuel tant que l’organisation lui achète, sur le départ une fois qu’elle a décidé d’arrêter, ancien une fois qu’elle
+            ne lui achète plus rien.
+          choices: { current: Actuel, leaving: Sur le départ, former: Ancien }
   provides:
     type: string
     title: What they provide
     description: What the organisation buys from it, in a few words.
+    x-studio:
+      translations:
+        fr:
+          title: Ce qu’il fournit
+          description: Ce que l’organisation lui achète, en quelques mots.
   website:
     type: string
     format: uri
     title: Website
     description: Its own site.
+    x-studio:
+      translations:
+        fr:
+          title: Site web
+          description: Son propre site.
   contact:
     type: string
     title: Contact
     description: Who to call there, as a person the space keeps.
     x-kind: person
+    x-studio:
+      translations:
+        fr:
+          title: Contact
+          description: Qui y appeler, comme une personne que garde l’espace.
   owner:
     type: string
     title: Owner on our side
     description: The team that deals with it on the organisation's side.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable chez nous
+          description: L’équipe qui traite avec lui du côté de l’organisation.
   contract_ends:
     type: string
     format: date
@@ -57,9 +94,20 @@ properties:
     description: >-
       For a space that keeps no contracts. Where it keeps them, leave it empty: each contract says when it ends, and the date to
       decide by.
+    x-studio:
+      translations:
+        fr:
+          title: Fin du contrat
+          description: >-
+            Pour un espace qui ne garde pas de contrats. S’il en garde, laissez ce champ vide : chaque contrat dit quand il finit,
+            et la date avant laquelle décider.
   notes:
     type: string
     title: Notes
     description: What someone needs to know before calling it.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Notes
+          description: Ce qu’il faut savoir avant de l’appeler.

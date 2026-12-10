@@ -5,4 +5,13 @@ description: >-
   watches it, what is done about it and the day it is due, drawn as a matrix on the space's home, with the decisions that accept a
   risk or choose its response, and the actions that response asks of a team. It starts with a first risk to rename and three pages
   to fill in: how a risk is scored, how much risk the organisation takes, and how the register is kept.
+translations:
+  fr:
+    title: Risques
+    description: >-
+      Les risques que porte l’organisation : chacun avec sa probabilité et sa gravité, l’équipe qui le surveille, ce qui est fait
+      et son échéance, dessinés comme une matrice sur l’accueil de l’espace, avec les décisions qui acceptent un risque ou
+      choisissent sa réponse, et les actions que cette réponse demande à une équipe. Il commence par un premier risque à renommer
+      et trois pages à remplir : comment un risque est noté, combien de risque l’organisation prend, et comment le registre est
+      tenu.
 kinds: [risk, decision, action]

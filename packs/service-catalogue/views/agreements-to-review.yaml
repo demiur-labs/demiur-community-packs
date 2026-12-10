@@ -1,4 +1,5 @@
 title: Agreements to review
+translations: { fr: { title: Accords à revoir } }
 kind: service-agreement
 view: { type: timeline, start: review_by, card: [level, holder_team, holder] }
 filter: { status: [active, ending] }

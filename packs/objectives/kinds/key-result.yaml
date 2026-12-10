@@ -23,12 +23,21 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [objective, current, target] }
     - type: table
+  translations:
+    fr:
+      title: Résultat clé
+      plural: Résultats clés
+      description: >-
+        Un nombre qui montre jusqu’où un objectif est allé : ce qui est compté, où il en était, où il devrait en être au jour de
+        l’objectif, et où il en est maintenant. À utiliser pour chaque mesure d’un objectif, deux à quatre chacun, en changeant sa
+        valeur à chaque revue, pour que son historique retrace sa progression.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -41,40 +50,90 @@ properties:
       - { const: reached, title: Reached }
       - { const: missed, title: Missed }
       - { const: dropped, title: Dropped }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            En mesure dès le jour où il est écrit, tant que son objectif est proposé ou convenu, atteint ou manqué une fois le
+            jour de l’objectif venu et sa dernière valeur connue, abandonné s’il ne montre plus ce que vise l’objectif, et son
+            objectif dit pourquoi.
+          choices: { measuring: En mesure, reached: Atteint, missed: Manqué, dropped: Abandonné }
   objective:
     type: string
     title: Objective
     description: The objective it shows the progress of.
     x-kind: objective
+    x-studio:
+      translations:
+        fr:
+          title: Objectif
+          description: L’objectif dont il montre la progression.
   owner:
     type: string
     title: Owner
     description: The team that measures it, where it is not the objective's owner.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui le mesure, si ce n’est pas le responsable de l’objectif.
   unit:
     type: string
     title: Unit
     description: What is counted, and in what, as "orders a week" or "per cent of calls answered within a day".
+    x-studio:
+      translations:
+        fr:
+          title: Unité
+          description: >-
+            Ce qui est compté, et en quoi, comme « commandes par semaine » ou « pour cent d’appels traités dans la journée ».
   baseline:
     type: number
     title: Baseline
     description: Where it stood when the objective was agreed.
+    x-studio:
+      translations:
+        fr:
+          title: Départ
+          description: Où il en était quand l’objectif a été convenu.
   target:
     type: number
     title: Target
     description: Where it should stand by the objective's day. It may be below the baseline, where less is better.
+    x-studio:
+      translations:
+        fr:
+          title: Cible
+          description: Où il devrait en être au jour de l’objectif. Elle peut être plus basse que le départ, si moins vaut mieux.
   current:
     type: number
     title: Current
     description: Where it stood at the last measure.
+    x-studio:
+      translations:
+        fr:
+          title: Valeur actuelle
+          description: Où il en était à la dernière mesure.
   measured_on:
     type: string
     format: date
     title: Measured on
     description: The day of the last measure.
+    x-studio:
+      translations:
+        fr:
+          title: Mesuré le
+          description: Le jour de la dernière mesure.
   method:
     type: string
     title: How it is measured
     description: Where the number comes from, who reads it, and how often, so that two people who read it find the same number.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Comment il est mesuré
+          description: >-
+            D’où vient le nombre, qui le lit et à quelle fréquence, pour que deux personnes qui le lisent trouvent le même.

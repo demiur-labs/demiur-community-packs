@@ -6,4 +6,13 @@ description: >-
   time, or read overdue, and a scorecard asks the same of accepted decisions, within a year. It says, kind by kind and folder by
   folder, what agents may add, change or never touch. It starts with a first learning and a first term to rename, and two pages:
   how the team keeps its knowledge, and what its agents may write.
+translations:
+  fr:
+    title: Savoir de l’équipe
+    description: >-
+      Ce que sait une équipe, écrit par ses membres et ses agents et approuvé par ses membres : ce qu’elle a appris, ce qu’elle a
+      décidé, les mots dont elle est convenue, ses procédures et les comptes rendus de ses réunions. Ce qui n’a pas changé depuis
+      trop longtemps se lit en retard, et une grille d’évaluation demande de même des décisions acceptées. Il dit, type par type
+      et dossier par dossier, ce que les agents peuvent ajouter, changer ou jamais toucher. Il commence par un apprentissage et un
+      terme à renommer, et deux pages sur la façon de garder ce savoir.
 kinds: [learning, decision, term, runbook, meeting]

@@ -1,4 +1,5 @@
 title: Post-mortems to publish
+translations: { fr: { title: Post-mortems à publier } }
 kind: postmortem
 view: { type: timeline, start: due_on, card: [owner, status] }
 filter: { status: [draft, in-review] }

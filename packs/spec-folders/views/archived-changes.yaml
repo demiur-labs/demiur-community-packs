@@ -1,3 +1,4 @@
 title: Archived changes
+translations: { fr: { title: Changements archivés } }
 kind: archived-change
 view: { type: table }

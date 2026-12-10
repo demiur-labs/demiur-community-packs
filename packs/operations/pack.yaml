@@ -6,4 +6,13 @@ description: >-
   the exercises that try them before they are needed, the changes made by hand, each with its way back, and the plans that keep
   the organisation going if it loses something it cannot do without. It starts with a first runbook, post-mortem, exercise,
   change and continuity plan, each with its parts to fill in, and five pages on how the team works.
+translations:
+  fr:
+    title: Exploitation
+    description: >-
+      Comment une équipe maintient en marche ce que l’organisation fait tourner : chaque incident avec sa gravité et l’équipe qui
+      le mène, le post-mortem qui suit avec ses actions, les procédures qui disent comment se fait chaque opération, les exercices
+      qui les essaient avant qu’on en ait besoin, les changements faits à la main, chacun avec son retour en arrière, et les plans
+      de continuité. Il commence par une procédure, un post-mortem, un exercice, un changement et un plan de continuité à remplir,
+      et cinq pages sur la façon dont travaille l’équipe.
 kinds: [incident, postmortem, runbook, exercise, change, continuity-plan, action]

@@ -5,4 +5,12 @@ description: >-
   it acts alone and when it is next reviewed, with the guardrails that apply to it, its incidents and the decisions taken. It
   starts with four pages to fill in: a charter of use, levels and classes, the life of an agent and what to do when one goes
   wrong.
+translations:
+  fr:
+    title: Gouvernance des agents d’IA
+    description: >-
+      Le registre des agents d’IA que l’organisation fait tourner : ce que fait chacun, qui en répond, quelles données et quels
+      outils il a, jusqu’où il agit seul et quand il est revu, avec les garde-fous qui s’appliquent à lui, ses incidents et les
+      décisions prises. Il commence par quatre pages à remplir : une charte d’usage, les niveaux et les classes, la vie d’un agent
+      et que faire quand l’un d’eux se trompe.
 kinds: [agent, guardrail, agent-incident, decision]

@@ -15,6 +15,13 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [interface, owner] }
     - type: table
+  translations:
+    fr:
+      title: Consommateur
+      plural: Consommateurs
+      description: >-
+        Un usage d’une interface par une application, une équipe ou un partenaire : ce qu’il en utilise, depuis quand, et qui
+        prévenir avant que l’interface change. Déclaré par une personne : rien n’est lu d’un système en marche.
 type: object
 required: [name]
 properties:
@@ -22,15 +29,26 @@ properties:
     type: string
     title: Name
     description: Who uses the interface, as a short name.
+    x-studio:
+      translations:
+        fr:
+          title: Nom
+          description: Qui utilise l’interface, par un nom court.
   interface:
     type: string
     title: Interface
     x-kind: interface
+    x-studio: { translations: { fr: { title: Interface } } }
   owner:
     type: string
     title: Owner
     description: The team that answers for this use of the interface, and that is told before the interface changes.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond de cet usage de l’interface, et qui est prévenue avant que l’interface change.
   apis:
     type: array
     title: Of its APIs
@@ -38,6 +56,11 @@ properties:
     items:
       type: string
       x-link: api
+    x-studio:
+      translations:
+        fr:
+          title: De ses API
+          description: Ce qu’il utilise d’une API, sa description entière ou chaque opération qu’il appelle.
   events:
     type: array
     title: Of its events
@@ -45,6 +68,11 @@ properties:
     items:
       type: string
       x-link: events
+    x-studio:
+      translations:
+        fr:
+          title: De ses événements
+          description: Ce qu’il utilise des événements, leur description entière ou chaque canal qu’il lit ou écrit.
   data_models:
     type: array
     title: Of its data models
@@ -52,6 +80,11 @@ properties:
     items:
       type: string
       x-link: data-model
+    x-studio:
+      translations:
+        fr:
+          title: De ses modèles de données
+          description: Ce qu’il utilise d’un modèle de données, sa description entière ou un endroit précis.
   status:
     type: string
     title: Status
@@ -62,7 +95,16 @@ properties:
       - { const: active, title: Active }
       - { const: moving, title: Moving }
       - { const: stopped, title: Stopped }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévu avant de commencer, actif tant qu’il utilise l’interface, en migration pendant qu’il passe à une autre, arrêté
+            une fois parti.
+          choices: { planned: Prévu, active: Actif, moving: En migration, stopped: Arrêté }
   since:
     type: string
     format: date
     title: Since
+    x-studio: { translations: { fr: { title: Depuis } } }

@@ -1,4 +1,5 @@
 title: Minutes to approve, by group
+translations: { fr: { title: 'Comptes rendus à approuver, par groupe' } }
 kind: meeting
 view: { type: board, group: group, card: [held_on, quorum] }
 filter: { status: [held] }

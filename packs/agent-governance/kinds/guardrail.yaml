@@ -22,16 +22,24 @@ x-studio:
     - pointedBy: { kind: agent, field: guardrails }
       when: { status: [planned, in-use] }
   views:
-    - { type: board, title: By mode, group: mode, card: [layer, owner] }
-    - { type: board, title: By layer, group: layer, card: [mode] }
+    - { type: board, title: By mode, translations: { fr: { title: Par mode } }, group: mode, card: [layer, owner] }
+    - { type: board, title: By layer, translations: { fr: { title: Par couche } }, group: layer, card: [mode] }
     - { type: timeline, start: next_test, card: [owner, mode] }
     - type: table
+  translations:
+    fr:
+      title: Garde-fou
+      plural: Garde-fous
+      description: >-
+        Une règle qui s’applique à un agent quoi que dise son modèle : ce qu’elle arrête, où elle agit, si elle signale seulement
+        ou si elle bloque, et quand elle est testée à nouveau. Demander au modèle de ne pas faire une chose n’en est pas un.
 type: object
 required: [name, status]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   status:
     type: string
     title: Status
@@ -42,12 +50,24 @@ properties:
       - { const: planned, title: Planned }
       - { const: in-use, title: In use }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévu tant qu’il s’écrit et n’est pas encore en place, en usage tant qu’il agit sur un agent, en observant ou en
+            bloquant, retiré une fois qu’il ne s’applique à aucun agent.
+          choices: { planned: Prévu, in-use: En usage, retired: Retiré }
   rule:
     type: string
     title: Rule
     description: The rule in one sentence, with its reason.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Règle
+          description: La règle en une phrase, avec sa raison.
   layer:
     type: string
     title: Where it acts
@@ -61,6 +81,14 @@ properties:
       - { const: approval, title: Approval }
       - { const: output, title: Output }
       - { const: log, title: Log }
+    x-studio:
+      translations:
+        fr:
+          title: Où il agit
+          description: >-
+            Sur ce qui entre, sur les outils et les accès de l’agent, sur une action pendant qu’elle s’exécute, au moment où une
+            personne dit oui, sur ce qui sort, ou dans ce qui est journalisé.
+          choices: { input: Entrée, tools: Outils, execution: Exécution, approval: Approbation, output: Sortie, log: Journal }
   mode:
     type: string
     title: Mode
@@ -68,22 +96,42 @@ properties:
     oneOf:
       - { const: observing, title: Observing }
       - { const: blocking, title: Blocking }
+    x-studio:
+      translations:
+        fr:
+          title: Mode
+          description: En observation, il signale ce qu’il aurait arrêté. En blocage, il l’arrête.
+          choices: { observing: Observation, blocking: Blocage }
   owner:
     type: string
     title: Owner
     description: The person who answers for it, and who changes it.
     x-kind: person
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: La personne qui en répond, et qui le change.
   tests:
     type: string
     title: How it is tested
     description: The cases that must pass and the cases that must be stopped.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Comment il est testé
+          description: Les cas qui doivent passer et les cas qui doivent être arrêtés.
   tested_on:
     type: string
     format: date
     title: Tested on
     description: The last day its cases were run, and each passed or was stopped as it must be.
+    x-studio:
+      translations:
+        fr:
+          title: Testé le
+          description: Le dernier jour où ses cas ont tourné, et où chacun est passé ou a été arrêté comme il le doit.
   next_test:
     type: string
     format: date
@@ -91,3 +139,10 @@ properties:
     description: >-
       The day it is to be tested again, as Levels and classes says how often for the agents it applies to. Sooner where an agent's
       model, instructions, tools or level of autonomy change.
+    x-studio:
+      translations:
+        fr:
+          title: Prochain test
+          description: >-
+            Le jour où il doit être testé à nouveau, au rythme que fixe la page « Levels and classes » pour les agents auxquels il
+            s’applique. Plus tôt si le modèle, les instructions, les outils ou le niveau d’autonomie d’un agent changent.

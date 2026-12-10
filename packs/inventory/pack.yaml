@@ -6,4 +6,13 @@ description: >-
   is deployed to with the servers and the clusters that host it there, its components with their repositories, and its links
   under one list of labels; the environments, in order; each cluster and its servers; the suppliers behind them; the domains and
   the certificates, with the day each expires where a person renews it.
+translations:
+  fr:
+    title: Inventaire
+    description: >-
+      Ce que l’organisation fait tourner et utilise : chaque application, la sienne ou achetée comme service, avec qui en répond,
+      où elle en est dans sa vie et ce dont elle dépend, dessinée comme un graphe, et sur sa page chaque environnement où elle est
+      déployée avec les serveurs et les clusters qui l’y hébergent, ses composants avec leurs dépôts, et ses liens ; les
+      environnements, dans l’ordre ; chaque cluster et ses serveurs ; leurs fournisseurs ; les domaines et les certificats, avec
+      le jour où chacun expire si une personne le renouvelle.
 kinds: [application, environment, server, cluster, domain, certificate, supplier]

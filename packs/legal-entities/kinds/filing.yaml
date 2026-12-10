@@ -23,12 +23,21 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [entity, due_by] }
     - type: table
+  translations:
+    fr:
+      title: Formalité
+      plural: Formalités
+      description: >-
+        Une chose qu’une entité du groupe doit déposer ou envoyer pour un jour donné : ses comptes, une déclaration, l’annonce
+        d’un changement. À utiliser pour chacune, avec l’organisme auprès de qui elle est déposée, le jour où elle est due,
+        l’équipe qui s’en occupe et le jour de son dépôt ; ajoutez la suivante quand elle revient chaque année.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -39,41 +48,88 @@ properties:
       - { const: to-file, title: To file }
       - { const: filed, title: Filed }
       - { const: not-needed, title: Not needed }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            À déposer jusqu’à son envoi, déposée ensuite, non requise si l’organisme auprès de qui elle est déposée dit que
+            l’entité n’a pas à le faire, et ses notes le disent.
+          choices: { to-file: À déposer, filed: Déposée, not-needed: Non requise }
   entity:
     type: string
     title: Entity
     description: The entity that files it.
     x-kind: legal-entity
+    x-studio:
+      translations:
+        fr:
+          title: Entité
+          description: L’entité qui la dépose.
   filed_with:
     type: string
     title: Filed with
     description: Who it is filed with, by name, as the register, the tax office or an authority.
+    x-studio:
+      translations:
+        fr:
+          title: Déposée auprès de
+          description: Auprès de qui elle est déposée, par son nom, comme le registre, l’administration fiscale ou une autorité.
   period:
     type: string
     title: For
     description: The year or the event it is for, as "2026" or "a change of office".
+    x-studio:
+      translations:
+        fr:
+          title: Pour
+          description: L’année ou l’événement qu’elle concerne, comme « 2026 » ou « un changement de dirigeant ».
   due_by:
     type: string
     format: date
     title: Due by
     description: The last day it may be filed, as whoever it is filed with sets it.
+    x-studio:
+      translations:
+        fr:
+          title: À déposer avant le
+          description: Le dernier jour où elle peut être déposée, comme l’organisme auprès de qui elle l’est le fixe.
   filed_on:
     type: string
     format: date
     title: Filed on
     description: The day it was sent.
+    x-studio:
+      translations:
+        fr:
+          title: Déposée le
+          description: Le jour de son envoi.
   receipt:
     type: string
     title: Receipt
     description: The reference whoever it is filed with gave once it was received.
+    x-studio:
+      translations:
+        fr:
+          title: Récépissé
+          description: La référence donnée à sa réception par l’organisme auprès de qui elle est déposée.
   owner:
     type: string
     title: Owner
     description: The team that prepares it and sees that it is filed.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui la prépare et veille à son dépôt.
   notes:
     type: string
     title: Notes
     description: What it holds, who prepares it and who signs it, by their roles, and where the copy filed is kept.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Notes
+          description: Ce qu’elle contient, qui la prépare et qui la signe, par leurs rôles, et où est gardée la copie déposée.

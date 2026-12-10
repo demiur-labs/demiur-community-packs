@@ -1,4 +1,5 @@
 title: Incidents not closed, by severity
+translations: { fr: { title: 'Incidents non clos, par gravité' } }
 kind: incident
 view: { type: board, group: severity, card: [status, owner] }
 filter: { status: [open, mitigated, resolved] }

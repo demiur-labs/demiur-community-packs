@@ -30,15 +30,26 @@ x-studio:
   views:
     - { type: timeline, start: next_review, end: withdraws_on, card: [owner, status] }
     - type: table
+  translations:
+    fr:
+      title: Offre
+      plural: Offres
+      description: >-
+        Un service que l’organisation offre à ses équipes, à ses clients ou à ses partenaires, sous la forme d’une page que chaque
+        lecteur de l’espace peut lire : qui en répond, pour qui elle est, comment la demander, où elle en est dans sa vie, les
+        applications qui la fournissent et quand elle est revue. Sa page dit ce qu’elle donne, ce qu’elle ne donne pas et ce
+        qu’elle demande à une équipe qui en bénéficie, avec les mots de l’équipe. Ses niveaux ont leurs propres fiches.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   status:
     type: string
     title: Status
@@ -49,11 +60,24 @@ properties:
       - { const: offered, title: Offered }
       - { const: withdrawing, title: Withdrawing }
       - { const: withdrawn, title: Withdrawn }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévue jusqu’à ce qu’on puisse la demander, proposée tant qu’on le peut, en retrait une fois que sa fin a un jour,
+            retirée une fois finie.
+          choices: { planned: Prévue, offered: Proposée, withdrawing: En retrait, withdrawn: Retirée }
   owner:
     type: string
     title: Owner
     description: The team that answers for it, and that agrees to a change to its levels.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, et qui donne son accord à ce qui change ses niveaux.
   audience:
     type: string
     title: For
@@ -62,10 +86,21 @@ properties:
       - { const: internal, title: Internal }
       - { const: customers, title: Customers }
       - { const: partners, title: Partners }
+    x-studio:
+      translations:
+        fr:
+          title: Pour
+          description: Les gens de l’organisation, ses clients, ou les partenaires avec qui elle a un accord.
+          choices: { internal: Interne, customers: Clients, partners: Partenaires }
   how_to_ask:
     type: string
     title: How to ask for it
     description: Where and how someone asks for it, or reports that it fails, as a form, an address or a channel.
+    x-studio:
+      translations:
+        fr:
+          title: Comment la demander
+          description: Où et comment on la demande, ou signale qu’elle est en panne, comme un formulaire, une adresse ou un canal.
   delivered_by:
     type: array
     title: Delivered by
@@ -73,13 +108,29 @@ properties:
     items:
       type: string
       x-kind: application
+    x-studio:
+      translations:
+        fr:
+          title: Fournie par
+          description: Les applications sur lesquelles elle repose. Si l’une d’elles s’arrête, elle s’arrête ou en fait moins.
   next_review:
     type: string
     format: date
     title: Next review
     description: The day it is read again with those who hold its levels. Set the next one once it has passed.
+    x-studio:
+      translations:
+        fr:
+          title: Prochaine revue
+          description: >-
+            Le jour où elle est relue avec ceux qui bénéficient de ses niveaux. Fixez le suivant une fois qu’il est passé.
   withdraws_on:
     type: string
     format: date
     title: Withdraws on
     description: The day it ends, once that is decided.
+    x-studio:
+      translations:
+        fr:
+          title: Retirée le
+          description: Le jour où elle finit, une fois que c’est décidé.

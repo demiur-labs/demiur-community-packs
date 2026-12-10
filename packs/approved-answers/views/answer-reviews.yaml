@@ -1,4 +1,5 @@
 title: Next reviews of answers
+translations: { fr: { title: Prochaines revues des réponses } }
 kind: answer
 view: { type: timeline, start: next_review, card: [owner] }
 filter: { status: [approved] }

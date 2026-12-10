@@ -1,4 +1,5 @@
 title: The audit programme
+translations: { fr: { title: Le programme d’audits } }
 kind: audit
 view: { type: timeline, start: starts_on, end: ends_on, card: [type, status] }
 filter: { status: [planned, under-way, reported, closed] }

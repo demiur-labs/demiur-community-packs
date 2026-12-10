@@ -20,12 +20,21 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [owner, due] }
     - type: table
+  translations:
+    fr:
+      title: Question
+      plural: Questions
+      description: >-
+        Une chose que l’équipe ne sait pas encore et a besoin de savoir. Sa page contient ce qui est connu ; une fois la réponse
+        trouvée, une décision peut suivre. À utiliser pour ce à quoi personne ne peut encore répondre. Une croyance que l’équipe
+        peut tester est une expérimentation, et une réponse qui tranche une chose est une décision.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -34,19 +43,41 @@ properties:
       - { const: open, title: Open }
       - { const: answered, title: Answered }
       - { const: dropped, title: Dropped }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Ouverte jusqu’à ce qu’on y réponde, répondue une fois que l’équipe sait, abandonnée une fois qu’elle n’a plus besoin
+            de réponse.
+          choices: { open: Ouverte, answered: Répondue, dropped: Abandonnée }
   owner:
     type: string
     title: Owner
     description: The team that finds the answer.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui trouve la réponse.
   due:
     type: string
     format: date
     title: Due
     description: The day by which the team needs to know.
+    x-studio:
+      translations:
+        fr:
+          title: Échéance
+          description: Le jour pour lequel l’équipe a besoin de savoir.
   answer:
     type: string
     title: Answer
     description: What the team found, in a sentence or two, once it is answered.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Réponse
+          description: Ce que l’équipe a trouvé, en une phrase ou deux, une fois la réponse connue.

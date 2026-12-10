@@ -1,4 +1,5 @@
 title: Risks not ready
+translations: { fr: { title: Risques pas prêts } }
 kind: risk
 view: { type: table }
 notReady: true

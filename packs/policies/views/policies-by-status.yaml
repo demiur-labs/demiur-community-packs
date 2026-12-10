@@ -1,4 +1,5 @@
 title: Policies by status
+translations: { fr: { title: Politiques par statut } }
 kind: policy
 view: { type: board, group: status, since: true, card: [owner, next_review] }
 home: true

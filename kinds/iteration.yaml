@@ -19,38 +19,72 @@ x-studio:
   views:
     - { type: timeline, start: starts, end: ends, card: [goal, capacity] }
     - type: table
+  translations:
+    fr:
+      title: Itération
+      plural: Itérations
+      description: >-
+        Une suite de jours que l’équipe planifie ensemble et termine par quelque chose à montrer. Un récit nomme l’itération où il
+        est prévu, et les récits de chacune forment une colonne d’un tableau. À utiliser si l’équipe planifie son travail par
+        suites de jours ; ce que les gens du produit reçoivent à une date est une livraison.
 type: object
 required: [title]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   starts:
     type: string
     format: date
     title: Starts
     description: Its first day.
+    x-studio:
+      translations:
+        fr:
+          title: Commence
+          description: Son premier jour.
   ends:
     type: string
     format: date
     title: Ends
     description: Its last day, when the team shows what it made.
+    x-studio:
+      translations:
+        fr:
+          title: Finit
+          description: Son dernier jour, où l’équipe montre ce qu’elle a fait.
   goal:
     type: string
     title: Goal
     description: What the team means to have done by its end, in one sentence.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: But
+          description: Ce que l’équipe compte avoir fait à la fin, en une phrase.
   capacity:
     type: integer
     title: Capacity
     description: The points the team thinks it can finish, to read beside what the board of stories adds up.
     minimum: 0
     maximum: 1000
+    x-studio:
+      translations:
+        fr:
+          title: Capacité
+          description: Les points que l’équipe pense pouvoir finir, à lire à côté du total du tableau des récits.
   win:
     type: string
     title: Win to celebrate
     description: What the team shows, and marks together, at its end.
+    x-studio:
+      translations:
+        fr:
+          title: Réussite à fêter
+          description: Ce que l’équipe montre, et fête ensemble, à la fin.

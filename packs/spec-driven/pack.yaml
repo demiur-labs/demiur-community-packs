@@ -5,4 +5,12 @@ description: >-
   the files that prove it, the milestones they belong to, the principles every change keeps, the design documents written before
   a build, and the decisions and questions behind them. It starts with two milestones and a first principle, for the team to
   rename.
+translations:
+  fr:
+    title: Développement guidé par les specs
+    description: >-
+      Ce qu’un produit doit faire, gardé comme des fichiers que lisent une personne et un agent de code : des exigences, chacune
+      avec ce qui la rend faite et les fichiers qui la prouvent, les jalons auxquels elles appartiennent, les principes que
+      respecte chaque changement, les documents de conception écrits avant de construire, et les décisions et les questions qui
+      les expliquent. Il commence par deux jalons et un premier principe, que l’équipe renomme.
 kinds: [requirement, milestone, principle, design-document, decision, question]

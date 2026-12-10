@@ -26,12 +26,22 @@ x-studio:
     - { type: board, group: status, since: true, card: [holder_team, ends_on] }
     - { type: tree, parent: passed_on_from, card: [holder_team, up_to] }
     - type: table
+  translations:
+    fr:
+      title: Délégation
+      plural: Délégations
+      description: >-
+        Un pouvoir donné à une équipe, ou à un rôle en son sein : ce qu’elle peut décider, signer ou dépenser, jusqu’à combien,
+        quel groupe ou quelle équipe l’a donné, à partir de quand et jusqu’à quand. À utiliser pour chaque ligne de ce que
+        l’organisation appelle ses délégations, ses pouvoirs de signature ou ses plafonds de dépense. Rien ne l’impose : elle dit
+        ce qui a été donné, et par qui.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -43,6 +53,15 @@ properties:
       - { const: in-force, title: In force }
       - { const: withdrawn, title: Withdrawn }
       - { const: ended, title: Ended }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Brouillon jusqu’à ce que ceux qui la donnent soient d’accord, en vigueur tant qu’on peut s’en servir, retirée une fois
+            que ceux qui l’ont donnée la reprennent avant sa fin, terminée une fois sa fin venue ou qu’une délégation plus récente
+            prend sa place.
+          choices: { draft: Brouillon, in-force: En vigueur, withdrawn: Retirée, ended: Terminée }
   type:
     type: string
     title: Type
@@ -51,12 +70,25 @@ properties:
       - { const: decide, title: Decide }
       - { const: sign, title: Sign }
       - { const: spend, title: Spend }
+    x-studio:
+      translations:
+        fr:
+          title: Type
+          description: Si elle permet à une équipe de décider, de signer pour l’organisation, ou de dépenser son argent.
+          choices: { decide: Décider, sign: Signer, spend: Dépenser }
   scope:
     type: string
     title: Scope
     description: >-
       What may be decided, signed or spent, in a sentence: purchases of parts for the workshop, leases of the shops, the hiring of
       seasonal staff.
+    x-studio:
+      translations:
+        fr:
+          title: Périmètre
+          description: >-
+            Ce qui peut être décidé, signé ou dépensé, en une phrase : les achats de pièces pour l’atelier, les baux des magasins,
+            l’embauche de saisonniers.
   up_to:
     type: number
     title: Up to
@@ -64,17 +96,36 @@ properties:
       The most each decision, signature or payment it allows may amount to, as a number in the organisation's own currency. Empty
       where it sets no amount. It knows no currency and no tax.
     minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Jusqu’à
+          description: >-
+            Le montant maximal de chaque décision, signature ou paiement qu’elle permet, comme un nombre dans la monnaie de
+            l’organisation. Vide si elle ne fixe aucun montant. Il ne connaît ni monnaie ni taxe.
   holder_team:
     type: string
     title: Held by
     description: The team that holds it, or whose member holds it in the role below.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Détenue par
+          description: L’équipe qui la détient, ou dont un membre la détient dans le rôle ci-dessous.
   holder_role:
     type: string
     title: Role
     description: >-
       The role in that team that holds it, where it is one person's rather than the whole team's: the head of the workshop, the
       treasurer. Named by role, never by name.
+    x-studio:
+      translations:
+        fr:
+          title: Rôle
+          description: >-
+            Le rôle qui la détient dans cette équipe, si elle est à une personne plutôt qu’à toute l’équipe : le chef d’atelier,
+            le trésorier. Nommé par le rôle, jamais par le nom.
   given_by:
     type: string
     title: Given by
@@ -82,6 +133,13 @@ properties:
       The group or team that gave it, which holds the authority it gives: a group by its mandate, a team by a delegation of its
       own.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Donnée par
+          description: >-
+            Le groupe ou l’équipe qui l’a donnée, et qui détient le pouvoir donné : un groupe par son mandat, une équipe par une
+            délégation à elle.
   owner:
     type: string
     title: Owner
@@ -89,11 +147,23 @@ properties:
       The team that keeps it and its review up to date: most often the group or team that gave it, which reads it again at its
       next review.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: >-
+            L’équipe qui la tient à jour, avec sa revue : le plus souvent le groupe ou l’équipe qui l’a donnée, et qui la relit à
+            sa prochaine revue.
   decision:
     type: string
     title: Decision
     description: The decision that gave it, where the group or team that gave it recorded one.
     x-kind: decision
+    x-studio:
+      translations:
+        fr:
+          title: Décision
+          description: La décision qui l’a donnée, si le groupe ou l’équipe qui l’a donnée en a noté une.
   passed_on_from:
     type: string
     title: Passed on from
@@ -101,10 +171,22 @@ properties:
       The delegation of the team that gave this one, where that team passes on part of its own. This one then asks no more, and
       lasts no longer, than that one.
     x-kind: delegation
+    x-studio:
+      translations:
+        fr:
+          title: Transmise depuis
+          description: >-
+            La délégation de l’équipe qui a donné celle-ci, si cette équipe transmet une partie de la sienne. Celle-ci ne permet
+            alors pas plus, et ne dure pas plus longtemps, que l’autre.
   may_pass_on:
     type: boolean
     title: May be passed on
     description: Whether the team that holds it may pass part of it on to another team, as a delegation of its own.
+    x-studio:
+      translations:
+        fr:
+          title: Peut être transmise
+          description: Si l’équipe qui la détient peut en transmettre une partie à une autre équipe, par une délégation à elle.
   conditions:
     type: string
     title: Conditions
@@ -113,23 +195,48 @@ properties:
       for.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Conditions
+          description: >-
+            Ce qu’elle demande à qui s’en sert : une seconde signature au-dessus d’un montant, un compte rendu à ceux qui l’ont
+            donnée, ce pour quoi elle ne peut pas servir.
   starts_on:
     type: string
     format: date
     title: Starts on
     description: The first day it may be used.
+    x-studio:
+      translations:
+        fr:
+          title: Commence le
+          description: Le premier jour où l’on peut s’en servir.
   ends_on:
     type: string
     format: date
     title: Ends on
     description: >-
       The last day it may be used. Empty where it holds until it is withdrawn. Once it is withdrawn, the day it was taken back.
+    x-studio:
+      translations:
+        fr:
+          title: Finit le
+          description: >-
+            Le dernier jour où l’on peut s’en servir. Vide si elle vaut jusqu’à ce qu’elle soit retirée. Une fois retirée, le jour
+            où elle a été reprise.
   next_review:
     type: string
     format: date
     title: Next review
     description: >-
       The day whoever gave it reads it again, to keep it, change it or end it. For one that ends sooner, its last day.
+    x-studio:
+      translations:
+        fr:
+          title: Prochaine revue
+          description: >-
+            Le jour où ceux qui l’ont donnée la relisent, pour la garder, la changer ou y mettre fin. Pour celle qui finit plus
+            tôt, son dernier jour.
   replaces:
     type: array
     title: Replaces
@@ -137,3 +244,9 @@ properties:
     items:
       type: string
       x-kind: delegation
+    x-studio:
+      translations:
+        fr:
+          title: Remplace
+          description: >-
+            Les délégations dont celle-ci prend la place, comme celle d’un montant plus bas. Passez chacune d’elles à terminée.

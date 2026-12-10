@@ -1,4 +1,5 @@
 title: Open agent incidents
+translations: { fr: { title: Incidents d’agents ouverts } }
 kind: agent-incident
 view: { type: board, group: status, since: true, card: [agent, severity] }
 filter: { status: [open, contained, corrected] }

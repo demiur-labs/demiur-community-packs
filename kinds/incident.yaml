@@ -23,12 +23,22 @@ x-studio:
     - { type: board, group: status, since: true, card: [severity, owner] }
     - { type: timeline, start: started_on, end: resolved_on, card: [severity, owner] }
     - type: table
+  translations:
+    fr:
+      title: Incident
+      plural: Incidents
+      description: >-
+        Une chose qui s’est mal passée avec ce que l’organisation fait tourner, ou qui a failli : ce qui s’est arrêté ou en a fait
+        moins, à quel point, depuis quand, et quelle équipe mène la réponse jusqu’à sa clôture. Un incident évité est noté aussi.
+        Sa page contient ce qui a été vu et ce qui a été fait, avec l’heure de chaque chose, comme des faits. À utiliser dès
+        qu’une chose se passe mal, ou manque de le faire ; ce qui pourrait mal tourner et ne l’a pas encore fait est un risque.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -40,6 +50,14 @@ properties:
       - { const: mitigated, title: Mitigated }
       - { const: resolved, title: Resolved }
       - { const: closed, title: Closed }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Ouvert tant qu’il dure, atténué une fois son effet arrêté ou contourné, résolu une fois réparé ce qui l’a provoqué,
+            clos une fois noté ce qui en découle.
+          choices: { open: Ouvert, mitigated: Atténué, resolved: Résolu, closed: Clos }
   severity:
     type: string
     title: Severity
@@ -49,26 +67,54 @@ properties:
       - { const: significant, title: Significant }
       - { const: major, title: Major }
       - { const: critical, title: Critical }
+    x-studio:
+      translations:
+        fr:
+          title: Gravité
+          description: >-
+            Combien il a fait de mal, ou aurait pu en faire, selon le sens que la page de l’espace sur les incidents donne à
+            chaque niveau.
+          choices: { minor: Mineur, significant: Significatif, major: Majeur, critical: Critique }
   started_on:
     type: string
     format: date
     title: Started on
     description: The day it started, where it is known; else the day someone saw it.
+    x-studio:
+      translations:
+        fr:
+          title: Commencé le
+          description: Le jour où il a commencé, s’il est connu ; sinon le jour où quelqu’un l’a vu.
   detected_on:
     type: string
     format: date
     title: Seen on
     description: The day someone saw it, where that is later than the day it started.
+    x-studio:
+      translations:
+        fr:
+          title: Vu le
+          description: Le jour où quelqu’un l’a vu, s’il est plus tard que le jour où il a commencé.
   resolved_on:
     type: string
     format: date
     title: Resolved on
     description: The day what stopped or did less worked as before.
+    x-studio:
+      translations:
+        fr:
+          title: Résolu le
+          description: Le jour où ce qui s’était arrêté ou en faisait moins a refonctionné comme avant.
   owner:
     type: string
     title: Owner
     description: The team that leads the response, and follows the incident until it is closed.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui mène la réponse, et suit l’incident jusqu’à sa clôture.
   applications:
     type: array
     title: Applications
@@ -76,6 +122,11 @@ properties:
     items:
       type: string
       x-kind: application
+    x-studio:
+      translations:
+        fr:
+          title: Applications
+          description: Ce qui s’est arrêté ou en a fait moins, chaque fois une application de l’espace.
   reached:
     type: string
     title: Reached
@@ -84,3 +135,10 @@ properties:
       - { const: internal, title: Internal }
       - { const: external, title: External }
       - { const: data-exposed, title: Data exposed }
+    x-studio:
+      translations:
+        fr:
+          title: Portée
+          description: >-
+            S’il est resté dans l’organisation, a touché des clients ou d’autres personnes à l’extérieur, ou a exposé des données.
+          choices: { internal: Interne, external: Externe, data-exposed: Données exposées }

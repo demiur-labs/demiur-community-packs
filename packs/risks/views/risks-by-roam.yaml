@@ -1,4 +1,5 @@
 title: Risks by ROAM
+translations: { fr: { title: Risques par ROAM } }
 kind: risk
 view: { type: board, group: roam, since: true, card: [owner, due] }
 home: true

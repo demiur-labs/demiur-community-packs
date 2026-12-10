@@ -4,5 +4,14 @@ description: >-
   team writes its own: six learnings of its bookings and front desk teams, proposed, agreed and one retired, four decisions, four
   terms, two runbooks and three meetings, with the teams, the actions and the applications they name. No such organisation, team
   or person exists. It needs the team knowledge pack, and comes with it.
+translations:
+  fr:
+    title: Savoir de l’équipe, un exemple inventé
+    description: >-
+      Une chaîne inventée de salles d’escalade, dessinée avec le pack Savoir de l’équipe, pour une démonstration ou pour voir le
+      pack rempli avant d’écrire le sien : six apprentissages de ses équipes des réservations et de l’accueil, proposés, convenus
+      et un retiré, quatre décisions, quatre termes, deux procédures et trois réunions, avec les équipes, les actions et les
+      applications qu’ils nomment. Aucune organisation, équipe ou personne de ce genre n’existe. Il a besoin du pack Savoir de
+      l’équipe, et vient avec lui.
 needs: [team-knowledge]
 kinds: [learning, decision, term, runbook, meeting, action, team, application]

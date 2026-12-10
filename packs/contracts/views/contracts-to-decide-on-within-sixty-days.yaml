@@ -1,4 +1,5 @@
 title: Contracts to decide on within sixty days
+translations: { fr: { title: Contrats à décider dans les soixante jours } }
 kind: contract
 view: { type: table }
 filter:

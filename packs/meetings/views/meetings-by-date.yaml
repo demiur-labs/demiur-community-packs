@@ -1,4 +1,5 @@
 title: Meetings, by date
+translations: { fr: { title: 'Réunions, par date' } }
 kind: meeting
 view: { type: timeline, start: held_on, card: [group, status] }
 home: true

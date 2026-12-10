@@ -18,35 +18,53 @@ x-studio:
   views:
     - type: table
     - { type: matrix, x: in_a_year, y: now, card: [in_two_years] }
+  translations:
+    fr:
+      title: Critère de réussite
+      plural: Critères de réussite
+      description: >-
+        Ce qui dit à l’équipe que le produit réussit : ce qui est mesuré et comment, avec une note de 1 à 10 pour aujourd’hui, la
+        note visée dans un an et celle visée dans deux. Chacun appartient à la vision de son produit.
 type: object
 required: [title]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   measure:
     type: string
     title: How it is measured
+    x-studio: { translations: { fr: { title: Comment il est mesuré } } }
   now:
     type: integer
     title: Now
     description: From 1, far from it, to 10, there.
     minimum: 1
     maximum: 10
+    x-studio:
+      translations:
+        fr:
+          title: Aujourd’hui
+          description: De 1, loin du compte, à 10, atteint.
   in_a_year:
     type: integer
     title: In a year
     minimum: 1
     maximum: 10
+    x-studio: { translations: { fr: { title: Dans un an } } }
   in_two_years:
     type: integer
     title: In two years
     minimum: 1
     maximum: 10
+    x-studio: { translations: { fr: { title: Dans deux ans } } }
   vision:
     type: string
     title: Vision
     x-kind: vision
+    x-studio: { translations: { fr: { title: Vision } } }

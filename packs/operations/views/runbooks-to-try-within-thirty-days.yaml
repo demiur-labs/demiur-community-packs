@@ -1,4 +1,5 @@
 title: Runbooks to try within thirty days
+translations: { fr: { title: Procédures à essayer dans les trente jours } }
 kind: runbook
 view: { type: table }
 filter:

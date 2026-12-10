@@ -26,12 +26,22 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [body, expires_on] }
     - type: table
+  translations:
+    fr:
+      title: Attestation
+      plural: Attestations
+      description: >-
+        Ce qu’un organisme extérieur a donné à l’organisation après l’avoir auditée, un certificat ou un label : par rapport à
+        quoi, pour quel périmètre, jusqu’à quand, et quand l’organisme revient pour le maintenir. À utiliser pour chacune de
+        celles que l’organisation détient ou recherche, pour voir venir sa fin et son prochain audit. Elle dit ce que l’organisme
+        a écrit, jamais plus.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -43,48 +53,103 @@ properties:
       - { const: held, title: Held }
       - { const: suspended, title: Suspended }
       - { const: ended, title: Ended }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Recherchée pendant que l’organisation s’y prépare, détenue à partir du jour où l’organisme la donne, suspendue si
+            l’organisme l’a suspendue, terminée une fois retirée, abandonnée ou passé son jour.
+          choices: { sought: Recherchée, held: Détenue, suspended: Suspendue, ended: Terminée }
   scheme:
     type: string
     title: Standard or label
     description: What it is given against, by the name and the version the body gives it.
+    x-studio:
+      translations:
+        fr:
+          title: Norme ou label
+          description: Par rapport à quoi elle est donnée, par le nom et la version que l’organisme lui donne.
   body:
     type: string
     title: Given by
     description: The outside body that gives it, by its name.
+    x-studio:
+      translations:
+        fr:
+          title: Donnée par
+          description: L’organisme extérieur qui la donne, par son nom.
   supplier:
     type: string
     title: Supplier
     description: The body's record, where the organisation pays it as a supplier.
     x-kind: supplier
+    x-studio:
+      translations:
+        fr:
+          title: Fournisseur
+          description: La fiche de l’organisme, si l’organisation le paie comme fournisseur.
   scope:
     type: string
     title: Scope
     description: >-
       What it covers, as the body wrote it: the sites, the work, the products or the services.
+    x-studio:
+      translations:
+        fr:
+          title: Périmètre
+          description: >-
+            Ce qu’elle couvre, comme l’organisme l’a écrit : les sites, le travail, les produits ou les services.
   number:
     type: string
     title: Number
     description: Its number, as the body wrote it, for a customer who asks.
+    x-studio:
+      translations:
+        fr:
+          title: Numéro
+          description: Son numéro, comme l’organisme l’a écrit, pour un client qui le demande.
   owner:
     type: string
     title: Owner
     description: The team that answers for keeping it, and prepares the body's audits.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond de son maintien, et prépare les audits de l’organisme.
   issued_on:
     type: string
     format: date
     title: Issued on
     description: The day the body gave it, or gave it again.
+    x-studio:
+      translations:
+        fr:
+          title: Délivrée le
+          description: Le jour où l’organisme l’a donnée, ou redonnée.
   expires_on:
     type: string
     format: date
     title: Expires on
     description: The last day it holds, as the body wrote it. Empty where it has no end.
+    x-studio:
+      translations:
+        fr:
+          title: Expire le
+          description: Le dernier jour où elle vaut, comme l’organisme l’a écrit. Vide si elle n’a pas de fin.
   next_audit:
     type: string
     format: date
     title: Next audit
     description: The day by which the body audits the organisation again to keep it, as the body has set it.
+    x-studio:
+      translations:
+        fr:
+          title: Prochain audit
+          description: >-
+            Le jour avant lequel l’organisme audite à nouveau l’organisation pour la maintenir, comme l’organisme l’a fixé.
   audits:
     type: array
     title: Audits
@@ -92,8 +157,18 @@ properties:
     items:
       type: string
       x-kind: audit
+    x-studio:
+      translations:
+        fr:
+          title: Audits
+          description: Les audits de l’organisme à la suite desquels elle a été donnée ou maintenue, chacun un audit de l’espace.
   copy:
     type: string
     title: Copy
     description: The certificate or the letter of the body, where the space holds it as a PDF.
     x-link: pdf
+    x-studio:
+      translations:
+        fr:
+          title: Copie
+          description: Le certificat ou la lettre de l’organisme, si l’espace le garde en PDF.

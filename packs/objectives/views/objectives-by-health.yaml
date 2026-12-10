@@ -1,4 +1,5 @@
 title: Objectives by health
+translations: { fr: { title: Objectifs par santé } }
 kind: objective
 view: { type: board, group: health, since: true, card: [owner, next_review] }
 filter: { status: [agreed] }

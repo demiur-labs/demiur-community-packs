@@ -1,4 +1,5 @@
 title: What depends on what
+translations: { fr: { title: Ce qui dépend de quoi } }
 kind: application
 view: { type: graph, edges: [depends_on] }
 filter: { status: [planned, live, retiring] }

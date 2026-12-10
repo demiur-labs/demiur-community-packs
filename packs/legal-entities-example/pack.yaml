@@ -4,5 +4,14 @@ description: >-
   the pack filled before an organisation records its own entities: eight entities, from the holding at the top of the group to
   one being formed, one being closed and one dissolved, eleven filings to file, filed or not needed, and the two teams that keep
   them. No such organisation, entity, register or person exists. It needs the legal entities pack, and comes with it.
+translations:
+  fr:
+    title: Entités juridiques, un exemple inventé
+    description: >-
+      Un groupe inventé d’écoles de langues dans deux pays inventés, dessiné avec le pack Entités juridiques, pour une
+      démonstration ou pour voir le pack rempli avant de noter ses propres entités : huit entités, de la holding en haut du groupe
+      à une en création, une en fermeture et une dissoute, onze formalités à déposer, déposées ou non requises, et les deux
+      équipes qui les suivent. Aucune organisation, aucune entité, aucun registre, aucune personne de ce genre n’existe. Il a
+      besoin du pack Entités juridiques, et vient avec lui.
 needs: [legal-entities]
 kinds: [legal-entity, filing, team]

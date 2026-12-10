@@ -26,12 +26,23 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [owner, longest_wait] }
     - type: table
+  translations:
+    fr:
+      title: Plan de continuité
+      plural: Plans de continuité
+      description: >-
+        Comment l’organisation continue si elle perd une chose dont elle ne peut se passer, comme un système, un fournisseur, un
+        site ou ce que seules quelques personnes savent : combien de temps elle peut attendre, combien de données elle peut
+        perdre, qui décide de suivre le plan, ce qu’elle fait en attendant et comment elle revient. Sa page a les mêmes parties
+        dans chaque plan. Ses propriétés disent quand il a été essayé pour la dernière fois, lors d’un exercice, et quand il le
+        sera ensuite.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -42,10 +53,24 @@ properties:
       - { const: draft, title: Draft }
       - { const: in-force, title: In force }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Brouillon jusqu’à ce que ceux qui répondent de l’organisation en conviennent, en vigueur tant qu’on le suivrait,
+            retiré une fois que ce qu’il couvre n’est plus là.
+          choices: { draft: Brouillon, in-force: En vigueur, retired: Retiré }
   if_we_lose:
     type: string
     title: If we lose
     description: What is lost, in a line, such as a system, a supplier, a site, or what only a few people know.
+    x-studio:
+      translations:
+        fr:
+          title: Si nous perdons
+          description: >-
+            Ce qui est perdu, en une ligne, comme un système, un fournisseur, un site, ou ce que seules quelques personnes savent.
   applications:
     type: array
     title: Applications
@@ -53,6 +78,11 @@ properties:
     items:
       type: string
       x-kind: application
+    x-studio:
+      translations:
+        fr:
+          title: Applications
+          description: Les applications qu’il couvre, chacune une application de l’espace.
   suppliers:
     type: array
     title: Suppliers
@@ -60,25 +90,54 @@ properties:
     items:
       type: string
       x-kind: supplier
+    x-studio:
+      translations:
+        fr:
+          title: Fournisseurs
+          description: Les fournisseurs qu’il couvre, chacun un fournisseur de l’espace.
   owner:
     type: string
     title: Owner
     description: The team that keeps the plan true, and prepares what it needs.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui garde le plan exact, et prépare ce dont il a besoin.
   decided_by:
     type: string
     title: Decided by
     description: Who decides that the plan is followed, by role, and who stands in for them.
+    x-studio:
+      translations:
+        fr:
+          title: Décidé par
+          description: Qui décide de suivre le plan, par rôle, et qui le remplace.
   longest_wait:
     type: string
     title: Longest we can wait
     description: >-
       How long the organisation can be without it before the harm is more than it will bear, as those who answer for the
       organisation set it.
+    x-studio:
+      translations:
+        fr:
+          title: Attente la plus longue
+          description: >-
+            Combien de temps l’organisation peut s’en passer avant que le mal dépasse ce qu’elle accepte, comme le fixent ceux qui
+            répondent de l’organisation.
   data_loss:
     type: string
     title: Data we may lose
     description: How much of the latest data may be lost, such as the last hour of orders. Empty where it covers no data.
+    x-studio:
+      translations:
+        fr:
+          title: Données que nous pouvons perdre
+          description: >-
+            Quelle part des dernières données peut être perdue, comme la dernière heure de commandes. Vide s’il ne couvre aucune
+            donnée.
   runbooks:
     type: array
     title: Runbooks
@@ -86,12 +145,23 @@ properties:
     items:
       type: string
       x-kind: runbook
+    x-studio:
+      translations:
+        fr:
+          title: Procédures
+          description: Les procédures qu’il suit pour continuer et pour revenir.
   tried_on:
     type: string
     format: date
     title: Last tried on
     description: The last day an exercise tried it from start to end. An exercise of the space says which.
+    x-studio:
+      translations:
+        fr:
+          title: Essayé le
+          description: Le dernier jour où un exercice l’a essayé du début à la fin. Un exercice de l’espace dit lequel.
   next_try:
     type: string
     format: date
     title: Next try
+    x-studio: { translations: { fr: { title: Prochain essai } } }

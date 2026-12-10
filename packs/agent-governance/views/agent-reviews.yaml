@@ -1,4 +1,5 @@
 title: Next reviews of agents
+translations: { fr: { title: Prochaines revues des agents } }
 kind: agent
 view: { type: timeline, start: next_review, card: [owner, risk_class] }
 filter: { status: [prototype, live, suspended] }

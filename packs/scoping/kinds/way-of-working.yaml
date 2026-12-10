@@ -17,37 +17,54 @@ x-studio:
       areas: [method, iteration_length, sizing, columns, ready, done, measures, shown]
       grid: 4
     - type: table
+  translations:
+    fr:
+      title: Façon de travailler
+      plural: Façons de travailler
+      description: >-
+        Comment l’équipe travaille, en une fiche : sa méthode, combien dure une itération, les colonnes de son tableau, ce qui
+        rend un récit prêt et ce qui le rend fait, ce qu’elle mesure et où c’est montré, et comment elle estime la taille de ses
+        récits. Sa page dit le reste.
 type: object
 required: [title]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   method:
     type: string
     title: Method
+    x-studio: { translations: { fr: { title: Méthode } } }
   iteration_length:
     type: string
     title: An iteration lasts
+    x-studio: { translations: { fr: { title: Une itération dure } } }
   sizing:
     type: string
     title: How stories are sized
+    x-studio: { translations: { fr: { title: Comment les récits sont estimés } } }
   columns:
     type: array
     title: The board's columns
     items: { type: string }
+    x-studio: { translations: { fr: { title: Les colonnes du tableau } } }
   ready:
     type: array
     title: A story is ready when
     items: { type: string }
+    x-studio: { translations: { fr: { title: Un récit est prêt quand } } }
   done:
     type: array
     title: A story is done when
     items: { type: string }
+    x-studio: { translations: { fr: { title: Un récit est fait quand } } }
   measures:
     type: array
     title: What is measured
     items: { type: string }
+    x-studio: { translations: { fr: { title: Ce qui est mesuré } } }
   shown:
     type: string
     title: Where it is shown
+    x-studio: { translations: { fr: { title: Où c’est montré } } }

@@ -1,4 +1,5 @@
 title: Projects not ready
+translations: { fr: { title: Projets pas prêts } }
 kind: project
 view: { type: table }
 notReady: true

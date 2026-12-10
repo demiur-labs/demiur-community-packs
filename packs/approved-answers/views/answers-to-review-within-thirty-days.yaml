@@ -1,4 +1,5 @@
 title: Answers to review within thirty days
+translations: { fr: { title: Réponses à revoir dans les trente jours } }
 kind: answer
 view: { type: table }
 filter:

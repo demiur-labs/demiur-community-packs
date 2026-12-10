@@ -1,3 +1,4 @@
 title: Quality scenarios
+translations: { fr: { title: Scénarios de qualité } }
 kind: quality-scenario
 view: { type: board, group: quality, card: [measure] }

@@ -4,5 +4,13 @@ description: >-
   contracts, in each of the four statuses, each a page with its four parts, the four suppliers they buy from, five assessments of
   those suppliers, and four teams. It holds no signed copy. No such organisation, system or team exists. It needs the contracts
   pack, and comes with it.
+translations:
+  fr:
+    title: Contrats, un exemple inventé
+    description: >-
+      Une boulangerie inventée, dessinée avec le pack Contrats, pour une démonstration ou pour voir le pack rempli avant d’écrire
+      le sien : neuf contrats, dans chacun des quatre statuts, chacun une page avec ses quatre parties, les quatre fournisseurs à
+      qui ils achètent, cinq évaluations de ces fournisseurs, et quatre équipes. Il ne contient aucune copie signée. Aucune
+      organisation, aucun système, aucune équipe de ce genre n’existe. Il a besoin du pack Contrats, et vient avec lui.
 needs: [contracts]
 kinds: [contract, supplier-assessment, supplier, team]

@@ -26,6 +26,14 @@ x-studio:
       when: { status: [in-force] }
   views:
     - { type: board, group: status, since: true, card: [owner] }
+  translations:
+    fr:
+      title: Principe
+      plural: Principes
+      description: >-
+        Une règle que respecte chaque changement du produit, quoi qu’il construise, et comment un changement est vérifié par
+        rapport à elle. Une exigence dit ce qu’un changement doit faire ; un principe vaut pour tous. Une personne et un agent de
+        code lisent les principes en vigueur avant de construire.
 type: object
 required: [title, status]
 properties:
@@ -33,9 +41,15 @@ properties:
     type: string
     title: Title
     description: The rule, in a few words. Its page says it in a sentence.
+    x-studio:
+      translations:
+        fr:
+          title: Titre
+          description: La règle, en quelques mots. Sa page la dit en une phrase.
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   status:
     type: string
     title: Status
@@ -44,22 +58,47 @@ properties:
       - { const: proposed, title: Proposed }
       - { const: in-force, title: In force }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Proposé jusqu’à ce que l’équipe en convienne, en vigueur tant que chaque changement le respecte, retiré une fois
+            qu’aucun changement n’y est tenu.
+          choices: { proposed: Proposé, in-force: En vigueur, retired: Retiré }
   owner:
     type: string
     title: Owner
     description: The team that answers for it, and that a change which cannot keep it asks first.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, et à qui s’adresse d’abord un changement qui ne peut pas le respecter.
   in_force_since:
     type: string
     format: date
     title: In force since
     description: The day the team agreed to it. Code written before may not keep it yet.
+    x-studio:
+      translations:
+        fr:
+          title: En vigueur depuis
+          description: Le jour où l’équipe en a convenu. Le code écrit avant ne le respecte peut-être pas encore.
   applies_to:
     type: array
     title: Applies to
     description: >-
       The folders of the space it holds in, each from the root, such as web/ or app/. Left empty, it holds in the whole space.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: S’applique à
+          description: >-
+            Les dossiers de l’espace où il vaut, chacun depuis la racine, comme web/ ou app/. Laissé vide, il vaut dans tout
+            l’espace.
   checks:
     type: array
     title: Checked by
@@ -67,6 +106,13 @@ properties:
       Each way a change is checked against it: the path of a test or of a rule of the project's own checks, from the root of the
       space, or a question whoever reads the change asks.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Vérifié par
+          description: >-
+            Chaque façon dont un changement est vérifié par rapport à lui : le chemin d’un test ou d’une règle des contrôles du
+            projet, depuis la racine de l’espace, ou une question que pose la personne qui lit le changement.
   decisions:
     type: array
     title: Decisions
@@ -74,3 +120,8 @@ properties:
     items:
       type: string
       x-kind: decision
+    x-studio:
+      translations:
+        fr:
+          title: Décisions
+          description: Les décisions sur lesquelles il repose, chacune une décision de l’espace.

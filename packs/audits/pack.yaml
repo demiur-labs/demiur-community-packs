@@ -6,4 +6,13 @@ description: >-
   that answers for it, why it happened, the actions it asks and the day it is closed by; and the certificates and labels outside
   bodies gave, with when each ends and when the body comes back. It starts with a first audit to rename and three pages to fill
   in: how the audits are planned, how an audit is held, and how a finding is answered.
+translations:
+  fr:
+    title: Audits
+    description: >-
+      Les audits de l’organisation et ce qu’ils ont trouvé : chaque audit avec qui regarde, quoi, par rapport à quoi et quand,
+      dessiné comme un programme sur une frise ; chaque constat avec sa gravité, l’équipe qui en répond, sa cause, les actions
+      qu’il demande et le jour où il doit être clos ; et les certificats et labels donnés par des organismes extérieurs, avec leur
+      fin et le retour de l’organisme. Il commence par un premier audit à renommer et trois pages à remplir : comment les audits
+      sont prévus, comment un audit se tient, et comment on répond à un constat.
 kinds: [audit, finding, attestation, action, decision]

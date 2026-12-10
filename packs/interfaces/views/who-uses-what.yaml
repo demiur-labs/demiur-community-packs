@@ -1,4 +1,5 @@
 title: Who uses what
+translations: { fr: { title: Qui utilise quoi } }
 kind: consumer
 view: { type: board, group: interface, card: [owner, status] }
 filter: { status: [planned, active, moving] }

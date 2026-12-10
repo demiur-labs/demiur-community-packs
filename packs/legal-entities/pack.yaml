@@ -6,4 +6,13 @@ description: >-
   the team that keeps its records, drawn as a tree of the group on the space's home; and what each must file, with whom and by
   when, on a timeline. It starts with a first entity and a first filing to rename, and two pages to fill in: what each entity
   files, and how an entity is kept.
+translations:
+  fr:
+    title: Entités juridiques
+    description: >-
+      Les sociétés et autres organismes propres à l’organisation : chaque entité avec sa forme juridique, où elle est immatriculée
+      et sous quel numéro, quelle entité du groupe la détient et à quelle hauteur, quand finit son exercice et l’équipe qui tient
+      ses dossiers, dessinée comme un arbre du groupe ; et ce que chacune doit déposer, auprès de qui et pour quand, sur une
+      frise. Il commence par une première entité et une première formalité à renommer, et deux pages à remplir : ce que dépose
+      chaque entité, et comment une entité est tenue.
 kinds: [legal-entity, filing]

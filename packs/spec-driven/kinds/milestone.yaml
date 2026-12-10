@@ -18,15 +18,25 @@ x-studio:
   views:
     - type: table
     - { type: board, group: status, since: true, card: [outcome] }
+  translations:
+    fr:
+      title: Jalon
+      plural: Jalons
+      description: >-
+        Une étape du travail qui va d’un bout à l’autre, avec ce qu’elle apporte et comment l’équipe sait qu’elle est atteinte.
+        Les jalons sont les colonnes de la carte des exigences. À utiliser pour une étape atteinte une fois que ce qu’elle apporte
+        est vrai, sans jour fixé ; une livraison est ce que le produit contient à une date.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   status:
     type: string
     title: Status
@@ -36,14 +46,30 @@ properties:
       - { const: planned, title: Planned }
       - { const: current, title: Current }
       - { const: closed, title: Closed }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévu jusqu’à ce que l’équipe y travaille, en cours pendant qu’elle le fait, clos une fois qu’elle ne le fait plus.
+          choices: { planned: Prévu, current: En cours, closed: Clos }
   outcome:
     type: string
     title: Outcome
     description: What someone can do once it is reached that they could not before.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Ce qu’il apporte
+          description: Ce que quelqu’un peut faire une fois qu’il est atteint, et ne pouvait pas avant.
   reached_when:
     type: array
     title: Reached when
     description: Each a thing someone can check, on the product as it runs.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Atteint quand
+          description: Chaque ligne est une chose que quelqu’un peut vérifier, sur le produit en marche.

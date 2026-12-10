@@ -4,5 +4,14 @@ description: >-
   before a team writes its own: fourteen requirements in three milestones, with what makes each done and the files that prove
   it, four principles, two design documents, and the decisions and questions behind them. No such organisation, product or
   team exists. It needs the spec-driven pack, and comes with it.
+translations:
+  fr:
+    title: Développement guidé par les specs, un exemple inventé
+    description: >-
+      Les cartes cadeaux inventées d’une librairie en ligne, dessinées avec le pack Développement guidé par les specs, pour une
+      démonstration ou pour voir le pack rempli avant d’écrire le sien : quatorze exigences en trois jalons, avec ce qui rend
+      chacune faite et les fichiers qui la prouvent, quatre principes, deux documents de conception, et les décisions et les
+      questions qui les expliquent. Aucune organisation, aucun produit, aucune équipe de ce genre n’existe. Il a besoin du pack
+      Développement guidé par les specs, et vient avec lui.
 needs: [spec-driven]
 kinds: [requirement, milestone, principle, design-document, decision, question, team]

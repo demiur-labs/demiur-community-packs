@@ -1,4 +1,5 @@
 title: Learnings not ready
+translations: { fr: { title: Apprentissages pas prêts } }
 kind: learning
 view: { type: table }
 notReady: true

@@ -1,4 +1,5 @@
 title: Decisions to take
+translations: { fr: { title: Décisions à prendre } }
 kind: decision
 view: { type: table }
 filter: { status: [proposed] }

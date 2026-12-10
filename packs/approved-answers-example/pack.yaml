@@ -4,5 +4,14 @@ description: >-
   pack filled before a team writes its own: twelve answers on security, privacy, continuity and the company, approved, draft and
   withdrawn, each with its four parts, and five questionnaires answered from them, with the four teams that answer for them. No
   such organisation, team or person exists. It needs the approved-answers pack, and comes with it.
+translations:
+  fr:
+    title: Réponses approuvées, un exemple inventé
+    description: >-
+      Un éditeur inventé de logiciels qui réservent des salles de réunion, dessiné avec le pack Réponses approuvées, pour une
+      démonstration ou pour voir le pack rempli avant d’écrire le sien : douze réponses sur la sécurité, la vie privée, la
+      continuité et l’entreprise, approuvées, en brouillon et retirées, et cinq questionnaires qui en sont remplis, avec les
+      quatre équipes qui en répondent. Aucune organisation, équipe ou personne de ce genre n’existe. Il a besoin du pack Réponses
+      approuvées, et vient avec lui.
 needs: [approved-answers]
 kinds: [answer, questionnaire, team]

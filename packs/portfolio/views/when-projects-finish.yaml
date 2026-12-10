@@ -1,4 +1,5 @@
 title: When projects finish
+translations: { fr: { title: Quand les projets finissent } }
 kind: project
 view: { type: timeline, start: finish_by, card: [owner, health] }
 filter: { status: [approved, running] }
