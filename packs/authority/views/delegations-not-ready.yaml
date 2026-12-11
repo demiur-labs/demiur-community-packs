@@ -1,4 +1,5 @@
 title: Delegations not ready
+translations: { fr: { title: Délégations pas prêtes } }
 kind: delegation
 view: { type: table }
 notReady: true

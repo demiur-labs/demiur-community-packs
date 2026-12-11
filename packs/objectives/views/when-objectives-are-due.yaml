@@ -1,4 +1,5 @@
 title: When objectives are due
+translations: { fr: { title: Échéances des objectifs } }
 kind: objective
 view: { type: timeline, start: starts_on, end: reach_by, card: [owner, health] }
 filter: { status: [agreed] }

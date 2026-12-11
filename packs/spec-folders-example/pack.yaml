@@ -4,5 +4,14 @@ description: >-
   before a team points it at its own folders: four specs, two of them not ready, two capability specs, two change proposals, one
   of them not ready, and two archived changes. No such organisation, product or team exists. It needs the spec-folders pack, and
   comes with it.
+translations:
+  fr:
+    title: Dossiers de specs, un exemple inventé
+    description: >-
+      Les réservations de terrains inventées d’une salle de sport, dessinées avec le pack Dossiers de specs, pour une
+      démonstration ou pour voir le pack rempli avant qu’une équipe le pointe sur ses propres dossiers : quatre specs, dont deux
+      pas prêtes, deux specs de capacité, deux propositions de changement, dont une pas prête, et deux changements archivés.
+      Aucune organisation, aucun produit, aucune équipe de ce genre n’existe. Il a besoin du pack Dossiers de specs, et vient avec
+      lui.
 needs: [spec-folders]
 kinds: [spec, change-proposal, archived-change, capability-spec, team]

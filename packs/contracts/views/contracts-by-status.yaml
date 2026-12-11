@@ -1,4 +1,5 @@
 title: Contracts by status
+translations: { fr: { title: Contrats par statut } }
 kind: contract
 view: { type: board, group: status, since: true, card: [counterparty, decide_by] }
 home: true

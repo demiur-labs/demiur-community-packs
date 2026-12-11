@@ -17,12 +17,22 @@ x-studio:
     - { type: board, group: status, since: true, card: [type, owner] }
     - { type: graph, edges: [control_plane, workers] }
     - type: table
+  translations:
+    fr:
+      title: Cluster
+      plural: Clusters
+      description: >-
+        Des serveurs qui font tourner ensemble un même système, comme un cluster Kubernetes, Kafka ou MongoDB : son type, qui en
+        répond, qui le fait tourner si c’est quelqu’un d’autre, et ses serveurs, dans son plan de contrôle ou parmi ses nœuds de
+        travail, selon ce que son type prévoit. À utiliser quand plusieurs serveurs font tourner ensemble un même système. Une
+        machine que le cluster démarre et arrête tout seul n’a pas besoin de fiche.
 type: object
 required: [name, status]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   type:
     type: string
     title: Type
@@ -41,6 +51,25 @@ properties:
       - { const: cassandra, title: Cassandra }
       - { const: rabbitmq, title: RabbitMQ }
       - { const: other, title: Other }
+    x-studio:
+      translations:
+        fr:
+          title: Type
+          description: >-
+            Le système que ses serveurs font tourner. Il dit quels serveurs sont son plan de contrôle et lesquels sont ses nœuds
+            de travail : Autre si aucun de ceux-ci n’est le bon, avec son nom dans les notes.
+          choices:
+            kubernetes: Kubernetes
+            kafka: Kafka
+            mongodb: MongoDB
+            postgresql: PostgreSQL
+            mysql: MySQL
+            redis: Redis
+            elasticsearch: Elasticsearch
+            opensearch: OpenSearch
+            cassandra: Cassandra
+            rabbitmq: RabbitMQ
+            other: Autre
   status:
     type: string
     title: Status
@@ -52,6 +81,14 @@ properties:
       - { const: live, title: Live }
       - { const: retiring, title: Retiring }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévu jusqu’à sa mise en service, en service pendant qu’il sert, en fin de vie une fois fixé le jour de son
+            extinction, retiré une fois éteint pour de bon.
+          choices: { planned: Prévu, live: En service, retiring: En fin de vie, retired: Retiré }
   environment:
     type: string
     title: Environment
@@ -59,11 +96,23 @@ properties:
       The environment it serves, chosen among the space's, as a server says it. Empty where it serves more than one: the
       deployments of each application it runs say in which.
     x-kind: environment
+    x-studio:
+      translations:
+        fr:
+          title: Environnement
+          description: >-
+            L’environnement qu’il sert, choisi parmi ceux de l’espace, comme pour un serveur. Vide s’il en sert plusieurs : les
+            déploiements de chaque application qu’il fait tourner disent dans lequel.
   owner:
     type: string
     title: Owner
     description: The team that answers for it.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond.
   supplier:
     type: string
     title: Supplier
@@ -71,6 +120,13 @@ properties:
       Who hosts it or runs it, where that is not the organisation itself: a provider that runs its control plane, or all of it, as
       a service.
     x-kind: supplier
+    x-studio:
+      translations:
+        fr:
+          title: Fournisseur
+          description: >-
+            Qui l’héberge ou le fait tourner, si ce n’est pas l’organisation elle-même : un prestataire qui fait tourner son plan
+            de contrôle, ou le tout, comme un service.
   control_plane:
     type: array
     title: Control plane
@@ -81,6 +137,15 @@ properties:
     items:
       type: string
       x-kind: server
+    x-studio:
+      translations:
+        fr:
+          title: Plan de contrôle
+          description: >-
+            Les serveurs qui le dirigent, si son type en a et que l’organisation les fait tourner : le plan de contrôle de
+            Kubernetes, les contrôleurs de Kafka, les serveurs de configuration de MongoDB. Vide pour un type qui n’en a pas,
+            comme un PostgreSQL primaire avec ses réplicas, et si un fournisseur le fait tourner. Un serveur peut être ici et
+            parmi ses nœuds de travail à la fois.
   workers:
     type: array
     title: Worker nodes
@@ -90,9 +155,23 @@ properties:
     items:
       type: string
       x-kind: server
+    x-studio:
+      translations:
+        fr:
+          title: Nœuds de travail
+          description: >-
+            Les serveurs qui font son travail : les nœuds de Kubernetes qui font tourner ce qui est déployé, les brokers de Kafka,
+            les membres du groupe de réplicas d’une base de données. Si un service les démarre et les arrête tout seul, n’en
+            nommez aucun : l’outil qui les démarre les connaît.
   notes:
     type: string
     title: Notes
     description: What someone needs to know before changing it, as how it is upgraded and what it must keep running.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Notes
+          description: >-
+            Ce qu’il faut savoir avant de le changer, comme la façon de le mettre à niveau et ce qu’il doit continuer à faire
+            tourner.

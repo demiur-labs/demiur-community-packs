@@ -16,12 +16,20 @@ x-studio:
     - { type: graph, edges: [uses], links: [apis] }
     - { type: board, group: status, since: true, card: [type, owner] }
     - type: table
+  translations:
+    fr:
+      title: Composant
+      plural: Composants
+      description: >-
+        Une partie du système, comme une application, un service, un stockage ou un système extérieur, avec ce qu’elle utilise,
+        les API qu’elle offre, les environnements où elle tourne et si elle est là aujourd’hui ou visée. Dessiné comme un graphe.
 type: object
 required: [name]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   type:
     type: string
     title: Type
@@ -30,6 +38,11 @@ properties:
       - { const: container, title: Container }
       - { const: component, title: Component }
       - { const: external, title: External }
+    x-studio:
+      translations:
+        fr:
+          title: Type
+          choices: { system: Système, container: Conteneur, component: Composant, external: Externe }
   status:
     type: string
     title: Status
@@ -41,20 +54,36 @@ properties:
       - { const: live, title: Live }
       - { const: retiring, title: Retiring }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévu tant qu’il est visé et pas encore là, en service tant qu’il est là, en fin de vie une fois fixé le jour de son
+            départ, retiré une fois parti. Aujourd’hui, c’est ce qui est en service ou en fin de vie ; la cible, ce qui est en
+            service ou prévu.
+          choices: { planned: Prévu, live: En service, retiring: En fin de vie, retired: Retiré }
   technology:
     type: string
     title: Technology
+    x-studio: { translations: { fr: { title: Technologie } } }
   owner:
     type: string
     title: Owner
     description: The team that answers for it, or, for a system outside, for its use.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond ou, pour un système extérieur, qui répond de son usage.
   uses:
     type: array
     title: Uses
     items:
       type: string
       x-kind: component
+    x-studio: { translations: { fr: { title: Utilise } } }
   apis:
     type: array
     title: APIs
@@ -62,6 +91,11 @@ properties:
     items:
       type: string
       x-link: api
+    x-studio:
+      translations:
+        fr:
+          title: API
+          description: Les API qu’il offre, ou les opérations de l’une d’elles, chacune un lien vers sa description.
   environments:
     type: array
     title: Runs in
@@ -69,8 +103,14 @@ properties:
     items:
       type: string
       x-kind: environment
+    x-studio:
+      translations:
+        fr:
+          title: Tourne dans
+          description: Les environnements où il tourne. La page de chaque environnement liste les composants qui le nomment.
   description:
     type: string
     title: Description
     x-studio:
       long: true
+      translations: { fr: { title: Description } }

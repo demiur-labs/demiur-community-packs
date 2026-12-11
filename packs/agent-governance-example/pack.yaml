@@ -4,5 +4,14 @@ description: >-
   organisation writes its own: nine agents from N0 to N4, the ten guardrails that apply to them, five agent incidents and three
   decisions, with the five people who answer for them, named by their role, and their four teams. No such organisation, agent or
   person exists. It needs the agent-governance pack, and comes with it.
+translations:
+  fr:
+    title: Gouvernance des agents d’IA, un exemple inventé
+    description: >-
+      Une chaîne inventée de magasins de vélos, dessinée avec le pack Gouvernance des agents d’IA, pour une démonstration ou pour
+      voir le pack rempli avant d’écrire le sien : neuf agents de N0 à N4, les dix garde-fous qui s’appliquent à eux, cinq
+      incidents d’agents et trois décisions, avec les cinq personnes qui en répondent, nommées par leur rôle, et leurs quatre
+      équipes. Aucune organisation, aucun agent, aucune personne de ce genre n’existe. Il a besoin du pack Gouvernance des agents
+      d’IA, et vient avec lui.
 needs: [agent-governance]
 kinds: [agent, guardrail, agent-incident, decision, person, team]

@@ -1,4 +1,5 @@
 title: When suppliers are assessed again
+translations: { fr: { title: Quand les fournisseurs sont évalués à nouveau } }
 kind: supplier-assessment
 view: { type: timeline, start: next_assessment, card: [supplier, outcome] }
 filter: { status: [concluded] }

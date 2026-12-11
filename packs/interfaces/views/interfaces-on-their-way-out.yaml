@@ -1,4 +1,5 @@
 title: Interfaces on their way out
+translations: { fr: { title: Interfaces sur le départ } }
 kind: interface
 view: { type: timeline, start: deprecated_on, end: retires_on, card: [owner, replaced_by] }
 filter: { status: [deprecated] }

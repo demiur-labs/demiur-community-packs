@@ -23,18 +23,33 @@ x-studio:
     - { type: board, group: status, since: true, card: [owner, tier] }
     - { type: graph, edges: [depends_on] }
     - type: table
+  translations:
+    fr:
+      title: Application
+      plural: Applications
+      description: >-
+        Un logiciel que l’organisation fait tourner ou utilise, le sien ou acheté comme service : qui en répond, combien il
+        compte, où il en est dans sa vie, ce dont il a besoin pour fonctionner, chaque environnement où il est déployé avec les
+        serveurs et les clusters qui l’y hébergent, les composants dont son code est fait, chacun avec son dépôt, et des liens
+        vers ce qui est écrit de lui ailleurs. À utiliser pour chaque logiciel dont une équipe répond ; un serveur pour chaque
+        machine sur laquelle il tourne, et un environnement pour chaque endroit où il est déployé.
 type: object
 required: [name, owner, status]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   summary:
     type: string
     title: What it does
     description: What it does, and for whom, in one sentence.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Ce qu’elle fait
+          description: Ce qu’elle fait, et pour qui, en une phrase.
   status:
     type: string
     title: Status
@@ -45,6 +60,14 @@ properties:
       - { const: live, title: Live }
       - { const: retiring, title: Retiring }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévue tant que personne ne l’utilise, en service pendant qu’on l’utilise, en fin de vie une fois que le jour de son
+            arrêt est fixé, retirée une fois arrêtée.
+          choices: { planned: Prévue, live: En service, retiring: En fin de vie, retired: Retirée }
   tier:
     type: string
     title: Tier
@@ -53,16 +76,32 @@ properties:
       - { const: critical, title: Critical }
       - { const: standard, title: Standard }
       - { const: internal, title: Internal }
+    x-studio:
+      translations:
+        fr:
+          title: Importance
+          description: Combien elle compte quand elle s’arrête.
+          choices: { critical: Critique, standard: Standard, internal: Interne }
   owner:
     type: string
     title: Owner
     description: The team that answers for it, and that agrees to a change to it.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, et qui donne son accord à ce qui la change.
   supplier:
     type: string
     title: Supplier
     description: Who it is bought from, where it is bought as a service or a licence.
     x-kind: supplier
+    x-studio:
+      translations:
+        fr:
+          title: Fournisseur
+          description: À qui elle est achetée, si elle l’est comme service ou comme licence.
   depends_on:
     type: array
     title: Depends on
@@ -70,12 +109,26 @@ properties:
     items:
       type: string
       x-kind: application
+    x-studio:
+      translations:
+        fr:
+          title: Dépend de
+          description: >-
+            Les autres applications dont elle a besoin pour fonctionner. Quand l’une d’elles s’arrête, celle-ci s’arrête ou en
+            fait moins.
   deployments:
     type: array
     title: Deployments
     description: >-
       A row for each environment it is deployed to, with the servers or the clusters that host it there and its address. One on a
       cluster names the cluster, not its servers; one bought as a service, no server.
+    x-studio:
+      translations:
+        fr:
+          title: Déploiements
+          description: >-
+            Une ligne pour chaque environnement où elle est déployée, avec les serveurs ou les clusters qui l’y hébergent et son
+            adresse. Sur un cluster, nommez le cluster, pas ses serveurs ; achetée comme service, aucun serveur.
     items:
       type: object
       required: [environment]
@@ -84,6 +137,7 @@ properties:
           type: string
           title: Environment
           x-kind: environment
+          x-studio: { translations: { fr: { title: Environnement } } }
         servers:
           type: array
           title: Servers
@@ -91,6 +145,11 @@ properties:
           items:
             type: string
             x-kind: server
+          x-studio:
+            translations:
+              fr:
+                title: Serveurs
+                description: Les serveurs qui l’y hébergent.
         clusters:
           type: array
           title: Clusters
@@ -98,17 +157,34 @@ properties:
           items:
             type: string
             x-kind: cluster
+          x-studio:
+            translations:
+              fr:
+                title: Clusters
+                description: Les clusters qui l’y font tourner, ou qui gardent ses données ou ses messages.
         address:
           type: string
           format: uri
           title: Address
           description: Where people reach it there. Empty for a batch, which nobody reaches.
+          x-studio:
+            translations:
+              fr:
+                title: Adresse
+                description: Où les gens y accèdent. Vide pour un traitement par lots, auquel personne n’accède.
   components:
     type: array
     title: Components
     description: >-
       The parts its code is made of, as a web front, an API or a batch, each with its repository. Empty for software the
       organisation does not build.
+    x-studio:
+      translations:
+        fr:
+          title: Composants
+          description: >-
+            Les parties dont son code est fait, comme une interface web, une API ou un traitement par lots, chacune avec son
+            dépôt. Vide pour un logiciel que l’organisation ne construit pas.
     items:
       type: object
       required: [name]
@@ -116,21 +192,39 @@ properties:
         name:
           type: string
           title: Name
+          x-studio: { translations: { fr: { title: Nom } } }
         repository:
           type: string
           format: uri
           title: Repository
           description: The address where its code is kept.
+          x-studio:
+            translations:
+              fr:
+                title: Dépôt
+                description: L’adresse où son code est gardé.
         technology:
           type: string
           title: Technology
           description: What it is written in or built with, in a few words.
+          x-studio:
+            translations:
+              fr:
+                title: Technologie
+                description: Avec quoi il est écrit ou construit, en quelques mots.
   links:
     type: array
     title: Links
     description: >-
       What is written about it elsewhere, each under a label of one list, so that every application's links read alike. Where two
       take one label, their titles say which is which.
+    x-studio:
+      translations:
+        fr:
+          title: Liens
+          description: >-
+            Ce qui est écrit d’elle ailleurs, chaque lien sous une étiquette d’une même liste, pour que les liens de toutes les
+            applications se lisent de la même façon. Si deux liens ont la même étiquette, leurs titres disent lequel est lequel.
     items:
       type: object
       required: [label, address]
@@ -154,16 +248,47 @@ properties:
             - { const: data-protection-record, title: Data protection record }
             - { const: contract, title: Contract }
             - { const: other, title: Other }
+          x-studio:
+            translations:
+              fr:
+                title: Étiquette
+                choices:
+                  architecture-blueprint: Plan d’architecture
+                  api-description: Description d’API
+                  runbook: Procédure
+                  recovery-plan: Plan de reprise
+                  dashboard: Tableau de bord
+                  logs: Journaux
+                  status-page: Page d’état
+                  issue-tracker: Suivi des tickets
+                  support-queue: File du support
+                  build-pipeline: Chaîne de construction
+                  user-guide: Guide d’utilisation
+                  security-review: Revue de sécurité
+                  data-protection-record: Registre de protection des données
+                  contract: Contrat
+                  other: Autre
         title:
           type: string
           title: Title
           description: What it is, where its label is not enough, as the environment a dashboard watches.
+          x-studio:
+            translations:
+              fr:
+                title: Titre
+                description: Ce que c’est, si l’étiquette ne suffit pas, comme l’environnement qu’un tableau de bord surveille.
         address:
           type: string
           format: uri
           title: Address
+          x-studio: { translations: { fr: { title: Adresse } } }
   retires_on:
     type: string
     format: date
     title: Retires on
     description: The day it is to stop, once that is decided.
+    x-studio:
+      translations:
+        fr:
+          title: Retirée le
+          description: Le jour où elle doit s’arrêter, une fois que c’est décidé.

@@ -29,12 +29,21 @@ x-studio:
     - { type: board, group: status, since: true, card: [counterparty, decide_by] }
     - { type: timeline, start: starts_on, end: ends_on, card: [counterparty, renewal] }
     - type: table
+  translations:
+    fr:
+      title: Contrat
+      plural: Contrats
+      description: >-
+        Une chose que l’organisation a signée avec une autre, sous la forme d’une page que chacun peut lire : avec qui, qui en
+        répond ici, combien il représente par an, quand il finit et la date avant laquelle décider s’il continue. Sa page dit ce
+        qu’il couvre, avec les mots de l’équipe.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   type:
     type: string
     title: Type
@@ -48,6 +57,21 @@ properties:
       - { const: confidentiality, title: Confidentiality }
       - { const: partnership, title: Partnership }
       - { const: other, title: Other }
+    x-studio:
+      translations:
+        fr:
+          title: Type
+          description: >-
+            Ce qu’il est pour l’organisation, qui achète, vend, loue, est assurée, garde une chose secrète ou travaille avec une
+            autre.
+          choices:
+            purchase: Achat
+            sale: Vente
+            lease: Location
+            insurance: Assurance
+            confidentiality: Confidentialité
+            partnership: Partenariat
+            other: Autre
   status:
     type: string
     title: Status
@@ -59,33 +83,63 @@ properties:
       - { const: in-force, title: In force }
       - { const: ending, title: Ending }
       - { const: ended, title: Ended }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Brouillon jusqu’à sa signature, en vigueur tant qu’il engage, en fin de contrat une fois qu’une partie a dit qu’elle
+            ne continuera pas, terminé une fois qu’il n’engage plus.
+          choices: { draft: Brouillon, in-force: En vigueur, ending: En fin de contrat, ended: Terminé }
   counterparty:
     type: string
     title: With
     description: The other side, as the contract names it.
+    x-studio:
+      translations:
+        fr:
+          title: Avec
+          description: L’autre partie, comme le contrat la nomme.
   supplier:
     type: string
     title: Supplier
     description: The supplier's record, where the organisation buys under this contract.
     x-kind: supplier
+    x-studio:
+      translations:
+        fr:
+          title: Fournisseur
+          description: La fiche du fournisseur, si l’organisation achète par ce contrat.
   owner:
     type: string
     title: Owner
     description: The team that answers for it here, and that decides whether it goes on.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond ici, et qui décide s’il continue.
   signed_on:
     type: string
     format: date
     title: Signed on
+    x-studio: { translations: { fr: { title: Signé le } } }
   starts_on:
     type: string
     format: date
     title: Starts on
+    x-studio: { translations: { fr: { title: Commence le } } }
   ends_on:
     type: string
     format: date
     title: Ends on
     description: The last day of its term as it stands. Empty where it has no end.
+    x-studio:
+      translations:
+        fr:
+          title: Finit le
+          description: Le dernier jour de sa durée telle qu’elle est. Vide s’il n’a pas de fin.
   renewal:
     type: string
     title: Renewal
@@ -96,10 +150,25 @@ properties:
       - { const: none, title: None }
       - { const: by-agreement, title: By agreement }
       - { const: automatic, title: Automatic }
+    x-studio:
+      translations:
+        fr:
+          title: Renouvellement
+          description: >-
+            Ce qui se passe à la fin de sa durée : rien, il continue si les deux parties sont d’accord, ou il continue tout seul
+            sauf si l’une dit non.
+          choices: { none: Aucun, by-agreement: Par accord, automatic: Automatique }
   notice:
     type: string
     title: Notice
     description: How long before the end a side must say it will not go on, and in what form, as the contract says it.
+    x-studio:
+      translations:
+        fr:
+          title: Préavis
+          description: >-
+            Combien de temps avant la fin une partie doit dire qu’elle ne continuera pas, et sous quelle forme, comme le contrat
+            le dit.
   decide_by:
     type: string
     format: date
@@ -107,6 +176,13 @@ properties:
     description: >-
       The last day to decide whether it goes on, changes or ends: the last day to give notice where it goes on by itself, a day
       to read it again where it has no end. A person works it out, and sets the next one once it has passed.
+    x-studio:
+      translations:
+        fr:
+          title: À décider avant le
+          description: >-
+            Le dernier jour pour décider s’il continue, change ou finit : le dernier jour du préavis s’il continue tout seul, un
+            jour pour le relire s’il n’a pas de fin. Une personne le calcule, et fixe le suivant une fois qu’il est passé.
   yearly_amount:
     type: number
     title: Amount a year
@@ -114,17 +190,39 @@ properties:
       What it costs or brings in a year, as a number in the organisation's own currency. A board adds these numbers as they are
       written: it knows no currency and no tax.
     minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Montant par an
+          description: >-
+            Ce qu’il coûte ou rapporte en un an, comme un nombre dans la monnaie de l’organisation. Un tableau additionne ces
+            nombres tels qu’ils sont écrits : il ne connaît ni monnaie ni taxe.
   signed_copy:
     type: string
     title: Signed copy
     description: The signed copy, where the space holds it as a PDF.
     x-link: pdf
+    x-studio:
+      translations:
+        fr:
+          title: Copie signée
+          description: La copie signée, si l’espace la garde en PDF.
   kept_at:
     type: string
     title: Kept at
     description: Where the signed copy is kept, where the space does not hold it.
+    x-studio:
+      translations:
+        fr:
+          title: Gardé à
+          description: Où la copie signée est gardée, si l’espace ne l’a pas.
   replaces:
     type: string
     title: Replaces
     description: The contract this one takes the place of.
     x-kind: contract
+    x-studio:
+      translations:
+        fr:
+          title: Remplace
+          description: Le contrat dont celui-ci prend la place.

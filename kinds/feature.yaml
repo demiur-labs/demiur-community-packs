@@ -19,25 +19,46 @@ x-studio:
     - { type: map, columns: activity, lanes: [release, priority], card: [size, status] }
     - { type: board, group: status, since: true, card: [release, size] }
     - type: table
+  translations:
+    fr:
+      title: Fonctionnalité
+      plural: Fonctionnalités
+      description: >-
+        Une chose que le produit fait pour les gens, sous une activité de la carte des récits et dans une livraison. Sa page dit
+        quoi et pourquoi. À utiliser pour ce qu’une personne dirait que le produit fait ; les récits rangés dessous sont les
+        morceaux dans lesquels l’équipe la construit.
 type: object
 required: [title, activity, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   activity:
     type: string
     title: Activity
     description: The step of the story map it serves, which is its column on the map.
     x-kind: activity
+    x-studio:
+      translations:
+        fr:
+          title: Activité
+          description: L’étape de la carte des récits qu’elle sert, qui est sa colonne sur la carte.
   release:
     type: string
     title: Release
     description: The release it is planned for, which is its row on the map. Empty until it is planned.
     x-kind: release
+    x-studio:
+      translations:
+        fr:
+          title: Livraison
+          description: >-
+            La livraison pour laquelle elle est prévue, qui est sa ligne sur la carte. Vide tant qu’elle n’est pas prévue.
   priority:
     type: string
     title: Priority
@@ -48,11 +69,24 @@ properties:
       - { const: must, title: Must }
       - { const: should, title: Should }
       - { const: could, title: Could }
+    x-studio:
+      translations:
+        fr:
+          title: Priorité
+          description: >-
+            Combien sa livraison en a besoin. Indispensable pour ce dont la livraison ne peut se passer, importante pour ce qui
+            lui manquerait, possible pour ce qui peut attendre.
+          choices: { must: Indispensable, should: Importante, could: Possible }
   size:
     type: string
     title: Size
     description: How much work it is, from S to XXL, compared with the features the team has built before.
     enum: [S, M, L, XL, XXL]
+    x-studio:
+      translations:
+        fr:
+          title: Taille
+          description: Combien de travail elle demande, de S à XXL, comparée aux fonctionnalités que l’équipe a déjà construites.
   status:
     type: string
     title: Status
@@ -66,11 +100,30 @@ properties:
       - { const: shipped, title: Shipped }
       - { const: measured, title: Measured }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Une idée tant qu’elle n’est pas prévue, puis en construction, livrée une fois que les gens peuvent l’utiliser, mesurée
+            une fois que l’équipe sait ce qu’elle a changé, retirée une fois enlevée.
+          choices:
+            idea: Idée
+            planned: Prévue
+            building: En construction
+            shipped: Livrée
+            measured: Mesurée
+            retired: Retirée
   owner:
     type: string
     title: Owner
     description: The team that builds it and answers for it.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui la construit et qui en répond.
   operations:
     type: array
     title: Operations
@@ -78,3 +131,8 @@ properties:
     items:
       type: string
       x-link: api
+    x-studio:
+      translations:
+        fr:
+          title: Opérations
+          description: Les opérations d’API dont elle a besoin, chacune un lien vers sa place dans la description de l’API.

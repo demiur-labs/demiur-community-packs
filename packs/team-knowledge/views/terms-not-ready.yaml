@@ -1,4 +1,5 @@
 title: Terms not ready
+translations: { fr: { title: Termes pas prêts } }
 kind: term
 view: { type: table }
 notReady: true

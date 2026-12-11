@@ -20,17 +20,27 @@ x-studio:
   views:
     - { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner] }
     - { type: board, group: roam, card: [owner] }
-    - { type: board, title: By type, group: type, card: [owner, roam] }
+    - { type: board, title: By type, translations: { fr: { title: Par type } }, group: type, card: [owner, roam] }
     - type: table
+  translations:
+    fr:
+      title: Risque
+      plural: Risques
+      description: >-
+        Ce qui pourrait mal tourner, avec quelle probabilité et quelle gravité, qui le surveille et ce qui est fait. À utiliser
+        pour un risque d’un produit, d’une équipe ou de toute l’organisation, et à nommer partout où il est porté. Ce qui a déjà
+        mal tourné est un incident.
 type: object
 required: [title]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   type:
     type: string
     title: Type
@@ -45,18 +55,43 @@ properties:
       - { const: schedule, title: Schedule }
       - { const: legal, title: Legal }
       - { const: security, title: Security }
+    x-studio:
+      translations:
+        fr:
+          title: Type
+          description: >-
+            D’où il vient. Affaires pour le marché et l’argent, personnes pour l’équipe et ceux dont elle dépend, technique pour
+            ce qui est construit et qui tourne, calendrier pour les dates, juridique pour ce que demande une loi, un contrat ou
+            une promesse, sécurité pour les informations et ceux qui peuvent y accéder.
+          choices:
+            business: Affaires
+            people: Personnes
+            technical: Technique
+            schedule: Calendrier
+            legal: Juridique
+            security: Sécurité
   likelihood:
     type: integer
     title: Likelihood
     description: How likely it is to happen, from 1, hardly ever, to 5, almost certainly.
     minimum: 1
     maximum: 5
+    x-studio:
+      translations:
+        fr:
+          title: Probabilité
+          description: À quel point il est probable, de 1, presque jamais, à 5, presque sûr.
   impact:
     type: integer
     title: Impact
     description: How bad it would be, from 1, barely felt, to 5, the work stops.
     minimum: 1
     maximum: 5
+    x-studio:
+      translations:
+        fr:
+          title: Impact
+          description: À quel point ce serait grave, de 1, à peine senti, à 5, le travail s’arrête.
   roam:
     type: string
     title: ROAM
@@ -68,28 +103,55 @@ properties:
       - { const: owned, title: Owned }
       - { const: accepted, title: Accepted }
       - { const: mitigated, title: Mitigated }
+    x-studio:
+      translations:
+        fr:
+          title: ROAM
+          description: >-
+            Ce qui est fait. Pris en charge pendant qu’une équipe prépare une réponse, atténué une fois qu’une réponse le rend
+            moins probable ou moins grave, accepté si on vit avec tel quel, résolu une fois qu’il ne peut plus arriver. Vide tant
+            que personne ne s’en est saisi.
+          choices: { resolved: Résolu, owned: Pris en charge, accepted: Accepté, mitigated: Atténué }
   owner:
     type: string
     title: Owner
     description: The team that watches it and acts on it.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui le surveille et qui agit.
   due:
     type: string
     format: date
     title: Due
     description: The day by which the response is in place, or the risk is read again.
+    x-studio:
+      translations:
+        fr:
+          title: Échéance
+          description: Le jour pour lequel la réponse est en place, ou le risque relu.
   description:
     type: string
     title: Description
     description: What could happen, and what would follow.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Description
+          description: Ce qui pourrait arriver, et ce qui s’ensuivrait.
   response:
     type: string
     title: Response
     description: What is done about it, and what is left as it is.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Réponse
+          description: Ce qui est fait, et ce qui est laissé tel quel.
   decisions:
     type: array
     title: Decisions
@@ -97,6 +159,12 @@ properties:
     items:
       type: string
       x-kind: decision
+    x-studio:
+      translations:
+        fr:
+          title: Décisions
+          description: >-
+            Ce qui a été décidé à son sujet, l’accepter tel quel ou choisir sa réponse, chaque fois une décision de l’espace.
   actions:
     type: array
     title: Actions
@@ -104,3 +172,8 @@ properties:
     items:
       type: string
       x-kind: action
+    x-studio:
+      translations:
+        fr:
+          title: Actions
+          description: Ce que sa réponse demande à une équipe, chaque fois une action de l’espace.

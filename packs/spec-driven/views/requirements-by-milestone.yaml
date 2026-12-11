@@ -1,4 +1,5 @@
 title: Requirements by milestone
+translations: { fr: { title: Exigences par jalon } }
 kind: requirement
 view: { type: map, columns: milestone, lanes: [priority], card: [status] }
 home: true

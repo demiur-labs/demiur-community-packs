@@ -4,4 +4,11 @@ description: >-
   The rules people follow, kept as pages anyone may read and propose a change to: each policy with who answers for it, who must
   follow it, whether it is in force and when it is next reviewed, and the exceptions agreed to one, each until a date. It starts
   with one policy to rename and a page on how a policy changes.
+translations:
+  fr:
+    title: Politiques
+    description: >-
+      Les règles que suivent les gens, gardées comme des pages que chacun peut lire et proposer de changer : chaque politique avec
+      qui en répond, qui doit la suivre, si elle est en vigueur et quand elle est revue, et les exceptions convenues, chacune
+      jusqu’à une date. Il commence par une politique à renommer et une page sur la façon de changer une politique.
 kinds: [policy, exception]

@@ -14,6 +14,15 @@ x-studio:
   columns: [owner]
   ready:
     - holds: tasks.md
+  translations:
+    fr:
+      title: Proposition de changement
+      plural: Propositions de changement
+      description: >-
+        Un changement d’un produit qui est en cours, gardé dans un dossier à lui directement dans openspec/changes : le
+        proposal.md du dossier est la fiche, et les tâches, la conception et les changements de la spec de chaque capacité écrits
+        à côté l’accompagnent. Une fois le changement fait, un outil déplace son dossier dans l’archive, où il devient un
+        changement archivé. Une proposition de changement est prête une fois que son dossier contient ses tâches.
 type: object
 properties:
   owner:
@@ -21,6 +30,11 @@ properties:
     title: Owner
     description: The team that answers for the change.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond du changement.
   capabilities:
     type: array
     title: Capabilities
@@ -28,3 +42,10 @@ properties:
     items:
       type: string
       x-kind: capability-spec
+    x-studio:
+      translations:
+        fr:
+          title: Capacités
+          description: >-
+            Les specs de capacité que le changement modifie, pour une équipe qui les nomme dans les propriétés en haut de
+            proposal.md.

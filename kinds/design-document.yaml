@@ -27,12 +27,23 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [owner, decide_by] }
     - type: table
+  translations:
+    fr:
+      title: Document de conception
+      plural: Documents de conception
+      description: >-
+        Un changement de système, écrit avant d’être construit, pour ceux qui doivent en convenir : le problème, ce qui est voulu
+        et ce qui ne l’est pas, les options avec ce que chacune coûte, ce que l’équipe ferait, comment il se met en place et
+        comment il se défait, et ce qui reste ouvert. Tous les documents de conception ont les mêmes parties, pour que le
+        relecteur compare les options au lieu de les chercher. Ce qu’il tranche est ensuite noté comme une décision. À utiliser
+        pour un changement dont d’autres doivent convenir avant qu’il soit construit ; un choix déjà fait est une décision.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -46,11 +57,31 @@ properties:
       - { const: declined, title: Declined }
       - { const: withdrawn, title: Withdrawn }
       - { const: replaced, title: Replaced }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Brouillon pendant qu’il s’écrit, en relecture pendant que ceux qui doivent en convenir le lisent, accepté ou refusé
+            une fois qu’ils se sont prononcés, abandonné si l’équipe l’arrête avant, remplacé une fois qu’un plus récent prend sa
+            place.
+          choices:
+            draft: Brouillon
+            in-review: En relecture
+            accepted: Accepté
+            declined: Refusé
+            withdrawn: Abandonné
+            replaced: Remplacé
   owner:
     type: string
     title: Owner
     description: The team that writes it, and that builds what it describes once it is accepted.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui l’écrit, et qui construit ce qu’il décrit une fois qu’il est accepté.
   reviewers:
     type: array
     title: Reviewers
@@ -58,16 +89,31 @@ properties:
     items:
       type: string
       x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Relecteurs
+          description: Les équipes qui doivent le lire et dire oui ou non avant qu’il soit accepté.
   decide_by:
     type: string
     format: date
     title: Decide by
     description: The day by which the reviewers say yes or no.
+    x-studio:
+      translations:
+        fr:
+          title: À décider avant le
+          description: Le jour pour lequel les relecteurs disent oui ou non.
   decided_on:
     type: string
     format: date
     title: Decided on
     description: The day it was accepted or declined.
+    x-studio:
+      translations:
+        fr:
+          title: Décidé le
+          description: Le jour où il a été accepté ou refusé.
   decisions:
     type: array
     title: Decisions
@@ -75,8 +121,18 @@ properties:
     items:
       type: string
       x-kind: decision
+    x-studio:
+      translations:
+        fr:
+          title: Décisions
+          description: Ce qu’il a tranché, chaque point étant une décision de l’espace, une fois qu’il est accepté ou refusé.
   replaces:
     type: string
     title: Replaces
     description: The design document this one takes the place of.
     x-kind: design-document
+    x-studio:
+      translations:
+        fr:
+          title: Remplace
+          description: Le document de conception dont celui-ci prend la place.

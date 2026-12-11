@@ -14,30 +14,61 @@ x-studio:
   views:
     - { type: tree, parent: part_of, card: [email, channel] }
     - type: table
+  translations:
+    fr:
+      title: Équipe
+      plural: Équipes
+      description: >-
+        Un groupe de gens qui répondent ensemble de certaines choses, et qui peut faire partie d’un plus grand. À utiliser partout
+        où une fiche a besoin d’un responsable. Une équipe renommée garde sa fiche ; une équipe divisée ou fusionnée prend fin, et
+        les équipes qui prennent sa place disent qu’elles la remplacent.
 type: object
 required: [name]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   lead:
     type: string
     title: Lead
     description: Who to ask first.
+    x-studio:
+      translations:
+        fr:
+          title: Référent
+          description: À qui s’adresser d’abord.
   email:
     type: string
     format: email
     title: Email
     description: An address that reaches the team, rather than one person.
+    x-studio:
+      translations:
+        fr:
+          title: E-mail
+          description: Une adresse qui atteint l’équipe, plutôt qu’une personne.
   channel:
     type: string
     title: Chat channel
     description: Where to write to the team, as the chat names it.
+    x-studio:
+      translations:
+        fr:
+          title: Canal de discussion
+          description: Où écrire à l’équipe, comme la messagerie le nomme.
   part_of:
     type: string
     title: Part of
     description: The larger team it belongs to, where there is one. Leave it empty for a team that belongs to none.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Fait partie de
+          description: >-
+            L’équipe plus grande à laquelle elle appartient, s’il y en a une. Laissez vide pour une équipe qui n’appartient à
+            aucune.
   status:
     type: string
     title: Status
@@ -47,6 +78,15 @@ properties:
     oneOf:
       - { const: active, title: Active }
       - { const: ended, title: Ended }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Active tant que l’équipe travaille, terminée une fois qu’une division ou une fusion a mis d’autres équipes à sa place.
+            Sa fiche reste, pour que ce qu’elle a mené et ce dont elle répondait la nomment encore. Laissez vide pour une équipe
+            active.
+          choices: { active: Active, ended: Terminée }
   replaces:
     type: array
     title: Replaces
@@ -56,9 +96,23 @@ properties:
     items:
       type: string
       x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Remplace
+          description: >-
+            Les équipes dont celle-ci prend la place, si une division ou une fusion l’a créée. Passez chacune d’elles à terminée.
+            Une équipe seulement renommée garde sa fiche, et change de nom.
   forge_team:
     type: string
     title: Team on the forge
     description: >-
       The team as the forge that keeps the organisation's repositories names it, and as CODEOWNERS writes it: @organisation/team.
       It is written here alone, so that a team the forge renames is changed in one place.
+    x-studio:
+      translations:
+        fr:
+          title: Équipe sur la forge
+          description: >-
+            L’équipe telle que la nomme la forge qui garde les dépôts de l’organisation, et telle que l’écrit CODEOWNERS :
+            @organisation/equipe. Elle n’est écrite qu’ici, pour qu’une équipe que la forge renomme se change en un seul endroit.

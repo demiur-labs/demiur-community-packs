@@ -5,4 +5,12 @@ description: >-
   what it amounts to in a year, when it ends and the date by which to decide whether it goes on, with the suppliers it buys from
   and the assessments of those it depends on. It starts with one contract and one assessment to rename, a page on how a contract
   is followed, and a page on how a supplier is assessed.
+translations:
+  fr:
+    title: Contrats
+    description: >-
+      Ce que l’organisation a signé, gardé comme des pages que chacun peut lire : chaque contrat avec l’autre partie, l’équipe qui
+      en répond, combien il représente par an, quand il finit et la date avant laquelle décider s’il continue, avec les
+      fournisseurs à qui elle achète et les évaluations de ceux dont elle dépend. Il commence par un contrat et une évaluation à
+      renommer, une page sur la façon de suivre un contrat, et une page sur la façon d’évaluer un fournisseur.
 kinds: [contract, supplier-assessment, supplier]

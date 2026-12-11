@@ -4,5 +4,13 @@ description: >-
   writes its own: five shared services in each status, seven levels across three tiers, seven agreements, the three applications
   that deliver the services and six teams. No such organisation, system or team exists. It needs the service-catalogue pack, and
   comes with it.
+translations:
+  fr:
+    title: Catalogue de services, un exemple inventé
+    description: >-
+      Un groupe d’hôtels inventé, dessiné avec le pack Catalogue de services, pour une démonstration ou pour voir le pack rempli
+      avant d’écrire le sien : cinq services partagés dans chaque statut, sept niveaux sur trois paliers, sept accords, les trois
+      applications qui fournissent les services et six équipes. Aucune organisation, aucun système, aucune équipe de ce genre
+      n’existe. Il a besoin du pack Catalogue de services, et vient avec lui.
 needs: [service-catalogue]
 kinds: [offering, service-level, service-agreement, application, team]

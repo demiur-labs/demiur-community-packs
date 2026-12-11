@@ -1,4 +1,5 @@
 title: Projects by stage
+translations: { fr: { title: Projets par étape } }
 kind: project
 view: { type: board, group: status, since: true, card: [sponsor, health] }
 home: true

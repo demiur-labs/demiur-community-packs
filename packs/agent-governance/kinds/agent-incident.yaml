@@ -24,16 +24,27 @@ x-studio:
     - { type: board, group: status, since: true, card: [agent, severity] }
     - { type: timeline, start: detected_on, end: closed_on, card: [agent, severity] }
     - type: table
+  translations:
+    fr:
+      title: Incident d’agent
+      plural: Incidents d’agents
+      description: >-
+        Une chose qu’un agent a faite, ou a failli faire, et qu’il n’aurait pas dû : ce qui a été arrêté, qui a été prévenu et ce
+        qui a changé depuis. Un incident évité est noté aussi. Sa page raconte ce qui s’est passé, comme des faits. À utiliser
+        pour ce qu’un agent a fait ; quand un système s’est arrêté ou en a fait moins, quelle que soit la cause, c’est aussi un
+        incident.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   agent:
     type: string
     title: Agent
     x-kind: agent
+    x-studio: { translations: { fr: { title: Agent } } }
   severity:
     type: string
     title: Severity
@@ -42,6 +53,11 @@ properties:
       - { const: significant, title: Significant }
       - { const: major, title: Major }
       - { const: critical, title: Critical }
+    x-studio:
+      translations:
+        fr:
+          title: Gravité
+          choices: { minor: Mineur, significant: Significatif, major: Majeur, critical: Critique }
   status:
     type: string
     title: Status
@@ -53,20 +69,39 @@ properties:
       - { const: contained, title: Contained }
       - { const: corrected, title: Corrected }
       - { const: closed, title: Closed }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Ouvert tant que l’agent peut encore recommencer, contenu une fois qu’il est arrêté ou retenu, corrigé une fois réparé
+            ce qui l’a rendu possible et qu’un test le détecte, clos une fois noté ce qui en découle.
+          choices: { open: Ouvert, contained: Contenu, corrected: Corrigé, closed: Clos }
   detected_on:
     type: string
     format: date
     title: Detected on
+    x-studio: { translations: { fr: { title: Détecté le } } }
   closed_on:
     type: string
     format: date
     title: Closed on
     description: The day it was closed.
+    x-studio:
+      translations:
+        fr:
+          title: Clos le
+          description: Le jour où il a été clos.
   owner:
     type: string
     title: Owner
     description: The person who follows it until it is closed.
     x-kind: person
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: La personne qui le suit jusqu’à sa clôture.
   effect:
     type: string
     title: Effect
@@ -75,14 +110,30 @@ properties:
       - { const: internal, title: Internal }
       - { const: external, title: External }
       - { const: data-exposed, title: Data exposed }
+    x-studio:
+      translations:
+        fr:
+          title: Effet
+          description: S’il est resté dans l’organisation, a touché quelqu’un à l’extérieur, ou a exposé des données.
+          choices: { internal: Interne, external: Externe, data-exposed: Données exposées }
   stopped:
     type: string
     title: Stopped by
     description: Who stopped the agent, and when.
+    x-studio:
+      translations:
+        fr:
+          title: Arrêté par
+          description: Qui a arrêté l’agent, et quand.
   informed:
     type: string
     title: Who was told
     description: Each person told, and when.
+    x-studio:
+      translations:
+        fr:
+          title: Qui a été prévenu
+          description: Chaque personne prévenue, et quand.
   cause:
     type: string
     title: Cause
@@ -93,12 +144,27 @@ properties:
       - { const: missing-rule, title: Missing rule }
       - { const: model, title: Model }
       - { const: misuse, title: Misuse }
+    x-studio:
+      translations:
+        fr:
+          title: Cause
+          choices:
+            instructions: Instructions
+            tool: Outil
+            data: Données
+            missing-rule: Règle manquante
+            model: Modèle
+            misuse: Mauvais usage
   correction:
     type: string
     title: What changed
     description: What was repaired, and the test added so that it is caught next time.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Ce qui a changé
+          description: Ce qui a été réparé, et le test ajouté pour le détecter la prochaine fois.
   outcome:
     type: string
     title: What became of the agent
@@ -107,6 +173,12 @@ properties:
       - { const: kept, title: Kept }
       - { const: lowered, title: Lowered }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Ce qu’est devenu l’agent
+          description: Son niveau d’autonomie gardé, son niveau abaissé, ou l’agent retiré.
+          choices: { kept: Gardé, lowered: Abaissé, retired: Retiré }
   decisions:
     type: array
     title: Decisions
@@ -114,3 +186,8 @@ properties:
     items:
       type: string
       x-kind: decision
+    x-studio:
+      translations:
+        fr:
+          title: Décisions
+          description: Les décisions qui ont suivi, chacune une décision de l’espace.

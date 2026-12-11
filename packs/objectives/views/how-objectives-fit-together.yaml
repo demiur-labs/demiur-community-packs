@@ -1,4 +1,5 @@
 title: How objectives fit together
+translations: { fr: { title: Comment les objectifs s’emboîtent } }
 kind: objective
 view: { type: tree, parent: supports, card: [owner, health] }
 filter: { status: [proposed, agreed] }

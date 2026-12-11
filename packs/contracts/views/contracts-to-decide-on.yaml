@@ -1,4 +1,5 @@
 title: Contracts to decide on
+translations: { fr: { title: Contrats à décider } }
 kind: contract
 view: { type: timeline, start: decide_by, card: [counterparty, owner] }
 filter: { status: [in-force] }

@@ -21,12 +21,21 @@ x-studio:
     - { type: board, group: status, since: true, card: [owner, due_on] }
     - { type: timeline, start: due_on, card: [owner, status] }
     - type: table
+  translations:
+    fr:
+      title: Action
+      plural: Actions
+      description: >-
+        Une chose qu’une équipe a dit qu’elle ferait après une revue, un exercice ou une réunion : quoi, quelle équipe s’en
+        charge, pour quand, et si c’est fait. À utiliser partout où une page se termine par des choses à faire, pour les suivre en
+        un seul endroit. La page d’où elle vient la nomme.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -38,24 +47,51 @@ properties:
       - { const: doing, title: Doing }
       - { const: done, title: Done }
       - { const: dropped, title: Dropped }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Ouverte tant que personne ne l’a commencée, en cours pendant qu’on y travaille, faite une fois terminée, abandonnée si
+            l’équipe décide qu’elle ne sera pas faite, en disant pourquoi.
+          choices: { open: Ouverte, doing: En cours, done: Faite, dropped: Abandonnée }
   owner:
     type: string
     title: Owner
     description: The team that does it.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui la fait.
   due_on:
     type: string
     format: date
     title: Due on
     description: The day the team said it would be done by.
+    x-studio:
+      translations:
+        fr:
+          title: À faire pour le
+          description: Le jour pour lequel l’équipe a dit que ce serait fait.
   done_on:
     type: string
     format: date
     title: Done on
     description: The day it was done, or dropped.
+    x-studio:
+      translations:
+        fr:
+          title: Faite le
+          description: Le jour où elle a été faite, ou abandonnée.
   details:
     type: string
     title: Details
     description: What to do, how the team will know it is done, and, where it is dropped, why.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Détails
+          description: Ce qu’il faut faire, comment l’équipe saura que c’est fait et, si elle est abandonnée, pourquoi.

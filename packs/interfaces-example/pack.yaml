@@ -4,5 +4,14 @@ description: >-
   own: nine interfaces in each status, those that use them, two waivers, a page on moving from a deprecated API and four teams.
   It holds no description of an API, events or a data model, so its interfaces link none. No such organisation, system or team
   exists. It needs the interfaces pack, and comes with it.
+translations:
+  fr:
+    title: Interfaces, un exemple inventé
+    description: >-
+      Un transporteur de colis inventé, dessiné avec le pack Interfaces, pour une démonstration ou pour voir le pack rempli avant
+      d’écrire le sien : neuf interfaces dans chaque statut, ceux qui les utilisent, deux dérogations, une page pour quitter une
+      API dépréciée et quatre équipes. Il ne contient aucune description d’API, d’événements ou de modèle de données : ses
+      interfaces n’en nomment donc aucune. Aucune organisation, aucun système, aucune équipe de ce genre n’existe. Il a besoin du
+      pack Interfaces, et vient avec lui.
 needs: [interfaces]
 kinds: [interface, consumer, waiver, team]

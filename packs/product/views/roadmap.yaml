@@ -1,4 +1,5 @@
 title: Roadmap
+translations: { fr: { title: Feuille de route } }
 kind: release
 view:
   type: timeline

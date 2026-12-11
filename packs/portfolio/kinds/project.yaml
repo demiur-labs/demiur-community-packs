@@ -38,12 +38,22 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [sponsor, health] }
     - type: table
+  translations:
+    fr:
+      title: Projet
+      plural: Projets
+      description: >-
+        Un travail que l’organisation choisit de faire une fois, avec un début et une fin, sous la forme d’une page que peuvent
+        lire tous ceux qui y ont accès : pourquoi, ce qu’il livre, ce qu’il apporte et ce qu’il demande, l’équipe qui le parraine
+        et celle qui le mène, les objectifs qu’il sert, son budget et où il en est. À utiliser pour chaque projet proposé,
+        approuvé, en cours ou terminé, pour que l’organisation les voie tous ensemble et choisisse parmi eux.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -58,16 +68,35 @@ properties:
       - { const: done, title: Done }
       - { const: stopped, title: Stopped }
       - { const: declined, title: Declined }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Proposé jusqu’à ce que ceux qui choisissent décident, approuvé une fois qu’ils sont d’accord et jusqu’à ce qu’il
+            commence, en cours pendant que le travail se fait, terminé une fois qu’il a livré, arrêté s’il finit avant, refusé si
+            la proposition est rejetée. Chaque décision est une décision de l’espace.
+          choices: { proposed: Proposé, approved: Approuvé, running: En cours, done: Terminé, stopped: Arrêté, declined: Refusé }
   sponsor:
     type: string
     title: Sponsor
     description: The team that asks for it, answers for what it brings, and decides at each stage with whoever chooses.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Parrain
+          description: L’équipe qui le demande, répond de ce qu’il apporte, et décide à chaque étape avec ceux qui choisissent.
   owner:
     type: string
     title: Owner
     description: The team that runs it, and says how it goes at each review.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui le mène, et dit où il en est à chaque revue.
   objectives:
     type: array
     title: Objectives
@@ -75,18 +104,35 @@ properties:
     items:
       type: string
       x-kind: objective
+    x-studio:
+      translations:
+        fr:
+          title: Objectifs
+          description: Les objectifs de l’organisation qu’il sert, chacun un objectif de l’espace.
   value:
     type: integer
     title: Value
     description: How much it would bring, from 1, little, to 5, a great deal, on the scale How a project is chosen sets.
     minimum: 1
     maximum: 5
+    x-studio:
+      translations:
+        fr:
+          title: Valeur
+          description: >-
+            Combien il apporterait, de 1, peu, à 5, beaucoup, sur l’échelle que fixe la page « How a project is chosen ».
   effort:
     type: integer
     title: Effort
     description: How much it would take, from 1, little, to 5, a great deal, on the scale How a project is chosen sets.
     minimum: 1
     maximum: 5
+    x-studio:
+      translations:
+        fr:
+          title: Effort
+          description: >-
+            Combien il demanderait, de 1, peu, à 5, beaucoup, sur l’échelle que fixe la page « How a project is chosen ».
   health:
     type: string
     title: Health
@@ -97,6 +143,15 @@ properties:
       - { const: on-track, title: On track }
       - { const: at-risk, title: At risk }
       - { const: off-track, title: Off track }
+    x-studio:
+      translations:
+        fr:
+          title: Santé
+          description: >-
+            Comment il avance pendant qu’il est en cours, d’après ce que son responsable en lit à chaque revue. En bonne voie s’il
+            devrait livrer ce qui a été approuvé, à son jour et dans son budget, à risque s’il pourrait ne pas le faire, en
+            difficulté s’il ne le fera pas sans que quelque chose change.
+          choices: { on-track: En bonne voie, at-risk: À risque, off-track: En difficulté }
   budget:
     type: number
     title: Budget
@@ -104,26 +159,53 @@ properties:
       What it may spend in all, as approved, as a number in the organisation's own currency. A board adds these numbers as they
       are written: it knows no currency and no tax.
     minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Budget
+          description: >-
+            Ce qu’il peut dépenser en tout, comme approuvé, comme un nombre dans la monnaie de l’organisation. Un tableau
+            additionne ces nombres tels qu’ils sont écrits : il ne connaît ni monnaie ni taxe.
   spent:
     type: number
     title: Spent
     description: What it has spent so far, as last read, in the same currency.
     minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Dépensé
+          description: Ce qu’il a dépensé jusqu’ici, à la dernière lecture, dans la même monnaie.
   starts_on:
     type: string
     format: date
     title: Starts on
     description: The day the work starts, or started.
+    x-studio:
+      translations:
+        fr:
+          title: Commence le
+          description: Le jour où le travail commence, ou a commencé.
   finish_by:
     type: string
     format: date
     title: Finish by
     description: The day by which it is to have delivered, as last approved.
+    x-studio:
+      translations:
+        fr:
+          title: À finir avant le
+          description: Le jour pour lequel il doit avoir livré, comme approuvé en dernier.
   next_review:
     type: string
     format: date
     title: Next review
     description: The day its owner and its sponsor next read how it goes.
+    x-studio:
+      translations:
+        fr:
+          title: Prochaine revue
+          description: Le prochain jour où son responsable et son parrain lisent où il en est.
   decisions:
     type: array
     title: Decisions
@@ -132,6 +214,13 @@ properties:
     items:
       type: string
       x-kind: decision
+    x-studio:
+      translations:
+        fr:
+          title: Décisions
+          description: >-
+            Les décisions prises à son sujet, pour l’approuver, changer son budget ou son jour, l’arrêter, chacune une décision de
+            l’espace.
   outcome:
     type: string
     title: Outcome
@@ -140,3 +229,9 @@ properties:
       brings again later, as How a project is followed says.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Issue
+          description: >-
+            Une fois terminé : ce qu’il a livré, ce qu’il a coûté par rapport à son budget, ce qu’il a apporté jusqu’ici, et ce
+            qui a été appris. Relisez plus tard ce qu’il apporte, comme le dit la page « How a project is followed ».

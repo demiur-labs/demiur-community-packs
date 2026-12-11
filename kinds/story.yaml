@@ -17,51 +17,100 @@ x-studio:
     - filled: points
   views:
     - { type: board, group: status, since: true, sum: points, card: [feature, points] }
-    - { type: board, title: By iteration, group: iteration, sum: points, card: [feature, points, status] }
+    - type: board
+      title: By iteration
+      translations: { fr: { title: Par itération } }
+      group: iteration
+      sum: points
+      card: [feature, points, status]
     - type: table
+  translations:
+    fr:
+      title: Récit
+      plural: Récits
+      description: >-
+        Ce qu’un persona attend d’une fonctionnalité, et comment l’équipe sait que c’est fait. Assez petit pour être fait en
+        quelques jours. À utiliser pour chaque morceau d’une fonctionnalité que l’équipe prévoit dans une itération.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   feature:
     type: string
     title: Feature
     description: The feature it is part of.
     x-kind: feature
+    x-studio:
+      translations:
+        fr:
+          title: Fonctionnalité
+          description: La fonctionnalité dont il fait partie.
   persona:
     type: string
     title: As
     description: Who wants it, as one of the product's personas.
     x-kind: persona
+    x-studio:
+      translations:
+        fr:
+          title: En tant que
+          description: Qui le veut, l’un des personas du produit.
   iteration:
     type: string
     title: Iteration
     description: The iteration the team plans it in. Empty until it is planned.
     x-kind: iteration
+    x-studio:
+      translations:
+        fr:
+          title: Itération
+          description: L’itération où l’équipe le prévoit. Vide tant qu’il n’est pas prévu.
   want:
     type: string
     title: I want
     description: What they want, in their own words.
+    x-studio:
+      translations:
+        fr:
+          title: Je veux
+          description: Ce que la personne veut, avec ses mots.
   so_that:
     type: string
     title: So that
     description: Why they want it, or what it lets them do.
+    x-studio:
+      translations:
+        fr:
+          title: Afin de
+          description: Pourquoi elle le veut, ou ce que cela lui permet.
   acceptance:
     type: array
     title: Done when
     description: What must hold for it to be done, one test a line.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Fait quand
+          description: Ce qui doit être vrai pour que ce soit fait, un test par ligne.
   points:
     type: integer
     title: Points
     description: How much work it is, as the team counts it, compared with the stories it has done before.
     minimum: 0
     maximum: 100
+    x-studio:
+      translations:
+        fr:
+          title: Points
+          description: Combien de travail il demande, comme l’équipe le compte, comparé aux récits qu’elle a déjà faits.
   status:
     type: string
     title: Status
@@ -72,3 +121,11 @@ properties:
       - { const: ready, title: Ready }
       - { const: doing, title: Doing }
       - { const: done, title: Done }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Un brouillon jusqu’à ce que l’équipe le comprenne, prêt une fois qu’il peut être commencé, puis en cours, et fait une
+            fois que chaque ligne de « Fait quand » est vraie.
+          choices: { draft: Brouillon, ready: Prêt, doing: En cours, done: Fait }

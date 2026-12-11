@@ -1,4 +1,5 @@
 title: Today
+translations: { fr: { title: Aujourd’hui } }
 kind: component
 view: { type: graph, edges: [uses], links: [apis] }
 filter: { status: [live, retiring] }

@@ -19,12 +19,21 @@ x-studio:
   views:
     - { type: timeline, start: starts_on, end: expires_on, card: [interface, rule] }
     - type: table
+  translations:
+    fr:
+      title: Dérogation
+      plural: Dérogations
+      description: >-
+        Une règle que l’équipe a convenu de ne pas appliquer à une interface, pour un temps : quelle règle, pourquoi, qui l’a
+        demandé, et jusqu’à quand. La personne qui en a convenu est celle qui a accepté la proposition qui l’a ajoutée. Aucun
+        contrôle ne la lit : elle dit ce qui a été convenu.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -34,29 +43,50 @@ properties:
     oneOf:
       - { const: in-force, title: In force }
       - { const: ended, title: Ended }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            En vigueur à partir du jour où elle est convenue. Terminée une fois le besoin passé, ou une fois passé le jour où elle
+            expire sans que personne en demande une autre : sa fiche reste, pour dire ce qui a été convenu.
+          choices: { in-force: En vigueur, ended: Terminée }
   interface:
     type: string
     title: Interface
     x-kind: interface
+    x-studio: { translations: { fr: { title: Interface } } }
   rule:
     type: string
     title: Rule
     description: The rule, as the team's page names it or as the check that reports it does.
+    x-studio:
+      translations:
+        fr:
+          title: Règle
+          description: La règle, comme la page de l’équipe la nomme ou comme la nomme le contrôle qui la signale.
   reason:
     type: string
     title: Reason
     description: Why the interface is not held to it, and what ends the need.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Raison
+          description: Pourquoi elle n’est pas appliquée à l’interface, et ce qui met fin au besoin.
   owner:
     type: string
     title: Asked by
     x-kind: team
+    x-studio: { translations: { fr: { title: Demandée par } } }
   starts_on:
     type: string
     format: date
     title: Starts on
+    x-studio: { translations: { fr: { title: Commence le } } }
   expires_on:
     type: string
     format: date
     title: Expires on
+    x-studio: { translations: { fr: { title: Expire le } } }

@@ -5,5 +5,14 @@ description: >-
   fourteen delegations to decide, sign or spend, given by the trustees or passed on by the director, in each status; seven
   decisions, among them those that adopted the mandates, gave the delegations or took one back; and the nine teams they name. No
   such organisation, group or person exists. It needs the authority pack, and comes with it.
+translations:
+  fr:
+    title: Pouvoirs, un exemple inventé
+    description: >-
+      Un musée inventé d’une ville, dessiné avec le pack Pouvoirs, pour une démonstration ou pour voir le pack rempli avant
+      d’écrire qui peut décider quoi : les mandats de ses administrateurs, de deux comités, de sa direction et d’un groupe pas
+      encore adopté ; quatorze délégations pour décider, signer ou dépenser, dans chaque statut ; sept décisions, dont celles qui
+      ont adopté les mandats, donné les délégations ou en ont repris une ; et les neuf équipes qu’ils nomment. Aucune
+      organisation, aucun groupe, aucune personne de ce genre n’existe. Il a besoin du pack Pouvoirs, et vient avec lui.
 needs: [authority]
 kinds: [mandate, delegation, decision, team]

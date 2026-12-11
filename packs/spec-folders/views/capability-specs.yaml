@@ -1,3 +1,4 @@
 title: Capability specs
+translations: { fr: { title: Specs de capacité } }
 kind: capability-spec
 view: { type: table }

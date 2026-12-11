@@ -4,4 +4,12 @@ description: >-
   A catalogue of the interfaces a space describes, its APIs, its events and its data models: who owns each, who it is for,
   where it is in its life and what replaces it, with those who use it and what they use of it, and the rules the team agreed
   not to hold one to for a time. Each record links the descriptions the space already holds.
+translations:
+  fr:
+    title: Interfaces
+    description: >-
+      Un catalogue des interfaces que décrit un espace, ses API, ses événements et ses modèles de données : qui répond de chacune,
+      pour qui elle est, où elle en est dans sa vie et ce qui la remplace, avec ceux qui l’utilisent et ce qu’ils en utilisent, et
+      les règles que l’équipe a convenu de ne pas appliquer à l’une d’elles pour un temps. Chaque fiche renvoie aux descriptions
+      que l’espace garde déjà.
 kinds: [interface, consumer, waiver]

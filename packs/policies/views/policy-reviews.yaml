@@ -1,4 +1,5 @@
 title: Next reviews of policies
+translations: { fr: { title: Prochaines revues des politiques } }
 kind: policy
 view: { type: timeline, start: next_review, card: [owner] }
 filter: { status: [in-force] }

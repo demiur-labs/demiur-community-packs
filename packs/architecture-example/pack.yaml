@@ -4,5 +4,13 @@ description: >-
   its own: eleven components as they are today and as they are aimed at, the three environments they run in, four teams,
   quality scenarios, design documents and decisions. No such organisation, system or team exists. It needs the architecture
   pack, and comes with it.
+translations:
+  fr:
+    title: Architecture, un exemple inventé
+    description: >-
+      Une librairie en ligne inventée, dessinée avec le pack Architecture, pour une démonstration ou pour voir le pack rempli
+      avant d’écrire le sien : onze composants tels qu’ils sont aujourd’hui et tels qu’ils sont visés, les trois environnements où
+      ils tournent, quatre équipes, des scénarios de qualité, des documents de conception et des décisions. Aucune organisation,
+      aucun système, aucune équipe de ce genre n’existe. Il a besoin du pack Architecture, et vient avec lui.
 needs: [architecture]
 kinds: [component, environment, quality-scenario, design-document, decision, team]

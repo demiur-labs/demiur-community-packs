@@ -1,4 +1,5 @@
 title: Continuity plans to try within thirty days
+translations: { fr: { title: Plans de continuité à essayer dans les trente jours } }
 kind: continuity-plan
 view: { type: table }
 filter:

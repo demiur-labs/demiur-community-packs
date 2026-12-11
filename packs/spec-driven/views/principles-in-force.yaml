@@ -1,4 +1,5 @@
 title: Principles in force
+translations: { fr: { title: Principes en vigueur } }
 kind: principle
 view: { type: table }
 filter: { status: [in-force] }

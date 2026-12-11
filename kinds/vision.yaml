@@ -18,60 +18,124 @@ x-studio:
       areas: [for_whom, their_need, we_offer, how_far, users, needs, stakes, value, success, is, is_not]
       grid: 4
     - type: table
+  translations:
+    fr:
+      title: Vision
+      plural: Visions
+      description: >-
+        À quoi sert un produit, pour qui, et ce qu’il n’est pas, avec son manifeste en une phrase de quatre parties. Une par
+        produit, dessinée comme un canevas sur son accueil. À utiliser avant les personas et la carte des récits, qui en
+        découlent.
 type: object
 required: [name]
 properties:
   name:
     type: string
     title: Product
+    x-studio: { translations: { fr: { title: Produit } } }
   for_whom:
     type: string
     title: 'Manifesto: for'
     description: The first part of the manifesto. The people the product is for, in a few words.
+    x-studio:
+      translations:
+        fr:
+          title: 'Manifeste : pour'
+          description: La première partie du manifeste. Les gens pour qui est le produit, en quelques mots.
   their_need:
     type: string
     title: 'Manifesto: who need'
     description: Its second part. What they need, or what gets in their way today.
+    x-studio:
+      translations:
+        fr:
+          title: 'Manifeste : qui ont besoin de'
+          description: Sa deuxième partie. Ce dont ils ont besoin, ou ce qui les gêne aujourd’hui.
   we_offer:
     type: string
     title: 'Manifesto: we offer'
     description: Its third part. What the product gives them.
+    x-studio:
+      translations:
+        fr:
+          title: 'Manifeste : nous offrons'
+          description: Sa troisième partie. Ce que le produit leur donne.
   how_far:
     type: string
     title: 'Manifesto: as far as'
     description: Its last part. How far the team takes it, and what it must do best.
+    x-studio:
+      translations:
+        fr:
+          title: 'Manifeste : jusqu’à'
+          description: Sa dernière partie. Jusqu’où l’équipe le mène, et ce qu’il doit faire le mieux.
   users:
     type: array
     title: For whom
     description: Who the product is for, one group a line.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Pour qui
+          description: Pour qui est le produit, un groupe par ligne.
   needs:
     type: array
     title: Their needs
     description: What they need, one need a line.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Leurs besoins
+          description: Ce dont ils ont besoin, un besoin par ligne.
   stakes:
     type: array
     title: What is at stake
     description: What is at stake, for them and for the organisation, one a line.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Ce qui est en jeu
+          description: Ce qui est en jeu, pour eux et pour l’organisation, une chose par ligne.
   value:
     type: array
     title: What it brings them
     description: What the product brings them, one a line.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Ce qu’il leur apporte
+          description: Ce que le produit leur apporte, une chose par ligne.
   success:
     type: array
     title: Success looks like
     description: What will show that the product works, one sign a line.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: La réussite, c’est
+          description: Ce qui montrera que le produit marche, un signe par ligne.
   is:
     type: array
     title: It is
     description: What the product is, one trait a line.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Il est
+          description: Ce qu’est le produit, un trait par ligne.
   is_not:
     type: array
     title: It is not
     description: What it is not, and will not become, one a line.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Il n’est pas
+          description: Ce qu’il n’est pas, et ne deviendra pas, une chose par ligne.

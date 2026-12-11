@@ -31,12 +31,22 @@ x-studio:
   views:
     - { type: board, group: outcome, card: [supplier, criticality] }
     - type: table
+  translations:
+    fr:
+      title: Évaluation de fournisseur
+      plural: Évaluations de fournisseurs
+      description: >-
+        Un regard sur un fournisseur avant que l’organisation lui achète, puis à des moments fixés : ce qu’il fait pour
+        l’organisation, tout ce qui repose sur lui, ce qu’on lui a demandé et ce qu’il a montré, et si l’organisation lui achète,
+        à quelles conditions, jusqu’à quand. À utiliser pour un fournisseur dont l’organisation dépend, ou qui détient ses
+        informations. Sa page dit ce qui a été trouvé, avec les mots de l’équipe.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -47,21 +57,44 @@ properties:
       - { const: under-way, title: Under way }
       - { const: concluded, title: Concluded }
       - { const: replaced, title: Replaced }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            En cours pendant que le fournisseur est interrogé et que ses réponses sont lues, conclue une fois son issue donnée,
+            remplacée une fois qu’une évaluation plus récente du même fournisseur prend sa place.
+          choices: { under-way: En cours, concluded: Conclue, replaced: Remplacée }
   supplier:
     type: string
     title: Supplier
     description: The supplier assessed, a record of the space's suppliers.
     x-kind: supplier
+    x-studio:
+      translations:
+        fr:
+          title: Fournisseur
+          description: Le fournisseur évalué, une fiche des fournisseurs de l’espace.
   contract:
     type: string
     title: Contract
     description: The contract it was assessed for, where there is one.
     x-kind: contract
+    x-studio:
+      translations:
+        fr:
+          title: Contrat
+          description: Le contrat pour lequel il a été évalué, s’il y en a un.
   owner:
     type: string
     title: Owner
     description: The team that assesses it, and answers for what is asked of the supplier after.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui l’évalue, et répond de ce qui est demandé ensuite au fournisseur.
   criticality:
     type: string
     title: Criticality
@@ -72,10 +105,24 @@ properties:
       - { const: high, title: High }
       - { const: medium, title: Medium }
       - { const: low, title: Low }
+    x-studio:
+      translations:
+        fr:
+          title: Criticité
+          description: >-
+            Tout ce qui repose sur le fournisseur. Élevée si le travail s’arrêterait sans lui, ou s’il détient ce que
+            l’organisation doit protéger, moyenne si sa défaillance se ferait sentir, faible si un autre ferait aussi bien
+            l’affaire.
+          choices: { high: Élevée, medium: Moyenne, low: Faible }
   holds_information:
     type: boolean
     title: Holds our information
     description: Whether it holds or reaches information of the organisation's, or of the people it serves.
+    x-studio:
+      translations:
+        fr:
+          title: Détient nos informations
+          description: S’il détient ou atteint des informations de l’organisation, ou des gens qu’elle sert.
   outcome:
     type: string
     title: Outcome
@@ -86,18 +133,43 @@ properties:
       - { const: approved, title: Approved }
       - { const: on-conditions, title: On conditions }
       - { const: refused, title: Refused }
+    x-studio:
+      translations:
+        fr:
+          title: Issue
+          description: >-
+            Ce que l’organisation a décidé une fois les réponses lues : acheter au fournisseur, acheter aux conditions que dit sa
+            page, ou ne pas lui acheter. C’est la décision de l’organisation, jamais une note du fournisseur.
+          choices: { approved: Approuvé, on-conditions: Sous conditions, refused: Refusé }
   assessed_on:
     type: string
     format: date
     title: Assessed on
     description: The day its outcome was given.
+    x-studio:
+      translations:
+        fr:
+          title: Évalué le
+          description: Le jour où son issue a été donnée.
   next_assessment:
     type: string
     format: date
     title: Next assessment
     description: The day by which the supplier is assessed again, as How a supplier is assessed sets for its criticality.
+    x-studio:
+      translations:
+        fr:
+          title: Prochaine évaluation
+          description: >-
+            Le jour avant lequel le fournisseur est évalué à nouveau, comme la page « How a supplier is assessed » le fixe selon
+            sa criticité.
   replaces:
     type: string
     title: Replaces
     description: The earlier assessment of the same supplier that this one takes the place of. Set it to replaced.
     x-kind: supplier-assessment
+    x-studio:
+      translations:
+        fr:
+          title: Remplace
+          description: L’évaluation antérieure du même fournisseur dont celle-ci prend la place. Passez-la à remplacée.

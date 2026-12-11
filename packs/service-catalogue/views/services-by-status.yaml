@@ -1,4 +1,5 @@
 title: Services by status
+translations: { fr: { title: Services par statut } }
 kind: offering
 view: { type: board, group: status, since: true, card: [owner, audience] }
 home: true

@@ -1,4 +1,5 @@
 title: What projects may spend, by sponsor
+translations: { fr: { title: 'Ce que les projets peuvent dépenser, par parrain' } }
 kind: project
 view: { type: board, group: sponsor, sum: budget, card: [budget, spent] }
 filter: { status: [approved, running] }

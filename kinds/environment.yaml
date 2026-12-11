@@ -21,31 +21,62 @@ x-studio:
     - { type: gallery, summary: purpose, card: [tests, data, updated] }
     - { type: board, group: updated, card: [purpose, data] }
     - type: table
+  translations:
+    fr:
+      title: Environnement
+      plural: Environnements
+      description: >-
+        Un endroit où des logiciels tournent, réservé à un usage : développement, test, production, et tout autre que garde une
+        équipe, comme un environnement de correctif, de formation ou de démonstration. À quoi il sert, ce qui y est testé, avec
+        quelles données, qui l’utilise, à quel rythme il est mis à jour et qui en répond, dans l’ordre où un changement les
+        traverse, du premier à la production. Un composant nomme les environnements où il tourne ; une application, chacun de ceux
+        où elle est déployée, avec les serveurs et les clusters qui l’y hébergent ; un serveur ou un cluster, celui qu’il sert. À
+        utiliser pour chaque environnement que garde l’organisation, une fois pour tous ses systèmes.
 type: object
 required: [name]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   rank:
     type: string
     title: Place
     description: Its place in the order a change goes through the environments, from the first to production.
+    x-studio:
+      translations:
+        fr:
+          title: Rang
+          description: Sa place dans l’ordre où un changement traverse les environnements, du premier à la production.
   purpose:
     type: string
     title: What it is for
+    x-studio: { translations: { fr: { title: À quoi il sert } } }
   tests:
     type: string
     title: What is tested there
     description: The kinds of test that run there, in a few words, as unit tests, end to end, load. None, where nothing is.
+    x-studio:
+      translations:
+        fr:
+          title: Ce qui y est testé
+          description: >-
+            Les sortes de tests qui y tournent, en quelques mots : tests unitaires, de bout en bout, de charge. Aucun, si rien n’y
+            est testé.
   data:
     type: string
     title: With which data
     description: Made up, copied from production and masked, or real. Say which, and where it comes from.
+    x-studio:
+      translations:
+        fr:
+          title: Avec quelles données
+          description: Inventées, copiées de la production et masquées, ou réelles. Dites lesquelles, et d’où elles viennent.
   users:
     type: array
     title: Who uses it
     items: { type: string }
+    x-studio: { translations: { fr: { title: Qui l’utilise } } }
   updated:
     type: string
     title: How often it is updated
@@ -54,13 +85,28 @@ properties:
       - { const: each day, title: Each day }
       - { const: each release, title: Each release }
       - { const: by hand, title: By hand }
+    x-studio:
+      translations:
+        fr:
+          title: À quel rythme il est mis à jour
+          choices:
+            each change: À chaque changement
+            each day: Chaque jour
+            each release: À chaque livraison
+            by hand: À la main
   owner:
     type: string
     title: Owner
     description: The team that answers for it, and that agrees to a change to how it is kept.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, et qui donne son accord à ce qui change la façon de le garder.
   notes:
     type: string
     title: Notes
     x-studio:
       long: true
+      translations: { fr: { title: Notes } }

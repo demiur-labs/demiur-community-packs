@@ -6,4 +6,13 @@ description: >-
   tree on the space's home; and each authority given to a team or a role, to decide, sign or spend up to an amount, by which group
   or team, until when, with the decision that gave it. It starts with a first mandate and a first delegation to rename, and a page
   on how an authority is given and withdrawn.
+translations:
+  fr:
+    title: Pouvoirs
+    description: >-
+      Qui peut décider quoi pour l’organisation : le mandat de chaque groupe qui décide, comme un conseil, un comité ou un groupe
+      de pilotage, avec ce qu’il peut décider, qui y siège, son quorum et à qui il rend compte, dessiné comme un arbre ; et chaque
+      pouvoir donné à une équipe ou à un rôle, de décider, signer ou dépenser jusqu’à un montant, par quel groupe ou quelle
+      équipe, jusqu’à quand, avec la décision qui l’a donné. Il commence par un premier mandat et une première délégation à
+      renommer, et une page sur la façon de donner et de retirer un pouvoir.
 kinds: [mandate, delegation, decision]

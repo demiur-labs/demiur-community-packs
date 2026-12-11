@@ -4,5 +4,13 @@ description: >-
   before a team writes its own: eight policies, in force, draft and retired, public and internal, each with its five parts, and
   four exceptions agreed to them, with the four teams that answer for them. No such organisation, team or person exists. It
   needs the policies pack, and comes with it.
+translations:
+  fr:
+    title: Politiques, un exemple inventé
+    description: >-
+      Un atelier de meubles inventé qui vend en ligne, dessiné avec le pack Politiques, pour une démonstration ou pour voir le
+      pack rempli avant d’écrire le sien : huit politiques, en vigueur, en brouillon et retirées, publiques et internes, chacune
+      avec ses cinq parties, et quatre exceptions convenues, avec les quatre équipes qui en répondent. Aucune organisation, équipe
+      ou personne de ce genre n’existe. Il a besoin du pack Politiques, et vient avec lui.
 needs: [policies]
 kinds: [policy, exception, team]

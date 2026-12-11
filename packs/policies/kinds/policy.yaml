@@ -30,12 +30,20 @@ x-studio:
     - { type: board, group: status, since: true, card: [owner, next_review] }
     - { type: timeline, start: next_review, card: [owner] }
     - type: table
+  translations:
+    fr:
+      title: Politique
+      plural: Politiques
+      description: >-
+        Une règle que les gens suivent, ou la façon dont une chose se fait ici, sous la forme d’une page que chacun peut lire :
+        qui en répond, qui doit la suivre, si elle est en vigueur et quand elle est revue. Sa page est la politique elle-même.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -44,15 +52,32 @@ properties:
       - { const: draft, title: Draft }
       - { const: in-force, title: In force }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Brouillon jusqu’à ce qu’elle s’applique, en vigueur tant qu’il faut la suivre, retirée une fois qu’il ne le faut plus.
+          choices: { draft: Brouillon, in-force: En vigueur, retired: Retirée }
   owner:
     type: string
     title: Owner
     description: The team that answers for it, and that reviews it.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, et qui la revoit.
   applies_to:
     type: string
     title: Applies to
     description: Who must follow it.
+    x-studio:
+      translations:
+        fr:
+          title: S’applique à
+          description: Qui doit la suivre.
   audience:
     type: string
     title: Audience
@@ -60,20 +85,34 @@ properties:
     oneOf:
       - { const: internal, title: Internal }
       - { const: public, title: Public }
+    x-studio:
+      translations:
+        fr:
+          title: Destinataires
+          description: Interne pour la seule organisation, publique si des clients ou tout le monde peuvent la lire.
+          choices: { internal: Interne, public: Publique }
   in_force_since:
     type: string
     format: date
     title: In force since
     description: The day people had to follow it from.
+    x-studio:
+      translations:
+        fr:
+          title: En vigueur depuis
+          description: Le jour à partir duquel il a fallu la suivre.
   reviewed_on:
     type: string
     format: date
     title: Last reviewed on
+    x-studio: { translations: { fr: { title: Dernière revue le } } }
   next_review:
     type: string
     format: date
     title: Next review
+    x-studio: { translations: { fr: { title: Prochaine revue } } }
   replaced_by:
     type: string
     title: Replaced by
     x-kind: policy
+    x-studio: { translations: { fr: { title: Remplacée par } } }

@@ -1,4 +1,5 @@
 title: Success criteria
+translations: { fr: { title: Critères de réussite } }
 kind: success-criterion
 view: { type: table }
 home: true

@@ -22,17 +22,26 @@ x-studio:
     - { type: graph, edges: [replaced_by], links: [apis, events] }
     - { type: timeline, start: deprecated_on, end: retires_on, card: [owner, replaced_by] }
     - type: table
+  translations:
+    fr:
+      title: Interface
+      plural: Interfaces
+      description: >-
+        Une chose sur laquelle d’autres s’appuient, comme une API, des événements ou un modèle de données, avec qui en répond,
+        pour qui elle est, où elle en est dans sa vie et ce qui la remplace. Elle renvoie aux descriptions que l’espace en garde.
 type: object
 required: [name]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   summary:
     type: string
     title: What it is for
     x-studio:
       long: true
+      translations: { fr: { title: À quoi elle sert } }
   apis:
     type: array
     title: APIs
@@ -40,6 +49,11 @@ properties:
     items:
       type: string
       x-link: api
+    x-studio:
+      translations:
+        fr:
+          title: API
+          description: Si c’est une API, la description qu’en garde l’espace.
   events:
     type: array
     title: Events
@@ -47,6 +61,11 @@ properties:
     items:
       type: string
       x-link: events
+    x-studio:
+      translations:
+        fr:
+          title: Événements
+          description: Si ce sont des événements, la description qu’en garde l’espace.
   data_models:
     type: array
     title: Data models
@@ -54,11 +73,21 @@ properties:
     items:
       type: string
       x-link: data-model
+    x-studio:
+      translations:
+        fr:
+          title: Modèles de données
+          description: Si c’est un modèle de données, la description qu’en garde l’espace.
   owner:
     type: string
     title: Owner
     description: The team that answers for it, and that agrees to a change to it.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, et qui donne son accord à ce qui la change.
   audience:
     type: string
     title: Audience
@@ -67,6 +96,13 @@ properties:
       - { const: internal, title: Internal }
       - { const: partners, title: Partners }
       - { const: public, title: Public }
+    x-studio:
+      translations:
+        fr:
+          title: Destinataires
+          description: >-
+            Interne pour la seule organisation, partenaires pour ceux avec qui elle a un accord, public pour tout le monde.
+          choices: { internal: Interne, partners: Partenaires, public: Public }
   status:
     type: string
     title: Status
@@ -77,22 +113,46 @@ properties:
       - { const: published, title: Published }
       - { const: deprecated, title: Deprecated }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            En conception jusqu’à ce que d’autres puissent s’y appuyer, puis publiée. Dépréciée une fois sa fin fixée, et retirée
+            une fois finie.
+          choices: { design: En conception, published: Publiée, deprecated: Dépréciée, retired: Retirée }
   deprecated_on:
     type: string
     format: date
     title: Deprecated on
     description: The day those who use it were told it ends.
+    x-studio:
+      translations:
+        fr:
+          title: Dépréciée le
+          description: Le jour où ceux qui l’utilisent ont appris sa fin.
   retires_on:
     type: string
     format: date
     title: Retires on
     description: The day it stops, once that is decided. Those who use it move before.
+    x-studio:
+      translations:
+        fr:
+          title: Retirée le
+          description: Le jour où elle s’arrête, une fois que c’est décidé. Ceux qui l’utilisent migrent avant.
   replaced_by:
     type: string
     title: Replaced by
     x-kind: interface
+    x-studio: { translations: { fr: { title: Remplacée par } } }
   migration:
     type: string
     title: How to move
     description: The page that says how to move to what replaces it.
     x-link: document
+    x-studio:
+      translations:
+        fr:
+          title: Comment migrer
+          description: La page qui dit comment passer à ce qui la remplace.

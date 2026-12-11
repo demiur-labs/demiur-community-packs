@@ -20,12 +20,21 @@ x-studio:
     - type: table
     - { type: timeline, start: decided_on, card: [status] }
     - { type: board, group: status, since: true, card: [owner] }
+  translations:
+    fr:
+      title: Décision
+      plural: Décisions
+      description: >-
+        Une chose décidée, par qui et pourquoi, pour que personne ne la redécide sans le savoir. À utiliser une fois qu’une chose
+        est tranchée. Ce que personne ne sait encore est une question, et un changement de système dont il faut encore convenir
+        est un document de conception : une fois tranchés, l’un et l’autre mènent à une décision.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -35,16 +44,34 @@ properties:
       - { const: accepted, title: Accepted }
       - { const: rejected, title: Rejected }
       - { const: replaced, title: Replaced }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Proposée jusqu’à ce qu’elle soit prise, acceptée ou rejetée ensuite, remplacée une fois qu’une décision plus récente
+            prend sa place.
+          choices: { proposed: Proposée, accepted: Acceptée, rejected: Rejetée, replaced: Remplacée }
   decided_on:
     type: string
     format: date
     title: Decided on
     description: The day it was accepted or rejected.
+    x-studio:
+      translations:
+        fr:
+          title: Décidée le
+          description: Le jour où elle a été acceptée ou rejetée.
   owner:
     type: string
     title: Owner
     description: The team that took it, and that would take it again.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui l’a prise, et qui la reprendrait.
   context:
     type: string
     title: Context
@@ -52,12 +79,21 @@ properties:
       Why a decision was needed: the problem, what limited the choice, and the options that were weighed.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Contexte
+          description: >-
+            Pourquoi il fallait décider : le problème, ce qui limitait le choix et les options pesées.
   decision:
     type: string
     title: What was decided
     description: What was decided, in a sentence or two, and what follows from it.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Ce qui est décidé
+          description: Ce qui est décidé, en une phrase ou deux, et ce qui en découle.
   replaces:
     type: array
     title: Replaces
@@ -65,3 +101,8 @@ properties:
     items:
       type: string
       x-kind: decision
+    x-studio:
+      translations:
+        fr:
+          title: Remplace
+          description: Les décisions antérieures dont celle-ci prend la place. Passez chacune d’elles à remplacée.

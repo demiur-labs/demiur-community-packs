@@ -24,11 +24,33 @@ x-studio:
       when: { status: [live, suspended] }
   views:
     - { type: matrix, x: autonomy, y: risk_class, levels: [10, 15], card: [owner] }
-    - { type: board, title: By autonomy, group: autonomy, card: [owner, risk_class] }
-    - { type: board, title: By risk class, group: risk_class, card: [owner, autonomy] }
+    - type: board
+      title: By autonomy
+      translations: { fr: { title: Par autonomie } }
+      group: autonomy
+      card: [owner, risk_class]
+    - type: board
+      title: By risk class
+      translations: { fr: { title: Par classe de risque } }
+      group: risk_class
+      card: [owner, autonomy]
     - { type: timeline, start: next_review, card: [owner, risk_class] }
-    - { type: board, title: Cost by status, group: status, since: true, sum: monthly_cost, card: [owner] }
+    - type: board
+      title: Cost by status
+      translations: { fr: { title: Coût par statut } }
+      group: status
+      since: true
+      sum: monthly_cost
+      card: [owner]
     - type: table
+  translations:
+    fr:
+      title: Agent
+      plural: Agents
+      description: >-
+        Un agent d’IA que l’organisation fait tourner, ou un usage de l’IA qui compte, comme une ligne de son registre : ce qu’il
+        fait, qui en répond, quelles données et quels outils il a, jusqu’où il agit seul et quand il est revu. Sa page dit ce
+        qu’il fait, action par action.
 type: object
 required: [name]
 properties:
@@ -36,23 +58,44 @@ properties:
     type: string
     title: Name
     description: A short name anyone in the organisation understands.
+    x-studio:
+      translations:
+        fr:
+          title: Nom
+          description: Un nom court que tout le monde comprend dans l’organisation.
   purpose:
     type: string
     title: Purpose
     description: What it does, and for whom, in one sentence.
+    x-studio:
+      translations:
+        fr:
+          title: But
+          description: Ce qu’il fait, et pour qui, en une phrase.
   owner:
     type: string
     title: Owner
     description: The person who answers for what it does.
     x-kind: person
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: La personne qui répond de ce qu’il fait.
   deputy:
     type: string
     title: Deputy
     description: Who answers for it when the owner is away.
     x-kind: person
+    x-studio:
+      translations:
+        fr:
+          title: Suppléant
+          description: Qui en répond quand le responsable est absent.
   users:
     type: string
     title: Used by
+    x-studio: { translations: { fr: { title: Utilisé par } } }
   data:
     type: array
     title: Data
@@ -65,15 +108,36 @@ properties:
         - { const: confidential, title: Confidential }
         - { const: personal, title: Personal }
         - { const: sensitive, title: Sensitive }
+    x-studio:
+      translations:
+        fr:
+          title: Données
+          description: Les catégories de données qu’il lit ou écrit.
+          choices:
+            public: Publiques
+            internal: Internes
+            confidential: Confidentielles
+            personal: Personnelles
+            sensitive: Sensibles
   tools:
     type: array
     title: Tools
     description: What it can read, write and send, one a line.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Outils
+          description: Ce qu’il peut lire, écrire et envoyer, une chose par ligne.
   model:
     type: string
     title: Model and hosting
     description: The model, who supplies it, and where it runs.
+    x-studio:
+      translations:
+        fr:
+          title: Modèle et hébergement
+          description: Le modèle, qui le fournit, et où il tourne.
   risk_class:
     type: string
     title: Class of risk
@@ -83,9 +147,16 @@ properties:
       - { const: moderate, title: Moderate }
       - { const: high, title: High }
       - { const: critical, title: Critical }
+    x-studio:
+      translations:
+        fr:
+          title: Classe de risque
+          description: Ce qui pourrait mal tourner, comme le dit la page des niveaux et des classes.
+          choices: { low: Faible, moderate: Modéré, high: Élevé, critical: Critique }
   risk_reason:
     type: string
     title: Why this class
+    x-studio: { translations: { fr: { title: Pourquoi cette classe } } }
   autonomy:
     type: string
     title: Level of autonomy
@@ -93,6 +164,13 @@ properties:
       The highest level among its actions. N0 informs, N1 prepares and a person acts, N2 acts once a person says yes, N3 acts
       alone within set limits, N4 acts alone and is checked afterwards.
     enum: ['N0', 'N1', 'N2', 'N3', 'N4']
+    x-studio:
+      translations:
+        fr:
+          title: Niveau d’autonomie
+          description: >-
+            Le plus haut niveau parmi ses actions. N0 informe, N1 prépare et une personne agit, N2 agit une fois qu’une personne a
+            dit oui, N3 agit seul dans des limites fixées, N4 agit seul et est vérifié ensuite.
   guardrails:
     type: array
     title: Guardrails
@@ -100,10 +178,20 @@ properties:
     items:
       type: string
       x-kind: guardrail
+    x-studio:
+      translations:
+        fr:
+          title: Garde-fous
+          description: Les règles qui s’appliquent à lui quoi que dise son modèle, chacune un garde-fou de l’espace.
   tests:
     type: string
     title: Tests
     description: How many cases its set of tests holds, when it last ran, and what it found.
+    x-studio:
+      translations:
+        fr:
+          title: Tests
+          description: Combien de cas contient son jeu de tests, quand il a tourné pour la dernière fois, et ce qu’il a trouvé.
   status:
     type: string
     title: Status
@@ -117,21 +205,47 @@ properties:
       - { const: live, title: Live }
       - { const: suspended, title: Suspended }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévu tant que c’est un besoin, prototype pendant qu’il est construit et essayé sur des données qui ne nomment
+            personne, en service pendant qu’il travaille pour l’organisation, suspendu tant qu’il est arrêté jusqu’à ce que la
+            personne que nomme sa classe le laisse reprendre, retiré une fois que personne n’en a besoin et que ses accès lui sont
+            ôtés. Vide si personne ne l’a dit.
+          choices: { planned: Prévu, prototype: Prototype, live: En service, suspended: Suspendu, retired: Retiré }
   live_since:
     type: string
     format: date
     title: Live since
     description: The day it first went live.
+    x-studio:
+      translations:
+        fr:
+          title: En service depuis
+          description: Le jour de sa première mise en service.
   next_review:
     type: string
     format: date
     title: Next review
+    x-studio: { translations: { fr: { title: Prochaine revue } } }
   monthly_cost:
     type: number
     title: Monthly cost
     description: An estimate, in the organisation's currency.
     minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Coût mensuel
+          description: Une estimation, dans la monnaie de l’organisation.
   plugin:
     type: string
     title: Plugin
     description: Where it is a plugin of this space, the folder that holds it.
+    x-studio:
+      translations:
+        fr:
+          title: Plugin
+          description: Si c’est un plugin de cet espace, le dossier qui le contient.

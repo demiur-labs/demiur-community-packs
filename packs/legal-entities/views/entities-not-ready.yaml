@@ -1,4 +1,5 @@
 title: Entities not ready
+translations: { fr: { title: Entités pas prêtes } }
 kind: legal-entity
 view: { type: table }
 notReady: true

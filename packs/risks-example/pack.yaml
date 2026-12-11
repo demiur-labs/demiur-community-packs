@@ -4,5 +4,13 @@ description: >-
   organisation writes its own register: eleven risks across the six types, scored or not yet, in each ROAM or in none, four
   decisions that accept a risk or choose its response, five actions, and the five teams that answer for them. No such
   organisation, team or person exists. It needs the risks pack, and comes with it.
+translations:
+  fr:
+    title: Risques, un exemple inventé
+    description: >-
+      Une compagnie de ferries inventée sur un lac, dessinée avec le pack Risques, pour une démonstration ou pour voir le pack
+      rempli avant d’écrire son propre registre : onze risques dans les six types, notés ou pas encore, dans chaque ROAM ou dans
+      aucun, quatre décisions qui acceptent un risque ou choisissent sa réponse, cinq actions, et les cinq équipes qui en
+      répondent. Aucune organisation, équipe ou personne de ce genre n’existe. Il a besoin du pack Risques, et vient avec lui.
 needs: [risks]
 kinds: [risk, decision, action, team]

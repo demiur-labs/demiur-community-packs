@@ -1,4 +1,5 @@
 title: Specs by status
+translations: { fr: { title: Specs par statut } }
 kind: spec
 view: { type: board, group: status, since: true, card: [owner] }
 home: true

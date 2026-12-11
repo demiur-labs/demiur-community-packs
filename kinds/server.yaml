@@ -20,12 +20,21 @@ x-studio:
     - type: table
     - { type: board, group: environment, sum: cores, card: [owner, cores] }
     - { type: timeline, start: commissioned, end: support_ends, card: [owner, environment] }
+  translations:
+    fr:
+      title: Serveur
+      plural: Serveurs
+      description: >-
+        Une machine que l’organisation fait tourner, physique ou virtuelle, avec qui en répond, où elle est, qui l’héberge ou
+        l’entretient et jusqu’à quand elle est prise en charge. À utiliser pour chaque machine qu’une équipe garde et renouvelle ;
+        celle qu’un cluster démarre et arrête tout seul n’a pas besoin de fiche.
 type: object
 required: [name, status]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   status:
     type: string
     title: Status
@@ -37,10 +46,23 @@ properties:
       - { const: live, title: Live }
       - { const: retiring, title: Retiring }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévu jusqu’à sa mise en service, en service pendant qu’il sert, en fin de vie une fois fixé le jour de son
+            extinction, retiré une fois éteint pour de bon.
+          choices: { planned: Prévu, live: En service, retiring: En fin de vie, retired: Retiré }
   hostname:
     type: string
     title: Host name
     description: Its name on the network.
+    x-studio:
+      translations:
+        fr:
+          title: Nom d’hôte
+          description: Son nom sur le réseau.
   environment:
     type: string
     title: Environment
@@ -48,25 +70,53 @@ properties:
       The environment it serves, chosen among the space's, as production for the people who use the organisation's systems. Empty
       where it serves more than one: the deployments of each application it hosts say in which.
     x-kind: environment
+    x-studio:
+      translations:
+        fr:
+          title: Environnement
+          description: >-
+            L’environnement qu’il sert, choisi parmi ceux de l’espace, comme la production pour les gens qui utilisent les
+            systèmes de l’organisation. Vide s’il en sert plusieurs : les déploiements de chaque application qu’il héberge disent
+            dans lequel.
   cores:
     type: integer
     title: Cores
     description: How many processor cores it has.
     minimum: 1
+    x-studio:
+      translations:
+        fr:
+          title: Cœurs
+          description: Combien de cœurs de processeur il a.
   memory_gb:
     type: number
     title: Memory (GB)
     description: Its memory, in gigabytes.
     minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Mémoire (Go)
+          description: Sa mémoire, en gigaoctets.
   virtual:
     type: boolean
     title: Virtual machine
     description: Yes for a virtual machine, no for a machine of its own.
+    x-studio:
+      translations:
+        fr:
+          title: Machine virtuelle
+          description: Oui pour une machine virtuelle, non pour une machine à part entière.
   commissioned:
     type: string
     format: date
     title: Commissioned
     description: The day it was put to use.
+    x-studio:
+      translations:
+        fr:
+          title: Mis en service
+          description: Le jour de sa mise en service.
   support_ends:
     type: string
     format: date
@@ -74,28 +124,56 @@ properties:
     description: >-
       The last day it is supported: by its maker's warranty or maintenance, by its host, or for the version of the system it runs,
       whichever comes first.
+    x-studio:
+      translations:
+        fr:
+          title: Fin de prise en charge
+          description: >-
+            Le dernier jour où il est pris en charge : par la garantie ou la maintenance de son fabricant, par son hébergeur, ou
+            pour la version du système qu’il fait tourner, selon ce qui vient en premier.
   decommissioned:
     type: string
     format: date
     title: Decommissioned
     description: The day it was switched off for good. Its record stays, to say what it ran.
+    x-studio:
+      translations:
+        fr:
+          title: Mis hors service
+          description: Le jour où il a été éteint pour de bon. Sa fiche reste, pour dire ce qu’il faisait tourner.
   owner:
     type: string
     title: Owner
     description: The team that answers for it.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond.
   supplier:
     type: string
     title: Supplier
     description: Who hosts it or maintains it, where that is not the organisation itself.
     x-kind: supplier
+    x-studio:
+      translations:
+        fr:
+          title: Fournisseur
+          description: Qui l’héberge ou l’entretient, si ce n’est pas l’organisation elle-même.
   location:
     title: Location
     $ref: ./location.yaml
+    x-studio: { translations: { fr: { title: Emplacement } } }
   disks:
     type: array
     title: Disks
     description: Its disks, each with where it is mounted and its size.
+    x-studio:
+      translations:
+        fr:
+          title: Disques
+          description: Ses disques, chacun avec l’endroit où il est monté et sa taille.
     items:
       type: object
       required: [mount]
@@ -103,12 +181,18 @@ properties:
         mount:
           type: string
           title: Mounted at
+          x-studio: { translations: { fr: { title: Monté sur } } }
         size_gb:
           type: number
           title: Size (GB)
+          x-studio: { translations: { fr: { title: Taille (Go) } } }
   notes:
     type: string
     title: Notes
     description: What someone needs to know before changing it.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Notes
+          description: Ce qu’il faut savoir avant de le changer.

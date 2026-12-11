@@ -1,4 +1,5 @@
 title: What contracts cost a year, by team
+translations: { fr: { title: 'Ce que les contrats coûtent par an, par équipe' } }
 kind: contract
 view: { type: board, group: owner, sum: yearly_amount, card: [counterparty, yearly_amount] }
 filter: { type: [purchase, lease, insurance], status: [in-force, ending] }

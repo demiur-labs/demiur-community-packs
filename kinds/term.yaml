@@ -24,12 +24,22 @@ x-studio:
     - { type: board, group: status, since: true, card: [owner] }
     - { type: graph, edges: [related] }
     - type: table
+  translations:
+    fr:
+      title: Terme
+      plural: Termes
+      description: >-
+        Un mot ou une expression auquel l’organisation donne un seul sens, sous la forme d’une page que chaque lecteur de l’espace
+        peut lire : ce qu’il veut dire ici, ce qu’il ne veut pas dire, l’équipe qui répond de ce sens, et les termes proches. Une
+        page qui emploie le mot peut renvoyer au terme, pour que son lecteur en trouve le sens là où est le mot. À utiliser pour
+        un mot que les gens de l’organisation comprennent différemment, ou qu’un nouveau venu ne connaîtrait pas.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Term
+    x-studio: { translations: { fr: { title: Terme } } }
   status:
     type: string
     title: Status
@@ -40,17 +50,35 @@ properties:
       - { const: proposed, title: Proposed }
       - { const: agreed, title: Agreed }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Proposé jusqu’à ce que l’équipe qui en répond convienne de son sens, convenu tant que ce sens vaut, retiré une fois
+            que l’organisation ne l’emploie plus.
+          choices: { proposed: Proposé, agreed: Convenu, retired: Retiré }
   owner:
     type: string
     title: Owner
     description: The team that answers for its meaning, and that agrees to a change to it.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond de son sens, et qui donne son accord à ce qui le change.
   also_called:
     type: array
     title: Also called
     description: Other words people use for the same thing, one a line.
     items:
       type: string
+    x-studio:
+      translations:
+        fr:
+          title: Aussi appelé
+          description: Les autres mots employés pour la même chose, un par ligne.
   related:
     type: array
     title: Related
@@ -58,6 +86,11 @@ properties:
     items:
       type: string
       x-kind: term
+    x-studio:
+      translations:
+        fr:
+          title: Termes liés
+          description: Les termes que le lecteur de celui-ci devrait lire aussi.
   not_to_confuse_with:
     type: array
     title: Not to confuse with
@@ -65,6 +98,11 @@ properties:
     items:
       type: string
       x-kind: term
+    x-studio:
+      translations:
+        fr:
+          title: À ne pas confondre avec
+          description: Les termes avec lesquels on le confond, chacun avec un sens à lui.
   replaces:
     type: array
     title: Replaces
@@ -72,3 +110,8 @@ properties:
     items:
       type: string
       x-kind: term
+    x-studio:
+      translations:
+        fr:
+          title: Remplace
+          description: Les termes retirés dont celui-ci prend la place.

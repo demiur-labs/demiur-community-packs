@@ -19,15 +19,25 @@ x-studio:
     - { type: board, group: status, since: true, card: [goal, invited, leaves] }
     - { type: timeline, start: held_on, card: [status, leader] }
     - type: table
+  translations:
+    fr:
+      title: Atelier
+      plural: Ateliers
+      description: >-
+        Une séance de travail d’un cadrage : sur quoi elle porte, son but, qui la mène et qui est invité, quoi apporter et ce
+        qu’elle doit laisser. Sa page contient son compte rendu. Ce qu’elle décide est écrit dans les fiches dont elle parle,
+        comme un brouillon que ses participants proposent.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   status:
     type: string
     title: Status
@@ -39,33 +49,65 @@ properties:
       - { const: planned, title: Planned }
       - { const: held, title: Held }
       - { const: published, title: Published }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            À prévoir jusqu’à ce qu’il ait un jour, prévu ensuite, tenu une fois qu’il a eu lieu, publié une fois que ce qu’il a
+            décidé est dans les fiches dont il parle.
+          choices: { to-plan: À prévoir, planned: Prévu, held: Tenu, published: Publié }
   about:
     type: string
     title: About
+    x-studio: { translations: { fr: { title: Porte sur } } }
   goal:
     type: string
     title: Goal
+    x-studio: { translations: { fr: { title: But } } }
   held_on:
     type: string
     format: date
     title: Held on
+    x-studio: { translations: { fr: { title: Tenu le } } }
   length:
     type: string
     title: How long
     description: As an hour, a morning or a day.
+    x-studio:
+      translations:
+        fr:
+          title: Combien de temps
+          description: Comme une heure, une matinée ou un jour.
   leader:
     type: string
     title: Led by
     x-kind: person
+    x-studio: { translations: { fr: { title: Mené par } } }
   invited:
     type: string
     title: Who is invited
     description: The roles to bring together, in a few words.
+    x-studio:
+      translations:
+        fr:
+          title: Qui est invité
+          description: Les rôles à réunir, en quelques mots.
   bring:
     type: string
     title: What to bring
     description: What those invited read or prepare before it.
+    x-studio:
+      translations:
+        fr:
+          title: Quoi apporter
+          description: Ce que les invités lisent ou préparent avant.
   leaves:
     type: string
     title: What it must leave
     description: The records and pages that hold its outcome, once it is published.
+    x-studio:
+      translations:
+        fr:
+          title: Ce qu’il doit laisser
+          description: Les fiches et les pages qui contiennent son résultat, une fois publié.

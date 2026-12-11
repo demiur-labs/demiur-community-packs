@@ -1,4 +1,5 @@
 title: Applications by status
+translations: { fr: { title: Applications par statut } }
 kind: application
 view: { type: board, group: status, since: true, card: [owner, tier] }
 home: true

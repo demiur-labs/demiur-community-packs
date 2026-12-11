@@ -1,4 +1,5 @@
 title: Target
+translations: { fr: { title: Cible } }
 kind: component
 view: { type: graph, edges: [uses], links: [apis] }
 filter: { status: [live, planned] }

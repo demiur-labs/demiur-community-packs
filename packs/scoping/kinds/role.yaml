@@ -16,33 +16,47 @@ x-studio:
     - { type: gallery, summary: purpose }
     - { type: canvas, areas: [purpose, does, decides, owes, people], grid: 3 }
     - type: table
+  translations:
+    fr:
+      title: Rôle
+      plural: Rôles
+      description: >-
+        Une place que quelqu’un tient dans l’équipe : à quoi elle sert, ce qu’elle fait, ce qu’elle peut décider seule, ce qu’elle
+        doit aux autres, et les gens qui la tiennent. Une personne peut tenir plusieurs rôles, et un rôle plusieurs personnes.
 type: object
 required: [name]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   purpose:
     type: string
     title: What it is for
+    x-studio: { translations: { fr: { title: À quoi il sert } } }
   does:
     type: array
     title: What it does
     items: { type: string }
+    x-studio: { translations: { fr: { title: Ce qu’il fait } } }
   decides:
     type: array
     title: What it decides
     items: { type: string }
+    x-studio: { translations: { fr: { title: Ce qu’il décide } } }
   owes:
     type: array
     title: What it owes the others
     items: { type: string }
+    x-studio: { translations: { fr: { title: Ce qu’il doit aux autres } } }
   people:
     type: array
     title: Held by
     items:
       type: string
       x-kind: person
+    x-studio: { translations: { fr: { title: Tenu par } } }

@@ -24,6 +24,14 @@ x-studio:
   views:
     - { type: timeline, start: expires_on, card: [owner, renewal] }
     - type: table
+  translations:
+    fr:
+      title: Domaine
+      plural: Domaines
+      description: >-
+        Un nom de domaine que détient l’organisation, comme example.com : auprès de qui il est enregistré, qui en répond, où il en
+        est dans sa vie, le jour où il expire, comment il se renouvelle et les applications auxquelles il mène. Sa fiche ne
+        contient aucun mot de passe et aucun des réglages de sa zone.
 type: object
 required: [name, status]
 properties:
@@ -31,6 +39,11 @@ properties:
     type: string
     title: Name
     description: The domain, as it is registered.
+    x-studio:
+      translations:
+        fr:
+          title: Nom
+          description: Le domaine, tel qu’il est enregistré.
   status:
     type: string
     title: Status
@@ -42,21 +55,44 @@ properties:
       - { const: live, title: Live }
       - { const: retiring, title: Retiring }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévu jusqu’à son enregistrement, en service tant que l’organisation le détient, en fin de vie une fois décidé de le
+            laisser partir le jour où il expire, retiré une fois parti.
+          choices: { planned: Prévu, live: En service, retiring: En fin de vie, retired: Retiré }
   registrar:
     type: string
     title: Registrar
     description: The supplier it is registered with.
     x-kind: supplier
+    x-studio:
+      translations:
+        fr:
+          title: Bureau d’enregistrement
+          description: Le fournisseur auprès de qui il est enregistré.
   zone_served_by:
     type: string
     title: Zone served by
     description: The supplier that answers for its names, where it is not the registrar.
     x-kind: supplier
+    x-studio:
+      translations:
+        fr:
+          title: Zone servie par
+          description: Le fournisseur qui répond pour ses noms, si ce n’est pas le bureau d’enregistrement.
   owner:
     type: string
     title: Owner
     description: The team that answers for it, and that renews it or lets it go.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, et qui le renouvelle ou le laisse partir.
   expires_on:
     type: string
     format: date
@@ -64,6 +100,13 @@ properties:
     description: >-
       The day it expires, as the registrar shows it. Set the next one once it has renewed. While it is retiring, the day it is let
       go.
+    x-studio:
+      translations:
+        fr:
+          title: Expire le
+          description: >-
+            Le jour où il expire, comme le montre le bureau d’enregistrement. Fixez le suivant une fois qu’il est renouvelé.
+            Pendant sa fin de vie, le jour où il est laissé partir.
   renewal:
     type: string
     title: Renewal
@@ -71,6 +114,12 @@ properties:
     oneOf:
       - { const: automatic, title: Automatic }
       - { const: by-hand, title: By hand }
+    x-studio:
+      translations:
+        fr:
+          title: Renouvellement
+          description: Automatique si le bureau d’enregistrement le renouvelle tout seul, à la main si une personne doit le faire.
+          choices: { automatic: Automatique, by-hand: À la main }
   applications:
     type: array
     title: Leads to
@@ -78,9 +127,18 @@ properties:
     items:
       type: string
       x-kind: application
+    x-studio:
+      translations:
+        fr:
+          title: Mène à
+          description: Les applications auxquelles mènent ses noms.
   notes:
     type: string
     title: Notes
     description: Why it is held, where it leads to nothing, and anything to know before it is let go.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Notes
+          description: Pourquoi il est détenu, s’il ne mène à rien, et tout ce qu’il faut savoir avant de le laisser partir.

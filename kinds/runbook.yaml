@@ -30,12 +30,22 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [owner, next_try] }
     - type: table
+  translations:
+    fr:
+      title: Procédure
+      plural: Procédures
+      description: >-
+        Comment faire une opération sur ce que l’organisation fait tourner, pas à pas, pour quelqu’un qui ne l’a pas écrite et
+        peut la lire au pire moment : quand l’utiliser, ce qu’il faut avoir d’abord, chaque étape et comment la vérifier, comment
+        la défaire, et quand s’arrêter et appeler à l’aide. Sa page contient les étapes. Ses propriétés disent quand elle a été
+        essayée pour la dernière fois et quand elle le sera ensuite.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -46,6 +56,14 @@ properties:
       - { const: draft, title: Draft }
       - { const: in-use, title: In use }
       - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Brouillon jusqu’à ce que quelqu’un l’ait suivie du début à la fin et qu’elle ait marché, en usage tant qu’on peut la
+            suivre, retirée une fois qu’elle ne s’applique plus.
+          choices: { draft: Brouillon, in-use: En usage, retired: Retirée }
   applications:
     type: array
     title: Applications
@@ -53,19 +71,39 @@ properties:
     items:
       type: string
       x-kind: application
+    x-studio:
+      translations:
+        fr:
+          title: Applications
+          description: Ce sur quoi elle agit, chaque fois une application de l’espace.
   owner:
     type: string
     title: Owner
     description: The team that keeps it true, and that is called where it does not work.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui la garde exacte, et qu’on appelle si elle ne marche pas.
   used_when:
     type: string
     title: Used when
     description: The alert, the sign or the request that calls for it, in a line.
+    x-studio:
+      translations:
+        fr:
+          title: À utiliser quand
+          description: L’alerte, le signe ou la demande qui l’appelle, en une ligne.
   two_people:
     type: boolean
     title: Two people
     description: Whether it is followed by two people, one who does each step and one who checks it.
+    x-studio:
+      translations:
+        fr:
+          title: À deux
+          description: Si elle se suit à deux, l’un qui fait chaque étape et l’autre qui la vérifie.
   tried_on:
     type: string
     format: date
@@ -73,8 +111,20 @@ properties:
     description: >-
       The last day someone followed it from start to end and it worked, in an exercise or for real. An exercise of the space
       says which.
+    x-studio:
+      translations:
+        fr:
+          title: Essayée le
+          description: >-
+            Le dernier jour où quelqu’un l’a suivie du début à la fin et où elle a marché, lors d’un exercice ou pour de vrai. Un
+            exercice de l’espace dit lequel.
   next_try:
     type: string
     format: date
     title: Next try
     description: The day it is to be tried again, as the space's page on runbooks says how often.
+    x-studio:
+      translations:
+        fr:
+          title: Prochain essai
+          description: Le jour où elle doit être essayée à nouveau, au rythme que fixe la page de l’espace sur les procédures.

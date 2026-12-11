@@ -1,4 +1,5 @@
 title: Risks by impact and likelihood
+translations: { fr: { title: Risques par impact et probabilité } }
 kind: risk
 view: { type: matrix, x: impact, y: likelihood, levels: [5, 10, 15], card: [owner, roam] }
 home: true

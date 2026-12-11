@@ -4,5 +4,14 @@ description: >-
   sets its own objectives: three objectives of the organisation for its year, the objectives of three teams for the quarter that
   support them, two proposed for the next, two past and one dropped, nine key results, and the five teams that answer for them.
   No such organisation, team or person exists. It needs the objectives pack, and comes with it.
+translations:
+  fr:
+    title: Objectifs, un exemple inventé
+    description: >-
+      Un torréfacteur de café inventé, dessiné avec le pack Objectifs, pour une démonstration ou pour voir le pack rempli avant de
+      fixer ses propres objectifs : trois objectifs de l’organisation pour son année, les objectifs de trois équipes pour le
+      trimestre qui les soutiennent, deux proposés pour le suivant, deux passés et un abandonné, neuf résultats clés, et les cinq
+      équipes qui en répondent. Aucune organisation, équipe ou personne de ce genre n’existe. Il a besoin du pack Objectifs, et
+      vient avec lui.
 needs: [objectives]
 kinds: [objective, key-result, team]

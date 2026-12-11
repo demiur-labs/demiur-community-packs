@@ -1,4 +1,5 @@
 title: Objectives not ready
+translations: { fr: { title: Objectifs pas prêts } }
 kind: objective
 view: { type: table }
 notReady: true

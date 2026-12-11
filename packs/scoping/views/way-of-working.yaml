@@ -1,4 +1,5 @@
 title: Way of working
+translations: { fr: { title: Façon de travailler } }
 kind: way-of-working
 view: { type: canvas, areas: [method, iteration_length, sizing, columns, ready, done, measures, shown], grid: 4 }
 rank: w

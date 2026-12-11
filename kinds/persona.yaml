@@ -19,50 +19,100 @@ x-studio:
     - { type: gallery, summary: job, card: [segment] }
     - type: canvas
       title: Sheets
+      translations: { fr: { title: Planches } }
       areas: [segment, job, context, uses, goals, frustrations, influences, quote]
       grid: 4
     - type: table
+  translations:
+    fr:
+      title: Persona
+      plural: Personas
+      description: >-
+        Quelqu’un pour qui le produit est fait, tel que l’équipe se le représente. Sa page raconte sa journée ; ses champs, ce
+        qu’il veut, où il rencontre le produit et ce qui le gêne. Sa planche tient sur une page, à imprimer ou à montrer. À
+        utiliser pour chaque sorte de gens pour qui le produit est fait, jamais pour une personne réelle : quelqu’un qu’une fiche
+        nomme est une personne.
 type: object
 required: [name]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   segment:
     type: string
     title: Segment
     description: The group of people they stand for.
+    x-studio:
+      translations:
+        fr:
+          title: Segment
+          description: Le groupe de gens qu’il représente.
   job:
     type: string
     title: What they do
     description: Their work, or the part of their day the product serves.
+    x-studio:
+      translations:
+        fr:
+          title: Ce qu’il fait
+          description: Son travail, ou la partie de sa journée que sert le produit.
   context:
     type: string
     title: Their context
     description: Where and when they meet the product, and with what. The place, the device, the time they have.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Son contexte
+          description: Où et quand il rencontre le produit, et avec quoi. Le lieu, l’appareil, le temps dont il dispose.
   uses:
     type: array
     title: What they use it for
     description: What they would use the product for, one use a line.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Pour quoi il l’utilise
+          description: Ce pour quoi il utiliserait le produit, un usage par ligne.
   goals:
     type: array
     title: Goals
     description: What they want to get done, one goal a line.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Buts
+          description: Ce qu’il veut réussir à faire, un but par ligne.
   frustrations:
     type: array
     title: Frustrations
     description: What gets in their way today, one a line.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Frustrations
+          description: Ce qui le gêne aujourd’hui, une chose par ligne.
   influences:
     type: array
     title: What influences them
     description: Who or what they listen to before they choose.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Ce qui l’influence
+          description: Qui ou quoi il écoute avant de choisir.
   quote:
     type: string
     title: In their words
     description: One sentence they could have said.
+    x-studio:
+      translations:
+        fr:
+          title: Dans ses mots
+          description: Une phrase qu’il aurait pu dire.

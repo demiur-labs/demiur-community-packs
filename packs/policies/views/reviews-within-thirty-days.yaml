@@ -1,4 +1,5 @@
 title: Reviews within thirty days
+translations: { fr: { title: Revues dans les trente jours } }
 kind: policy
 view: { type: table }
 filter:

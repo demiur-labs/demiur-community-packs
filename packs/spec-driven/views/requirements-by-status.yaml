@@ -1,4 +1,5 @@
 title: Requirements by status
+translations: { fr: { title: Exigences par statut } }
 kind: requirement
 view: { type: board, group: status, since: true, card: [milestone, priority] }
 home: true

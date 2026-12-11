@@ -1,4 +1,5 @@
 title: The catalogue
+translations: { fr: { title: Le catalogue } }
 kind: service-level
 view:
   type: map

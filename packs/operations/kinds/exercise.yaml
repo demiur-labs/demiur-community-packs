@@ -26,12 +26,21 @@ x-studio:
     - { type: timeline, start: held_on, card: [type, outcome] }
     - { type: board, group: outcome, card: [type, held_on] }
     - type: table
+  translations:
+    fr:
+      title: Exercice
+      plural: Exercices
+      description: >-
+        Un moment où une équipe essaie ses procédures exprès, avant d’en avoir besoin : un entraînement qui suit les étapes sur un
+        système, une restauration qui ramène des données depuis une copie, ou le parcours d’un incident inventé, autour d’une
+        table. Sa page dit ce qui a été essayé, ce qui s’est passé et ce qui manquait aux procédures.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -40,6 +49,12 @@ properties:
       - { const: planned, title: Planned }
       - { const: held, title: Held }
       - { const: cancelled, title: Cancelled }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: Prévu jusqu’à ce qu’il ait lieu, tenu ensuite, annulé s’il n’a pas lieu.
+          choices: { planned: Prévu, held: Tenu, cancelled: Annulé }
   type:
     type: string
     title: Type
@@ -50,16 +65,34 @@ properties:
       - { const: drill, title: Drill }
       - { const: restore, title: Restore }
       - { const: tabletop, title: Tabletop }
+    x-studio:
+      translations:
+        fr:
+          title: Type
+          description: >-
+            Un entraînement suit les étapes sur un système, une restauration ramène des données depuis une copie, un exercice sur
+            table parcourt un incident inventé en parlant.
+          choices: { drill: Entraînement, restore: Restauration, tabletop: Exercice sur table }
   held_on:
     type: string
     format: date
     title: Held on
     description: The day it is held, or is to be.
+    x-studio:
+      translations:
+        fr:
+          title: Tenu le
+          description: Le jour où il a lieu, ou doit avoir lieu.
   owner:
     type: string
     title: Owner
     description: The team that prepares it and follows its actions.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui le prépare et suit ses actions.
   runbooks:
     type: array
     title: Runbooks
@@ -67,6 +100,11 @@ properties:
     items:
       type: string
       x-kind: runbook
+    x-studio:
+      translations:
+        fr:
+          title: Procédures
+          description: Les procédures qu’il essaie, chacune une procédure de l’espace.
   plans:
     type: array
     title: Continuity plans
@@ -74,6 +112,12 @@ properties:
     items:
       type: string
       x-kind: continuity-plan
+    x-studio:
+      translations:
+        fr:
+          title: Plans de continuité
+          description: >-
+            Les plans de continuité qu’il essaie, chacun un plan de continuité de l’espace, avec leurs procédures ci-dessus.
   outcome:
     type: string
     title: Outcome
@@ -84,6 +128,14 @@ properties:
       - { const: worked, title: Worked }
       - { const: worked-with-gaps, title: Worked with gaps }
       - { const: failed, title: Failed }
+    x-studio:
+      translations:
+        fr:
+          title: Issue
+          description: >-
+            Si les procédures ont marché telles qu’elles étaient écrites, ont marché une fois que quelqu’un a fait une chose
+            qu’elles ne disent pas, ou n’ont pas marché. Vide jusqu’à ce qu’il ait eu lieu.
+          choices: { worked: A marché, worked-with-gaps: A marché avec des manques, failed: N’a pas marché }
   actions:
     type: array
     title: Actions
@@ -91,3 +143,8 @@ properties:
     items:
       type: string
       x-kind: action
+    x-studio:
+      translations:
+        fr:
+          title: Actions
+          description: Ce que fera l’équipe, chaque fois une action de l’espace.

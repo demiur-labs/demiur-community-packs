@@ -1,4 +1,5 @@
 title: Answers by topic
+translations: { fr: { title: Réponses par sujet } }
 kind: answer
 view: { type: board, group: topic, card: [audience, owner] }
 filter: { status: [draft, approved] }

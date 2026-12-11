@@ -4,4 +4,12 @@ description: >-
   The minutes of the groups that decide for the organisation, such as a board, a committee or a steering group, kept as pages
   anyone allowed may read: when each group met, whether enough of its members took part, what it decided, as decisions, and
   what it asked of whom, as actions. It starts with a first meeting to rename and a page on how a meeting is minuted.
+translations:
+  fr:
+    title: Réunions
+    description: >-
+      Les comptes rendus des groupes qui décident pour l’organisation, comme un conseil, un comité ou un groupe de pilotage,
+      gardés comme des pages : quand chaque groupe s’est réuni, si assez de ses membres ont pris part, ce qu’il a décidé, sous la
+      forme de décisions, et ce qu’il a demandé à qui, sous la forme d’actions. Il commence par une première réunion à renommer et
+      une page sur la façon de faire le compte rendu d’une réunion.
 kinds: [meeting, decision, action]

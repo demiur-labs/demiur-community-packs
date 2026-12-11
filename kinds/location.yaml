@@ -2,17 +2,39 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Location
 description: >-
   Where something is. Nested in other kinds, as a server's location, and kept with their records: it is never a record of its own.
+x-studio:
+  translations:
+    fr:
+      title: Emplacement
+      description: >-
+        Où se trouve une chose. Imbriqué dans d’autres types, comme l’emplacement d’un serveur, et gardé avec leurs fiches : il
+        n’est jamais une fiche à lui seul.
 type: object
 properties:
   site:
     type: string
     title: Site
     description: The building or the data centre, by its name.
+    x-studio:
+      translations:
+        fr:
+          title: Site
+          description: Le bâtiment ou le centre de données, par son nom.
   room:
     type: string
     title: Room or rack
     description: The room, or the rack in it.
+    x-studio:
+      translations:
+        fr:
+          title: Salle ou baie
+          description: La salle, ou la baie dans cette salle.
   country:
     type: string
     title: Country
     description: The country the site is in.
+    x-studio:
+      translations:
+        fr:
+          title: Pays
+          description: Le pays où se trouve le site.

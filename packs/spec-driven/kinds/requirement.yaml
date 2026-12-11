@@ -22,6 +22,14 @@ x-studio:
     - { type: map, columns: milestone, lanes: [priority], card: [status] }
     - { type: board, group: status, since: true, card: [milestone, priority] }
     - type: table
+  translations:
+    fr:
+      title: Exigence
+      plural: Exigences
+      description: >-
+        Une chose que le produit doit faire, ou une qualité qu’il doit garder, dite de façon que quelqu’un puisse la vérifier,
+        avec ce qui la rend faite et les fichiers qui la prouvent. Sa page dit pourquoi elle est demandée. À utiliser pour ce à
+        quoi une personne ou un agent de code compare un changement ; un récit dit ce que veut un persona, avec ses mots.
 type: object
 required: [title, status]
 properties:
@@ -29,9 +37,15 @@ properties:
     type: string
     title: Title
     description: What the product must do, in one sentence someone could check.
+    x-studio:
+      translations:
+        fr:
+          title: Titre
+          description: Ce que le produit doit faire, en une phrase que quelqu’un pourrait vérifier.
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   type:
     type: string
     title: Type
@@ -39,6 +53,12 @@ properties:
     oneOf:
       - { const: functional, title: Functional }
       - { const: quality, title: Quality }
+    x-studio:
+      translations:
+        fr:
+          title: Type
+          description: Fonctionnelle pour une chose que fait le produit, qualité pour la façon dont il doit la faire.
+          choices: { functional: Fonctionnelle, quality: Qualité }
   priority:
     type: string
     title: Priority
@@ -46,6 +66,11 @@ properties:
       - { const: must, title: Must }
       - { const: should, title: Should }
       - { const: could, title: Could }
+    x-studio:
+      translations:
+        fr:
+          title: Priorité
+          choices: { must: Indispensable, should: Importante, could: Possible }
   status:
     type: string
     title: Status
@@ -58,14 +83,24 @@ properties:
       - { const: doing, title: Doing }
       - { const: done, title: Done }
       - { const: dropped, title: Dropped }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Proposée jusqu’à ce que l’équipe convienne de la construire, puis prévue, en cours, et faite une fois que ce qui la
+            prouve est indiqué. Abandonnée si l’équipe décide de ne pas la construire.
+          choices: { proposed: Proposée, planned: Prévue, doing: En cours, done: Faite, dropped: Abandonnée }
   milestone:
     type: string
     title: Milestone
     x-kind: milestone
+    x-studio: { translations: { fr: { title: Jalon } } }
   owner:
     type: string
     title: Owner
     x-kind: team
+    x-studio: { translations: { fr: { title: Responsable } } }
   design:
     type: string
     title: Design
@@ -73,16 +108,34 @@ properties:
       The design document that says how it is built, where the build needs a choice others must agree to first. One design may
       serve several requirements.
     x-kind: design-document
+    x-studio:
+      translations:
+        fr:
+          title: Conception
+          description: >-
+            Le document de conception qui dit comment elle est construite, si la construction demande un choix dont d’autres
+            doivent d’abord convenir. Un même document peut servir plusieurs exigences.
   acceptance:
     type: array
     title: Done when
     description: Each a thing someone can check, by reading or by running a test.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Fait quand
+          description: Chaque ligne est une chose que quelqu’un peut vérifier, en lisant ou en lançant un test.
   evidence:
     type: array
     title: Proved by
     description: The files that prove it, each the path of a test, a report or a page, from the root of the space.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Prouvée par
+          description: >-
+            Les fichiers qui la prouvent, chacun le chemin d’un test, d’un rapport ou d’une page, depuis la racine de l’espace.
   questions:
     type: array
     title: Questions
@@ -90,6 +143,11 @@ properties:
     items:
       type: string
       x-kind: question
+    x-studio:
+      translations:
+        fr:
+          title: Questions
+          description: Ce qui n’est pas encore su à son sujet, chaque fois une question de l’espace.
   decisions:
     type: array
     title: Decisions
@@ -97,3 +155,8 @@ properties:
     items:
       type: string
       x-kind: decision
+    x-studio:
+      translations:
+        fr:
+          title: Décisions
+          description: Les décisions sur lesquelles elle repose, chacune une décision de l’espace.

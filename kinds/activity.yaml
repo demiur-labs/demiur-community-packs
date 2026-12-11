@@ -12,18 +12,32 @@ x-studio:
   columns: [description]
   ready:
     - pointedBy: { kind: feature, field: activity }
+  translations:
+    fr:
+      title: Activité
+      plural: Activités
+      description: >-
+        Une étape de ce que les gens font avec le produit, de gauche à droite. Les activités sont la colonne vertébrale de la
+        carte des récits. À utiliser pour chaque étape que les gens suivent avec le produit, dans l’ordre où ils la suivent : les
+        fonctionnalités se rangent dessous.
 type: object
 required: [title]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   description:
     type: string
     title: Description
     description: What people do in this step, in a sentence.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: Description
+          description: Ce que les gens font à cette étape, en une phrase.

@@ -25,12 +25,23 @@ x-studio:
   views:
     - { type: timeline, start: held_on, card: [owner, iteration, release] }
     - type: table
+  translations:
+    fr:
+      title: Rétrospective
+      plural: Rétrospectives
+      description: >-
+        Une équipe qui regarde ensemble une période de son travail, comme une itération ou une livraison, pour changer sa façon de
+        travailler : ce qu’est devenu ce qu’elle avait essayé la dernière fois, ce qu’elle voulait faire, ce qui s’est bien passé,
+        ce qui a gêné, et les quelques choses qu’elle essaie ensuite, chacune une action. Sa page a chaque fois les mêmes parties,
+        pour que la suivante parte de ce que la dernière a décidé d’essayer. À utiliser pour changer la façon de travailler de
+        l’équipe ; une chose qui s’est mal passée avec ce que l’organisation fait tourner est un incident.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -39,31 +50,62 @@ properties:
       - { const: planned, title: Planned }
       - { const: held, title: Held }
       - { const: cancelled, title: Cancelled }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: Prévue jusqu’à ce que l’équipe se réunisse, tenue ensuite, annulée si elle ne se réunit pas.
+          choices: { planned: Prévue, held: Tenue, cancelled: Annulée }
   owner:
     type: string
     title: Owner
     description: The team that looks back on its own work, and follows what it tries next.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui regarde son propre travail, et suit ce qu’elle essaie ensuite.
   held_on:
     type: string
     format: date
     title: Held on
     description: The day the team meets, or met.
+    x-studio:
+      translations:
+        fr:
+          title: Tenue le
+          description: Le jour où l’équipe se réunit, ou s’est réunie.
   iteration:
     type: string
     title: Iteration
     description: The iteration it looks back on, where it looks back on one.
     x-kind: iteration
+    x-studio:
+      translations:
+        fr:
+          title: Itération
+          description: L’itération qu’elle regarde, si elle en regarde une.
   release:
     type: string
     title: Release
     description: The release it looks back on, where it looks back on one.
     x-kind: release
+    x-studio:
+      translations:
+        fr:
+          title: Livraison
+          description: La livraison qu’elle regarde, si elle en regarde une.
   previous:
     type: string
     title: After
     description: The retrospective before this one, whose actions it reads first.
     x-kind: retrospective
+    x-studio:
+      translations:
+        fr:
+          title: Fait suite à
+          description: La rétrospective précédente, dont elle relit d’abord les actions.
   actions:
     type: array
     title: Actions
@@ -71,3 +113,8 @@ properties:
     items:
       type: string
       x-kind: action
+    x-studio:
+      translations:
+        fr:
+          title: Actions
+          description: Les quelques choses que l’équipe essaie ensuite, chacune une action de l’espace.

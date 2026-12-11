@@ -4,5 +4,14 @@ description: >-
   its own: nine applications in each status, what each depends on, where each is deployed, its code and its links, four
   environments, seven servers, two clusters, one domain, four certificates, one of them retiring, five suppliers and five teams,
   one of which has ended. No such organisation, system or team exists. It needs the inventory pack, and comes with it.
+translations:
+  fr:
+    title: Inventaire, un exemple inventé
+    description: >-
+      Un fabricant de vélos inventé, dessiné avec le pack Inventaire, pour une démonstration ou pour voir le pack rempli avant
+      d’écrire le sien : neuf applications dans chaque statut, ce dont chacune dépend, où elle est déployée, son code et ses
+      liens, quatre environnements, sept serveurs, deux clusters, un domaine, quatre certificats, dont un en fin de vie, cinq
+      fournisseurs et cinq équipes, dont une a pris fin. Aucune organisation, aucun système, aucune équipe de ce genre n’existe.
+      Il a besoin du pack Inventaire, et vient avec lui.
 needs: [inventory]
 kinds: [application, environment, server, cluster, domain, certificate, supplier, team]

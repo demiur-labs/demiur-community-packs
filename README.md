@@ -155,6 +155,29 @@ or a graph, each named by the fields it is drawn by. A board that says `since: t
 its column, and each column its oldest card, from its record's history: the library's boards by status say it. A field may also
 link a file of the space, or a place in one such as an operation of an API, with `x-link`.
 
+The files are written in English, and give their words in French beside them, under `translations`, then `fr`. The Studio shows a
+person the words of the language they read it in, and the file's own wherever it gives none in that language.
+
+```yaml
+title: Server
+x-studio:
+  views:
+    - { type: board, title: By site, translations: { fr: { title: Par site } }, group: site }
+  translations: # the kind's own words
+    fr: { title: Serveur, plural: Serveurs, description: Une machine que nous faisons tourner. }
+properties:
+  status:
+    title: Status
+    oneOf: [{ const: live, title: Live }, { const: retired, title: Retired }]
+    x-studio: # a field's words, and those of each choice it offers, by its const
+      translations: { fr: { title: Statut, choices: { live: En service, retired: Retiré } } }
+```
+
+A view of a pack gives its title, and a `pack.yaml` its title and its description, at the top of the file:
+`translations: { fr: { title: Par site } }`. What a record keeps is the same in both languages: the name of a field and the
+`const` of a choice are never translated. Nor are templates, starter files, scorecards and plugins, which come to a space as files
+a team makes its own.
+
 A kind of pages may have a template: the page each of its documents starts as, `<id>.md` beside the kind's file, which the kind
 names under `x-studio` as `template: ../../templates/<id>.md`, the place adding the kind writes it in a space. It reads on GitHub
 as a document of its kind will, and Obsidian's Templates plugin can take it as it is.
@@ -199,7 +222,8 @@ Anyone may propose one, by hand or through a coding agent. [`CONTRIBUTING.md`](C
 [`AGENTS.md`](AGENTS.md) says it to an agent. In short:
 
 1. For a kind, add one file to `kinds/`, named after it in lowercase letters, digits and hyphens, and, for a kind of pages, its
-   template beside it. Give it a `title`, a `description` that says when to use it, and a title for each field.
+   template beside it. Give it a `title`, a `description` that says when to use it, and a title for each field, in English and,
+   under `translations`, in French.
 2. For a pack, add a folder to `packs/` with its `pack.yaml`, its `README.md`, the kinds that are its own, its views, and what it
    starts a space with: each file under `files/` is a record of one of the pack's kinds, which reads with no problem, or a page
    of Markdown. A pack names, or leans on, every kind it holds.

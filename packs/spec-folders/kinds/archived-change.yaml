@@ -11,6 +11,14 @@ x-studio:
   file: proposal.md
   page: true
   columns: [owner]
+  translations:
+    fr:
+      title: Changement archivé
+      plural: Changements archivés
+      description: >-
+        Un changement d’un produit qui est fait, son dossier déplacé dans openspec/changes/archive : le proposal.md du dossier est
+        la fiche, et les fichiers écrits à côté l’accompagnent. Le nom de son dossier commence d’habitude par le jour de son
+        archivage, que la fiche ne lit pas comme un champ.
 type: object
 properties:
   owner:
@@ -18,6 +26,11 @@ properties:
     title: Owner
     description: The team that answered for the change.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répondait du changement.
   capabilities:
     type: array
     title: Capabilities
@@ -25,3 +38,10 @@ properties:
     items:
       type: string
       x-kind: capability-spec
+    x-studio:
+      translations:
+        fr:
+          title: Capacités
+          description: >-
+            Les specs de capacité que le changement a modifiées, pour une équipe qui les nomme dans les propriétés en haut de
+            proposal.md.

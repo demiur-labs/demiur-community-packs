@@ -16,18 +16,28 @@ x-studio:
   views:
     - type: table
     - { type: board, group: rhythm, card: [length, leader] }
+  translations:
+    fr:
+      title: Rituel
+      plural: Rituels
+      description: >-
+        Une réunion que l’équipe tient sans cesse, comme un point quotidien, une planification ou une revue : à quoi elle sert, à
+        quelle fréquence et combien de temps, quel rôle la mène et quels rôles y prennent part.
 type: object
 required: [name]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   purpose:
     type: string
     title: What it is for
+    x-studio: { translations: { fr: { title: À quoi il sert } } }
   rhythm:
     type: string
     title: How often
@@ -37,16 +47,29 @@ properties:
       - { const: each-iteration, title: Each iteration }
       - { const: monthly, title: Monthly }
       - { const: quarterly, title: Quarterly }
+    x-studio:
+      translations:
+        fr:
+          title: À quelle fréquence
+          choices:
+            daily: Chaque jour
+            weekly: Chaque semaine
+            each-iteration: À chaque itération
+            monthly: Chaque mois
+            quarterly: Chaque trimestre
   length:
     type: string
     title: How long
+    x-studio: { translations: { fr: { title: Combien de temps } } }
   leader:
     type: string
     title: Led by
     x-kind: role
+    x-studio: { translations: { fr: { title: Mené par } } }
   attends:
     type: array
     title: Who attends
     items:
       type: string
       x-kind: role
+    x-studio: { translations: { fr: { title: Qui y prend part } } }

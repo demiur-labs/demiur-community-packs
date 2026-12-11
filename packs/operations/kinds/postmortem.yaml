@@ -26,12 +26,22 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [owner, held_on] }
     - type: table
+  translations:
+    fr:
+      title: Post-mortem
+      plural: Post-mortems
+      description: >-
+        Ce qu’une équipe a appris d’un incident, une fois qu’il est passé, sous la forme d’une page que chacun peut lire : ce qui
+        s’est passé, ce que cela a fait et à qui, ce qui l’a rendu possible, et ce que fera l’équipe pour que cela ne se
+        reproduise pas. Il cherche les causes dans la façon dont les choses marchent, jamais chez une personne. Tous les
+        post-mortems ont les mêmes parties, pour que le prochain lecteur les trouve.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -41,6 +51,14 @@ properties:
       - { const: draft, title: Draft }
       - { const: in-review, title: In review }
       - { const: published, title: Published }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Brouillon pendant qu’il s’écrit, en relecture pendant que ceux qui ont pris part le lisent, publié une fois qu’ils
+            conviennent qu’il dit ce qui s’est passé.
+          choices: { draft: Brouillon, in-review: En relecture, published: Publié }
   incidents:
     type: array
     title: Incidents
@@ -48,26 +66,51 @@ properties:
     items:
       type: string
       x-kind: incident
+    x-studio:
+      translations:
+        fr:
+          title: Incidents
+          description: L’incident dont il parle, ou chacun de ceux qui avaient une même cause.
   owner:
     type: string
     title: Owner
     description: The team that writes it and follows its actions.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui l’écrit et suit ses actions.
   held_on:
     type: string
     format: date
     title: Held on
     description: The day those who took part went through it together.
+    x-studio:
+      translations:
+        fr:
+          title: Tenu le
+          description: Le jour où ceux qui ont pris part l’ont parcouru ensemble.
   due_on:
     type: string
     format: date
     title: To publish by
     description: The day it is to be published, as the space's page on post-mortems says it is set.
+    x-studio:
+      translations:
+        fr:
+          title: À publier avant le
+          description: Le jour où il doit être publié, comme la page de l’espace sur les post-mortems dit de le fixer.
   published_on:
     type: string
     format: date
     title: Published on
     description: The day those who took part agreed it says what happened.
+    x-studio:
+      translations:
+        fr:
+          title: Publié le
+          description: Le jour où ceux qui ont pris part ont convenu qu’il dit ce qui s’est passé.
   actions:
     type: array
     title: Actions
@@ -75,6 +118,11 @@ properties:
     items:
       type: string
       x-kind: action
+    x-studio:
+      translations:
+        fr:
+          title: Actions
+          description: Ce que fera l’équipe, chaque fois une action de l’espace.
   runbooks:
     type: array
     title: Runbooks
@@ -82,3 +130,8 @@ properties:
     items:
       type: string
       x-kind: runbook
+    x-studio:
+      translations:
+        fr:
+          title: Procédures
+          description: Les procédures suivies pendant l’incident, et celles écrites depuis parce qu’il en manquait une.

@@ -29,12 +29,23 @@ x-studio:
   views:
     - { type: board, group: status, since: true, card: [group, held_on] }
     - type: table
+  translations:
+    fr:
+      title: Réunion
+      plural: Réunions
+      description: >-
+        Une réunion d’un groupe qui décide, comme un conseil, un comité ou un groupe de pilotage, sous la forme d’un compte rendu
+        que chacun peut lire : quand il s’est réuni, si assez de ses membres ont pris part pour décider, ce qu’il a décidé et ce
+        qu’il a demandé à qui. Sa page a chaque fois les mêmes parties, pour qu’une décision se retrouve et que la réunion
+        suivante parte de ce que la dernière a demandé. À utiliser pour chaque réunion d’un tel groupe ; ce qu’il a décidé, ce
+        sont des décisions, et ce qu’il a demandé, des actions, chacune dans une fiche à elle.
 type: object
 required: [title, status]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   status:
     type: string
     title: Status
@@ -46,22 +57,47 @@ properties:
       - { const: held, title: Held }
       - { const: approved, title: Approved }
       - { const: cancelled, title: Cancelled }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévue jusqu’à ce que le groupe se réunisse, tenue ensuite, approuvée une fois que le groupe convient que son compte
+            rendu dit ce qui s’est passé, annulée s’il ne se réunit pas.
+          choices: { planned: Prévue, held: Tenue, approved: Approuvée, cancelled: Annulée }
   group:
     type: string
     title: Group
     description: The group that meets, as a team of the space.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Groupe
+          description: Le groupe qui se réunit, comme une équipe de l’espace.
   owner:
     type: string
     title: Owner
     description: >-
       The team that keeps the minutes and sees them approved: the group itself, or a team that serves it, such as a secretariat.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: >-
+            L’équipe qui tient le compte rendu et le fait approuver : le groupe lui-même, ou une équipe à son service, comme un
+            secrétariat.
   held_on:
     type: string
     format: date
     title: Held on
     description: The day it meets, or met.
+    x-studio:
+      translations:
+        fr:
+          title: Tenue le
+          description: Le jour où il se réunit, ou s’est réuni.
   quorum:
     type: string
     title: Quorum
@@ -71,11 +107,24 @@ properties:
     oneOf:
       - { const: reached, title: Reached }
       - { const: not-reached, title: Not reached }
+    x-studio:
+      translations:
+        fr:
+          title: Quorum
+          description: >-
+            Si assez de membres du groupe ont pris part pour qu’il décide, selon ses propres règles. Une réunion qui ne l’a pas
+            atteint peut quand même se tenir, et ne décide rien.
+          choices: { reached: Atteint, not-reached: Non atteint }
   approved_on:
     type: string
     format: date
     title: Minutes approved on
     description: The day the group agreed the minutes, often at its next meeting.
+    x-studio:
+      translations:
+        fr:
+          title: Compte rendu approuvé le
+          description: Le jour où le groupe a convenu du compte rendu, souvent à sa réunion suivante.
   decisions:
     type: array
     title: Decisions
@@ -83,6 +132,11 @@ properties:
     items:
       type: string
       x-kind: decision
+    x-studio:
+      translations:
+        fr:
+          title: Décisions
+          description: Ce que le groupe a décidé, chaque fois une décision de l’espace.
   actions:
     type: array
     title: Actions
@@ -90,13 +144,28 @@ properties:
     items:
       type: string
       x-kind: action
+    x-studio:
+      translations:
+        fr:
+          title: Actions
+          description: Ce que le groupe a demandé à une équipe, chaque fois une action de l’espace.
   previous:
     type: string
     title: After
     description: The group's meeting before this one, whose actions it reads first.
     x-kind: meeting
+    x-studio:
+      translations:
+        fr:
+          title: Fait suite à
+          description: La réunion précédente du groupe, dont il relit d’abord les actions.
   next_on:
     type: string
     format: date
     title: Next meeting
     description: The day of the next meeting, once it is set.
+    x-studio:
+      translations:
+        fr:
+          title: Prochaine réunion
+          description: Le jour de la prochaine réunion, une fois fixé.

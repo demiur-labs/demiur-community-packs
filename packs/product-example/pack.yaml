@@ -4,6 +4,15 @@ description: >-
   a team writes its own: its vision, three personas, a story map of twelve features under four activities in three releases,
   stories and iterations, experiments, retrospectives, risks, decisions and questions. No such organisation, product or team
   exists. It needs the product pack, and comes with it.
+translations:
+  fr:
+    title: Produit, un exemple inventé
+    description: >-
+      L’application mobile inventée d’une librairie en ligne, dessinée avec le pack Produit, pour une démonstration ou pour voir
+      le pack rempli avant d’écrire le sien : sa vision, trois personas, une carte des récits de douze fonctionnalités sous quatre
+      activités en trois livraisons, des récits et des itérations, des expérimentations, des rétrospectives, des risques, des
+      décisions et des questions. Aucune organisation, aucun produit, aucune équipe de ce genre n’existe. Il a besoin du pack
+      Produit, et vient avec lui.
 needs: [product]
 kinds: [vision, persona, activity, feature, story, release, iteration, experiment, retrospective, risk, decision, question,
   action, team]

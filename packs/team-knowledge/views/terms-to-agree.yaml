@@ -1,4 +1,5 @@
 title: Terms to agree
+translations: { fr: { title: Termes à convenir } }
 kind: term
 view: { type: table }
 filter: { status: [proposed] }

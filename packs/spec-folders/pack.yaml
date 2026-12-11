@@ -5,4 +5,12 @@ description: >-
   its plan and tasks, each change under way in openspec/changes, the changes archived, and the spec of each capability. Nothing
   is moved: the board of specs says which spec has no plan or tasks yet, and the table of change proposals which change has no
   tasks.
+translations:
+  fr:
+    title: Dossiers de specs
+    description: >-
+      Les specs que les agents de code d’une équipe gardent en dossiers à côté du code, lues là où leurs outils les écrivent :
+      chaque spec dans specs avec son plan et ses tâches, chaque changement en cours dans openspec/changes, les changements
+      archivés, et la spec de chaque capacité. Rien n’est déplacé : le tableau des specs dit laquelle n’a pas encore de plan ou de
+      tâches, et celui des propositions de changement lequel n’a pas de tâches.
 kinds: [spec, change-proposal, archived-change, capability-spec]

@@ -1,4 +1,5 @@
 title: Vision
+translations: { fr: { title: Vision } }
 kind: vision
 view:
   type: canvas

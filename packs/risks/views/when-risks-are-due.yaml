@@ -1,4 +1,5 @@
 title: When risks are due
+translations: { fr: { title: Échéances des risques } }
 kind: risk
 view: { type: timeline, start: due, card: [owner, roam] }
 filter: { roam: [owned, accepted, mitigated] }

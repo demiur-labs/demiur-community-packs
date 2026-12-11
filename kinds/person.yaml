@@ -10,23 +10,47 @@ x-studio:
   folder: people
   title: name
   columns: [role, team, email]
+  translations:
+    fr:
+      title: Personne
+      plural: Personnes
+      description: >-
+        Quelqu’un qu’une fiche nomme, comme un contact ou un responsable. Tenez-vous-en à ce dont le travail a besoin, et rien de
+        personnel au-delà. À utiliser si une fiche nomme une seule personne, comme celle à appeler. Si un groupe répond d’une
+        chose, nommez une équipe ; quelqu’un pour qui le produit est fait, tel que l’équipe se le représente, est un persona.
 type: object
 required: [name]
 properties:
   name:
     type: string
     title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
   role:
     type: string
     title: Role
     description: What they do, as the organisation names it.
+    x-studio:
+      translations:
+        fr:
+          title: Rôle
+          description: Ce que fait cette personne, comme l’organisation le nomme.
   team:
     type: string
     title: Team
     description: The team they belong to.
     x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Équipe
+          description: L’équipe à laquelle elle appartient.
   email:
     type: string
     format: email
     title: Email
     description: Their work address. Never a private one.
+    x-studio:
+      translations:
+        fr:
+          title: E-mail
+          description: Son adresse de travail. Jamais une adresse privée.

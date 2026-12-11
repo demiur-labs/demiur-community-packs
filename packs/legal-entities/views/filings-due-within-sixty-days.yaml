@@ -1,4 +1,5 @@
 title: Filings due within sixty days
+translations: { fr: { title: Formalités dues dans les soixante jours } }
 kind: filing
 view: { type: table }
 filter:

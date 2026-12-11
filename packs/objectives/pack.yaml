@@ -6,4 +6,13 @@ description: >-
   it, the day it is to be reached by and how it goes; and the key results that show how far each has gone, from a baseline to a
   target, measured at each review. It starts with a first objective and a first key result to rename, and two pages to fill in:
   how objectives are set, and how progress is read.
+translations:
+  fr:
+    title: Objectifs
+    description: >-
+      Ce que l’organisation entend atteindre sur une période : les objectifs de toute l’organisation, et ceux de ses équipes qui
+      les soutiennent, dessinés comme un arbre, chacun avec l’équipe qui en répond, le jour où il doit être atteint et où il en
+      est ; et les résultats clés qui montrent jusqu’où chacun est allé, d’un départ à une cible, mesurés à chaque revue. Il
+      commence par un premier objectif et un premier résultat clé à renommer, et deux pages à remplir : comment les objectifs sont
+      fixés, et comment leur progression est lue.
 kinds: [objective, key-result]

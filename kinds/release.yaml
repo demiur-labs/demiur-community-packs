@@ -18,16 +18,30 @@ x-studio:
   views:
     - type: table
     - { type: timeline, start: starts, end: ends, card: [horizon, win] }
-    - { type: board, title: 'Now, next, later', group: horizon, card: [starts, goal] }
+    - type: board
+      title: 'Now, next, later'
+      translations: { fr: { title: 'Maintenant, ensuite, plus tard' } }
+      group: horizon
+      card: [starts, goal]
+  translations:
+    fr:
+      title: Livraison
+      plural: Livraisons
+      description: >-
+        Ce que le produit contient à une date, et pourquoi, avec la réussite que l’équipe fête alors. Les livraisons sont les
+        couloirs d’une carte des récits, et une feuille de route sur une frise. À utiliser pour chaque date à laquelle les gens du
+        produit reçoivent du nouveau ; une itération est une suite de jours du travail de l’équipe.
 type: object
 required: [title]
 properties:
   title:
     type: string
     title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
   rank:
     type: string
     title: Place
+    x-studio: { translations: { fr: { title: Rang } } }
   horizon:
     type: string
     title: Horizon
@@ -36,31 +50,63 @@ properties:
       - { const: now, title: Now }
       - { const: next, title: Next }
       - { const: later, title: Later }
+    x-studio:
+      translations:
+        fr:
+          title: Horizon
+          description: >-
+            Maintenant pour ce à quoi l’équipe travaille, ensuite pour ce qui suit, plus tard pour ce qui n’est pas encore prévu.
+          choices: { now: Maintenant, next: Ensuite, later: Plus tard }
   starts:
     type: string
     format: date
     title: Starts
     description: The day work towards it begins.
+    x-studio:
+      translations:
+        fr:
+          title: Commence
+          description: Le jour où le travail commence.
   ends:
     type: string
     format: date
     title: Ends
     description: The day it is out.
+    x-studio:
+      translations:
+        fr:
+          title: Finit
+          description: Le jour où elle sort.
   goal:
     type: string
     title: Goal
     description: What it brings, and the win the team celebrates then, in one sentence.
     x-studio:
       long: true
+      translations:
+        fr:
+          title: But
+          description: Ce qu’elle apporte, et la réussite que l’équipe fête alors, en une phrase.
   win:
     type: string
     title: Win to celebrate
     description: What the team shows, and marks together, once the release is out.
+    x-studio:
+      translations:
+        fr:
+          title: Réussite à fêter
+          description: Ce que l’équipe montre, et fête ensemble, une fois la livraison sortie.
   watch:
     type: array
     title: What to watch
     description: What could slow the team while the release lasts. A holiday, a freeze, a date another team holds.
     items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: À surveiller
+          description: >-
+            Ce qui pourrait ralentir l’équipe pendant la livraison. Des congés, un gel, une date que tient une autre équipe.
   risks:
     type: array
     title: Risks
@@ -68,3 +114,8 @@ properties:
     items:
       type: string
       x-kind: risk
+    x-studio:
+      translations:
+        fr:
+          title: Risques
+          description: Les risques que porte cette livraison, chacun un risque de l’espace.
