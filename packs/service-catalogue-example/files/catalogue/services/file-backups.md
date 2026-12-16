@@ -8,6 +8,8 @@ audience: internal
 how_to_ask: The infrastructure team's request form
 delivered_by:
   - ../../inventory/applications/backup-store.yaml
+technologies:
+  - ../../technologies/tape-backups.yaml
 next_review: 2027-01-13
 withdraws_on: 2027-03-31
 ---

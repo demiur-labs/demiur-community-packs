@@ -1,0 +1,7 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+name: Containers
+type: infrastructure
+ring: trial
+owner: ../teams/infrastructure.yaml
+why: Two of the hotels' sites run in containers, to learn what they ask of the team before the other sites move.
+decide_by: 2027-03-31

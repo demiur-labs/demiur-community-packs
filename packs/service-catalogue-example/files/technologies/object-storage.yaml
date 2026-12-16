@@ -1,0 +1,9 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+name: Object storage
+type: data
+ring: trial
+owner: ../teams/infrastructure.yaml
+why: New backups go there while the file backups end, so that the team learns what it costs to keep and to restore.
+decide_by: 2027-03-31
+replaces:
+  - tape-backups.yaml

@@ -1,0 +1,6 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+name: Linux
+type: infrastructure
+ring: adopt
+owner: ../teams/infrastructure.yaml
+why: What the web servers, the database cluster and the backup store run on.

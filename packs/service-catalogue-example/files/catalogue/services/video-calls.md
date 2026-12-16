@@ -6,6 +6,8 @@ status: planned
 owner: ../../teams/service-desk.yaml
 audience: internal
 how_to_ask: "The service desk's request form: a room asked for now is among the first set up"
+technologies:
+  - ../../technologies/browser-calls.yaml
 ---
 
 # Video calls
