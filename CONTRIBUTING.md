@@ -15,7 +15,8 @@ what a proposal is read against. An agent reads [`AGENTS.md`](AGENTS.md) too.
 
 Add one file to `kinds/`, named after the kind in lowercase letters, digits and hyphens: `kinds/server.yaml` is the kind `server`.
 Give it a `title`, a `description` that says when to use it, and a `title` for each field, and the same
-[in French](#in-french). Its id must be new to the whole library, the kinds of `packs/*/kinds/` included.
+[in French](#in-french). Its id must be new to the whole library, the kinds of `packs/*/kinds/` included. It says
+`version: 1.0.0` under `x-studio`, as [Versions](README.md#versions) says.
 
 A kind of pages whose documents all have the same headings has a template beside it, `kinds/<id>.md` for `kinds/<id>.yaml`,
 which it names as `template: ../../templates/<id>.md` under `x-studio`: the page each of its documents starts as, its fields as
@@ -69,9 +70,9 @@ hand.
 Add a folder to `packs/`, named after the pack:
 
 - `pack.yaml`: its title and its description, each [in French](#in-french) too; under `area:`, the area of work it is for, one of
-  `product`, `architecture`, `operations` and `governance`, which the Studio groups the library's packs by; the kinds it adds in
-  the order the library shows them; and, under `needs:`, the packs it leans on. A pack with no area, or with another word, is
-  shown under "More packs".
+  `product`, `architecture`, `operations` and `governance`, which the Studio groups the library's packs by; `version: 1.0.0`; the
+  kinds it adds in the order the library shows them; and, under `needs:`, the packs it leans on. A pack with no area, or with
+  another word, is shown under "More packs".
 - `README.md`: who it is for, what to do first, and what it does not do. It stays here: it is not copied to a space.
 - `kinds/`: the kinds that are its own.
 - `views/`: the views it saves, each copied to the space's `.demiur/views/`. A view that says `home: true` is on the space's home,
@@ -105,9 +106,9 @@ A pack names, or leans on, every kind it holds. [`packs/architecture/`](packs/ar
 An example is a pack of its own, `packs/<id>-example/`, beside the pack it shows.
 [`packs/architecture-example/`](packs/architecture-example/) is the one to follow. It holds three things:
 
-- `pack.yaml`: a title that says it is made up, a description that says what it holds, `needs: [<id>]`, and under `kinds:` each
-  kind it gives records of. The check reads a file of `files/` as a record of the kinds the pack itself names, or that those lean
-  on, and not of the kinds of the pack it needs.
+- `pack.yaml`: a title that says it is made up, `version: 1.0.0`, a description that says what it holds, `needs: [<id>]`, and
+  under `kinds:` each kind it gives records of. The check reads a file of `files/` as a record of the kinds the pack itself names,
+  or that those lean on, and not of the kinds of the pack it needs.
 - `README.md`: what it adds, how to take it out of a space, and what it does not do.
 - `files/`: made-up records of the pack's kinds, at the paths the pack's kinds keep them, and never at a path the pack itself
   writes. Each says it is made up: a YAML record in a comment on its first line, a page in a line under its title.
@@ -134,6 +135,19 @@ cannot leaves them out, and says so in the pull request.
 A change here never reaches a space that has already added the kind or the pack: the space keeps its own copy. Change what a team
 that adds it from now on should get, and say in the pull request what a space that has it already would change by hand, if it
 wanted the same.
+
+Raise the version of each kind and each pack you change, once per pull request, from the version on `main`, as far as its largest
+change asks, as [Versions](README.md#versions) says:
+
+- **major**, as `1.4.2` to `2.0.0`, where a record valid before may not be valid after, or is no longer found where it was: a
+  field taken out or made required, a choice taken out, a kind, a view or a scorecard taken out of a pack;
+- **minor**, as `1.4.2` to `1.5.0`, where something is added or loosened: a field that is not required, a choice, a view, a kind
+  added to a pack;
+- **patch**, as `1.4.2` to `1.4.3`, where only words change: a title, a description, a word in French.
+
+A kind of a pack's own folder raises its pack's version as far as its own. When you cannot tell, take the larger step. Say in the
+pull request the version you gave each, and why. The maintainer runs the Studio's check with `--since`, as
+[The check](README.md#the-check) says, which names any change that asks more.
 
 ## Writing
 
@@ -175,6 +189,9 @@ git ls-files packs | grep -E '(^|/)\.|(^|/)mcp\.json$'
 # Each kind's id is one kind in the whole library
 git ls-files 'kinds/*.yaml' 'packs/*/kinds/*.yaml' | xargs -n1 basename | sort | uniq -d
 
+# Every kind and every pack says a version
+git grep -L '^  version: ' -- 'kinds/*.yaml' 'packs/*/kinds/*.yaml'; git grep -L '^version: ' -- 'packs/*/pack.yaml'
+
 # Hosts are in example.com
 git grep -nIoE 'https?://[^/ )"]+' -- kinds packs | grep -vE 'example\.com|json-schema\.org|agent-plugins\.org'
 
@@ -183,10 +200,14 @@ python3 -c 'import sys, yaml; [yaml.safe_load(open(f)) for f in sys.argv[1:]]' $
 
 # No promise: read each line it prints
 git grep -nIiwE 'conformant|certified|compliant' -- kinds packs
+
+# The versions this branch changes: hold each to what its kind or its pack changes
+git diff origin/main -U0 -- kinds packs | grep -E '^(\+\+\+|[-+] *version: )'
 ```
 
-All but the last print nothing when all is well. The last may print a sentence that says a pack never makes such a claim: that one
-is fine.
+All but the last two print nothing when all is well. The promise one may print a sentence that says a pack never makes such a
+claim: that one is fine. The last prints each file whose version this branch changes, with its version before and after: each
+kind and each pack you changed should be there, raised as far as [Versions](README.md#versions) says.
 
 ## Opening the pull request
 
