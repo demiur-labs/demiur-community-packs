@@ -4,6 +4,7 @@ description: >-
   A rule people follow, or how something is done here, as a page anyone may read: who answers for it, who must follow it,
   whether it is in force and when it is next reviewed. Its page is the policy itself.
 x-studio:
+  version: 1.0.0
   plural: Policies
   icon: book
   folder: policies

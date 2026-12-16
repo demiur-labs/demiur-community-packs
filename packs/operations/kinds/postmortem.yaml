@@ -5,6 +5,7 @@ description: >-
   made it possible, and what the team will do so that it does not happen again. It looks for causes in how things work, never in
   a person. Every post-mortem has the same parts, so that the next reader finds them.
 x-studio:
+  version: 1.0.0
   plural: Post-mortems
   icon: document
   folder: postmortems

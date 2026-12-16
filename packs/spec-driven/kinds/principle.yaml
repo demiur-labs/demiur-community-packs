@@ -5,6 +5,7 @@ description: >-
   one change must do; a principle holds for all of them. A person and a coding agent read the principles in force before they
   build.
 x-studio:
+  version: 1.0.0
   plural: Principles
   icon: scales
   folder: spec/principles

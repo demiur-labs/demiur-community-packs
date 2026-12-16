@@ -4,6 +4,7 @@ description: >-
   An AI agent the organisation runs, or a use of AI that matters, as one line of its register: what it does, who answers for it,
   what data and tools it has, how far it acts alone and when it is next reviewed. Its page says what it does, action by action.
 x-studio:
+  version: 1.0.0
   plural: Agents
   icon: box
   folder: agent-governance/agents

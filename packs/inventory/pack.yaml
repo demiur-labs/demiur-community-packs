@@ -1,5 +1,6 @@
 title: Inventory
 area: operations
+version: 1.0.0
 description: >-
   What the organisation runs and uses, kept as files: each application, its own or bought as a service, with who owns it, where
   it is in its life and what it depends on, drawn as a graph on the space's home, and on its page, in tables, each environment it

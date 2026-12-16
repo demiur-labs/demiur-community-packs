@@ -5,6 +5,7 @@ description: >-
   concluded. Use it for an audit of the organisation's own, one by a customer or an outside body, one of a supplier, and a visit
   of an authority. What it found are findings, each a record that names it.
 x-studio:
+  version: 1.0.0
   plural: Audits
   icon: document
   folder: audits

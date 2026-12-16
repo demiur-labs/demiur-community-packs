@@ -5,6 +5,7 @@ description: >-
   a roadmap on a timeline. Use it for each date at which the product's people get something new; an iteration is a stretch of the
   team's own work.
 x-studio:
+  version: 1.0.0
   plural: Releases
   icon: flag
   folder: product/releases

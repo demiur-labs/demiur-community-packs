@@ -6,6 +6,7 @@ description: >-
   group is a team of the space, and its meetings and decisions name that team. Use it where a group decides more than one of its
   teams may alone.
 x-studio:
+  version: 1.0.0
   plural: Mandates
   icon: book
   folder: authority/mandates

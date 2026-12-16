@@ -4,6 +4,7 @@ description: >-
   How the team works, in one record: its method, how long an iteration lasts, the columns of its board, what makes a story ready
   and what makes it done, what it measures and where that is shown, and how it sizes its stories. Its page says the rest.
 x-studio:
+  version: 1.0.0
   plural: Ways of working
   icon: gear
   folder: scoping

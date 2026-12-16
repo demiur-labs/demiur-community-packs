@@ -4,6 +4,7 @@ description: >-
   A group of people who own things together, and may be part of a larger one. Use it wherever a record needs an owner. A team
   renamed keeps its record; a team split or merged ends, and the teams that take its place say they replace it.
 x-studio:
+  version: 1.0.0
   plural: Teams
   icon: team
   folder: teams

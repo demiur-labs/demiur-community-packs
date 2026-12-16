@@ -1,4 +1,5 @@
 title: Architecture, a made-up example
+version: 1.0.0
 description: >-
   A made-up online bookshop drawn with the architecture pack, for a demonstration or to see the pack filled before a team writes
   its own: eleven components as they are today and as they are aimed at, the three environments they run in, four teams,

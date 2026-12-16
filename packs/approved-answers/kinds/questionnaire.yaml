@@ -5,6 +5,7 @@ description: >-
   tenders. Who asked, the team that answers, by when, the approved answers it was filled from, and the questions no answer
   covered. Its page keeps what was asked and what was sent.
 x-studio:
+  version: 1.0.0
   plural: Questionnaires
   icon: document
   folder: answers/questionnaires

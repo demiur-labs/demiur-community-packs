@@ -4,6 +4,7 @@ description: >-
   A rule that applies to an agent whatever its model says: what it stops, where it acts, whether it only reports or blocks, and
   when it is tested again. Asking the model not to do something is not one.
 x-studio:
+  version: 1.0.0
   plural: Guardrails
   icon: shield
   folder: agent-governance/guardrails

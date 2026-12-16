@@ -4,6 +4,7 @@ description: >-
   A part someone plays in the team: what it is for, what it does, what it may decide on its own, what it owes the others, and
   the people who hold it. One person may hold several roles, and a role several people.
 x-studio:
+  version: 1.0.0
   plural: Roles
   icon: person
   folder: scoping/roles

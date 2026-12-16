@@ -5,6 +5,7 @@ description: >-
   was avoided is recorded too. Its page tells what happened, as facts. Use it for what an agent did; where a system stopped or did
   less, whatever the cause, that is an incident too.
 x-studio:
+  version: 1.0.0
   plural: Agent incidents
   icon: alert
   folder: agent-governance/incidents

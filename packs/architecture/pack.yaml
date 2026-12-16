@@ -1,5 +1,6 @@
 title: Architecture
 area: architecture
+version: 1.0.0
 description: >-
   The parts of a system, what each uses and the APIs it offers, drawn as a graph on the space's home and as it is today and as
   it is aimed at, with the environments it runs in, the qualities it must keep, the design documents written before a change is

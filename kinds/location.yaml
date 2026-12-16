@@ -3,6 +3,7 @@ title: Location
 description: >-
   Where something is. Nested in other kinds, as a server's location, and kept with their records: it is never a record of its own.
 x-studio:
+  version: 1.0.0
   translations:
     fr:
       title: Emplacement

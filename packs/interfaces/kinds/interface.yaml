@@ -4,6 +4,7 @@ description: >-
   Something others rely on, as an API, events or a data model, with who owns it, who it is for, where it is in its life and what
   replaces it. It links the descriptions the space holds of it.
 x-studio:
+  version: 1.0.0
   plural: Interfaces
   icon: link
   folder: interfaces/catalogue

@@ -5,6 +5,7 @@ description: >-
   nobody knows yet is a question, and a change to a system still to be agreed is a design document: once settled, each leads to a
   decision.
 x-studio:
+  version: 1.0.0
   plural: Decisions
   icon: scales
   folder: decisions

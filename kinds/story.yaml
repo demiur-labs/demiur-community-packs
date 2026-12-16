@@ -4,6 +4,7 @@ description: >-
   What one persona wants of a feature, and how the team knows it is done. Small enough to be done in days. Use it for each piece
   of a feature the team plans in an iteration.
 x-studio:
+  version: 1.0.0
   plural: Stories
   icon: document
   folder: product/stories

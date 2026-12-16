@@ -5,6 +5,7 @@ description: >-
   it, from when and until when. Use it for each line of what the organisation calls its delegations, its signing rights or its
   spending limits. Nothing enforces it: it says what was given, and who gave it.
 x-studio:
+  version: 1.0.0
   plural: Delegations
   icon: key
   folder: authority/delegations

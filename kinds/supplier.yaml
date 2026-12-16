@@ -5,6 +5,7 @@ description: >-
   contracts pack, each contract holds its own dates. Use it for each company a team deals with, so that whoever calls it next
   knows whom to ask.
 x-studio:
+  version: 1.0.0
   plural: Suppliers
   icon: tag
   folder: suppliers

@@ -4,6 +4,7 @@ description: >-
   A working session of a scoping: what it is about, its goal, who leads it and who is invited, what to bring and what it must
   leave. Its page holds its minutes. What it decides is written in the records it is about, as a draft its people propose.
 x-studio:
+  version: 1.0.0
   plural: Workshops
   icon: team
   folder: scoping/workshops

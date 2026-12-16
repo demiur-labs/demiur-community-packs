@@ -6,6 +6,7 @@ description: >-
   reviewed. Its page says what it gives, what it does not and what it asks of a team that holds it, in the team's own words. Its
   levels are records of their own.
 x-studio:
+  version: 1.0.0
   plural: Offerings
   icon: gear
   folder: catalogue/services
