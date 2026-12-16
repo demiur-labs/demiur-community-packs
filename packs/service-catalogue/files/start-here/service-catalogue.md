@@ -10,6 +10,8 @@ works, and delete it once it has served.
 - [ ] Record the service most teams use, and its levels, each with its tier and its targets.
 - [ ] Record who holds each of its levels, as service agreements, each with the team that owns the service as its owner and the
       day to review it by.
+- [ ] Record the technologies the service runs on, each with its type, its ring, the team that owns it and why, and name them on
+      the service.
 
 ## How a service lives
 

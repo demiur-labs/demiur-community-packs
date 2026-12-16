@@ -3,15 +3,17 @@ area: operations
 version: 1.0.0
 description: >-
   The services the organisation offers, kept as pages its people may read: each with who answers for it, who it is for, how to
-  ask for it, where it is in its life and the applications that deliver it; its levels side by side, as tiers or plans, with
-  what each promises and costs; and who holds which level, until when. It starts with two pages: what each tier promises, and
-  how a service is offered, changed and withdrawn.
+  ask for it, where it is in its life, the applications that deliver it and the technologies it runs on; its levels side by
+  side, as tiers or plans, with what each promises and costs; who holds which level, until when; and the technologies on a
+  radar, from adopt to hold. It starts with two pages: what each tier promises, and how a service is offered, changed and
+  withdrawn.
 translations:
   fr:
     title: Catalogue de services
     description: >-
       Les services qu’offre l’organisation, gardés comme des pages que ses équipes peuvent lire : chacun avec qui en répond, pour
-      qui il est, comment le demander, où il en est dans sa vie et les applications qui le fournissent ; ses niveaux côte à côte,
-      en paliers ou en formules, avec ce que chacun promet et coûte ; et qui bénéficie de quel niveau, jusqu’à quand. Il commence
-      par deux pages : ce que promet chaque palier, et comment un service est offert, changé et retiré.
-kinds: [offering, service-level, service-agreement]
+      qui il est, comment le demander, où il en est dans sa vie, les applications qui le fournissent et ses technologies ; ses
+      niveaux côte à côte, en paliers ou en formules, avec ce que chacun promet et coûte ; qui bénéficie de quel niveau, jusqu’à
+      quand ; et les technologies sur un radar, d’« adopter » à « attendre ». Il commence par deux pages : ce que
+      promet chaque palier, et comment un service est offert, changé et retiré.
+kinds: [offering, service-level, service-agreement, technology]

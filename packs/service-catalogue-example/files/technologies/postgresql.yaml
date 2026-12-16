@@ -1,0 +1,6 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+name: PostgreSQL
+type: data
+ring: adopt
+owner: ../teams/data-team.yaml
+why: The database the data team runs for every team, set up, copied and updated the same way each time.

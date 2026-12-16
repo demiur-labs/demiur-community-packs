@@ -6,6 +6,8 @@ status: withdrawn
 owner: ../../teams/service-desk.yaml
 audience: internal
 how_to_ask: It may no longer be asked for
+technologies:
+  - ../../technologies/fax-gateway.yaml
 withdraws_on: 2026-06-30
 ---
 

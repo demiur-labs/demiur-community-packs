@@ -151,10 +151,21 @@ properties:
 A field is text, a number, a yes or no, a date, a choice among a few, a relation to a record of another kind, a list of those, or
 a group of fields. A choice gives each of its values the words a person reads, as `oneOf` of `const` and `title`: a record keeps
 the `const`, and the Studio shows the `title` on records, tables, boards and forms. A kind may relate to, or nest, another kind of
-this library, which then comes with it. Its views are a table, a board, a gallery, a matrix, a timeline, a tree, a map, a canvas
-or a graph, each named by the fields it is drawn by. A board that says `since: true` has each card say how many days it has held
-its column, and each column its oldest card, from its record's history: the library's boards by status say it. A field may also
-link a file of the space, or a place in one such as an operation of an API, with `x-link`.
+this library, which then comes with it. Its views are a table, a board, a gallery, a matrix, a timeline, a tree, a map, a canvas,
+a graph or a radar, each named by the fields it is drawn by. A board that says `since: true` has each card say how many days it
+has held its column, and each column its oldest card, from its record's history: the library's boards by status say it. A field
+may also link a file of the space, or a place in one such as an operation of an API, with `x-link`.
+
+A radar names two fields of choices: `sector`, whose choices cut the circle clockwise from the top, eight at most, and `ring`,
+whose choices are its rings, the first at the centre, six at most. Each record is a dot in its sector and its ring, and the list
+under the picture names them all. A radar that says `recent`, a duration of one unit such as `P3M` for three months, marks as
+soon as it opens each record that came onto it, or moved to a ring nearer the centre or the edge, within that time, read from the
+record's history; one that says none marks those of the last three months when a person asks. `card` names the fields shown when
+a record is pointed at. Agent's radar says each:
+
+```yaml
+- { type: radar, sector: risk_class, ring: autonomy, recent: P3M, card: [owner, status] }
+```
 
 The files are written in English, and give their words in French beside them, under `translations`, then `fr`. The Studio shows a
 person the words of the language they read it in, and the file's own wherever it gives none in that language.

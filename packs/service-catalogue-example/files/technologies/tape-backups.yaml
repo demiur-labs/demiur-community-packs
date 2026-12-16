@@ -1,0 +1,6 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+name: Tape backups
+type: data
+ring: hold
+owner: ../teams/infrastructure.yaml
+why: The file backups are kept on tapes until they end, on 31 March 2027. New work keeps its backups elsewhere.

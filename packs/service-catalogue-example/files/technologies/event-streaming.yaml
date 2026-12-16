@@ -1,0 +1,7 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+name: Event streaming
+type: data
+ring: assess
+owner: ../teams/data-team.yaml
+why: Worth a look to tell the restaurants' tills of a new price at once, rather than each night.
+decide_by: 2027-06-30

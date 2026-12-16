@@ -1,0 +1,142 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Technology
+description: >-
+  A language, a framework, a store of data, a platform or a tool the organisation's teams build or run with, and where it stands
+  for new work: used by default, tried by one team, looked at, or kept away from, and why. Drawn on a radar, its type as sectors
+  and its ring as rings, from adopt at the centre to hold at the edge, with the moves of the last three months. Use it for each
+  technology the teams decide about together; a service of the catalogue names those it runs on.
+x-studio:
+  version: 1.0.0
+  plural: Technologies
+  icon: box
+  folder: technologies
+  title: name
+  columns: [type, ring, owner, decide_by]
+  ready:
+    - filled: type
+    - filled: ring
+    - filled: owner
+    - filled: why
+    - filled: decide_by
+      when: { ring: [trial, assess] }
+    - due: decide_by
+      when: { ring: [trial, assess] }
+  views:
+    - { type: radar, sector: type, ring: ring, recent: P3M, card: [owner, why] }
+    - { type: board, group: ring, since: true, card: [type, owner] }
+    - type: table
+  translations:
+    fr:
+      title: Technologie
+      plural: Technologies
+      description: >-
+        Un langage, un framework, un stockage de données, une plateforme ou un outil avec lequel les équipes de l’organisation
+        construisent ou exploitent, et où il en est pour le travail neuf : utilisé par défaut, essayé par une équipe, regardé, ou
+        tenu à l’écart, et pourquoi. Dessiné sur un radar, son type en secteurs et son anneau en anneaux, d’« adopter » au centre
+        à « attendre » au bord, avec les mouvements des trois derniers mois. À utiliser pour chaque technologie dont les équipes
+        décident ensemble ; un service du catalogue nomme celles sur lesquelles il repose.
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+    description: The name the teams know it by.
+    x-studio:
+      translations:
+        fr:
+          title: Nom
+          description: Le nom sous lequel les équipes la connaissent.
+  type:
+    type: string
+    title: Type
+    description: >-
+      What it is for, which the radar's sectors are: a language or a framework that code is written in, what data is kept or
+      moved with, what software runs on, or a tool the teams work with. Change the choices to the organisation's own, eight at
+      most.
+    oneOf:
+      - { const: language, title: Language or framework }
+      - { const: data, title: Data }
+      - { const: infrastructure, title: Infrastructure }
+      - { const: tool, title: Tool }
+    x-studio:
+      translations:
+        fr:
+          title: Type
+          description: >-
+            Ce à quoi elle sert, dont sont faits les secteurs du radar : un langage ou un framework dans lequel le code est écrit,
+            ce avec quoi les données sont gardées ou déplacées, ce sur quoi les logiciels tournent, ou un outil avec lequel les
+            équipes travaillent. Remplacez les choix par ceux de l’organisation, huit au plus.
+          choices:
+            language: Langage ou framework
+            data: Données
+            infrastructure: Infrastructure
+            tool: Outil
+  ring:
+    type: string
+    title: Ring
+    description: >-
+      Where it stands for new work, which the radar's rings are, from the centre. Adopt where the teams use it by default, trial
+      where one team uses it in production to learn what it asks, assess where it is worth a closer look before anyone builds on
+      it, hold where new work keeps away from it, though what runs on it already may stay. Empty until the teams have said.
+    oneOf:
+      - { const: adopt, title: Adopt }
+      - { const: trial, title: Trial }
+      - { const: assess, title: Assess }
+      - { const: hold, title: Hold }
+    x-studio:
+      translations:
+        fr:
+          title: Anneau
+          description: >-
+            Où elle en est pour le travail neuf, dont sont faits les anneaux du radar, depuis le centre. Adopter là où les équipes
+            l’utilisent par défaut, essayer là où une équipe l’utilise en production pour apprendre ce qu’elle demande, évaluer là
+            où elle mérite un regard plus attentif avant que quiconque ne construise dessus, attendre là où le travail neuf
+            l’évite, même si ce qui tourne déjà dessus peut rester. Vide tant que les équipes ne l’ont pas dit.
+          choices: { adopt: Adopter, trial: Essayer, assess: Évaluer, hold: Attendre }
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it, keeps its ring up to date, and that others ask about it.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, tient son anneau à jour, et à qui les autres posent leurs questions.
+  why:
+    type: string
+    title: Why
+    description: Why it is in its ring, in a few lines, and what would move it.
+    x-studio:
+      long: true
+      translations:
+        fr:
+          title: Pourquoi
+          description: Pourquoi elle est dans son anneau, en quelques lignes, et ce qui la ferait bouger.
+  decide_by:
+    type: string
+    format: date
+    title: Decide by
+    description: >-
+      For a technology in trial or assess, the last day for the teams to say where it goes next: to adopt, to hold, or another
+      stretch where it is. A person sets the next one once it has passed.
+    x-studio:
+      translations:
+        fr:
+          title: À décider avant le
+          description: >-
+            Pour une technologie à essayer ou à évaluer, le dernier jour pour que les équipes disent où elle va ensuite : adopter,
+            attendre, ou un temps de plus où elle est. Une personne fixe le suivant une fois qu’il est passé.
+  replaces:
+    type: array
+    title: Replaces
+    description: The technologies this one takes the place of in new work. Set each of them to hold.
+    items:
+      type: string
+      x-kind: technology
+    x-studio:
+      translations:
+        fr:
+          title: Remplace
+          description: Les technologies dont celle-ci prend la place pour le travail neuf. Passez chacune d’elles à attendre.

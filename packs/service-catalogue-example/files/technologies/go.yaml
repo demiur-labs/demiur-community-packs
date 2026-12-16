@@ -1,0 +1,7 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+name: Go
+type: language
+ring: trial
+owner: ../teams/infrastructure.yaml
+why: One small tool of the infrastructure team is written in it, to learn it on something that may stop for a day.
+decide_by: 2027-06-30

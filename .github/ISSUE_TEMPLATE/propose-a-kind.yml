@@ -36,7 +36,8 @@ body:
     id: views
     attributes:
       label: How its records are drawn
-      description: A table, a board, a gallery, a matrix, a timeline, a tree, a map, a canvas or a graph, and by which fields.
+      description: >-
+        A table, a board, a gallery, a matrix, a timeline, a tree, a map, a canvas, a graph or a radar, and by which fields.
   - type: textarea
     id: closest
     attributes:

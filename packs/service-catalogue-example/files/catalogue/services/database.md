@@ -8,6 +8,9 @@ audience: internal
 how_to_ask: "The data team's channel, #data-team"
 delivered_by:
   - ../../inventory/applications/database-cluster.yaml
+technologies:
+  - ../../technologies/postgresql.yaml
+  - ../../technologies/linux.yaml
 next_review: 2027-02-17
 ---
 
