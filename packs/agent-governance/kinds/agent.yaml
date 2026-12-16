@@ -24,6 +24,7 @@ x-studio:
       when: { status: [live, suspended] }
   views:
     - { type: matrix, x: autonomy, y: risk_class, levels: [10, 15], card: [owner] }
+    - { type: radar, sector: risk_class, ring: autonomy, recent: P3M, card: [owner, status] }
     - type: board
       title: By autonomy
       translations: { fr: { title: Par autonomie } }
