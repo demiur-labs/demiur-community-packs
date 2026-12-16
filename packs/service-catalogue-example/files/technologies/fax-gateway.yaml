@@ -1,0 +1,6 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+name: Fax gateway
+type: infrastructure
+ring: hold
+owner: ../teams/service-desk.yaml
+why: The fax line ran on it until it was withdrawn, at the end of June 2026. Nothing new uses it.

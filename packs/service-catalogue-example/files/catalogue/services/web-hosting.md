@@ -8,6 +8,9 @@ audience: internal
 how_to_ask: The infrastructure team's request form
 delivered_by:
   - ../../inventory/applications/web-servers.yaml
+technologies:
+  - ../../technologies/linux.yaml
+  - ../../technologies/containers.yaml
 next_review: 2027-01-20
 ---
 

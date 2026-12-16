@@ -1,8 +1,9 @@
 # Service catalogue
 
 The services the organisation offers, kept as pages its people may read: each with who answers for it, who it is for, how to ask
-for it, where it is in its life and the applications that deliver it; its levels side by side, as tiers or plans, with what each
-promises and costs; and who holds which level, until when.
+for it, where it is in its life, the applications that deliver it and the technologies it runs on; its levels side by side, as
+tiers or plans, with what each promises and costs; who holds which level, until when; and the technologies on a radar, from adopt
+to hold.
 
 ## Who it is for
 
@@ -13,9 +14,9 @@ teams that hold its levels; and whoever asks what was promised to whom: a manage
 
 - **Kinds of its own:** Offering, one service as a page of three parts, drawn on a timeline of its reviews; Service level, one
   level of one service, drawn as a board by service; Service agreement, who holds a level, drawn as a board by status.
-- **Kinds it shares:** the Team that owns a service or holds a level, and the Application that delivers a service, which brings
-  the Environment it is deployed to, the Server and the Cluster that host it there and its Supplier, with the Person to call
-  there and the Location of a server.
+- **Kinds it shares:** the Team that owns a service or holds a level; the Technology a service runs on, drawn on a radar by type
+  and ring and as a board by ring; and the Application that delivers a service, which brings the Environment it is deployed to,
+  the Server and the Cluster that host it there and its Supplier, with the Person to call there and the Location of a server.
 - **Views:** on the space's home, the catalogue, a map of the levels with the services across and the tiers down, and the services
   by status; only as tabs of the Service agreements page, who holds which level, and the agreements to review, on a timeline.
 - **Pages:** What each tier promises, to fill in, and How a service is offered, changed and withdrawn, a checklist to follow or to
@@ -24,8 +25,8 @@ teams that hold its levels; and whoever asks what was promised to whom: a manage
   below, as a checklist with links, and how a service lives, drawn as a diagram.
 - **An agent plugin, `service-catalogue`:** two skills a coding agent of the organisation may follow. Describe a service writes
   one service and its levels, with the status planned, from what a person says, and asks for what is missing. What a level rests
-  on lists the applications each service rests on, who holds each level and the teams to tell before it changes, and what does
-  not hold together, and changes nothing. The Studio runs neither.
+  on lists the applications and the technologies each service rests on, who holds each level and the teams to tell before it
+  changes, and what does not hold together, and changes nothing. The Studio runs neither.
 
 ## What it looks like
 
@@ -60,6 +61,8 @@ The agreements to review, active or ending, on a timeline of the days to review 
 2. Record the service most teams use, and its levels, each with its tier and its targets.
 3. Record who holds each of its levels, as service agreements, each with the team that owns the service as its owner and the day
    to review it by.
+4. Record the technologies the service runs on, each with its type, its ring, the team that owns it and why, and name them on the
+   service.
 
 A service's page lists its levels, and a level's page the agreements that hold it: each adds one with the service or the level
 already chosen. A service or a level added by its name starts as planned, and an agreement as requested, unless another status is
@@ -87,6 +90,20 @@ service withdrawn has no column, and the map says how many of its levels it leav
   what it promises for its service. The skill What a level rests on lists the levels of one tier that promise differently.
 - Where each service has plans of its own, rename the three tiers of the kind Service level to the words the plans share, as
   free, team and company, and give each plan its own name.
+
+## The technologies
+
+A technology is one record of the shared kind Technology: a language, a store of data, a platform or a tool the teams build or run
+with. Its type puts it in a sector of the radar, and its ring in one of four rings: adopt, at the centre, for what the teams use
+by default; trial, for what one team uses in production to learn what it asks; assess, for what is worth a closer look; and hold,
+at the edge, for what new work keeps away from. A technology added by its name has no ring until the teams give it one, and one in
+trial or assess has a day to decide by: past it, it reads overdue, and the space's agenda lists it. The radar marks each
+technology that came onto it or changed ring in the last three months, read from its history. A ring is changed on the
+technology's page, never on the radar.
+
+The four types are an example: change them to the organisation's own, eight at most. The four rings are the words published
+tech radars share; what each means is the kind's own. A service names the technologies it runs on, and the skill What a level
+rests on says which service still runs on a technology on hold.
 
 ## Who reads it
 

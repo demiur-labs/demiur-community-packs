@@ -22,6 +22,9 @@ a space a team keeps: its records would sit among the team's own.
   out.
 - **Seven agreements:** three requested, one of them by a franchised hotel outside the group; two active and one ending, on the
   timeline of the agreements to review; and one ended, which neither view draws.
+- **Eleven technologies,** in each type and each ring of the radar: PostgreSQL, Linux, Python and Monitoring, adopted;
+  Containers, Object storage and Go, in trial; Event streaming and Browser calls, to assess; and Tape backups and Fax gateway, on
+  hold. Each service names those it runs on: the file backups and the fax line, which are ending or ended, run on the two on hold.
 - **Three applications** that deliver the services, which the pages of the three services in use name.
 - **Six teams:** Infrastructure, Data team and Service desk, which own the services; Reservations, Restaurants and Finance office,
   which hold their levels.
@@ -35,7 +38,7 @@ older Studio wrote, the library lists the kinds the example fills a second time,
 
 Delete the files it wrote, which its folder [`files/`](files/) lists at the same paths, and
 `.demiur/packs/service-catalogue-example.yaml`. The service-catalogue pack stays. Change first any record of the team's own that
-names one of its teams, applications, services or levels.
+names one of its teams, applications, technologies, services or levels.
 
 ## What it does not do
 
@@ -43,4 +46,5 @@ names one of its teams, applications, services or levels.
   it is, not by a name.
 - Its prices are numbers in no currency, as the pack's are.
 - It brings no kind, view or plugin of its own: they are the service-catalogue pack's.
-- Its dates were chosen in November 2026. A day to review an agreement by is then in the past for whoever reads it later.
+- Its dates were chosen in November 2026, and those of its technologies in December 2026. A day to review an agreement by is then
+  in the past for whoever reads it later.

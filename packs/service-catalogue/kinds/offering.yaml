@@ -113,6 +113,20 @@ properties:
         fr:
           title: Fournie par
           description: Les applications sur lesquelles elle repose. Si l’une d’elles s’arrête, elle s’arrête ou en fait moins.
+  technologies:
+    type: array
+    title: Technologies
+    description: The technologies it runs on. Where one of them is on hold, the service is worth a look before it changes.
+    items:
+      type: string
+      x-kind: technology
+    x-studio:
+      translations:
+        fr:
+          title: Technologies
+          description: >-
+            Les technologies sur lesquelles elle tourne. Si l’une d’elles est à attendre, le service mérite un regard avant qu’il
+            ne change.
   next_review:
     type: string
     format: date

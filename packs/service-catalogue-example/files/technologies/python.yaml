@@ -1,0 +1,6 @@
+# Made up for the service-catalogue-example pack: no such organisation, system or team exists.
+name: Python
+type: language
+ring: adopt
+owner: ../teams/data-team.yaml
+why: What the scripts that set up and copy the databases are written in.
