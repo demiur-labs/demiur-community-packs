@@ -11,9 +11,10 @@ a manager, a customer, an insurer or an auditor who asks what the agents do and 
 
 ## What it adds
 
-- **Kinds of its own:** Agent, a page drawn as a matrix by level of autonomy and class of risk; Guardrail, drawn as a board by
-  mode; and Agent incident, a page drawn as a board by status. A guardrail added by its name starts as planned, and an agent
-  incident as open, unless another status is chosen with the name.
+- **Kinds of its own:** Agent, a page drawn as a matrix by level of autonomy and class of risk, and as a radar of the same, its
+  classes as sectors and its levels as rings, N0 at the centre, that marks each agent whose level moved in the last three months;
+  Guardrail, drawn as a board by mode; and Agent incident, a page drawn as a board by status. A guardrail added by its name
+  starts as planned, and an agent incident as open, unless another status is chosen with the name.
 - **Kinds it shares:** Decision, with the Person who owns a record and the Team they belong to.
 - **Views:** on the space's home, the agents by autonomy and risk and their next reviews on a timeline; only as a tab of the
   Agent incidents page, the agent incidents still open.
