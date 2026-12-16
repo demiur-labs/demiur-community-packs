@@ -6,6 +6,7 @@ description: >-
   that its reader finds the meaning where the word is. Use it for a word people of the organisation read differently, or that a
   newcomer would not know.
 x-studio:
+  version: 1.0.0
   plural: Terms
   icon: book
   folder: glossary

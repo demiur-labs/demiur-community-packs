@@ -5,6 +5,7 @@ description: >-
   the product and what gets in their way. Its sheet is one page to print or to show. Use it for each sort of people the product is
   made for, never for one real person: someone a record names is a person.
 x-studio:
+  version: 1.0.0
   plural: Personas
   icon: person
   folder: product/personas

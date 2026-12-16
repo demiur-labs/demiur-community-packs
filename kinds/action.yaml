@@ -5,6 +5,7 @@ description: >-
   is done. Use it wherever a page ends with things to do, so that they are followed in one place. The page it comes from names
   it.
 x-studio:
+  version: 1.0.0
   plural: Actions
   icon: check
   folder: actions

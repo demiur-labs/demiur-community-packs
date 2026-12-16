@@ -6,6 +6,7 @@ description: >-
   is done, a tool moves its folder to the archive, where it is an archived change. A change proposal is ready once its folder
   holds its tasks.
 x-studio:
+  version: 1.0.0
   plural: Change proposals
   icon: flag
   folder: openspec/changes

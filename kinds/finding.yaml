@@ -5,6 +5,7 @@ description: >-
   for it, why it happened and what is done about it, by when. Use it for each thing a report lists, one record each, so that
   every one is followed until it is closed.
 x-studio:
+  version: 1.0.0
   plural: Findings
   icon: flag
   folder: audits/findings

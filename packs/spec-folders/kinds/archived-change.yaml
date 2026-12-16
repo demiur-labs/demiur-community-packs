@@ -5,6 +5,7 @@ description: >-
   the files written beside it go with it. Its folder's name usually starts with the day it was archived, which the record does not
   read as a field.
 x-studio:
+  version: 1.0.0
   plural: Archived changes
   icon: check
   folder: openspec/changes/archive

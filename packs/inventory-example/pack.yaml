@@ -1,4 +1,5 @@
 title: Inventory, a made-up example
+version: 1.0.0
 description: >-
   A made-up maker of bicycles drawn with the inventory pack, for a demonstration or to see the pack filled before a team writes
   its own: nine applications in each status, what each depends on, where each is deployed, its code and its links, four

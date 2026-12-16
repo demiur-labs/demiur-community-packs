@@ -44,7 +44,7 @@ product, architecture, operations and governance, then by id.
 kinds/<id>.yaml      # a kind, which several packs may share
 kinds/<id>.md        # its template, for a kind of pages: the page each of its documents starts as
 packs/<id>/
-  pack.yaml          # its title, its area, its description, its kinds in the order the library shows them, the packs it needs
+  pack.yaml          # its title, its area, its version, its description, its kinds in the order shown, the packs it needs
   README.md          # who it is for, what to do first, what it does not do: it stays here
   kinds/*.yaml       # kinds of its own, which come with it alone
   kinds/*.md         # their templates
@@ -127,6 +127,7 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Server # what one record is called
 description: A machine we run.
 x-studio:
+  version: 1.0.0 # its release, raised by each change as far as the change asks: see Versions
   plural: Servers # what their group is called in the library of a space
   icon: server # one of the Studio's 27: record, server, box, team, person, place, tag, document, folder, gear, model, api,
   # events, diagram, image, calendar, flag, shield, scales, alert, check, clock, book, coin, link, chart or key
@@ -213,6 +214,41 @@ the library has already is not offered, and neither is the other pack that holds
 any pack may name it. A kind of a pack's own folder comes with that pack alone: a second pack that leans on it says so, with
 `needs: [that-pack]` in its `pack.yaml`, and adding it then adds both.
 
+## Versions
+
+Each kind and each pack says its version, as [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html) writes one: a kind
+under `x-studio`, as `version: 1.0.0`, and a pack at the top of its `pack.yaml`. A space that adds one keeps the version it
+took, so that it can tell which release it holds and how far a newer one here goes. A new kind or pack starts at `1.0.0`, as every
+kind and pack of the library did.
+
+Each change raises the version of what it changes, from the one on `main`, as far as its largest change asks. A record of a space
+is what a kind serves, so a kind's change is judged by what it does to records:
+
+- **Major**, as `1.4.2` to `2.0.0`: a record valid before may not be valid after, or is no longer found where it was. A field
+  taken out, made required, or added as required; a choice taken out; a field that holds another type, or a bound or a pattern
+  made stricter; a relation to a kind set or pointed to another; fields the kind does not name refused; its records moved to
+  another folder, or made pages, or folders. Whatever is not known to be safe is major.
+- **Minor**, as `1.4.2` to `1.5.0`: something is added or loosened, and every record valid before still is. A field added that
+  is not required, or no longer required; a choice added; a field that holds more, or a bound loosened; a relation taken out,
+  which leaves the field plain text; a view, a column, a default, what makes a record ready, the field that names it, its parts
+  or its template changed.
+- **Patch**, as `1.4.2` to `1.4.3`: only words change. A title, a description, a plural, an icon, the title of a choice, a word
+  in French.
+
+A pack is held to what its own folder holds, and not to the kinds of `kinds/` it names, which have versions of their own:
+
+- **Major**: a kind it names, a view, a scorecard, its plugin or a file of its plugin taken out, or a kind of its own taken out
+  or changed in a major way.
+- **Minor**: a kind added to it; a pack it needs added or taken out; a view or a scorecard added or changed; a file it starts a
+  space with added or taken out; its plugin added or changed; what it says agents may change, changed; a kind of its own added
+  or changed in a minor way.
+- **Patch**: its words, the order of its kinds, a file it starts a space with changed, as that file is the space's own once
+  added, or a kind of its own whose words change.
+
+A kind of a pack's own folder raises its own version, and its pack's as far. A version may go further than its change asks, never
+less; it never goes back and is never taken out. A change of a comment, or of how YAML is written, holds the same data and needs
+no new version. A version below `1.0.0` is held to the same rules: a space would have no other way to know what a change does.
+
 ## What a pack may never hold
 
 - **Someone else's text.** A pack carries structure: kinds, views and starter records its author wrote. It never carries the text
@@ -250,7 +286,13 @@ says of each whether the Studio would offer it, and why not, and writes `library
 ```bash
 pnpm check:kind-library ../demiur-community-packs   # each kind and each pack: offered, or not and why
 pnpm kinds:write ../demiur-community-packs          # the same, then writes library.json
+pnpm check:kind-library --since origin/main ../demiur-community-packs   # and each change since main, held to its version
 ```
+
+With `--since`, the check also reads the library as a commit of this repository holds it, through Git: `origin/main` for a
+branch, or any commit the checkout has. It lists each kind and each pack changed since, each change and how far it goes, and fails
+where a version was not raised as far, goes back, or was taken out, with the version it needs. What it holds to that commit is the
+folder as it is now, committed or not. With or without `--since`, the check fails on a kind or a pack that says no version.
 
 The Studio's repository is private, so this check cannot run here on a pull request yet, and nothing of the Studio is copied into
 this repository. Until it can, the maintainer runs it on the branch of each pull request, and adds `library.json` to it, before

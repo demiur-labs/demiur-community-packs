@@ -5,6 +5,7 @@ description: >-
   the record, and the plan.md, tasks.md and any other file written beside it go with it. Use it where a coding agent's tool keeps
   each spec at specs/<number>-<name>/. A spec is ready once its folder holds its plan and its tasks.
 x-studio:
+  version: 1.0.0
   plural: Specs
   icon: document
   folder: specs

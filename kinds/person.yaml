@@ -5,6 +5,7 @@ description: >-
   names one person, as whom to call. Where a group answers for something, name a team; someone the product is made for, as the
   team pictures them, is a persona.
 x-studio:
+  version: 1.0.0
   plural: People
   icon: person
   folder: people

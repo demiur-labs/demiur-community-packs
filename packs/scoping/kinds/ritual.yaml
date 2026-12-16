@@ -4,6 +4,7 @@ description: >-
   A meeting the team holds again and again, as a daily stand-up, a planning or a review: what it is for, how often and how
   long, which role leads it and which roles attend.
 x-studio:
+  version: 1.0.0
   plural: Rituals
   icon: events
   folder: scoping/rituals

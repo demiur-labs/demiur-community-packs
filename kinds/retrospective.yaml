@@ -6,6 +6,7 @@ description: >-
   action. Its page has the same parts every time, so that the next one starts from what the last one decided to try. Use it to
   change how the team works; one thing that went wrong with what the organisation runs is an incident.
 x-studio:
+  version: 1.0.0
   plural: Retrospectives
   icon: record
   folder: product/retrospectives

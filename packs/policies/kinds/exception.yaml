@@ -4,6 +4,7 @@ description: >-
   A policy set aside for someone, for a time: which policy, for whom, why, who asked, and until when. Who agreed is the one who
   accepted the proposal that added it. Nothing enforces it: it says what was agreed.
 x-studio:
+  version: 1.0.0
   plural: Exceptions
   icon: clock
   folder: policies/exceptions

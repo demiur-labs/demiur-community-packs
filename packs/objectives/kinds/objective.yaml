@@ -5,6 +5,7 @@ description: >-
   was reached. Use it for each objective of a period: those of the whole organisation, and those of a team, each naming the
   objective it supports.
 x-studio:
+  version: 1.0.0
   plural: Objectives
   icon: flag
   folder: objectives

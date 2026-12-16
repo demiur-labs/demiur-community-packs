@@ -6,6 +6,7 @@ description: >-
   review or a long search taught, once someone would otherwise have to find it again. What the team then chose is a decision, and
   a word it agreed on is a term, each a record of its own.
 x-studio:
+  version: 1.0.0
   plural: Learnings
   icon: flag
   folder: learnings

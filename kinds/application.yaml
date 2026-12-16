@@ -7,6 +7,7 @@ description: >-
   piece of software a team answers for, a server for each machine it runs on, and an environment for each place it is deployed
   to.
 x-studio:
+  version: 1.0.0
   plural: Applications
   icon: box
   folder: inventory/applications

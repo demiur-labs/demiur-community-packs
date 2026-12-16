@@ -6,6 +6,7 @@ description: >-
   document has the same parts, so that a reviewer compares the options instead of looking for them. What it settles is then
   recorded as a decision. Use it for a change others must agree to before it is built; a choice already made is a decision.
 x-studio:
+  version: 1.0.0
   plural: Design documents
   icon: document
   folder: designs

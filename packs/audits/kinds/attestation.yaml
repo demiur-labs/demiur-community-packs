@@ -5,6 +5,7 @@ description: >-
   when, and when the body comes back to keep it. Use it for each one the organisation holds or seeks, so that its end and its
   next audit are seen coming. It says what the body wrote, never more.
 x-studio:
+  version: 1.0.0
   plural: Attestations
   icon: shield
   folder: audits/attestations

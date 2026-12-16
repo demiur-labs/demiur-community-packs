@@ -6,6 +6,7 @@ description: >-
   meanwhile and how it gets back. Its page has the same parts in every plan. Its properties say when it was last tried, in an
   exercise, and when it is tried next.
 x-studio:
+  version: 1.0.0
   plural: Continuity plans
   icon: shield
   folder: continuity

@@ -5,6 +5,7 @@ description: >-
   record. A change proposal says how it would alter it; once the change is archived, the spec says what the change made true. Its
   page lists the changes that name it.
 x-studio:
+  version: 1.0.0
   plural: Capability specs
   icon: book
   folder: openspec/specs

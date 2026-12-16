@@ -6,6 +6,7 @@ description: >-
   and its ring as rings, from adopt at the centre to hold at the edge, with the moves of the last three months. Use it for each
   technology the teams decide about together; a service of the catalogue names those it runs on.
 x-studio:
+  version: 1.0.0
   plural: Technologies
   icon: box
   folder: technologies

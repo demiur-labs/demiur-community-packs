@@ -4,6 +4,7 @@ description: >-
   What could go wrong, how likely and how bad, who watches it and what is done about it. Use it for a risk of a product, a team or
   the whole organisation, and name it wherever it is carried. What has already gone wrong is an incident.
 x-studio:
+  version: 1.0.0
   plural: Risks
   icon: alert
   folder: risks

@@ -5,6 +5,7 @@ description: >-
   to in a year, when it ends and the date by which to decide whether it goes on. Its page says what it covers, in the team's
   own words.
 x-studio:
+  version: 1.0.0
   plural: Contracts
   icon: coin
   folder: contracts

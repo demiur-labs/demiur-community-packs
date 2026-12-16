@@ -5,6 +5,7 @@ description: >-
   day, and where it stands now. Use it for each measure of an objective, two to four each, and change its value at each review,
   so that its history is the record of its progress.
 x-studio:
+  version: 1.0.0
   plural: Key results
   icon: chart
   folder: objectives/key-results

@@ -6,6 +6,7 @@ description: >-
   Use it for a supplier the organisation depends on, or that holds its information. Its page says what was found, in the team's
   own words.
 x-studio:
+  version: 1.0.0
   plural: Supplier assessments
   icon: check
   folder: suppliers/assessments

@@ -6,6 +6,7 @@ description: >-
   how it goes. Use it for each project proposed, approved, running or ended, so that the organisation sees all of them together
   and chooses among them.
 x-studio:
+  version: 1.0.0
   plural: Projects
   icon: box
   folder: projects

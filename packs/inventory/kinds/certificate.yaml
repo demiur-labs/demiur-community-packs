@@ -5,6 +5,7 @@ description: >-
   its life, how it renews, and the day it expires where a person renews it. Its record holds no key, and none of the certificate
   itself.
 x-studio:
+  version: 1.0.0
   plural: Certificates
   icon: key
   folder: inventory/certificates

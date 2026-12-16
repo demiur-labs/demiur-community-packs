@@ -5,6 +5,7 @@ description: >-
   the day it expires, how it renews and the applications it leads to. Its record holds no password and none of its zone's
   settings.
 x-studio:
+  version: 1.0.0
   plural: Domains
   icon: place
   folder: inventory/domains

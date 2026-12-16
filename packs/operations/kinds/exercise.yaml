@@ -5,6 +5,7 @@ description: >-
   brings data back from a copy, or a walk through a made-up incident, around a table. Its page says what was tried, what
   happened and what the runbooks missed.
 x-studio:
+  version: 1.0.0
   plural: Exercises
   icon: calendar
   folder: exercises
