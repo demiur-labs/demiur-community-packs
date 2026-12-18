@@ -14,7 +14,10 @@ the kinds of the other.
 
 - **Kinds of its own,** each a folder directly in its kind's folder, whose file of a fixed name is the record:
   - **Spec,** `specs/<name>/spec.md`, drawn as a board by status. It is ready once its folder holds `plan.md` and `tasks.md`.
-  - **Change proposal,** `openspec/changes/<name>/proposal.md`. It is ready once its folder holds `tasks.md`.
+    Its page says how many of its tasks are done and which are not, and what each interface in its `contracts/` folder changes
+    in the space's interface of the same name, with what that breaks.
+  - **Change proposal,** `openspec/changes/<name>/proposal.md`. It is ready once its folder holds `tasks.md`, and its page says
+    how many of its tasks are done.
   - **Archived change,** `openspec/changes/archive/<name>/proposal.md`, a change done.
   - **Capability spec,** `openspec/specs/<name>/spec.md`, what one capability does today. Its page lists the change proposals and
     the archived changes that name it under "Capabilities".
