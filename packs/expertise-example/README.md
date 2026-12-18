@@ -17,6 +17,9 @@ is not for a space an organisation keeps: its people would sit among the organis
 - **Twenty proficiencies** of eight people, at each level: nine experts or teachers, on the board Who to ask, five who work
   alone, and six who are learning. Seven are open to nothing, the six who are learning and one who works alone: they are listed,
   and not offered as someone to ask.
+- **Six support requests,** one team asking another's expert each time, for only what that expert's proficiency is open to: one
+  agreed to come, one under way, one agreed whose end, 2026-12-11, has passed without an outcome, two done with what came of
+  them, and one cancelled, which says why. Three name the people who learn; the others name the asking team alone.
 - **Eight people** in four teams: Data team, Platform team, Bookings team and Workshop leads, each of which answers for some of
   the competencies.
 - **Three technologies,** PostgreSQL, Event streaming and Python, and **two applications,** Repair bookings and Parts stock, which
@@ -24,6 +27,9 @@ is not for a space an organisation keeps: its people would sit among the organis
 
 To find who can help as someone new would, search the space for "consumer lag", "database" or "battery": no title holds them,
 and the other names of a competency do.
+
+To see an expert's load, open Ari's or Charlie's page: it lists the support requests that name them, as the expert or as one who
+learns. The board of support requests lays them out by status.
 
 Each record says that it is made up, on its first line. The pages of the expertise pack stay as that pack writes them. The space's
 library gives this example no part of its own beside the expertise pack: its file, `.demiur/packs/expertise-example.yaml`, says

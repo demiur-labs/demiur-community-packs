@@ -1,0 +1,186 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Support request
+description: >-
+  What a team asks of one expert, to raise a competency of its own: what is asked, the kind of help, the effort and the dates. The
+  asking team proposes it and asks the expert to review the proposal. Publishing it is the expert's agreement, and closing the
+  proposal unpublished their refusal: a published request is an agreed one. It names those who learn only if they agreed to it.
+x-studio:
+  version: 1.0.0
+  plural: Support requests
+  icon: link
+  folder: expertise/support-requests
+  title: title
+  columns: [status, expert, asked_by, ends_on]
+  ready:
+    - filled: ends_on
+      when: { status: [agreed, under-way] }
+    - due: ends_on
+      when: { status: [agreed, under-way] }
+    - filled: outcome
+      when: { status: [done] }
+  views:
+    - { type: board, group: status, since: true, card: [expert, asked_by, ends_on] }
+    - type: table
+  translations:
+    fr:
+      title: Demande d’aide
+      plural: Demandes d’aide
+      description: >-
+        Ce qu’une équipe demande à une personne qui fait référence, pour faire grandir une compétence à elle : ce qui est demandé,
+        le type d’aide, l’effort et les dates. L’équipe qui demande la propose et demande à cette personne de relire la
+        proposition. La publier, c’est son accord, et fermer la proposition sans la publier, son refus : une demande publiée est
+        une demande acceptée. Elle ne nomme ceux qui apprennent que s’ils l’ont accepté.
+type: object
+required: [title, asked_by, competency, expert, status]
+properties:
+  title:
+    type: string
+    title: Title
+    description: What is asked, in a few words, as "Review the plan of the stock's database migration".
+    x-studio:
+      translations:
+        fr:
+          title: Titre
+          description: Ce qui est demandé, en quelques mots, comme « Relire le plan de migration de la base du stock ».
+  asked_by:
+    type: string
+    title: Asked by
+    description: The team that asks, and follows the request to its end.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Demandée par
+          description: L’équipe qui demande, et qui suit la demande jusqu’au bout.
+  competency:
+    type: string
+    title: Competency
+    description: The competency the team means to raise.
+    x-kind: competency
+    x-studio:
+      translations:
+        fr:
+          title: Compétence
+          description: La compétence que l’équipe veut faire grandir.
+  expert:
+    type: string
+    title: Expert
+    description: >-
+      The person asked, whose proficiency says they are open to this kind of help. The proposal that adds the request asks them
+      to review it, and their page lists every request that names them.
+    x-kind: person
+    x-studio:
+      translations:
+        fr:
+          title: Personne sollicitée
+          description: >-
+            La personne à qui l’on demande, dont la maîtrise dit qu’elle est disponible pour ce type d’aide. La proposition qui
+            ajoute la demande lui demande de la relire, et sa page liste toutes les demandes qui la nomment.
+  help:
+    type: string
+    title: Kind of help
+    description: >-
+      Questions: they answer the team's questions now and then. Pairing: they work beside someone of the team on a task. Review:
+      they read the team's work and say what they see. Training: they give the team a training. Talk: they give a talk.
+    oneOf:
+      - { const: questions, title: Questions }
+      - { const: pairing, title: Pairing }
+      - { const: review, title: Review }
+      - { const: training, title: Training }
+      - { const: talk, title: Talk }
+    x-studio:
+      translations:
+        fr:
+          title: Type d’aide
+          description: >-
+            Questions : elle répond de temps en temps aux questions de l’équipe. Binôme : elle travaille à côté de quelqu’un de
+            l’équipe sur une tâche. Relecture : elle lit le travail de l’équipe et dit ce qu’elle y voit. Formation : elle forme
+            l’équipe. Présentation : elle fait une présentation.
+          choices: { questions: Questions, pairing: Binôme, review: Relecture, training: Formation, talk: Présentation }
+  effort:
+    type: string
+    title: Effort
+    description: How much of the expert's time it asks, in plain words, as "two half-days" or "an hour a week for six weeks".
+    x-studio:
+      translations:
+        fr:
+          title: Effort
+          description: >-
+            Combien de temps elle demande à la personne sollicitée, en mots simples, comme « deux demi-journées » ou « une heure
+            par semaine pendant six semaines ».
+  starts_on:
+    type: string
+    format: date
+    title: Starts on
+    description: The day the help starts.
+    x-studio:
+      translations:
+        fr:
+          title: Commence le
+          description: Le jour où l’aide commence.
+  ends_on:
+    type: string
+    format: date
+    title: Ends on
+    description: >-
+      The day the help ends. Past it while the request is agreed or under way, it reads overdue, and the space's agenda lists it
+      until it is done or cancelled.
+    x-studio:
+      translations:
+        fr:
+          title: Se termine le
+          description: >-
+            Le jour où l’aide se termine. Passé ce jour, une demande acceptée ou en cours se lit en retard, et l’agenda de
+            l’espace la liste jusqu’à ce qu’elle soit faite ou annulée.
+  learners:
+    type: array
+    title: Learners
+    description: >-
+      Those of the asking team who learn, each named only if they agreed to it. Leave it empty otherwise: the team the request
+      names is enough.
+    items:
+      type: string
+      x-kind: person
+    x-studio:
+      translations:
+        fr:
+          title: Apprenants
+          description: >-
+            Ceux de l’équipe qui demande qui apprennent, chacun nommé seulement s’il l’a accepté. Sinon, laissez vide : l’équipe
+            que nomme la demande suffit.
+  status:
+    type: string
+    title: Status
+    description: >-
+      Agreed once published, which is where a request starts: the proposal that adds it is only published once the expert agrees.
+      Under way once the help has started, done once it has ended and its outcome is written, cancelled where the team or the
+      expert stops it, saying why in its outcome.
+    oneOf:
+      - { const: agreed, title: Agreed }
+      - { const: under-way, title: Under way }
+      - { const: done, title: Done }
+      - { const: cancelled, title: Cancelled }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Acceptée une fois publiée, et c’est là qu’une demande commence : la proposition qui l’ajoute n’est publiée qu’une fois
+            que la personne sollicitée l’accepte. En cours une fois l’aide commencée, faite une fois l’aide terminée et son
+            résultat écrit, annulée si l’équipe ou la personne sollicitée l’arrête, en disant pourquoi dans son résultat.
+          choices: { agreed: Acceptée, under-way: En cours, done: Faite, cancelled: Annulée }
+  outcome:
+    type: string
+    title: Outcome
+    description: >-
+      What came of it, once done or cancelled: what the team can now do, what is left, and why it stopped if it did. It says
+      nothing of how well anyone did. Those who learned change their own proficiencies, if they wish: nobody writes them for them.
+    x-studio:
+      long: true
+      translations:
+        fr:
+          title: Résultat
+          description: >-
+            Ce qu’il en est sorti, une fois faite ou annulée : ce que l’équipe sait faire maintenant, ce qui reste, et pourquoi
+            elle s’est arrêtée, le cas échéant. Il ne dit rien de la façon dont chacun s’en est sorti. Ceux qui ont appris
+            changent leurs propres maîtrises, s’ils le souhaitent : personne ne les écrit à leur place.

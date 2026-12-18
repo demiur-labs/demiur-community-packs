@@ -2,16 +2,17 @@ title: Expertise, a made-up example
 version: 1.0.0
 description: >-
   A made-up cooperative of bicycle workshops, drawn with the expertise pack, for a demonstration or to see the pack filled before
-  an organisation writes its own: eight competencies in a tree, one not ready, and twenty proficiencies of eight people at each
-  level, with the four teams, the three technologies and the two applications they name. No such organisation, team or person
-  exists. It needs the expertise pack, and comes with it.
+  an organisation writes its own: eight competencies in a tree, one not ready, twenty proficiencies of eight people at each level,
+  and six support requests in every status, with the four teams, the three technologies and the two applications they name. No
+  such organisation, team or person exists. It needs the expertise pack, and comes with it.
 translations:
   fr:
     title: Expertise, un exemple inventé
     description: >-
       Une coopérative inventée d’ateliers de vélos, dessinée avec le pack Expertise, pour une démonstration ou pour voir le pack
-      rempli avant d’écrire le sien : huit compétences en arbre, dont une pas prête, et vingt maîtrises de huit personnes à chaque
-      niveau, avec les quatre équipes, les trois technologies et les deux applications qu’elles nomment. Aucune organisation,
-      équipe ou personne de ce genre n’existe. Il a besoin du pack Expertise, et vient avec lui.
+      rempli avant d’écrire le sien : huit compétences en arbre, dont une pas prête, vingt maîtrises de huit personnes à chaque
+      niveau et six demandes d’aide à chaque statut, avec les quatre équipes, les trois technologies et les deux applications
+      qu’elles nomment. Aucune organisation, équipe ou personne de ce genre n’existe. Il a besoin du pack Expertise, et vient avec
+      lui.
 needs: [expertise]
-kinds: [competency, proficiency, person, team, technology, application]
+kinds: [competency, proficiency, support-request, person, team, technology, application]

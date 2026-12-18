@@ -2,7 +2,8 @@
 
 Who knows what in the organisation, said by each person, so that anyone finds who can help them without knowing who is who: the
 competencies the teams name, each with the team that answers for it, the words people use for it and what each level means for
-it; and each person's own proficiencies, their level, what they have done and what they agree to be asked for.
+it; each person's own proficiencies, their level, what they have done and what they agree to be asked for; and the support a team
+asks of an expert of another team, which the expert agrees to by approving it.
 
 ## Who reads it
 
@@ -18,14 +19,17 @@ what has a place for both.
 
 Anyone who needs help and does not know the organisation: someone new, someone from another department, or an AI client that
 reads the space for them. The teams that answer for a competency, which say what it covers and what its levels mean. Each person
-who says what they know, if they wish. A team's manager, who reads what the team says it knows and plans who learns what.
+who says what they know, if they wish. A team's manager, who reads what the team says it knows, plans who learns what, and asks
+an expert of another team for support.
 
 ## What it adds
 
 - **Kinds of its own:** Competency, something people know how to do, named once by the team that answers for it, drawn as a tree
-  of what each is part of; Proficiency, what one person says they know of one competency, drawn as a board by competency.
+  of what each is part of; Proficiency, what one person says they know of one competency, drawn as a board by competency;
+  Support request, what a team asks of one expert, drawn as a board by status.
 - **Kinds it shares:** the Person who says a proficiency, and the Team they belong to; the Team that answers for a competency; the
-  Technology and the Application a competency is about, which bring the kinds they lean on.
+  Technology and the Application a competency is about, which bring the kinds they lean on; the Team that asks for support, and
+  the Person it asks.
 - **Views:** on the space's home, Who knows what, a map of the proficiencies with the competencies across and the people down,
   each card with its level, and Who to ask, by competency, the experts and those who teach on a board; only as a tab of the
   Competencies page, the competencies not ready. What a person is open to is a list, which no card shows: a competency's page
@@ -71,6 +75,28 @@ team with its channel, is asked first, so that one person is not asked by everyo
 proficiency says what they are open to: questions, pairing, review or training. An AI client that reads the space reads the same
 records.
 
+## Asking an expert for support
+
+A team that means to raise a competency of its own asks an expert of another team for help, with a support request: what is
+asked, the competency, the expert, the kind of help, the effort, and the days it starts and ends. Ask only for what the expert's
+proficiency says they are open to.
+
+1. Someone of the asking team adds the request in a proposal, and asks the expert to review it: proposing lets its author choose
+   the one person asked, and the Studio asks them.
+2. The expert reads it, and the team changes it with them until it suits them: the effort, the dates, the kind of help.
+3. Publishing the proposal is the expert's agreement: a request starts agreed, and a published request is an agreed one. Publish
+   it once the expert has approved it, and not before: the space's rule may count someone else's approval, as it does not know
+   who the expert is. The forge keeps who approved it.
+4. Closing the proposal unpublished is the expert's refusal, which needs no reason. It leaves no record in the space.
+
+The expert's page lists every request that names them, so that their load is in sight, and so do the pages of the asking team,
+of the competency and of each person it names as learning. The team sets a request under way once the help starts, then done
+once it has ended, with what came of it, or cancelled, saying why. A request past its end while still agreed or under way reads
+overdue, and the space's agenda lists it.
+
+A request names those who learn only where each agreed to it; otherwise it names the asking team alone. Once it is done, those who
+learned change their own proficiencies, if they wish: nobody writes them for them.
+
 ## Planning a team's competencies
 
 The map Who knows what lays out the competencies across and the people down. It has a lane for each person of the space, whether
@@ -92,5 +118,6 @@ space, what moved since. A plan is a team's: nothing here sets a level or a targ
 - It keeps no certificate, course, cost or salary: the tools of human resources keep them.
 - It writes no proficiency for anyone: someone who says nothing has no card, and nothing asks them why.
 - It sends nobody a reminder: a proficiency unchanged for a year reads overdue, and the space's agenda lists it.
+- It plans no person's learning: a support request names the team that asks, and those who learn only if they agreed to it.
 - It erases nothing from the history Git keeps: a record taken out is gone from the space, and stays in its history.
 - It says what each person says they know, never that they know it.

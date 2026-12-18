@@ -1,0 +1,14 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Show the bookings team what an e-bike repair takes
+asked_by: ../../teams/bookings-team.yaml
+competency: ../competencies/e-bike-repair.yaml
+expert: ../../people/mika.yaml
+help: training
+effort: One afternoon in a workshop.
+starts_on: 2026-10-14
+ends_on: 2026-10-14
+learners: [../../people/charlie.yaml]
+status: done
+outcome: >-
+  An afternoon in a workshop, on a battery and a motor repair. The bookings team changed the time an e-bike repair is booked for,
+  from one hour to two.

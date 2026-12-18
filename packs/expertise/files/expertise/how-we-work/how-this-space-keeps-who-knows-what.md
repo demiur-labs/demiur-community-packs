@@ -45,9 +45,21 @@ A proficiency open to nothing is listed, and its person is not offered as someon
 competency first, in its channel, so that one person is not asked by everyone. Each person changes what they are open to when
 they wish, and declines any request without giving a reason.
 
+## Asking someone for support
+
+A team asks an expert of another team for help with a support request, added in a proposal that asks the expert to review it.
+Ask only for what their proficiency says they are open to.
+
+- **Publishing it is their agreement.** Publish it once the expert has approved it, and not before. A published request reads
+  agreed, and the expert's page lists it, with every other request that names them.
+- **Closing it is their refusal.** The expert declines by asking for it to be closed, or by not approving it, and gives no reason.
+- **Those who learn are named only if they agree.** Otherwise the request names the asking team alone.
+- **Nobody writes a proficiency for anyone.** Once a request is done, those who learned change their own, if they wish.
+
 ## Leaving
 
-- Anyone takes their proficiencies out when they wish, by a proposal that deletes them. It needs no reason.
+- Anyone takes their proficiencies out when they wish, by a proposal that deletes them, and their name out of a request that
+  names them as learning. It needs no reason.
 - Someone who leaves the organisation has their proficiencies taken out: by themselves before they go, or by whoever keeps the
   space after.
 - Git keeps what a file held in the history of the repository: a proficiency taken out is gone from the space, and is still in
