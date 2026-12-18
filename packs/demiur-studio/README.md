@@ -13,7 +13,7 @@ branch alone, it opens the pull request first, as a draft. Before it proposes, i
 | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
 | [`review-in-the-studio`](plugins/demiur-studio/skills/review-in-the-studio/SKILL.md)     | The link to the review, in the answer and in the pull request                    |
 | [`write-in-a-space`](plugins/demiur-studio/skills/write-in-a-space/SKILL.md)             | How a space is laid out, how a record is valid, what agents may change, trailers |
-| [`check-before-proposing`](plugins/demiur-studio/skills/check-before-proposing/SKILL.md) | The Studio's check of each file a branch changes, through its MCP server         |
+| [`check-before-proposing`](plugins/demiur-studio/skills/check-before-proposing/SKILL.md) | The Studio's check of each file a branch changes, by its server or command line  |
 | [`mcp.json`](plugins/demiur-studio/mcp.json)                                             | The Studio's MCP server, whose tools read what people approved                   |
 | [`com.claude.code/hooks/`](plugins/demiur-studio/com.claude.code/hooks/)                 | For Claude Code: says the link once `gh pr create` succeeds. It runs nothing     |
 
