@@ -1,6 +1,6 @@
 title: Architecture
 area: architecture
-version: 1.0.0
+version: 1.1.0
 description: >-
   The parts of a system, what each uses and the APIs it offers, drawn as a graph on the space's home and as it is today and as
   it is aimed at, with the environments it runs in, the qualities it must keep, the design documents written before a change is
@@ -14,3 +14,4 @@ translations:
       qualités qu’il doit garder, les documents de conception écrits avant qu’un changement soit construit et les décisions qui
       l’expliquent. Chaque composant renvoie aux descriptions d’API que l’espace garde déjà.
 kinds: [component, environment, quality-scenario, design-document, decision]
+flows: [component-planned, decision-accepted]

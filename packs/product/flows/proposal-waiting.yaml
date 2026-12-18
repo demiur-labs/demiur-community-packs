@@ -1,0 +1,10 @@
+# Off in every space until a person turns it on by a proposal.
+title: Tell the team of a proposal that waits for a review
+description: >-
+  Once a proposal has asked for a review and waited three days without one, the team is told, once for each version of it, so that
+  someone reads it.
+when: { review: asked, waited: 3 }
+then:
+  - notify:
+      channel: product
+      say: 'A proposal has waited three days for a review: someone of the team reads it'

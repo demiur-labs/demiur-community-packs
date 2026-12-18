@@ -1,0 +1,15 @@
+# Off in every space until a person turns it on by a proposal.
+title: Renew each domain before it expires
+description: >-
+  Thirty days before a domain expires, and once for each date it is given, its owner is told and an action to renew it is proposed.
+when: { kind: domain, date: expires_on, near: 30 }
+then:
+  - notify:
+      channel: operations
+      say: 'The domain {name} expires on {expires_on}: {owner} renews it'
+  - propose:
+      title: Renew the domain {name}
+      files:
+        - path: actions/renew-{name}.yaml
+          from: starters/renew-a-domain.yaml
+          set: { title: name, owner: owner, due_on: expires_on }

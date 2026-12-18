@@ -1,0 +1,7 @@
+# The action the flows of the inventory propose when the place they asked for in GitOps is closed without being published: its
+# title is the application's or the environment's name, and its owner theirs. Fictional.
+title: ''
+status: open
+owner: ''
+details: >-
+  Its place in the GitOps space was closed without being published. Decide where it is deployed, or say why it is not.

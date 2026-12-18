@@ -1,0 +1,4 @@
+# An application's entry in the application set, one file each, which a generator of files reads, when the flow application-added
+# proposes it. Fictional.
+name: ''
+project: ''

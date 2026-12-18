@@ -1,0 +1,8 @@
+# The action the inventory's flow proposes thirty days before a domain expires: its title is the domain's name, its owner the
+# domain's, and it is due the day the domain expires. Fictional.
+title: ''
+status: open
+owner: ''
+due_on: ''
+details: >-
+  The domain expires soon. Renew it with its registrar, or say why it is let go.

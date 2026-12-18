@@ -1,0 +1,8 @@
+# What the values of a component's service start as, when the flow component-planned proposes them in the space of deployments:
+# the service's name and owner come from the component, and nothing else crosses. Fictional.
+service:
+  name: ''
+  owner: ''
+image:
+  repository: registry.example.com/example-org/service
+  tag: '0.1.0'

@@ -1,0 +1,9 @@
+# The project an application is deployed under, when the flow application-added proposes it: its name and what it is for come
+# from the inventory. Fictional.
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: ''
+spec:
+  description: ''
+  sourceRepos: ['https://git.example.com/example-org/*']

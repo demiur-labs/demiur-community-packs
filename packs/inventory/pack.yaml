@@ -1,6 +1,6 @@
 title: Inventory
 area: operations
-version: 1.0.0
+version: 1.1.0
 description: >-
   What the organisation runs and uses, kept as files: each application, its own or bought as a service, with who owns it, where
   it is in its life and what it depends on, drawn as a graph on the space's home, and on its page, in tables, each environment it
@@ -17,3 +17,4 @@ translations:
       environnements, dans l’ordre ; chaque cluster et ses serveurs ; leurs fournisseurs ; les domaines et les certificats, avec
       le jour où chacun expire si une personne le renouvelle.
 kinds: [application, environment, server, cluster, domain, certificate, supplier]
+flows: [application-added, environment-added, certificate-expiring, domain-expiring]

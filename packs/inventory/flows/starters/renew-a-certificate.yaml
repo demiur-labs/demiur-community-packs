@@ -1,0 +1,8 @@
+# The action the inventory's flow proposes thirty days before a certificate expires: its title is the certificate's name, its owner
+# the certificate's, and it is due the day the certificate expires. Fictional.
+title: ''
+status: open
+owner: ''
+due_on: ''
+details: >-
+  The certificate expires soon. Renew it, or say why it is no longer needed and retire it.
