@@ -255,11 +255,11 @@ is what a kind serves, so a kind's change is judged by what it does to records:
 
 A pack is held to what its own folder holds, and not to the kinds of `kinds/` it names, which have versions of their own:
 
-- **Major**: a kind it names, a view, a scorecard, its plugin or a file of its plugin taken out, or a kind of its own taken out
-  or changed in a major way.
+- **Major**: a kind it names, a view, a scorecard, its plugin or a file of its plugin, a flow or a file its flows start from
+  taken out, or a kind of its own taken out or changed in a major way.
 - **Minor**: a kind added to it; a pack it needs added or taken out; a view or a scorecard added or changed; a file it starts a
-  space with added or taken out; its plugin added or changed; what it says agents may change, changed; a kind of its own added
-  or changed in a minor way.
+  space with added or taken out; its plugin added or changed; a flow or a file its flows start from added or changed; what it
+  says agents may change, changed; a kind of its own added or changed in a minor way.
 - **Patch**: its words, the order of its kinds, a file it starts a space with changed, as that file is the space's own once
   added, or a kind of its own whose words change.
 

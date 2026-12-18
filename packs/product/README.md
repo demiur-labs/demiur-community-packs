@@ -84,6 +84,16 @@ under its heading with a tip that says what it holds, for a person to replace. C
 and What we do on each result are written; a retrospective that is held, once What got in the way and What we try next are. A part
 that holds nothing but its tip is not written.
 
+## Flows
+
+Off in every space until a person turns one on, from the space's automations in the Studio, by a proposal that writes it into
+the space's `.demiur/flows/`. Adding the pack turns none on.
+
+- **Build each feature once it is planned** (`flows/feature-planned.yaml`). Once a feature becomes planned, a change to build it
+  is proposed in the product's repository, naming the feature, and the team is told.
+- **Tell the team of a proposal that waits for a review** (`flows/proposal-waiting.yaml`). Once a proposal has asked for a review
+  and waited three days without one, the team is told, once for each version of it, so that someone reads it.
+
 ## Beside other packs
 
 - **Scoping:** it needs this pack. Its workshops write into the product's records, each as a draft: the vision and its success
