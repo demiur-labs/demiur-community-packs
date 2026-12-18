@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "demiur-studio",
+  "version": "1.0.0",
+  "description": "Work in a space of Demiur Studio: write records that are valid the first time, keep to what agents may change, sign your work, check a change before you propose it, and bring your person to its review in the Studio.",
+  "homepage": "https://studio.example.com/agent-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["demiur-studio", "review", "pull-request", "records"]
+}

@@ -37,7 +37,8 @@ A pull request that breaks one of these is not merged, whatever else it does.
 - Never copy someone else's text into a pack: no standard, no law, no published framework, and no summary of one. Give the
   structure a team fills, empty.
 - Never put in a pack a file a forge or a machine runs: no workflow, no file marked to be run, no symbolic link, nothing under a
-  hidden folder, no `mcp.json`.
+  hidden folder, no `mcp.json`. The one exception is a pack whose `pack.yaml` says `for: ai-clients`, which comes to no space: its
+  plugin may hold an `mcp.json` and a client's folder with its hooks, and it holds no kind, view or file of a space.
 - Never put anything real about a person or a system in a pack. Example records are fictional and say so, hosts are in
   `example.com`, and nothing looks like a secret, even one made up.
 - Never promise. No word of a pack says "conformant", "certified" or "compliant": it says what is filled, what is linked and what
