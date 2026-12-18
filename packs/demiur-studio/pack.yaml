@@ -1,0 +1,15 @@
+title: Demiur Studio for your agents
+for: ai-clients
+version: 1.0.0
+description: >-
+  The plugin a person installs in their own AI client, from their own Demiur Studio, never in a space: it tells an agent how a
+  space is laid out, how a record is written to be valid, what agents may change and how to sign its work, has it check a change
+  before it proposes it, and has it bring its person to the proposal's review in the Studio.
+translations:
+  fr:
+    title: Demiur Studio pour vos agents
+    description: >-
+      Le plugin qu’une personne installe dans son propre client d’IA, depuis son propre Demiur Studio, jamais dans un espace : il
+      dit à un agent comment un espace est rangé, comment écrire un enregistrement valide, ce que les agents peuvent changer et
+      comment signer son travail, lui fait vérifier un changement avant de le proposer, et lui fait amener sa personne à la revue
+      de la proposition dans le Studio.

@@ -183,8 +183,12 @@ These commands catch what breaks a rule of the library. They are not the Studio'
 # Every file is a plain one: nothing marked to be run, no link
 git ls-files -s | awk '$1 != "100644"'
 
-# Nothing under a hidden folder, and no mcp.json, in a pack
-git ls-files packs | grep -E '(^|/)\.|(^|/)mcp\.json$'
+# Nothing under a hidden folder in a pack
+git ls-files packs | grep -E '(^|/)\.'
+
+# No mcp.json, but in a pack for AI clients, which comes to no space
+git ls-files packs | grep -E '(^|/)mcp\.json$' | cut -d/ -f2 | sort -u |
+  while read -r id; do grep -q '^for: ai-clients' "packs/$id/pack.yaml" || echo "packs/$id"; done
 
 # Each kind's id is one kind in the whole library
 git ls-files 'kinds/*.yaml' 'packs/*/kinds/*.yaml' | xargs -n1 basename | sort | uniq -d

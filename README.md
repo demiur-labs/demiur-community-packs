@@ -65,6 +65,14 @@ as a README, and its skills. The Studio checks it as it checks any plugin, offer
 each script, command and address its skills hold for a person to read before it comes to a space. It never holds an `mcp.json`,
 nor any other folder, where a client would keep hooks it runs by itself.
 
+A pack whose `pack.yaml` says `for: ai-clients` comes to no space: it is a plugin people install in their own AI clients, from their
+own Studio. It holds its `pack.yaml`, its `README.md` and one plugin, and no kind, view, file, scorecard, flow, `agents.yaml` or pack
+it needs. Its plugin may hold an `mcp.json` and a client's folder, named for the client as the Agent Plugins standard says, such as
+`com.claude.code/` with its hooks, as nothing of it is written into a space. Wherever the Studio's address goes, it writes
+`https://studio.example.com`, and each Studio serves it with its own address in its place, from the copy of this library it pins. The
+Studio checks it as any plugin, and the check says it is served to AI clients and offered to no space. `demiur-studio` is the one the
+Studio serves.
+
 A pack may say what agents may change in a space, in `agents.yaml`: kind by kind and folder by folder, `add`, `change` or `never`,
 and `elsewhere` for the rest. It names only kinds the pack adds, leans on, or that the packs it needs add, and never an account,
 which is a space's own. Adding the pack writes it as `.demiur/agents.yaml` only where the space has none. The Studio reads it as a
@@ -257,7 +265,9 @@ no new version. A version below `1.0.0` is held to the same rules: a space would
   was read and its licence.
 - **Anything a forge or a machine runs.** A pack holds text files only, at paths the Studio writes: no workflow of a forge, no
   file marked to be run, no link, nothing under a hidden folder, no `mcp.json`. What a pack calls a workflow is a procedure
-  written as a page, a status drawn as a board, and skills, never a file a forge runs.
+  written as a page, a status drawn as a board, and skills, never a file a forge runs. A pack for AI clients, which comes to no
+  space, is the one exception: its plugin may hold an `mcp.json` and a client's folder with its hooks, which a person reads on
+  their Studio's page before they install it.
 - **Anything real about a person or a system.** Example records are fictional, and say so. No personal data, no secret, even one
   made up to look real, and hosts in `example.com`.
 - **A promise.** No word of a pack says "conformant", "certified" or "compliant". A pack says what is filled, what is linked and
