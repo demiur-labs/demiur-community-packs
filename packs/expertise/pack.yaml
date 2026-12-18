@@ -17,3 +17,4 @@ translations:
       demande à une personne qui fait référence, acceptée par sa relecture. Dessiné comme une carte, compétences en colonnes et
       personnes en lignes. Il commence par une page qui dit à quoi sert l’espace, qui le lit et comment en partir.
 kinds: [competency, proficiency, support-request]
+flows: [support-request-agreed, support-request-ended, support-request-done]

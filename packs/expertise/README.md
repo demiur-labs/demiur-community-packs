@@ -38,6 +38,8 @@ an expert of another team for support.
   by its person alone, who reads it, what being open to something means, and how to leave. Change it to the organisation's rule.
 - **A page to start with:** Start with expertise, at `start-here/expertise.md`: the steps of What to do first, below, as a
   checklist with links, and how a proficiency lives, drawn as a diagram.
+- **Three flows, off:** a request agreed, a request's end passed, a request done, each telling a channel of the space. None runs
+  until a person turns it on, as [Flows](#flows) says.
 
 ## What to do first
 
@@ -104,6 +106,20 @@ they said anything or not, and a column for each competency, forty at most; draw
 at each. A team's manager reads where the team stands on each competency, and, drawing the map against a past version of the
 space, what moved since. A plan is a team's: nothing here sets a level or a target for one person.
 
+## Flows
+
+The pack carries three flows. None runs until a person of the space turns it on, by a proposal, and chooses then the channel it
+tells. Each tells that channel, and proposes nothing.
+
+| When                                  | The channel is told                                       |
+| ------------------------------------- | --------------------------------------------------------- |
+| A request is published, and so agreed | Who helps which team, with which competency, until when   |
+| A request's end has passed            | To write what came of it, and set it done or cancelled    |
+| A request becomes done                | That those who learned may change their own proficiencies |
+
+A flow cannot read a request's status before it tells: the second tells of a request done before its end too, and, on the day it
+is turned on, of each request already past its end, once each.
+
 ## Beside other packs
 
 - **Inventory and service catalogue:** a competency names a technology or an application of the space, shared kinds that those
@@ -117,7 +133,8 @@ space, what moved since. A plan is a team's: nothing here sets a level or a targ
 - It holds no target and no plan for one person, and no level one person gives another.
 - It keeps no certificate, course, cost or salary: the tools of human resources keep them.
 - It writes no proficiency for anyone: someone who says nothing has no card, and nothing asks them why.
-- It sends nobody a reminder: a proficiency unchanged for a year reads overdue, and the space's agenda lists it.
+- It sends nobody a reminder by itself: a proficiency unchanged for a year reads overdue, and the space's agenda lists it. Its
+  flows tell a channel only once a person turns them on.
 - It plans no person's learning: a support request names the team that asks, and those who learn only if they agreed to it.
 - It erases nothing from the history Git keeps: a record taken out is gone from the space, and stays in its history.
 - It says what each person says they know, never that they know it.
