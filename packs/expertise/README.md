@@ -2,8 +2,9 @@
 
 Who knows what in the organisation, said by each person, so that anyone finds who can help them without knowing who is who: the
 competencies the teams name, each with the team that answers for it, the words people use for it and what each level means for
-it; each person's own proficiencies, their level, what they have done and what they agree to be asked for; and the support a team
-asks of an expert of another team, which the expert agrees to by approving it.
+it; each person's own proficiencies, their level, what they have done and what they agree to be asked for; the targets a team sets
+itself on a competency, by a day; and the support a team asks of an expert of another team, which the expert agrees to by
+approving it.
 
 ## Who reads it
 
@@ -19,27 +20,30 @@ what has a place for both.
 
 Anyone who needs help and does not know the organisation: someone new, someone from another department, or an AI client that
 reads the space for them. The teams that answer for a competency, which say what it covers and what its levels mean. Each person
-who says what they know, if they wish. A team's manager, who reads what the team says it knows, plans who learns what, and asks
-an expert of another team for support.
+who says what they know, if they wish. A team's manager, who reads what the team says it knows, sets the team's targets, reads
+them by date with the support that serves them, and asks an expert of another team for that support.
 
 ## What it adds
 
 - **Kinds of its own:** Competency, something people know how to do, named once by the team that answers for it, drawn as a tree
   of what each is part of; Proficiency, what one person says they know of one competency, drawn as a board by competency;
-  Support request, what a team asks of one expert, drawn as a board by status.
+  Competency target, where a team means to stand on one competency by a day, drawn as a board by status; Support request, what a
+  team asks of one expert, drawn as a board by status.
 - **Kinds it shares:** the Person who says a proficiency, and the Team they belong to; the Team that answers for a competency; the
-  Technology and the Application a competency is about, which bring the kinds they lean on; the Team that asks for support, and
-  the Person it asks.
+  Technology and the Application a competency is about, which bring the kinds they lean on; the Team whose target it is; the
+  Team that asks for support, and the Person it asks.
 - **Views:** on the space's home, Who knows what, a map of the proficiencies with the competencies across and the people down,
   each card with its level, and Who to ask, by competency, the experts and those who teach on a board; only as a tab of the
-  Competencies page, the competencies not ready. What a person is open to is a list, which no card shows: a competency's page
-  and the table of proficiencies show it.
+  Competencies page, the competencies not ready; only as tabs of the Competency targets page, Progress plan, a timeline of the
+  targets with the support requests that serve each drawn under it, and Targets by team, a map of the open targets with the
+  competencies across and the teams down. What a person is open to is a list, which no card shows: a competency's page and the
+  table of proficiencies show it.
 - **A page:** How this space keeps who knows what, which says what the space is for and what it is not, that each level is said
   by its person alone, who reads it, what being open to something means, and how to leave. Change it to the organisation's rule.
 - **A page to start with:** Start with expertise, at `start-here/expertise.md`: the steps of What to do first, below, as a
   checklist with links, and how a proficiency lives, drawn as a diagram.
-- **Three flows, off:** a request agreed, a request's end passed, a request done, each telling a channel of the space. None runs
-  until a person turns it on, as [Flows](#flows) says.
+- **Four flows, off:** a request agreed, a target's date near, a request's end passed, a request done, each telling a channel of
+  the space. None runs until a person turns it on, as [Flows](#flows) says.
 
 ## What to do first
 
@@ -50,10 +54,13 @@ an expert of another team for support.
 3. Ask each person to say their own proficiencies, if they wish: their level, what they have done and what they are open to.
 4. Search the space for a word of a need, as someone new would, and check that it finds a competency and the people open to being
    asked.
+5. Have each team's manager read Who knows what with the team, and set the team's targets, if the team wishes: a competency, a
+   level, how many people and by when, and why.
 
 A competency's page lists its proficiencies, and a person's page their own: each adds one with the competency or the person
 already chosen. A competency is ready once it names its owner and says what each level means for it; a proficiency once it says
-a level, and while it changed within a year.
+a level, and while it changed within a year; a target once it says its level, how many people, from and by when, and while its
+date has not passed, as long as it is planned or under way.
 
 ## The levels
 
@@ -80,8 +87,8 @@ records.
 ## Asking an expert for support
 
 A team that means to raise a competency of its own asks an expert of another team for help, with a support request: what is
-asked, the competency, the expert, the kind of help, the effort, and the days it starts and ends. Ask only for what the expert's
-proficiency says they are open to.
+asked, the competency, the target it serves, if any, the expert, the kind of help, the effort, and the days it starts and ends.
+Ask only for what the expert's proficiency says they are open to.
 
 1. Someone of the asking team adds the request in a proposal, and asks the expert to review it: proposing lets its author choose
    the one person asked, and the Studio asks them.
@@ -101,24 +108,56 @@ learned change their own proficiencies, if they wish: nobody writes them for the
 
 ## Planning a team's competencies
 
-The map Who knows what lays out the competencies across and the people down. It has a lane for each person of the space, whether
-they said anything or not, and a column for each competency, forty at most; drawn by level instead, it says how many people stand
-at each. A team's manager reads where the team stands on each competency, and, drawing the map against a past version of the
-space, what moved since. A plan is a team's: nothing here sets a level or a target for one person.
+A team's plan is its targets. Each says where the team means to stand on one competency by a day: the level, how many of its
+people are to say it or a higher one, from when and by when, and why. A target names nobody: who learns is each person's choice,
+said in their own proficiency. A plan is a team's: nothing here sets a level or a target for one person.
+
+| Status    | Says                                                            |
+| --------- | --------------------------------------------------------------- |
+| Planned   | The team means to work towards it, and has not started          |
+| Under way | The team works towards it                                       |
+| Met       | As many of its people as it asks say the level, read on the map |
+| Dropped   | The team gave it up, and says why in its outcome                |
+
+A target is set met by its team, with what came of it. Nothing counts it: the team reads it on the map Who knows what, drawn by
+person, where each of its people's cards in the target's competency says a level. A target past its date while planned or under
+way reads overdue, and the space's agenda lists it.
+
+- **Progress plan,** a tab of the Competency targets page, draws the targets by date, each with the support requests that serve
+  it under it, so that a manager reads the plan and the help asked for in one place. The requests that serve no target are said
+  apart, with how many.
+- **Targets by team,** the tab beside it, lays out the targets planned or under way with the competencies across and the teams
+  down, each card with its level, how many people and by when.
+- **Who knows what** lays out the competencies across and the people down. It has a lane for each person of the space, whether
+  they said anything or not, and a column for each competency, forty at most; drawn by level instead, it says how many people
+  stand at each.
+
+### Against a past quarter
+
+To read what moved since the end of a past quarter, open Who knows what, a tab of the Proficiencies page, open its Filters, and
+choose, under Drawn against, the version published then. Each card the space changed since is marked: put in, changed, or taken
+out and drawn where it was. A changed card shows the level it says now: its page's history says the one it said then.
+
+The Studio offers the published version, the drafts, and the six latest published versions to change the proficiencies. Where
+the quarter's version is older than those, find in the space's history the last version published in that quarter, and add
+`against=` with its whole commit, forty characters, to the map's address.
+
+Each team reads its own people's lanes: the map has no filter by team yet, and draws every person of the space.
 
 ## Flows
 
-The pack carries three flows. None runs until a person of the space turns it on, by a proposal, and chooses then the channel it
+The pack carries four flows. None runs until a person of the space turns it on, by a proposal, and chooses then the channel it
 tells. Each tells that channel, and proposes nothing.
 
-| When                                  | The channel is told                                       |
-| ------------------------------------- | --------------------------------------------------------- |
-| A request is published, and so agreed | Who helps which team, with which competency, until when   |
-| A request's end has passed            | To write what came of it, and set it done or cancelled    |
-| A request becomes done                | That those who learned may change their own proficiencies |
+| When                                  | The channel is told                                         |
+| ------------------------------------- | ----------------------------------------------------------- |
+| A request is published, and so agreed | Who helps which team, with which competency, until when     |
+| A target's date is thirty days away   | That its team reads where it stands, and sets it met or not |
+| A request's end has passed            | To write what came of it, and set it done or cancelled      |
+| A request becomes done                | That those who learned may change their own proficiencies   |
 
-A flow cannot read a request's status before it tells: the second tells of a request done before its end too, and, on the day it
-is turned on, of each request already past its end, once each.
+A flow cannot read a record's status before it tells: the second tells of a target met or dropped before its date too, and the
+third of a request done before its end too, and, on the day it is turned on, of each request already past its end, once each.
 
 ## Beside other packs
 
@@ -131,6 +170,7 @@ is turned on, of each request already past its end, once each.
 
 - It assesses nobody: no level is a grade, no field is a rating, and no view ranks people.
 - It holds no target and no plan for one person, and no level one person gives another.
+- It counts nothing: whether a target is met is read by its team on the map, and set by the team.
 - It keeps no certificate, course, cost or salary: the tools of human resources keep them.
 - It writes no proficiency for anyone: someone who says nothing has no card, and nothing asks them why.
 - It sends nobody a reminder by itself: a proficiency unchanged for a year reads overdue, and the space's agenda lists it. Its

@@ -1,0 +1,177 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Competency target
+description: >-
+  Where a team means to stand on one competency by a day: how many of its people are to say a level, from when and by when, and
+  why. The team's manager sets it, and the team answers for it. It is a team's alone: it names nobody, and who learns is each
+  person's choice, said in their own proficiency. Read beside the map of proficiencies, it shows what is short; the support
+  requests that serve it are drawn under it on the pack's timeline.
+x-studio:
+  version: 1.0.0
+  plural: Competency targets
+  icon: flag
+  folder: expertise/competency-targets
+  title: title
+  columns: [status, owner, competency, level, people, reach_by]
+  ready:
+    - filled: level
+    - filled: people
+    - filled: starts_on
+    - filled: reach_by
+    - due: reach_by
+      when: { status: [planned, under-way] }
+    - filled: outcome
+      when: { status: [met, dropped] }
+  views:
+    - { type: board, group: status, since: true, card: [owner, competency, reach_by] }
+    - type: table
+  translations:
+    fr:
+      title: Cible de compétence
+      plural: Cibles de compétence
+      description: >-
+        Là où une équipe veut en être d’une compétence à un jour donné : combien de ses membres doivent dire un niveau, à partir
+        de quand et pour quand, et pourquoi. Le responsable de l’équipe la fixe, et l’équipe en répond. Elle n’appartient qu’à une
+        équipe : elle ne nomme personne, et apprendre reste le choix de chacun, dit dans sa propre maîtrise. Lue à côté de la
+        carte des maîtrises, elle montre ce qui manque ; les demandes d’aide qui la servent sont dessinées sous elle sur la frise
+        du pack.
+type: object
+required: [title, owner, competency, status]
+properties:
+  title:
+    type: string
+    title: Title
+    description: The team and the competency, in a few words, as "Bookings, PostgreSQL".
+    x-studio:
+      translations:
+        fr:
+          title: Titre
+          description: L’équipe et la compétence, en quelques mots, comme « Bookings, PostgreSQL ».
+  owner:
+    type: string
+    title: Team
+    description: >-
+      The team whose target it is. Its manager sets it and follows it, and the team answers for it. A target is never one
+      person's.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Équipe
+          description: >-
+            L’équipe dont c’est la cible. Son responsable la fixe et la suit, et l’équipe en répond. Une cible n’est jamais celle
+            d’une seule personne.
+  competency:
+    type: string
+    title: Competency
+    description: The competency the team means to raise.
+    x-kind: competency
+    x-studio:
+      translations:
+        fr:
+          title: Compétence
+          description: La compétence que l’équipe veut faire grandir.
+  level:
+    type: string
+    title: Level
+    description: >-
+      The level the team means its people to say, or a higher one, each in their own proficiency: learning, works alone, expert or
+      teaches, as the competency's page says what each means for it.
+    oneOf:
+      - { const: learning, title: Learning }
+      - { const: works-alone, title: Works alone }
+      - { const: expert, title: Expert }
+      - { const: teaches, title: Teaches }
+    x-studio:
+      translations:
+        fr:
+          title: Niveau
+          description: >-
+            Le niveau que l’équipe veut voir dire par ses membres, ou un niveau plus haut, chacun dans sa propre maîtrise :
+            apprend, autonome, fait référence ou transmet, comme la page de la compétence dit ce que chacun veut dire pour elle.
+          choices: { learning: Apprend, works-alone: Autonome, expert: Fait référence, teaches: Transmet }
+  people:
+    type: integer
+    title: How many people
+    description: >-
+      How many of the team's people are to say that level, or a higher one, by its date. It is a number, and names nobody: the
+      team reads it against the map of proficiencies.
+    minimum: 1
+    x-studio:
+      translations:
+        fr:
+          title: Combien de personnes
+          description: >-
+            Combien des membres de l’équipe doivent dire ce niveau, ou un niveau plus haut, à sa date. C’est un nombre, qui ne
+            nomme personne : l’équipe le lit en face de la carte des maîtrises.
+  starts_on:
+    type: string
+    format: date
+    title: Starts on
+    description: The day the team starts working towards it.
+    x-studio:
+      translations:
+        fr:
+          title: Commence le
+          description: Le jour où l’équipe commence à y travailler.
+  reach_by:
+    type: string
+    format: date
+    title: Reach by
+    description: >-
+      The day by which it is to be met. Past it while the target is planned or under way, it reads overdue, and the space's agenda
+      lists it until it is met or dropped.
+    x-studio:
+      translations:
+        fr:
+          title: À atteindre avant le
+          description: >-
+            Le jour pour lequel elle doit être atteinte. Passé ce jour, une cible prévue ou en cours se lit en retard, et l’agenda
+            de l’espace la liste jusqu’à ce qu’elle soit atteinte ou abandonnée.
+  why:
+    type: string
+    title: Why
+    description: >-
+      Why the team needs it, in a few lines: the work it is for, and what is short today.
+    x-studio:
+      long: true
+      translations:
+        fr:
+          title: Pourquoi
+          description: >-
+            Pourquoi l’équipe en a besoin, en quelques lignes : le travail qu’elle sert, et ce qui manque aujourd’hui.
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned until the team starts working towards it, under way while it does, met once as many of its people as it asks say the
+      level in their own proficiencies, which the team reads on the map, and dropped where the team gives it up, saying why in its
+      outcome.
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: under-way, title: Under way }
+      - { const: met, title: Met }
+      - { const: dropped, title: Dropped }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévue jusqu’à ce que l’équipe commence à y travailler, en cours tant qu’elle le fait, atteinte une fois qu’autant de
+            ses membres qu’elle en demande disent ce niveau dans leurs propres maîtrises, ce que l’équipe lit sur la carte, et
+            abandonnée si l’équipe y renonce, en disant pourquoi dans son résultat.
+          choices: { planned: Prévue, under-way: En cours, met: Atteinte, dropped: Abandonnée }
+  outcome:
+    type: string
+    title: Outcome
+    description: >-
+      Once met or dropped: how many of the team say the level now, what helped, what the support requests gave, and why it was
+      dropped if it was. It names nobody, and says nothing of how well anyone did.
+    x-studio:
+      long: true
+      translations:
+        fr:
+          title: Résultat
+          description: >-
+            Une fois atteinte ou abandonnée : combien de membres de l’équipe disent ce niveau maintenant, ce qui a aidé, ce que
+            les demandes d’aide ont apporté, et pourquoi elle a été abandonnée, le cas échéant. Il ne nomme personne, et ne dit
+            rien de la façon dont chacun s’en est sorti.

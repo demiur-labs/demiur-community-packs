@@ -1,0 +1,12 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Data, Event streaming
+owner: ../../teams/data-team.yaml
+competency: ../competencies/event-streaming.yaml
+level: works-alone
+people: 2
+starts_on: 2026-07-01
+reach_by: 2026-12-15
+why: >-
+  The data team moves its reports from nightly copies of the databases to events, and asks the platform team each time a
+  consumer lags.
+status: under-way

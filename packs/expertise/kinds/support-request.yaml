@@ -5,7 +5,7 @@ description: >-
   asking team proposes it and asks the expert to review the proposal. Publishing it is the expert's agreement, and closing the
   proposal unpublished their refusal: a published request is an agreed one. It names those who learn only if they agreed to it.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Support requests
   icon: link
   folder: expertise/support-requests
@@ -62,6 +62,20 @@ properties:
         fr:
           title: Compétence
           description: La compétence que l’équipe veut faire grandir.
+  serves:
+    type: string
+    title: Serves
+    description: >-
+      The asking team's competency target that it serves, where it serves one. The pack's timeline of targets draws it under that
+      target, so that the team reads its plan and the help it asked for in one place.
+    x-kind: competency-target
+    x-studio:
+      translations:
+        fr:
+          title: Sert
+          description: >-
+            La cible de compétence de l’équipe qui demande que la demande sert, s’il y en a une. La frise des cibles du pack la
+            dessine sous cette cible, pour que l’équipe lise son plan et l’aide qu’elle a demandée au même endroit.
   expert:
     type: string
     title: Expert

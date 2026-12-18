@@ -2,6 +2,7 @@
 title: Train the platform team on how a booking moves through a workshop's day
 asked_by: ../../teams/platform-team.yaml
 competency: ../competencies/repair-bookings.yaml
+serves: ../competency-targets/platform-repair-bookings.yaml
 expert: ../../people/charlie.yaml
 help: training
 effort: Two sessions of an hour.

@@ -2,6 +2,7 @@
 title: Pair on the stock importer in Python
 asked_by: ../../teams/platform-team.yaml
 competency: ../competencies/python.yaml
+serves: ../competency-targets/platform-python.yaml
 expert: ../../people/jules.yaml
 help: pairing
 effort: An hour a week for six weeks.

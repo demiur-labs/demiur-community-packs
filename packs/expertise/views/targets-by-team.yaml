@@ -1,0 +1,6 @@
+title: Targets by team
+translations: { fr: { title: Cibles par équipe } }
+kind: competency-target
+view: { type: map, columns: competency, lanes: [owner, level], card: [level, people, reach_by] }
+filter: { status: [planned, under-way] }
+rank: q

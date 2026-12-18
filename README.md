@@ -30,7 +30,7 @@ product, architecture, operations and governance, then by id.
 | [`audits`](packs/audits/)                       | The audits held and planned, what each found, who answers for each finding and its actions, and the certificates and labels held       |
 | [`authority`](packs/authority/)                 | Who may decide what: the rules of each group that decides, and each authority to decide, sign or spend, by whom, until when            |
 | [`contracts`](packs/contracts/)                 | What the organisation signed, as pages: with whom, who answers for each, the date to decide by, and its suppliers' assessments         |
-| [`expertise`](packs/expertise/)                 | Who knows what, as each person says it: the competencies the teams name, each person's level, and what they agree to be asked for      |
+| [`expertise`](packs/expertise/)                 | Who knows what, as each person says it: the competencies the teams name, each person's level, the teams' targets and the help asked    |
 | [`legal-entities`](packs/legal-entities/)       | The organisation's companies, drawn as a tree of who owns what, each one's register and number, and what each files by when            |
 | [`meetings`](packs/meetings/)                   | The minutes of the groups that decide: when each met, whether it had its quorum, what it decided and what it asked of whom             |
 | [`objectives`](packs/objectives/)               | What the organisation sets out to reach in a period: its objectives and its teams', who answers for each, and the key results          |

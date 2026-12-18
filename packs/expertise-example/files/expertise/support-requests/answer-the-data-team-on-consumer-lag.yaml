@@ -2,6 +2,7 @@
 title: Answer the data team's questions on consumer lag
 asked_by: ../../teams/data-team.yaml
 competency: ../competencies/event-streaming.yaml
+serves: ../competency-targets/data-event-streaming.yaml
 expert: ../../people/eden.yaml
 help: questions
 effort: Half an hour a week, while the data team moves its reports to events.

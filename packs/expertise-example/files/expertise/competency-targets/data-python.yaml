@@ -1,0 +1,12 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Data, Python
+owner: ../../teams/data-team.yaml
+competency: ../competencies/python.yaml
+level: works-alone
+people: 2
+starts_on: 2026-04-01
+reach_by: 2026-09-30
+why: To write the reports' jobs in Python rather than in SQL.
+status: dropped
+outcome: >-
+  Dropped on 2026-06-15: the reports stay in SQL, and move to events instead, which the target Data, Event streaming plans.

@@ -8,8 +8,9 @@ knowing who is who. Change this page to the organisation's rule, and keep it whe
 - **Finding who can help.** Someone with a need searches the space for a word of their own. A competency is found by its name,
   the other words it is also called and what it covers, and its page lists who says they know it, at which level, and what each
   is open to being asked.
-- **Planning a team's competencies.** A team reads, on the map Who knows what, what its people say they know, and plans who
-  learns what. A plan is the team's, never one person's.
+- **Planning a team's competencies.** A team reads, on the map Who knows what, what its people say they know, and sets its
+  targets: how many of its people it means to say a level of a competency, by a day. A target is the team's, never one person's:
+  it counts people and names none, and nobody is asked to say a level because a target needs it.
 - **Never assessing a person.** A level is no grade, no review and no ranking, and is never used as one: not to appraise, pay,
   promote, choose or let go anyone. Nobody rates anyone here.
 

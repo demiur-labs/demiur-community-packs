@@ -2,6 +2,7 @@
 title: Show the bookings team what an e-bike repair takes
 asked_by: ../../teams/bookings-team.yaml
 competency: ../competencies/e-bike-repair.yaml
+serves: ../competency-targets/bookings-e-bike-repair.yaml
 expert: ../../people/mika.yaml
 help: training
 effort: One afternoon in a workshop.

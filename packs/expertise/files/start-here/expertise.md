@@ -13,6 +13,8 @@ work, and delete it once it has served.
 - [ ] Ask each person to say their own proficiencies, if they wish: their level, what they have done and what they are open to.
 - [ ] Search the space for a word of a need, as someone new would, and check that it finds a competency and the people open to
       being asked.
+- [ ] Have each team's manager read Who knows what with the team, and set the team's targets, if the team wishes: a competency,
+      a level, how many people and by when, and why.
 
 ## How a proficiency lives
 

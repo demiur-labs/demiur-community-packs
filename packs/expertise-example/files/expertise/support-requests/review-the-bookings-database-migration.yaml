@@ -2,6 +2,7 @@
 title: Review the plan of the bookings database migration
 asked_by: ../../teams/bookings-team.yaml
 competency: ../competencies/postgresql.yaml
+serves: ../competency-targets/bookings-postgresql.yaml
 expert: ../../people/ari.yaml
 help: review
 effort: Two hours to read the plan, and one more once it has changed.
