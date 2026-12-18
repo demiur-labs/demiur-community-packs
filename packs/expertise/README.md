@@ -6,15 +6,29 @@ it; each person's own proficiencies, their level, what they have done and what t
 itself on a competency, by a day; and the support a team asks of an expert of another team, which the expert agrees to by
 approving it.
 
+## Before you add this pack
+
+This pack keeps what people say of their own work. Settle these five points before anyone writes a level, and write them in the
+page How this space keeps who knows what, which the pack starts the space with:
+
+- **What it is for.** Finding who to ask, never assessing anyone.
+- **Who answers for it.** The organisation that adds the pack decides what it is for and answers for the data it keeps. Its data
+  protection officer, and in France its works council (CSE), see it before the first person writes a level.
+- **Who reads it.** Everyone who can read the space reads every level in it.
+- **Erasing someone.** Git keeps in its history what a person deletes. Erasing someone means an administrator rewrites the
+  space's history: the organisation says who does it, and how.
+- **Who writes a level.** Each person says their own, and nobody writes one for someone else.
+
+This says who decides, and is no legal advice.
+
 ## Who reads it
 
 Everyone who reads the space reads every proficiency in it: each person's levels, what they are open to and what they wrote. A
 person reads the space as the forge lets them read its repository, and the Studio has no right by field or by record. This pack
 is made for one space that the whole organisation reads, beside its inventory and its catalogue, and that nobody outside reads.
 
-It keeps what people say of their own work. Before anyone writes here, the organisation decides who must read how the space is
-kept and agree to it, and how a person's records are erased from the history Git keeps: the page How this space keeps who knows
-what has a place for both.
+What the organisation settles before anyone writes here, as [Before you add this pack](#before-you-add-this-pack) says, has a
+place in the page How this space keeps who knows what.
 
 ## Who it is for
 
@@ -47,8 +61,9 @@ them by date with the support that serves them, and asks an expert of another te
 
 ## What to do first
 
-1. Read How this space keeps who knows what with whoever keeps the space, change it where the organisation's rule differs, and
-   settle who may read the space before anyone writes a proficiency.
+1. Read How this space keeps who knows what with whoever keeps the space and those who answer for the data, change it where the
+   organisation's rule differs, and fill in what [Before you add this pack](#before-you-add-this-pack) settles before anyone
+   writes a proficiency.
 2. Have each team name the competencies it answers for, each with what it covers, the words people use for it and what each
    level means for it.
 3. Ask each person to say their own proficiencies, if they wish: their level, what they have done and what they are open to.
@@ -146,15 +161,20 @@ Each team reads its own people's lanes: the map has no filter by team yet, and d
 
 ## Flows
 
-The pack carries four flows. None runs until a person of the space turns it on, by a proposal, and chooses then the channel it
-tells. Each tells that channel, and proposes nothing.
+Off in every space until a person turns one on, from the space's automations in the Studio, by a proposal that writes it into
+the space's `.demiur/flows/`. Adding the pack turns none on. Each tells the channel the person who turns it on chooses, and
+proposes nothing.
 
-| When                                  | The channel is told                                         |
-| ------------------------------------- | ----------------------------------------------------------- |
-| A request is published, and so agreed | Who helps which team, with which competency, until when     |
-| A target's date is thirty days away   | That its team reads where it stands, and sets it met or not |
-| A request's end has passed            | To write what came of it, and set it done or cancelled      |
-| A request becomes done                | That those who learned may change their own proficiencies   |
+- **Tell the channel when a support request is agreed** (`flows/support-request-agreed.yaml`). Once a request is published, and
+  so agreed, the channel is told who helps which team, with which competency, until when.
+- **Tell the team that a competency target's date is near** (`flows/competency-target-near.yaml`). Thirty days before the day a
+  target is to be met by, and once for each date it is given, the channel is told, so that its team reads where it stands on the
+  map and sets it met or not.
+- **Ask for the outcome of a support request once its end has passed** (`flows/support-request-ended.yaml`). Once the day a
+  request ends has passed, the channel is told, so that the team and the expert write what came of it and set it done or
+  cancelled.
+- **Remind those who learned to update their proficiencies once a request is done** (`flows/support-request-done.yaml`). Once a
+  request becomes done, the channel is told that those who learned may change their own proficiencies. It writes none.
 
 A flow cannot read a record's status before it tells: the second tells of a target met or dropped before its date too, and the
 third of a request done before its end too, and, on the day it is turned on, of each request already past its end, once each.
@@ -176,5 +196,6 @@ third of a request done before its end too, and, on the day it is turned on, of 
 - It sends nobody a reminder by itself: a proficiency unchanged for a year reads overdue, and the space's agenda lists it. Its
   flows tell a channel only once a person turns them on.
 - It plans no person's learning: a support request names the team that asks, and those who learn only if they agreed to it.
-- It erases nothing from the history Git keeps: a record taken out is gone from the space, and stays in its history.
+- It erases nothing from the history Git keeps: a record taken out is gone from the space, and stays in its history until an
+  administrator rewrites it, as the organisation says.
 - It says what each person says they know, never that they know it.

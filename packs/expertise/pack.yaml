@@ -1,12 +1,12 @@
 title: Expertise
 area: governance
-version: 1.1.0
+version: 1.0.0
 description: >-
   Who knows what in the organisation, said by each person, so that anyone finds who can help without knowing who is who: the
   competencies the teams name, each with the team that answers for it, its other words and what each level means; each person's
   proficiencies, their level and what they agree to be asked for; each team's targets, by a day; and the support a team asks of an
-  expert, agreed by the expert's review. Drawn as a map, competencies across and people down, and as a timeline of targets. It
-  starts with a page that says what the space is for, who reads it and how to leave.
+  expert, agreed by the expert's review. Drawn as a map of competencies and people, and as a timeline of targets. Before you add
+  this pack, the organisation decides what it is for and answers for the data.
 translations:
   fr:
     title: Expertise
@@ -14,7 +14,7 @@ translations:
       Qui sait quoi dans l’organisation, dit par chaque personne, pour que chacun trouve qui peut l’aider sans savoir qui est
       qui : les compétences que nomment les équipes, chacune avec celle qui en répond, ses autres noms et le sens de chaque
       niveau ; les maîtrises de chacun, son niveau et ce pour quoi le solliciter ; les cibles de chaque équipe, à une date ; et
-      l’aide qu’une équipe demande à qui fait référence, acceptée par sa relecture. Dessiné en carte, compétences en colonnes et
-      personnes en lignes, et en frise des cibles. Une page dit à quoi sert l’espace, qui le lit et comment en partir.
+      l’aide qu’une équipe demande à qui fait référence, acceptée par sa relecture. Dessiné en carte des compétences et des
+      personnes, et en frise des cibles. Avant d’ajouter ce pack, l’organisation décide à quoi il sert et répond des données.
 kinds: [competency, proficiency, competency-target, support-request]
 flows: [support-request-agreed, competency-target-near, support-request-ended, support-request-done]

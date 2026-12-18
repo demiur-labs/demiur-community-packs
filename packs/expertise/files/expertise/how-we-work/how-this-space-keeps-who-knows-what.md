@@ -14,6 +14,16 @@ knowing who is who. Change this page to the organisation's rule, and keep it whe
 - **Never assessing a person.** A level is no grade, no review and no ranking, and is never used as one: not to appraise, pay,
   promote, choose or let go anyone. Nobody rates anyone here.
 
+## Who answers for it
+
+The organisation that added the pack decides what this space is for and answers for what it keeps. Its data protection officer,
+and in France its works council (CSE), see this page before the first person writes a level. This page says who decides, and is
+no legal advice.
+
+- Who in the organisation decided what this space is for and agreed to how it is kept, and when: _to fill in_.
+- When its data protection officer saw this page: _to fill in_.
+- In France, when its works council (CSE) saw it: _to fill in_.
+
 ## Said by the person alone
 
 - Each proficiency is written by the person it names, and by nobody else: not their manager, not their team, not an agent.
@@ -63,7 +73,5 @@ Ask only for what their proficiency says they are open to.
   names them as learning. It needs no reason.
 - Someone who leaves the organisation has their proficiencies taken out: by themselves before they go, or by whoever keeps the
   space after.
-- Git keeps what a file held in the history of the repository: a proficiency taken out is gone from the space, and is still in
-  its history. How the organisation erases it from that history, and who asks for it: _to fill in_.
-
-Who in the organisation read this page and agreed to how the space is kept, before anyone wrote here, and when: _to fill in_.
+- Git keeps in its history what a person deletes: a proficiency taken out is gone from the space, and is still in its history.
+  Erasing someone means an administrator rewrites the space's history. Who does it, how, and who asks for it: _to fill in_.
