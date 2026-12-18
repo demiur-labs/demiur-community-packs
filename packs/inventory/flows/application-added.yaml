@@ -1,0 +1,31 @@
+# Off in every space until a person turns it on by a proposal.
+title: Place each new application in GitOps
+description: >-
+  Once an application is added to the inventory, its place in the GitOps space is proposed: its folder of values, its project, and
+  its entry in the application set. If that proposal is closed without being published, its owner is told which space closed it and
+  when, and an action is proposed.
+when: { kind: application, record: added }
+then:
+  - propose:
+      in: gitops
+      title: Give {name} its place in GitOps
+      files:
+        - path: apps/{name}/values.yaml
+          from: starters/application.values.yaml
+          set: { application.name: name, application.owner: owner }
+        - path: projects/{name}.yaml
+          from: starters/application.project.yaml
+          set: { metadata.name: name, spec.description: summary }
+        - path: application-set/{name}.yaml
+          from: starters/application.entry.yaml
+          set: { name: name, project: name }
+      if-closed:
+        - notify:
+            channel: operations
+            say: '{owner} decides what follows for {name}: an action is proposed for it'
+        - propose:
+            title: Place {name} in GitOps
+            files:
+              - path: actions/place-{name}.yaml
+                from: starters/place-an-application.yaml
+                set: { title: name, owner: owner }

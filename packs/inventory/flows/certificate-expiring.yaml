@@ -1,0 +1,16 @@
+# Off in every space until a person turns it on by a proposal.
+title: Renew each certificate before it expires
+description: >-
+  Thirty days before a certificate expires, and once for each date it is given, its owner is told and an action to renew it is
+  proposed.
+when: { kind: certificate, date: expires_on, near: 30 }
+then:
+  - notify:
+      channel: operations
+      say: 'The certificate {name} expires on {expires_on}: {owner} renews it'
+  - propose:
+      title: Renew the certificate {name}
+      files:
+        - path: actions/renew-{name}.yaml
+          from: starters/renew-a-certificate.yaml
+          set: { title: name, owner: owner, due_on: expires_on }

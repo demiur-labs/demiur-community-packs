@@ -1,0 +1,4 @@
+# What the values of an environment start as in the GitOps space, when the flow environment-added proposes them. Fictional.
+environment:
+  name: ''
+  purpose: ''

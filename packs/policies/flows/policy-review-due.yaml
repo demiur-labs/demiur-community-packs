@@ -1,0 +1,10 @@
+# Off in every space until a person turns it on by a proposal.
+title: Tell the owner of a policy that its review is due
+description: >-
+  Thirty days before a policy's next review, and once for each date it is given, its owner is told, so that it is reviewed before
+  the day comes.
+when: { kind: policy, date: next_review, near: 30 }
+then:
+  - notify:
+      channel: governance
+      say: 'The policy {title} is due for review on {next_review}: {owner} reviews it'

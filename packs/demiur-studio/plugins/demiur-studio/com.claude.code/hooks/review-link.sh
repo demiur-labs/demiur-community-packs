@@ -1,0 +1,46 @@
+# Review in Demiur Studio: after `gh pr create` succeeds, says where the pull request is reviewed in Demiur Studio, to the person
+# and to the agent. It reads what Claude Code hands a PostToolUse hook on standard input, as one line of JSON, and prints one line of
+# JSON or nothing. It writes nothing, runs nothing and reaches nothing: the agent adds the line to the description, as its skill
+# review-in-the-studio says. The Studio's address is the one written in when the person installed the plugin from their Studio.
+
+studio='https://studio.example.com'
+
+input=$(tr '\n' ' ')
+
+# What the command asked and what it answered, in whichever order Claude Code hands them. A key in quotes is never one the command or
+# its output wrote, which JSON writes with its quotes escaped.
+case $input in
+  *'"tool_input"'*'"tool_response"'*)
+    asked=${input#*'"tool_input"'}
+    asked=${asked%%'"tool_response"'*}
+    answered=${input#*'"tool_response"'}
+    ;;
+  *'"tool_response"'*'"tool_input"'*)
+    answered=${input#*'"tool_response"'}
+    answered=${answered%%'"tool_input"'*}
+    asked=${input#*'"tool_input"'}
+    ;;
+  *) exit 0 ;;
+esac
+
+# Only a command that opened a pull request with GitHub's command line, as the command itself says.
+case $asked in
+  *'gh pr create'*) ;;
+  *) exit 0 ;;
+esac
+
+# The pull request's address, as the command printed it: the last one in what it answered, never one in the command itself.
+address=$(printf '%s' "$answered" |
+  grep -oE 'https?://[A-Za-z0-9.-]+(:[0-9]+)?/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/pull/[0-9]+' |
+  tail -n 1)
+[ -n "$address" ] || exit 0
+
+number=${address##*/}
+rest=${address%/pull/*}
+name=${rest##*/}
+rest=${rest%/*}
+owner=${rest##*/}
+review="$studio/proposals/$owner/$name/$number"
+
+printf '{"systemMessage":"Review in Demiur Studio: %s","hookSpecificOutput":{"hookEventName":"PostToolUse","additionalContext":"This pull request is reviewed in Demiur Studio at %s. If its description does not hold it yet, add this line at its end: [Review in Demiur Studio](%s). Then end your answer to your person with: Review in Demiur Studio: %s"}}\n' \
+  "$review" "$review" "$review" "$review"

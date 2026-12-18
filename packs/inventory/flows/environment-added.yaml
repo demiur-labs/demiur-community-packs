@@ -1,0 +1,24 @@
+# Off in every space until a person turns it on by a proposal.
+title: Place each new environment in GitOps
+description: >-
+  Once an environment is added to the inventory, its folder of values is proposed in the GitOps space. If that proposal is closed
+  without being published, its owner is told which space closed it and when, and an action is proposed.
+when: { kind: environment, record: added }
+then:
+  - propose:
+      in: gitops
+      title: Give the environment {name} its place in GitOps
+      files:
+        - path: environments/{name}/values.yaml
+          from: starters/environment.values.yaml
+          set: { environment.name: name, environment.purpose: purpose }
+      if-closed:
+        - notify:
+            channel: operations
+            say: '{owner} decides what follows for the environment {name}: an action is proposed for it'
+        - propose:
+            title: Place the environment {name} in GitOps
+            files:
+              - path: actions/place-{name}.yaml
+                from: starters/place-an-application.yaml
+                set: { title: name, owner: owner }

@@ -93,6 +93,11 @@ Add a folder to `packs/`, named after the pack:
   as a Mermaid state diagram. A page that sits directly in the folder of a kind of pages is read as a record of that kind: keep
   the pack's other pages in a folder of their own, such as `how-we-work/`.
 - `plugins/<name>/`, one at most: an agent plugin, with its `plugin.json`, files at its top such as a README, and its skills.
+- `flows/<id>.yaml`, eight at most, listed in `pack.yaml` under `flows:` in the order the Studio shows them: what publishing a
+  record of a kind the pack adds or leans on sets off, in the Studio's vocabulary of flows. The files a flow starts from go in a
+  folder of `flows/`, such as `flows/starters/`, sixteen at most. Name a team's channel by a word a space maps to its own, such as
+  `platform`, and never an address. Each is off until a person turns it on. [`packs/architecture/`](packs/architecture/) holds
+  two.
 - `agents.yaml`, where the pack says what agents may change: under `kinds:` and `folders:`, one word each, `add`, `change` or
   `never`, and `elsewhere:` for every other file. Name only the kinds the pack adds or leans on, or that the packs it needs add,
   and give each rule a comment that says why, in words a team would accept. It never names `accounts:`, which are a space's own.
@@ -183,8 +188,12 @@ These commands catch what breaks a rule of the library. They are not the Studio'
 # Every file is a plain one: nothing marked to be run, no link
 git ls-files -s | awk '$1 != "100644"'
 
-# Nothing under a hidden folder, and no mcp.json, in a pack
-git ls-files packs | grep -E '(^|/)\.|(^|/)mcp\.json$'
+# Nothing under a hidden folder in a pack
+git ls-files packs | grep -E '(^|/)\.'
+
+# No mcp.json, but in a pack for AI clients, which comes to no space
+git ls-files packs | grep -E '(^|/)mcp\.json$' | cut -d/ -f2 | sort -u |
+  while read -r id; do grep -q '^for: ai-clients' "packs/$id/pack.yaml" || echo "packs/$id"; done
 
 # Each kind's id is one kind in the whole library
 git ls-files 'kinds/*.yaml' 'packs/*/kinds/*.yaml' | xargs -n1 basename | sort | uniq -d

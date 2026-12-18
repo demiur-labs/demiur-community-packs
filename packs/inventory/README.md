@@ -148,6 +148,20 @@ they expire, and only those are on the timeline: one renewed by hand with no suc
 A certificate that nobody will renew again, as one for names the organisation lets go, is retiring. It then keeps the day it
 expires, whoever renewed it until then, reads overdue past that day, and is set retired once nothing presents it.
 
+## Flows
+
+Off in every space until a person turns one on, from the space's automations in the Studio, by a proposal that writes it into
+the space's `.demiur/flows/`. Adding the pack turns none on.
+
+- **Place each new application in GitOps** (`flows/application-added.yaml`). Once an application is added to the inventory, its
+  place in the GitOps space is proposed: its folder of values, its project, and its entry in the application set.
+- **Place each new environment in GitOps** (`flows/environment-added.yaml`). Once an environment is added to the inventory, its
+  folder of values is proposed in the GitOps space.
+- **Renew each certificate before it expires** (`flows/certificate-expiring.yaml`). Thirty days before a certificate expires, and
+  once for each date it is given, its owner is told and an action to renew it is proposed.
+- **Renew each domain before it expires** (`flows/domain-expiring.yaml`). Thirty days before a domain expires, and once for each
+  date it is given, its owner is told and an action to renew it is proposed.
+
 ## Beside other packs
 
 - **Architecture:** a component says how a system is made. An application says what the organisation runs, who owns it and what

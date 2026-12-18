@@ -20,6 +20,8 @@ packs/<id>/scorecards/*.yaml what it asks of the records of one kind, rule by ru
 packs/<id>/files/**          what it starts a space with: records, and pages of Markdown
 packs/<id>/plugins/<name>/   one agent plugin at most: its plugin.json, its skills/<skill>/SKILL.md, and any file at its top
 packs/<id>/agents.yaml       what agents may change in a space, by kind and by folder: it names no account
+packs/<id>/flows/*.yaml      what publishing its records sets off, listed in pack.yaml, off until a person turns one on
+packs/<id>/flows/**          the files its flows start from
 packs/<id>-example/          a pack's made-up example, which needs it: its pack.yaml, its README.md and files/ alone
 previews/<id>/*.png          screenshots of a pack's views, drawn with its example: shown in its README, never in a space
 library.json                 written by the Studio's check: never edit it
@@ -37,7 +39,8 @@ A pull request that breaks one of these is not merged, whatever else it does.
 - Never copy someone else's text into a pack: no standard, no law, no published framework, and no summary of one. Give the
   structure a team fills, empty.
 - Never put in a pack a file a forge or a machine runs: no workflow, no file marked to be run, no symbolic link, nothing under a
-  hidden folder, no `mcp.json`.
+  hidden folder, no `mcp.json`. The one exception is a pack whose `pack.yaml` says `for: ai-clients`, which comes to no space: its
+  plugin may hold an `mcp.json` and a client's folder with its hooks, and it holds no kind, view or file of a space.
 - Never put anything real about a person or a system in a pack. Example records are fictional and say so, hosts are in
   `example.com`, and nothing looks like a secret, even one made up.
 - Never promise. No word of a pack says "conformant", "certified" or "compliant": it says what is filled, what is linked and what
@@ -92,8 +95,9 @@ Raise it once per pull request, from the version on `main`, by the largest of it
   minor.
 - A pack: taking out a kind it names, a view, a scorecard, its plugin or a file of its plugin is major. Adding one of these,
   adding or taking out a pack it needs or a file it starts a space with, or changing a view, a scorecard, its plugin or
-  `agents.yaml`, is minor. Changing its words, the order of its kinds, or a file it starts a space with, is patch. A kind of
-  `kinds/` it names has a version of its own, which the pack's does not follow.
+  `agents.yaml`, is minor. Taking out a flow is major; adding one, or changing one or a file it starts from, is minor. Changing
+  its words, the order of its kinds, or a file it starts a space with, is patch. A kind of `kinds/` it names has a version of its
+  own, which the pack's does not follow.
 - A kind of a pack's own folder raises its own version, and its pack's as far.
 - A comment, or how YAML is written, changes no data and needs no new version.
 - Whatever you cannot tell to be safe is major. You may raise a version further than its change asks, never less, never back.

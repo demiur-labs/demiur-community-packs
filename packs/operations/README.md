@@ -125,6 +125,14 @@ it too once the change is done or rolled back. The scorecard never makes a chang
 scorecard with high risk alone: once the table says which risks call for an approver, give the scorecard's filter the same
 risks, in `.demiur/scorecards/changes-approved.yaml`.
 
+## Flows
+
+Off in every space until a person turns one on, from the space's automations in the Studio, by a proposal that writes it into
+the space's `.demiur/flows/`. Adding the pack turns none on.
+
+- **Tell the on-call channel once an incident is opened** (`flows/incident-opened.yaml`). Once an incident is recorded, the
+  on-call channel is told what it is, how bad, and which team leads the response, with a link to what was published.
+
 ## Beside other packs
 
 - **Inventory:** an incident and a runbook name the applications of the space, which the inventory keeps. With it, its skill What

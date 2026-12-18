@@ -1,0 +1,19 @@
+# Off in every space until a person turns it on by a proposal.
+title: Build each feature once it is planned
+description: >-
+  Once a feature becomes planned, a change to build it is proposed in the product's repository, naming the feature, and the team
+  is told. If that proposal is closed without being published, who planned it is told, so that they may propose it back as an idea.
+when: { kind: feature, field: status, becomes: planned }
+then:
+  - propose:
+      in: build
+      title: Build {title}
+      files:
+        - path: docs/features/{title}.md
+          from: starters/feature-to-build.md
+          set: { feature: title, priority: priority }
+      if-closed:
+        - notify:
+            channel: product
+            say: 'The build of {title} was closed without being published: {owner} may propose it back as an idea'
+  - notify: { channel: team, say: '{title} is planned, and its build is proposed' }

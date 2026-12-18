@@ -1,0 +1,10 @@
+# Off in every space until a person turns it on by a proposal.
+title: Tell the on-call channel once an incident is opened
+description: >-
+  Once an incident is recorded, the on-call channel is told what it is, how bad, and which team leads the response, with a link
+  to what was published. Nothing is proposed.
+when: { kind: incident, record: added }
+then:
+  - notify:
+      channel: on-call
+      say: 'Incident opened: {title}, {severity}. {owner} leads the response.'
