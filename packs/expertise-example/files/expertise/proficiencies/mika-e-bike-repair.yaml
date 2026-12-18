@@ -1,0 +1,7 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Mika, E-bike repair
+person: ../../people/mika.yaml
+competency: ../competencies/e-bike-repair.yaml
+level: teaches
+open_to: [training, questions]
+experience: Trains the mechanics of each workshop when a new model comes in.

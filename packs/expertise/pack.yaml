@@ -1,0 +1,19 @@
+title: Expertise
+area: governance
+version: 1.0.0
+description: >-
+  Who knows what in the organisation, said by each person, so that anyone finds who can help without knowing who is who: the
+  competencies the teams name, each with the team that answers for it, the words people use for it and what each level means for
+  it; and each person's proficiencies, their level, what they have done and what they agree to be asked for. Drawn as a map,
+  competencies across and people down. It starts with a page that says what the space is for, what it is not, who reads it and
+  how to leave.
+translations:
+  fr:
+    title: Expertise
+    description: >-
+      Qui sait quoi dans l’organisation, dit par chaque personne, pour que chacun trouve qui peut l’aider sans savoir qui est
+      qui : les compétences que nomment les équipes, chacune avec l’équipe qui en répond, les mots qu’on emploie pour elle et ce
+      que chaque niveau veut dire pour elle ; et les maîtrises de chaque personne, son niveau, ce qu’elle en a fait et ce pour
+      quoi on peut la solliciter. Dessiné comme une carte, les compétences en colonnes et les personnes en lignes. Il commence
+      par une page qui dit à quoi sert l’espace, à quoi il ne sert pas, qui le lit et comment en partir.
+kinds: [competency, proficiency]

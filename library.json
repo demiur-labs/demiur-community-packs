@@ -689,6 +689,57 @@
       }
     },
     {
+      "id": "expertise",
+      "title": "Expertise",
+      "description": "Who knows what in the organisation, said by each person, so that anyone finds who can help without knowing who is who: the competencies the teams name, each with the team that answers for it, the words people use for it and what each level means for it; and each person's proficiencies, their level, what they have done and what they agree to be asked for. Drawn as a map, competencies across and people down. It starts with a page that says what the space is for, what it is not, who reads it and how to leave.",
+      "translations": {
+        "fr": {
+          "title": "Expertise",
+          "description": "Qui sait quoi dans l’organisation, dit par chaque personne, pour que chacun trouve qui peut l’aider sans savoir qui est qui : les compétences que nomment les équipes, chacune avec l’équipe qui en répond, les mots qu’on emploie pour elle et ce que chaque niveau veut dire pour elle ; et les maîtrises de chaque personne, son niveau, ce qu’elle en a fait et ce pour quoi on peut la solliciter. Dessiné comme une carte, les compétences en colonnes et les personnes en lignes. Il commence par une page qui dit à quoi sert l’espace, à quoi il ne sert pas, qui le lit et comment en partir."
+        }
+      },
+      "area": "governance",
+      "version": "1.0.0",
+      "kinds": [
+        "competency",
+        "proficiency"
+      ],
+      "views": [
+        {
+          "name": "competencies-not-ready",
+          "text": "title: Competencies not ready\ntranslations: { fr: { title: Compétences pas prêtes } }\nkind: competency\nview: { type: table }\nnotReady: true\n"
+        },
+        {
+          "name": "who-knows-what",
+          "text": "title: Who knows what\ntranslations: { fr: { title: Qui sait quoi } }\nkind: proficiency\nview: { type: map, columns: competency, lanes: [person, level], card: [level] }\nhome: true\nrank: g\n"
+        },
+        {
+          "name": "who-to-ask",
+          "text": "title: Who to ask, by competency\ntranslations: { fr: { title: 'À qui demander, par compétence' } }\nkind: proficiency\nview: { type: board, group: competency, card: [person, level] }\nfilter: { level: [expert, teaches] }\nhome: true\nrank: n\n"
+        }
+      ],
+      "files": [
+        {
+          "path": "expertise/how-we-work/how-this-space-keeps-who-knows-what.md",
+          "text": "# How this space keeps who knows what\n\nThis space keeps who knows what in the organisation, said by each person, so that anyone can find who can help them without\nknowing who is who. Change this page to the organisation's rule, and keep it where everyone who writes here reads it first.\n\n## What it is for, and what it is not\n\n- **Finding who can help.** Someone with a need searches the space for a word of their own. A competency is found by its name,\n  the other words it is also called and what it covers, and its page lists who says they know it, at which level, and what each\n  is open to being asked.\n- **Planning a team's competencies.** A team reads, on the map Who knows what, what its people say they know, and plans who\n  learns what. A plan is the team's, never one person's.\n- **Never assessing a person.** A level is no grade, no review and no ranking, and is never used as one: not to appraise, pay,\n  promote, choose or let go anyone. Nobody rates anyone here.\n\n## Said by the person alone\n\n- Each proficiency is written by the person it names, and by nobody else: not their manager, not their team, not an agent.\n- Saying nothing is everyone's choice. Nobody is asked why they have no proficiency, or why it says one level and not another.\n- The four levels are learning, works alone, expert, where others come to them, and teaches. Each competency says what they mean\n  for it, so that two people who say expert mean one thing.\n- A proficiency unchanged for a year reads overdue. Its person reads it again and changes it, if only by a line in what they\n  have done, as \"Still so on 2027-03-04.\", or takes it out.\n\n## Who reads it\n\nEveryone who reads this space reads every proficiency in it: the person, the competency, the level, what they are open to and\nwhat they wrote. A person reads the space as the forge lets them read its repository, and the Studio has no right by field or by\nrecord. Keep this space to the organisation's own people, and give nobody outside it access.\n\nWrite in a proficiency only what you would tell any colleague about your work, and nothing personal beyond it.\n\n## Open to, as consent\n\nWhat a proficiency is open to is what its person agrees to be asked for:\n\n| Open to   | They agree to                              |\n| --------- | ------------------------------------------ |\n| Questions | answer a question now and then             |\n| Pairing   | work beside someone on a task, for a while |\n| Review    | read someone's work and say what they see  |\n| Training  | give a training or a talk                  |\n\nA proficiency open to nothing is listed, and its person is not offered as someone to ask. Ask the team that answers for the\ncompetency first, in its channel, so that one person is not asked by everyone. Each person changes what they are open to when\nthey wish, and declines any request without giving a reason.\n\n## Leaving\n\n- Anyone takes their proficiencies out when they wish, by a proposal that deletes them. It needs no reason.\n- Someone who leaves the organisation has their proficiencies taken out: by themselves before they go, or by whoever keeps the\n  space after.\n- Git keeps what a file held in the history of the repository: a proficiency taken out is gone from the space, and is still in\n  its history. How the organisation erases it from that history, and who asks for it: _to fill in_.\n\nWho in the organisation read this page and agreed to how the space is kept, before anyone wrote here, and when: _to fill in_.\n"
+        },
+        {
+          "path": "start-here/expertise.md",
+          "text": "# Start with expertise\n\nThe Expertise pack wrote this page when it came to this space. Tick each step once it is done, change the page as the teams\nwork, and delete it once it has served.\n\n## What to do first\n\n- [ ] Read [How this space keeps who knows what](../expertise/how-we-work/how-this-space-keeps-who-knows-what.md) with whoever\n      keeps the space, change it where the organisation's rule differs, and settle who may read the space before anyone writes a\n      proficiency.\n- [ ] Have each team name the competencies it answers for, each with what it covers, the words people use for it and what each\n      level means for it.\n- [ ] Ask each person to say their own proficiencies, if they wish: their level, what they have done and what they are open to.\n- [ ] Search the space for a word of a need, as someone new would, and check that it finds a competency and the people open to\n      being asked.\n\n## How a proficiency lives\n\n```mermaid\nstateDiagram-v2\n  [*] --> said: the person writes it\n  said --> said: the person changes it\n  said --> overdue: unchanged for a year\n  overdue --> said: the person reads it again\n  said --> [*]: the person takes it out\n  overdue --> [*]: the person takes it out\n```\n\nOnly the person writes their proficiency, and nothing moves it by itself. A proficiency unchanged for a year reads overdue on\nits page, its card and its row, and the space's agenda lists it, so that what nobody confirms fades. Any change counts as\nreading it again.\n"
+        }
+      ],
+      "ownKinds": [
+        {
+          "id": "competency",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Competency\ndescription: >-\n  Something people of the organisation know how to do, named once so that anyone can find who knows it: a technology, an\n  application, a field or a way of working. It says what it covers, the other words people use for it, the competency it is part\n  of, the technology or the application it is about, the team that answers for it, and what each of the four levels means for it,\n  so that two people who say expert mean one thing. Each person says their own level in a proficiency, which names it.\nx-studio:\n  version: 1.0.0\n  plural: Competencies\n  icon: tag\n  folder: expertise/competencies\n  title: name\n  columns: [owner, part_of, technology, application]\n  ready:\n    - filled: owner\n    - filled: levels\n  views:\n    - { type: tree, parent: part_of, card: [owner, technology, application] }\n    - type: table\n  translations:\n    fr:\n      title: Compétence\n      plural: Compétences\n      description: >-\n        Une chose que des gens de l’organisation savent faire, nommée une fois pour que chacun trouve qui la connaît : une\n        technologie, une application, un domaine ou une façon de travailler. Elle dit ce qu’elle couvre, les autres mots qu’on\n        emploie pour elle, la compétence dont elle fait partie, la technologie ou l’application qu’elle concerne, l’équipe qui en\n        répond, et ce que chacun des quatre niveaux veut dire pour elle, pour que deux personnes qui disent « fait référence »\n        parlent de la même chose. Chaque personne dit son propre niveau dans une maîtrise, qui la nomme.\ntype: object\nrequired: [name]\nproperties:\n  name:\n    type: string\n    title: Name\n    description: As people of the organisation say it, as \"Event streaming\".\n    x-studio:\n      translations:\n        fr:\n          title: Nom\n          description: Comme les gens de l’organisation la disent, comme « Event streaming ».\n  also_called:\n    type: array\n    title: Also called\n    description: >-\n      Other words people use for it, one a line: a product's name, a team's word, or a need as someone would say it, as \"consumer\n      lag\". Search finds the competency by them.\n    items:\n      type: string\n    x-studio:\n      translations:\n        fr:\n          title: Aussi appelée\n          description: >-\n            Les autres mots qu’on emploie pour elle, un par ligne : le nom d’un produit, le mot d’une équipe, ou un besoin tel que\n            quelqu’un le dirait, comme « retard des consommateurs ». La recherche trouve la compétence par eux.\n  scope:\n    type: string\n    title: What it covers\n    description: What it covers, and what it leaves to another competency, in a few lines.\n    x-studio:\n      long: true\n      translations:\n        fr:\n          title: Ce qu’elle couvre\n          description: Ce qu’elle couvre, et ce qu’elle laisse à une autre compétence, en quelques lignes.\n  part_of:\n    type: string\n    title: Part of\n    description: The broader competency it belongs to, as Data for PostgreSQL. Empty for a competency at the top.\n    x-kind: competency\n    x-studio:\n      translations:\n        fr:\n          title: Fait partie de\n          description: >-\n            La compétence plus large à laquelle elle appartient, comme Data pour PostgreSQL. Vide pour une compétence du haut.\n  technology:\n    type: string\n    title: Technology\n    description: The technology it is about, where it is about one.\n    x-kind: technology\n    x-studio:\n      translations:\n        fr:\n          title: Technologie\n          description: La technologie qu’elle concerne, s’il y en a une.\n  application:\n    type: string\n    title: Application\n    description: >-\n      The application it is about, where it is about one, as knowing how it works, how to run it or how to change it.\n    x-kind: application\n    x-studio:\n      translations:\n        fr:\n          title: Application\n          description: >-\n            L’application qu’elle concerne, s’il y en a une, comme savoir comment elle marche, comment la faire tourner ou\n            comment la changer.\n  owner:\n    type: string\n    title: Owner\n    description: >-\n      The team that answers for it: it keeps its words and what its levels mean, and is asked first, before any one person.\n    x-kind: team\n    x-studio:\n      translations:\n        fr:\n          title: Responsable\n          description: >-\n            L’équipe qui en répond : elle garde ses mots et ce que veulent dire ses niveaux, et c’est à elle qu’on demande\n            d’abord, avant une seule personne.\n  levels:\n    type: string\n    title: What each level means here\n    description: >-\n      What learning, works alone, expert and teaches mean for this competency, a line for each, so that two people who say the\n      same level mean one thing.\n    x-studio:\n      long: true\n      translations:\n        fr:\n          title: Ce que veut dire chaque niveau ici\n          description: >-\n            Ce que veulent dire apprend, autonome, fait référence et transmet pour cette compétence, une ligne pour chacun, pour\n            que deux personnes qui disent le même niveau parlent de la même chose.\n"
+        },
+        {
+          "id": "proficiency",
+          "text": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: Proficiency\ndescription: >-\n  What one person says they know of one competency: their level, what they have done with it, and what they agree to be asked\n  for. Only that person writes it, and nobody rates anyone: it is for finding who can help and planning a team's competencies,\n  never for assessing a person. Unchanged for a year, it reads overdue, so that what nobody confirms fades. Keep one for each\n  person and competency, so that the competency's page lists everyone who says they know it.\nx-studio:\n  version: 1.0.0\n  plural: Proficiencies\n  icon: chart\n  folder: expertise/proficiencies\n  title: title\n  columns: [person, competency, level, open_to]\n  ready:\n    - filled: level\n    - fresh: P12M\n  views:\n    - { type: board, group: competency, card: [person, level] }\n    - type: table\n  translations:\n    fr:\n      title: Maîtrise\n      plural: Maîtrises\n      description: >-\n        Ce qu’une personne dit savoir d’une compétence : son niveau, ce qu’elle en a fait, et ce pour quoi elle accepte qu’on la\n        sollicite. Seule cette personne l’écrit, et personne ne note personne : elle sert à trouver qui peut aider et à prévoir\n        les compétences d’une équipe, jamais à évaluer une personne. Inchangée depuis un an, elle se lit en retard, pour que ce\n        que personne ne confirme s’efface. Gardez-en une par personne et par compétence, pour que la page de la compétence liste\n        toutes les personnes qui disent la connaître.\ntype: object\nrequired: [title, person, competency]\nproperties:\n  title:\n    type: string\n    title: Title\n    description: The person and the competency, as \"Ari, PostgreSQL\".\n    x-studio:\n      translations:\n        fr:\n          title: Titre\n          description: La personne et la compétence, comme « Ari, PostgreSQL ».\n  person:\n    type: string\n    title: Person\n    description: Who says it, and the only one who writes it.\n    x-kind: person\n    x-studio:\n      translations:\n        fr:\n          title: Personne\n          description: Qui le dit, et la seule personne qui l’écrit.\n  competency:\n    type: string\n    title: Competency\n    description: The competency they say they know.\n    x-kind: competency\n    x-studio:\n      translations:\n        fr:\n          title: Compétence\n          description: La compétence que la personne dit connaître.\n  level:\n    type: string\n    title: Level\n    description: >-\n      Said by the person alone. Learning: they are learning it. Works alone: they do it without help. Expert: others come to them.\n      Teaches: they teach it to others. The competency's page says what each means for it.\n    oneOf:\n      - { const: learning, title: Learning }\n      - { const: works-alone, title: Works alone }\n      - { const: expert, title: Expert }\n      - { const: teaches, title: Teaches }\n    x-studio:\n      translations:\n        fr:\n          title: Niveau\n          description: >-\n            Dit par la personne seule. Apprend : elle l’apprend. Autonome : elle le fait sans aide. Fait référence : les autres\n            viennent la voir. Transmet : elle l’enseigne aux autres. La page de la compétence dit ce que chacun veut dire pour\n            elle.\n          choices: { learning: Apprend, works-alone: Autonome, expert: Fait référence, teaches: Transmet }\n  open_to:\n    type: array\n    title: Open to\n    description: >-\n      What they agree to be asked for, and may change at any time. Empty, they are listed, and not offered as someone to ask.\n    items:\n      type: string\n      oneOf:\n        - { const: questions, title: Questions }\n        - { const: pairing, title: Pairing }\n        - { const: review, title: Review }\n        - { const: training, title: Training }\n    x-studio:\n      translations:\n        fr:\n          title: Disponible pour\n          description: >-\n            Ce pour quoi la personne accepte qu’on la sollicite, et qu’elle peut changer à tout moment. Vide, elle est listée, et\n            n’est pas proposée comme quelqu’un à solliciter.\n          choices: { questions: Questions, pairing: Binôme, review: Relecture, training: Formation }\n  experience:\n    type: string\n    title: What they have done with it\n    description: >-\n      What they have done with it, in a few lines, as they would tell a colleague, and what they would like to learn next, if they\n      wish. Nothing personal beyond work.\n    x-studio:\n      long: true\n      translations:\n        fr:\n          title: Ce qu’elle en a fait\n          description: >-\n            Ce que la personne en a fait, en quelques lignes, comme elle le dirait à un collègue, et ce qu’elle aimerait apprendre\n            ensuite, si elle le souhaite. Rien de personnel au-delà du travail.\n"
+        }
+      ]
+    },
+    {
       "id": "interfaces",
       "title": "Interfaces",
       "description": "A catalogue of the interfaces a space describes, its APIs, its events and its data models: who owns each, who it is for, where it is in its life and what replaces it, with those who use it and what they use of it, and the rules the team agreed not to hold one to for a time. Each record links the descriptions the space already holds.",
@@ -2938,6 +2989,212 @@
       ],
       "needs": [
         "contracts"
+      ]
+    },
+    {
+      "id": "expertise-example",
+      "title": "Expertise, a made-up example",
+      "description": "A made-up cooperative of bicycle workshops, drawn with the expertise pack, for a demonstration or to see the pack filled before an organisation writes its own: eight competencies in a tree, one not ready, and twenty proficiencies of eight people at each level, with the four teams, the three technologies and the two applications they name. No such organisation, team or person exists. It needs the expertise pack, and comes with it.",
+      "translations": {
+        "fr": {
+          "title": "Expertise, un exemple inventé",
+          "description": "Une coopérative inventée d’ateliers de vélos, dessinée avec le pack Expertise, pour une démonstration ou pour voir le pack rempli avant d’écrire le sien : huit compétences en arbre, dont une pas prête, et vingt maîtrises de huit personnes à chaque niveau, avec les quatre équipes, les trois technologies et les deux applications qu’elles nomment. Aucune organisation, équipe ou personne de ce genre n’existe. Il a besoin du pack Expertise, et vient avec lui."
+        }
+      },
+      "version": "1.0.0",
+      "kinds": [
+        "competency",
+        "proficiency",
+        "person",
+        "team",
+        "technology",
+        "application"
+      ],
+      "views": [],
+      "files": [
+        {
+          "path": "expertise/competencies/data.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Data\nscope: >-\n  Keeping the cooperative's data, moving it between its applications, and reading it: its stores, its streams and its reports.\nowner: ../../teams/data-team.yaml\nlevels: |-\n  Learning: reads a report and says where its figures come from, with help.\n  Works alone: changes a store, a stream or a report without breaking what reads it.\n  Expert: others come to them to choose where data lives and how it moves.\n  Teaches: shows new people how the cooperative's data fits together.\n"
+        },
+        {
+          "path": "expertise/competencies/e-bike-repair.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: E-bike repair\nalso_called:\n  - electric bikes\n  - battery\n  - motor\nscope: >-\n  Finding and mending what fails on an electric bike: its battery, its motor and their wiring. Not the bicycle around them.\nowner: ../../teams/workshop-leads.yaml\nlevels: |-\n  Learning: reads the bike's fault codes and changes a battery, with help.\n  Works alone: finds and mends a fault of the motor or of its wiring.\n  Expert: the other workshops send them the faults nobody else finds.\n  Teaches: trains the mechanics of each workshop on new models.\n"
+        },
+        {
+          "path": "expertise/competencies/event-streaming.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Event streaming\nalso_called:\n  - message broker\n  - topics\n  - consumer lag\nscope: >-\n  Telling the workshops and the stock of what happens as it happens: the topics, who writes and who reads each, and what to do\n  when readers fall behind.\npart_of: data.yaml\ntechnology: ../../technologies/event-streaming.yaml\nowner: ../../teams/platform-team.yaml\nlevels: |-\n  Learning: follows a message from the bookings to a workshop, with help.\n  Works alone: adds a topic and a reader, and watches how far behind the reader is.\n  Expert: others come to them when readers lag or messages go missing.\n  Teaches: runs the session on events for the teams that start to use them.\n"
+        },
+        {
+          "path": "expertise/competencies/our-applications.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Our applications\nscope: >-\n  The applications the cooperative builds for its workshops and its riders: how each works, how to run it and how to change it.\nowner: ../../teams/bookings-team.yaml\nlevels: |-\n  Learning: knows what each application is for, and finds their way in one.\n  Works alone: changes one of them and ships the change without help.\n  Expert: others come to them to change how the applications work together.\n  Teaches: walks new developers through each application.\n"
+        },
+        {
+          "path": "expertise/competencies/parts-stock.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Parts stock\nalso_called:\n  - spare parts\n  - ordering parts\nscope: >-\n  The application each workshop keeps its parts in, and orders them from. What its levels mean is still to say.\npart_of: our-applications.yaml\napplication: ../../inventory/applications/parts-stock.yaml\nowner: ../../teams/bookings-team.yaml\n"
+        },
+        {
+          "path": "expertise/competencies/postgresql.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: PostgreSQL\nalso_called:\n  - Postgres\n  - database\n  - SQL queries\nscope: >-\n  The databases of the bookings and of the stock: their tables, their queries, their backups and their upgrades. Not the reports\n  built on them, which Data covers.\npart_of: data.yaml\ntechnology: ../../technologies/postgresql.yaml\nowner: ../../teams/data-team.yaml\nlevels: |-\n  Learning: writes a simple query, with help.\n  Works alone: designs a table and its indexes, and reads a query plan.\n  Expert: others come to them for a slow query, a migration or a restore.\n  Teaches: gives the database session to new developers.\n"
+        },
+        {
+          "path": "expertise/competencies/python.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Python\nalso_called:\n  - scripts\n  - data jobs\nscope: >-\n  Writing the jobs and the tools that the data team and the platform team run: the language, its libraries, and how the\n  cooperative tests and ships them.\ntechnology: ../../technologies/python.yaml\nowner: ../../teams/platform-team.yaml\nlevels: |-\n  Learning: changes a script that exists, with help.\n  Works alone: writes a job with its tests, and ships it.\n  Expert: others come to them to review a job or to choose a library.\n  Teaches: gives the Python session to new people.\n"
+        },
+        {
+          "path": "expertise/competencies/repair-bookings.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Repair bookings\nalso_called:\n  - booking a repair\n  - workshop calendar\nscope: >-\n  The application riders book a repair with, and the workshops plan their day in: its code, its rules of booking and how to run\n  it.\npart_of: our-applications.yaml\napplication: ../../inventory/applications/repair-bookings.yaml\nowner: ../../teams/bookings-team.yaml\nlevels: |-\n  Learning: books a repair and finds it in a workshop's day, and reads the code with help.\n  Works alone: changes a rule of booking and ships it.\n  Expert: others come to them when a booking goes astray or a workshop's day reads wrong.\n  Teaches: trains the workshops' leads on each new release.\n"
+        },
+        {
+          "path": "expertise/proficiencies/ari-event-streaming.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Ari, Event streaming\nperson: ../../people/ari.yaml\ncompetency: ../competencies/event-streaming.yaml\nlevel: learning\nexperience: Would like to read the stock's changes from a stream rather than each night.\n"
+        },
+        {
+          "path": "expertise/proficiencies/ari-postgresql.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Ari, PostgreSQL\nperson: ../../people/ari.yaml\ncompetency: ../competencies/postgresql.yaml\nlevel: expert\nopen_to: [questions, review]\nexperience: Moved the bookings' database to a new version without stopping it, and tries its backups each month.\n"
+        },
+        {
+          "path": "expertise/proficiencies/charlie-e-bike-repair.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Charlie, E-bike repair\nperson: ../../people/charlie.yaml\ncompetency: ../competencies/e-bike-repair.yaml\nlevel: learning\nexperience: Learning to read the bikes' fault codes, to tell from a booking what a rider's fault may be.\n"
+        },
+        {
+          "path": "expertise/proficiencies/charlie-postgresql.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Charlie, PostgreSQL\nperson: ../../people/charlie.yaml\ncompetency: ../competencies/postgresql.yaml\nlevel: learning\nexperience: Learning to read a query plan, to make the page of a workshop's day load faster.\n"
+        },
+        {
+          "path": "expertise/proficiencies/charlie-repair-bookings.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Charlie, Repair bookings\nperson: ../../people/charlie.yaml\ncompetency: ../competencies/repair-bookings.yaml\nlevel: teaches\nopen_to: [questions, training]\nexperience: Wrote most of the rules of booking, and trains the workshops' leads on each release.\n"
+        },
+        {
+          "path": "expertise/proficiencies/dani-parts-stock.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Dani, Parts stock\nperson: ../../people/dani.yaml\ncompetency: ../competencies/parts-stock.yaml\nlevel: works-alone\nopen_to: [review]\nexperience: Added the orders of parts from one workshop to another.\n"
+        },
+        {
+          "path": "expertise/proficiencies/dani-python.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Dani, Python\nperson: ../../people/dani.yaml\ncompetency: ../competencies/python.yaml\nlevel: learning\nexperience: Learning it to write a job that tidies away old bookings.\n"
+        },
+        {
+          "path": "expertise/proficiencies/dani-repair-bookings.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Dani, Repair bookings\nperson: ../../people/dani.yaml\ncompetency: ../competencies/repair-bookings.yaml\nlevel: expert\nopen_to: [questions, pairing, review]\nexperience: Rewrote the workshop's calendar, and reviews most changes to it.\n"
+        },
+        {
+          "path": "expertise/proficiencies/eden-event-streaming.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Eden, Event streaming\nperson: ../../people/eden.yaml\ncompetency: ../competencies/event-streaming.yaml\nlevel: expert\nopen_to: [questions, pairing]\nexperience: Set up the topics that tell the workshops of a new booking, and found why their readers fell behind last spring.\n"
+        },
+        {
+          "path": "expertise/proficiencies/eden-python.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Eden, Python\nperson: ../../people/eden.yaml\ncompetency: ../competencies/python.yaml\nlevel: works-alone\nopen_to: [questions]\nexperience: Writes the platform's small tools.\n"
+        },
+        {
+          "path": "expertise/proficiencies/jules-postgresql.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Jules, PostgreSQL\nperson: ../../people/jules.yaml\ncompetency: ../competencies/postgresql.yaml\nlevel: works-alone\nopen_to: [questions]\nexperience: Writes the queries behind the workshops' monthly figures.\n"
+        },
+        {
+          "path": "expertise/proficiencies/jules-python.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Jules, Python\nperson: ../../people/jules.yaml\ncompetency: ../competencies/python.yaml\nlevel: expert\nopen_to: [pairing, review]\nexperience: Writes the jobs that build the monthly figures, and reviews the data team's.\n"
+        },
+        {
+          "path": "expertise/proficiencies/lou-e-bike-repair.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Lou, E-bike repair\nperson: ../../people/lou.yaml\ncompetency: ../competencies/e-bike-repair.yaml\nlevel: expert\nopen_to: [questions, pairing]\nexperience: Mends the motors and the wiring that the other workshops send on.\n"
+        },
+        {
+          "path": "expertise/proficiencies/lou-parts-stock.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Lou, Parts stock\nperson: ../../people/lou.yaml\ncompetency: ../competencies/parts-stock.yaml\nlevel: learning\nexperience: Counts the parts of one workshop in it each month.\n"
+        },
+        {
+          "path": "expertise/proficiencies/mika-e-bike-repair.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Mika, E-bike repair\nperson: ../../people/mika.yaml\ncompetency: ../competencies/e-bike-repair.yaml\nlevel: teaches\nopen_to: [training, questions]\nexperience: Trains the mechanics of each workshop when a new model comes in.\n"
+        },
+        {
+          "path": "expertise/proficiencies/mika-parts-stock.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Mika, Parts stock\nperson: ../../people/mika.yaml\ncompetency: ../competencies/parts-stock.yaml\nlevel: expert\nopen_to: [questions]\nexperience: Set up how the workshops count and order their parts, and answers the other leads' questions about it.\n"
+        },
+        {
+          "path": "expertise/proficiencies/mika-repair-bookings.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Mika, Repair bookings\nperson: ../../people/mika.yaml\ncompetency: ../competencies/repair-bookings.yaml\nlevel: works-alone\nopen_to: [questions]\nexperience: Plans a workshop's day in it each morning, and knows its odd cases from the desk.\n"
+        },
+        {
+          "path": "expertise/proficiencies/tam-event-streaming.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Tam, Event streaming\nperson: ../../people/tam.yaml\ncompetency: ../competencies/event-streaming.yaml\nlevel: works-alone\nexperience: Keeps the brokers running and upgraded.\n"
+        },
+        {
+          "path": "expertise/proficiencies/tam-postgresql.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Tam, PostgreSQL\nperson: ../../people/tam.yaml\ncompetency: ../competencies/postgresql.yaml\nlevel: teaches\nopen_to: [questions, pairing, training]\nexperience: Gives the database session to new developers twice a year, and set up how the databases are watched.\n"
+        },
+        {
+          "path": "expertise/proficiencies/tam-python.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\ntitle: Tam, Python\nperson: ../../people/tam.yaml\ncompetency: ../competencies/python.yaml\nlevel: learning\nexperience: Picking it up to read the platform's tools.\n"
+        },
+        {
+          "path": "inventory/applications/parts-stock.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Parts stock\nsummary: What each workshop holds of parts, and what it orders. Made up for the example.\nstatus: live\ntier: standard\nowner: ../../teams/bookings-team.yaml\n"
+        },
+        {
+          "path": "inventory/applications/repair-bookings.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Repair bookings\nsummary: Where riders book a repair in a workshop, and where the workshop plans its day. Made up for the example.\nstatus: live\ntier: critical\nowner: ../../teams/bookings-team.yaml\n"
+        },
+        {
+          "path": "people/ari.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Ari\nrole: Data engineer\nteam: ../teams/data-team.yaml\nemail: ari@example.com\n"
+        },
+        {
+          "path": "people/charlie.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Charlie\nrole: Developer\nteam: ../teams/bookings-team.yaml\nemail: charlie@example.com\n"
+        },
+        {
+          "path": "people/dani.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Dani\nrole: Developer\nteam: ../teams/bookings-team.yaml\nemail: dani@example.com\n"
+        },
+        {
+          "path": "people/eden.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Eden\nrole: Platform engineer\nteam: ../teams/platform-team.yaml\nemail: eden@example.com\n"
+        },
+        {
+          "path": "people/jules.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Jules\nrole: Data analyst\nteam: ../teams/data-team.yaml\nemail: jules@example.com\n"
+        },
+        {
+          "path": "people/lou.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Lou\nrole: Mechanic\nteam: ../teams/workshop-leads.yaml\nemail: lou@example.com\n"
+        },
+        {
+          "path": "people/mika.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Mika\nrole: Workshop lead\nteam: ../teams/workshop-leads.yaml\nemail: mika@example.com\n"
+        },
+        {
+          "path": "people/tam.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Tam\nrole: Platform engineer\nteam: ../teams/platform-team.yaml\nemail: tam@example.com\n"
+        },
+        {
+          "path": "teams/bookings-team.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Bookings team\nemail: bookings-team@example.com\nchannel: \"#bookings-team\"\n"
+        },
+        {
+          "path": "teams/data-team.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Data team\nemail: data-team@example.com\nchannel: \"#data-team\"\n"
+        },
+        {
+          "path": "teams/platform-team.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Platform team\nemail: platform-team@example.com\nchannel: \"#platform-team\"\n"
+        },
+        {
+          "path": "teams/workshop-leads.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Workshop leads\nemail: workshop-leads@example.com\nchannel: \"#workshop-leads\"\n"
+        },
+        {
+          "path": "technologies/event-streaming.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Event streaming\ntype: data\nring: trial\nowner: ../teams/platform-team.yaml\nwhy: Tried by the bookings, to tell a workshop of a new booking at once rather than each hour.\ndecide_by: 2027-06-30\n"
+        },
+        {
+          "path": "technologies/postgresql.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: PostgreSQL\ntype: data\nring: adopt\nowner: ../teams/data-team.yaml\nwhy: The one database new work uses, for the bookings and the stock alike.\n"
+        },
+        {
+          "path": "technologies/python.yaml",
+          "text": "# Made up for the expertise-example pack: no such organisation, team or person exists.\nname: Python\ntype: language\nring: adopt\nowner: ../teams/platform-team.yaml\nwhy: What the data team and the platform team write their jobs and their tools in.\n"
+        }
+      ],
+      "needs": [
+        "expertise"
       ]
     },
     {

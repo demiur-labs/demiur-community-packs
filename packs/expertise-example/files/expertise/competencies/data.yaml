@@ -1,0 +1,10 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: Data
+scope: >-
+  Keeping the cooperative's data, moving it between its applications, and reading it: its stores, its streams and its reports.
+owner: ../../teams/data-team.yaml
+levels: |-
+  Learning: reads a report and says where its figures come from, with help.
+  Works alone: changes a store, a stream or a report without breaking what reads it.
+  Expert: others come to them to choose where data lives and how it moves.
+  Teaches: shows new people how the cooperative's data fits together.

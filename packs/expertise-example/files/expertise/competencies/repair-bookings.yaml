@@ -1,0 +1,16 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: Repair bookings
+also_called:
+  - booking a repair
+  - workshop calendar
+scope: >-
+  The application riders book a repair with, and the workshops plan their day in: its code, its rules of booking and how to run
+  it.
+part_of: our-applications.yaml
+application: ../../inventory/applications/repair-bookings.yaml
+owner: ../../teams/bookings-team.yaml
+levels: |-
+  Learning: books a repair and finds it in a workshop's day, and reads the code with help.
+  Works alone: changes a rule of booking and ships it.
+  Expert: others come to them when a booking goes astray or a workshop's day reads wrong.
+  Teaches: trains the workshops' leads on each new release.

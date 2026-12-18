@@ -1,0 +1,56 @@
+# How this space keeps who knows what
+
+This space keeps who knows what in the organisation, said by each person, so that anyone can find who can help them without
+knowing who is who. Change this page to the organisation's rule, and keep it where everyone who writes here reads it first.
+
+## What it is for, and what it is not
+
+- **Finding who can help.** Someone with a need searches the space for a word of their own. A competency is found by its name,
+  the other words it is also called and what it covers, and its page lists who says they know it, at which level, and what each
+  is open to being asked.
+- **Planning a team's competencies.** A team reads, on the map Who knows what, what its people say they know, and plans who
+  learns what. A plan is the team's, never one person's.
+- **Never assessing a person.** A level is no grade, no review and no ranking, and is never used as one: not to appraise, pay,
+  promote, choose or let go anyone. Nobody rates anyone here.
+
+## Said by the person alone
+
+- Each proficiency is written by the person it names, and by nobody else: not their manager, not their team, not an agent.
+- Saying nothing is everyone's choice. Nobody is asked why they have no proficiency, or why it says one level and not another.
+- The four levels are learning, works alone, expert, where others come to them, and teaches. Each competency says what they mean
+  for it, so that two people who say expert mean one thing.
+- A proficiency unchanged for a year reads overdue. Its person reads it again and changes it, if only by a line in what they
+  have done, as "Still so on 2027-03-04.", or takes it out.
+
+## Who reads it
+
+Everyone who reads this space reads every proficiency in it: the person, the competency, the level, what they are open to and
+what they wrote. A person reads the space as the forge lets them read its repository, and the Studio has no right by field or by
+record. Keep this space to the organisation's own people, and give nobody outside it access.
+
+Write in a proficiency only what you would tell any colleague about your work, and nothing personal beyond it.
+
+## Open to, as consent
+
+What a proficiency is open to is what its person agrees to be asked for:
+
+| Open to   | They agree to                              |
+| --------- | ------------------------------------------ |
+| Questions | answer a question now and then             |
+| Pairing   | work beside someone on a task, for a while |
+| Review    | read someone's work and say what they see  |
+| Training  | give a training or a talk                  |
+
+A proficiency open to nothing is listed, and its person is not offered as someone to ask. Ask the team that answers for the
+competency first, in its channel, so that one person is not asked by everyone. Each person changes what they are open to when
+they wish, and declines any request without giving a reason.
+
+## Leaving
+
+- Anyone takes their proficiencies out when they wish, by a proposal that deletes them. It needs no reason.
+- Someone who leaves the organisation has their proficiencies taken out: by themselves before they go, or by whoever keeps the
+  space after.
+- Git keeps what a file held in the history of the repository: a proficiency taken out is gone from the space, and is still in
+  its history. How the organisation erases it from that history, and who asks for it: _to fill in_.
+
+Who in the organisation read this page and agreed to how the space is kept, before anyone wrote here, and when: _to fill in_.

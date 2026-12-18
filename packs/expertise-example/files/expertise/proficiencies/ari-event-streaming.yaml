@@ -1,0 +1,6 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Ari, Event streaming
+person: ../../people/ari.yaml
+competency: ../competencies/event-streaming.yaml
+level: learning
+experience: Would like to read the stock's changes from a stream rather than each night.

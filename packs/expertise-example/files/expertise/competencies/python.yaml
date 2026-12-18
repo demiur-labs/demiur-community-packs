@@ -1,0 +1,15 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: Python
+also_called:
+  - scripts
+  - data jobs
+scope: >-
+  Writing the jobs and the tools that the data team and the platform team run: the language, its libraries, and how the
+  cooperative tests and ships them.
+technology: ../../technologies/python.yaml
+owner: ../../teams/platform-team.yaml
+levels: |-
+  Learning: changes a script that exists, with help.
+  Works alone: writes a job with its tests, and ships it.
+  Expert: others come to them to review a job or to choose a library.
+  Teaches: gives the Python session to new people.

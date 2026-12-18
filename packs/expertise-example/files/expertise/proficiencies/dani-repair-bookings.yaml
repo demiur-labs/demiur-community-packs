@@ -1,0 +1,7 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Dani, Repair bookings
+person: ../../people/dani.yaml
+competency: ../competencies/repair-bookings.yaml
+level: expert
+open_to: [questions, pairing, review]
+experience: Rewrote the workshop's calendar, and reviews most changes to it.

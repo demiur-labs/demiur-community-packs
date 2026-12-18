@@ -1,0 +1,17 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: Event streaming
+also_called:
+  - message broker
+  - topics
+  - consumer lag
+scope: >-
+  Telling the workshops and the stock of what happens as it happens: the topics, who writes and who reads each, and what to do
+  when readers fall behind.
+part_of: data.yaml
+technology: ../../technologies/event-streaming.yaml
+owner: ../../teams/platform-team.yaml
+levels: |-
+  Learning: follows a message from the bookings to a workshop, with help.
+  Works alone: adds a topic and a reader, and watches how far behind the reader is.
+  Expert: others come to them when readers lag or messages go missing.
+  Teaches: runs the session on events for the teams that start to use them.

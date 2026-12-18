@@ -1,0 +1,10 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: Our applications
+scope: >-
+  The applications the cooperative builds for its workshops and its riders: how each works, how to run it and how to change it.
+owner: ../../teams/bookings-team.yaml
+levels: |-
+  Learning: knows what each application is for, and finds their way in one.
+  Works alone: changes one of them and ships the change without help.
+  Expert: others come to them to change how the applications work together.
+  Teaches: walks new developers through each application.

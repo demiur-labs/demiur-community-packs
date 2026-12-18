@@ -1,0 +1,7 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Jules, Python
+person: ../../people/jules.yaml
+competency: ../competencies/python.yaml
+level: expert
+open_to: [pairing, review]
+experience: Writes the jobs that build the monthly figures, and reviews the data team's.

@@ -1,0 +1,6 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Charlie, PostgreSQL
+person: ../../people/charlie.yaml
+competency: ../competencies/postgresql.yaml
+level: learning
+experience: Learning to read a query plan, to make the page of a workshop's day load faster.

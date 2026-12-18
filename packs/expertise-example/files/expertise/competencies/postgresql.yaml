@@ -1,0 +1,17 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: PostgreSQL
+also_called:
+  - Postgres
+  - database
+  - SQL queries
+scope: >-
+  The databases of the bookings and of the stock: their tables, their queries, their backups and their upgrades. Not the reports
+  built on them, which Data covers.
+part_of: data.yaml
+technology: ../../technologies/postgresql.yaml
+owner: ../../teams/data-team.yaml
+levels: |-
+  Learning: writes a simple query, with help.
+  Works alone: designs a table and its indexes, and reads a query plan.
+  Expert: others come to them for a slow query, a migration or a restore.
+  Teaches: gives the database session to new developers.

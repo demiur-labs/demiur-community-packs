@@ -1,0 +1,7 @@
+title: Who to ask, by competency
+translations: { fr: { title: 'À qui demander, par compétence' } }
+kind: proficiency
+view: { type: board, group: competency, card: [person, level] }
+filter: { level: [expert, teaches] }
+home: true
+rank: n

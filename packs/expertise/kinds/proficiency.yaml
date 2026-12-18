@@ -1,0 +1,116 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Proficiency
+description: >-
+  What one person says they know of one competency: their level, what they have done with it, and what they agree to be asked
+  for. Only that person writes it, and nobody rates anyone: it is for finding who can help and planning a team's competencies,
+  never for assessing a person. Unchanged for a year, it reads overdue, so that what nobody confirms fades. Keep one for each
+  person and competency, so that the competency's page lists everyone who says they know it.
+x-studio:
+  version: 1.0.0
+  plural: Proficiencies
+  icon: chart
+  folder: expertise/proficiencies
+  title: title
+  columns: [person, competency, level, open_to]
+  ready:
+    - filled: level
+    - fresh: P12M
+  views:
+    - { type: board, group: competency, card: [person, level] }
+    - type: table
+  translations:
+    fr:
+      title: Maîtrise
+      plural: Maîtrises
+      description: >-
+        Ce qu’une personne dit savoir d’une compétence : son niveau, ce qu’elle en a fait, et ce pour quoi elle accepte qu’on la
+        sollicite. Seule cette personne l’écrit, et personne ne note personne : elle sert à trouver qui peut aider et à prévoir
+        les compétences d’une équipe, jamais à évaluer une personne. Inchangée depuis un an, elle se lit en retard, pour que ce
+        que personne ne confirme s’efface. Gardez-en une par personne et par compétence, pour que la page de la compétence liste
+        toutes les personnes qui disent la connaître.
+type: object
+required: [title, person, competency]
+properties:
+  title:
+    type: string
+    title: Title
+    description: The person and the competency, as "Ari, PostgreSQL".
+    x-studio:
+      translations:
+        fr:
+          title: Titre
+          description: La personne et la compétence, comme « Ari, PostgreSQL ».
+  person:
+    type: string
+    title: Person
+    description: Who says it, and the only one who writes it.
+    x-kind: person
+    x-studio:
+      translations:
+        fr:
+          title: Personne
+          description: Qui le dit, et la seule personne qui l’écrit.
+  competency:
+    type: string
+    title: Competency
+    description: The competency they say they know.
+    x-kind: competency
+    x-studio:
+      translations:
+        fr:
+          title: Compétence
+          description: La compétence que la personne dit connaître.
+  level:
+    type: string
+    title: Level
+    description: >-
+      Said by the person alone. Learning: they are learning it. Works alone: they do it without help. Expert: others come to them.
+      Teaches: they teach it to others. The competency's page says what each means for it.
+    oneOf:
+      - { const: learning, title: Learning }
+      - { const: works-alone, title: Works alone }
+      - { const: expert, title: Expert }
+      - { const: teaches, title: Teaches }
+    x-studio:
+      translations:
+        fr:
+          title: Niveau
+          description: >-
+            Dit par la personne seule. Apprend : elle l’apprend. Autonome : elle le fait sans aide. Fait référence : les autres
+            viennent la voir. Transmet : elle l’enseigne aux autres. La page de la compétence dit ce que chacun veut dire pour
+            elle.
+          choices: { learning: Apprend, works-alone: Autonome, expert: Fait référence, teaches: Transmet }
+  open_to:
+    type: array
+    title: Open to
+    description: >-
+      What they agree to be asked for, and may change at any time. Empty, they are listed, and not offered as someone to ask.
+    items:
+      type: string
+      oneOf:
+        - { const: questions, title: Questions }
+        - { const: pairing, title: Pairing }
+        - { const: review, title: Review }
+        - { const: training, title: Training }
+    x-studio:
+      translations:
+        fr:
+          title: Disponible pour
+          description: >-
+            Ce pour quoi la personne accepte qu’on la sollicite, et qu’elle peut changer à tout moment. Vide, elle est listée, et
+            n’est pas proposée comme quelqu’un à solliciter.
+          choices: { questions: Questions, pairing: Binôme, review: Relecture, training: Formation }
+  experience:
+    type: string
+    title: What they have done with it
+    description: >-
+      What they have done with it, in a few lines, as they would tell a colleague, and what they would like to learn next, if they
+      wish. Nothing personal beyond work.
+    x-studio:
+      long: true
+      translations:
+        fr:
+          title: Ce qu’elle en a fait
+          description: >-
+            Ce que la personne en a fait, en quelques lignes, comme elle le dirait à un collègue, et ce qu’elle aimerait apprendre
+            ensuite, si elle le souhaite. Rien de personnel au-delà du travail.

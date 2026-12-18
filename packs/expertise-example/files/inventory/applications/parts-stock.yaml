@@ -1,0 +1,6 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: Parts stock
+summary: What each workshop holds of parts, and what it orders. Made up for the example.
+status: live
+tier: standard
+owner: ../../teams/bookings-team.yaml
