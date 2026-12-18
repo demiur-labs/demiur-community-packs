@@ -1,6 +1,6 @@
 title: Operations
 area: operations
-version: 1.0.0
+version: 1.1.0
 description: >-
   How a team keeps what the organisation runs going, kept as pages anyone may read: each incident with how badly it hurt and the
   team that leads it, the post-mortem that follows with the actions it gives, the runbooks that say how each operation is done,
@@ -17,3 +17,4 @@ translations:
       de continuité. Il commence par une procédure, un post-mortem, un exercice, un changement et un plan de continuité à remplir,
       et cinq pages sur la façon dont travaille l’équipe.
 kinds: [incident, postmortem, runbook, exercise, change, continuity-plan, action]
+flows: [incident-opened]

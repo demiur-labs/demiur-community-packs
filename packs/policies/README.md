@@ -73,6 +73,16 @@ needs a `title` among its properties and a status among the three. Until it has 
 what it lacks, and the board shows it apart from the three statuses. Its owner, who it applies to, its next review and two of
 its parts are what makes it ready: the page of the policy lists those it still lacks, and the health page does not.
 
+## Flows
+
+Off in every space until a person turns one on, from the space's automations in the Studio, by a proposal that writes it into
+the space's `.demiur/flows/`. Adding the pack turns none on.
+
+- **Tell the owner of a policy that its review is due** (`flows/policy-review-due.yaml`). Thirty days before a policy's next
+  review, and once for each date it is given, its owner is told, so that it is reviewed before the day comes.
+- **Tell who must follow a policy that comes into force** (`flows/policy-in-force.yaml`). A week before a policy comes into force,
+  and once for each date it is given, those it applies to are told the day they follow it from.
+
 ## Beside other packs
 
 - **Interfaces:** a waiver there sets aside a rule an interface is held to, for a time, as an exception here sets aside a

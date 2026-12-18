@@ -1,0 +1,10 @@
+# Off in every space until a person turns it on by a proposal.
+title: Tell the consumers’ channel when an interface moves on
+description: >-
+  Once an interface changes status, deprecated or retired above all, the channel of those who use it is told, with who answers
+  for it and a link to what was published. Nothing is proposed.
+when: { kind: interface, field: status, changes: true }
+then:
+  - notify:
+      channel: consumers
+      say: 'The interface {name} is now {status}. {owner} answers for it.'

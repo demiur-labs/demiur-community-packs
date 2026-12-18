@@ -1,0 +1,26 @@
+# Off in every space until a person turns it on by a proposal.
+title: Deploy each component once it is planned
+description: >-
+  Once a component becomes planned, its service and the values it starts with are proposed in the space of deployments, and the
+  platform's channel is told. If that proposal is closed without being published, the architects are told which space closed it
+  and when, and an action is proposed here to decide what becomes of the component.
+when: { kind: component, field: status, becomes: planned }
+then:
+  - propose:
+      in: deployments
+      title: Deploy {name}
+      files:
+        - path: apps/{name}/values.yaml
+          from: starters/component.values.yaml
+          set: { service.name: name, service.owner: owner }
+      if-closed:
+        - notify:
+            channel: architecture
+            say: '{owner} and the architects decide what becomes of {name}: an action is proposed for it'
+        - propose:
+            title: Decide what becomes of {name}
+            files:
+              - path: actions/decide-{name}.yaml
+                from: starters/decide-a-closed-deployment.yaml
+                set: { title: name, owner: owner }
+  - notify: { channel: platform, say: '{owner} asks for the deployment of {name}' }

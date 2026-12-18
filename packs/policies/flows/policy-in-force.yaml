@@ -1,0 +1,10 @@
+# Off in every space until a person turns it on by a proposal.
+title: Tell who must follow a policy that comes into force
+description: >-
+  A week before a policy comes into force, and once for each date it is given, those it applies to are told the day they follow it
+  from.
+when: { kind: policy, date: in_force_since, near: 7 }
+then:
+  - notify:
+      channel: governance
+      say: 'The policy {title} is in force from {in_force_since}: {applies_to} follow it from that day'

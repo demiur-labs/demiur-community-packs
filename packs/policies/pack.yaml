@@ -1,6 +1,6 @@
 title: Policies
 area: governance
-version: 1.0.0
+version: 1.1.0
 description: >-
   The rules people follow, kept as pages anyone may read and propose a change to: each policy with who answers for it, who must
   follow it, whether it is in force and when it is next reviewed, and the exceptions agreed to one, each until a date. It starts
@@ -13,3 +13,4 @@ translations:
       qui en répond, qui doit la suivre, si elle est en vigueur et quand elle est revue, et les exceptions convenues, chacune
       jusqu’à une date. Il commence par une politique à renommer et une page sur la façon de changer une politique.
 kinds: [policy, exception]
+flows: [policy-review-due, policy-in-force]

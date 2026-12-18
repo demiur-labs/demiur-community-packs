@@ -77,6 +77,16 @@ written. A design document is ready only once The problem, Options and What we w
 reviewers and its day to decide by, and, once accepted or declined, the day it was. A part that holds nothing but its tip is not
 written.
 
+## Flows
+
+Off in every space until a person turns one on, from the space's automations in the Studio, by a proposal that writes it into
+the space's `.demiur/flows/`. Adding the pack turns none on.
+
+- **Deploy each component once it is planned** (`flows/component-planned.yaml`). Once a component becomes planned, its service and
+  the values it starts with are proposed in the space of deployments, and the platform's channel is told.
+- **Tell the architects once a decision is accepted** (`flows/decision-accepted.yaml`). Once a decision becomes accepted, the
+  architects' channel is told which, and who answers for it, with a link to what was published.
+
 ## Beside other packs
 
 - **Inventory:** a component says how a system is made; an application of the inventory says what the organisation runs, who

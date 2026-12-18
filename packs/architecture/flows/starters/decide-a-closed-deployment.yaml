@@ -1,0 +1,8 @@
+# The action the flow component-planned proposes when the deployment it asked for is closed without being published: its title is
+# the component's name, and its owner the component's. Fictional.
+title: ''
+status: open
+owner: ''
+details: >-
+  The deployment this component asked for was closed without being published. Decide whether it is deployed otherwise, planned
+  for later, or retired, and say so on the component.

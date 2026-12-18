@@ -20,6 +20,8 @@ packs/<id>/scorecards/*.yaml what it asks of the records of one kind, rule by ru
 packs/<id>/files/**          what it starts a space with: records, and pages of Markdown
 packs/<id>/plugins/<name>/   one agent plugin at most: its plugin.json, its skills/<skill>/SKILL.md, and any file at its top
 packs/<id>/agents.yaml       what agents may change in a space, by kind and by folder: it names no account
+packs/<id>/flows/*.yaml      what publishing its records sets off, listed in pack.yaml, off until a person turns one on
+packs/<id>/flows/**          the files its flows start from
 packs/<id>-example/          a pack's made-up example, which needs it: its pack.yaml, its README.md and files/ alone
 previews/<id>/*.png          screenshots of a pack's views, drawn with its example: shown in its README, never in a space
 library.json                 written by the Studio's check: never edit it
@@ -93,8 +95,9 @@ Raise it once per pull request, from the version on `main`, by the largest of it
   minor.
 - A pack: taking out a kind it names, a view, a scorecard, its plugin or a file of its plugin is major. Adding one of these,
   adding or taking out a pack it needs or a file it starts a space with, or changing a view, a scorecard, its plugin or
-  `agents.yaml`, is minor. Changing its words, the order of its kinds, or a file it starts a space with, is patch. A kind of
-  `kinds/` it names has a version of its own, which the pack's does not follow.
+  `agents.yaml`, is minor. Taking out a flow is major; adding one, or changing one or a file it starts from, is minor. Changing
+  its words, the order of its kinds, or a file it starts a space with, is patch. A kind of `kinds/` it names has a version of its
+  own, which the pack's does not follow.
 - A kind of a pack's own folder raises its own version, and its pack's as far.
 - A comment, or how YAML is written, changes no data and needs no new version.
 - Whatever you cannot tell to be safe is major. You may raise a version further than its change asks, never less, never back.

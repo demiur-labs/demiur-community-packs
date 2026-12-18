@@ -327,7 +327,7 @@
         }
       },
       "area": "architecture",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "kinds": [
         "component",
         "environment",
@@ -415,6 +415,30 @@
           {
             "path": "skills/what-a-proposal-touches/SKILL.md",
             "text": "---\nname: what-a-proposal-touches\ndescription: Lists the components, APIs, quality scenarios and decisions a proposed change touches, from the files it changes and the records that link them. Use when someone asks what a change, a branch or a pull request affects.\n---\n\n# What a proposal touches\n\nA proposal changes files. The records of the space say what those files are part of: a component lists what it uses and the APIs\nit offers, a quality scenario the components it bears on, and a decision what it replaces. This skill reads them; it changes\nnothing.\n\n## Steps\n\n1. List the files the proposal changes, against the branch it would join. The command below names `main`: where the proposal\n   joins another branch, as a pull request into `develop` does, name that one instead.\n\n   ```bash\n   git diff --name-only main...HEAD\n   ```\n\n2. For each changed file, find the records that name it: a component whose `apis` links it, or whose own file it is.\n3. From each component found, follow what points to it: the components whose `uses` name it, and the quality scenarios whose\n   `components` do.\n4. Read the decisions the proposal adds or changes, and those they replace.\n\n## What to say\n\nFour short lists, each item a record's title and its file: the components touched, the APIs touched, the quality scenarios that\nbear on them, and the decisions. Then what you could not tell: a changed file no record names, or a link to a file that does not\nexist.\n\nSay what is linked and what is missing. Never say that a change is safe.\n"
+          }
+        ]
+      },
+      "flows": {
+        "named": [
+          "component-planned",
+          "decision-accepted"
+        ],
+        "files": [
+          {
+            "path": "component-planned.yaml",
+            "text": "# Off in every space until a person turns it on by a proposal.\ntitle: Deploy each component once it is planned\ndescription: >-\n  Once a component becomes planned, its service and the values it starts with are proposed in the space of deployments, and the\n  platform's channel is told. If that proposal is closed without being published, the architects are told which space closed it\n  and when, and an action is proposed here to decide what becomes of the component.\nwhen: { kind: component, field: status, becomes: planned }\nthen:\n  - propose:\n      in: deployments\n      title: Deploy {name}\n      files:\n        - path: apps/{name}/values.yaml\n          from: starters/component.values.yaml\n          set: { service.name: name, service.owner: owner }\n      if-closed:\n        - notify:\n            channel: architecture\n            say: '{owner} and the architects decide what becomes of {name}: an action is proposed for it'\n        - propose:\n            title: Decide what becomes of {name}\n            files:\n              - path: actions/decide-{name}.yaml\n                from: starters/decide-a-closed-deployment.yaml\n                set: { title: name, owner: owner }\n  - notify: { channel: platform, say: '{owner} asks for the deployment of {name}' }\n"
+          },
+          {
+            "path": "decision-accepted.yaml",
+            "text": "# Off in every space until a person turns it on by a proposal.\ntitle: Tell the architects once a decision is accepted\ndescription: >-\n  Once a decision becomes accepted, the architects' channel is told which, and who answers for it, with a link to what was\n  published. Nothing is proposed.\nwhen: { kind: decision, field: status, becomes: accepted }\nthen:\n  - notify:\n      channel: architecture\n      say: 'The decision “{title}” was accepted. {owner} answers for it.'\n"
+          },
+          {
+            "path": "starters/component.values.yaml",
+            "text": "# What the values of a component's service start as, when the flow component-planned proposes them in the space of deployments:\n# the service's name and owner come from the component, and nothing else crosses. Fictional.\nservice:\n  name: ''\n  owner: ''\nimage:\n  repository: registry.example.com/example-org/service\n  tag: '0.1.0'\n"
+          },
+          {
+            "path": "starters/decide-a-closed-deployment.yaml",
+            "text": "# The action the flow component-planned proposes when the deployment it asked for is closed without being published: its title is\n# the component's name, and its owner the component's. Fictional.\ntitle: ''\nstatus: open\nowner: ''\ndetails: >-\n  The deployment this component asked for was closed without being published. Decide whether it is deployed otherwise, planned\n  for later, or retired, and say so on the component.\n"
           }
         ]
       }
@@ -748,7 +772,7 @@
         }
       },
       "area": "architecture",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "kinds": [
         "interface",
         "consumer",
@@ -812,6 +836,17 @@
             "text": "---\nname: who-a-change-reaches\ndescription: Lists the interfaces a proposed change touches, the consumers that declared using them and the teams to tell, from the files it changes and the records that link them. Use when someone asks who uses an interface, who to tell before it changes, or who a change, a branch or a pull request reaches.\n---\n\n# Who a change reaches\n\nA proposal changes files. The catalogue says which of them describe an interface, and who declared using it: an interface links\nits descriptions, and a consumer links what it uses of them, down to an operation. Each is a record of a kind that a file of\n`.demiur/kinds/` describes: `interface.yaml`, `consumer.yaml`, `waiver.yaml`. Read those files first: their folders, their fields\nand their titles are what the space expects, and they win over this page. This skill reads; it changes nothing.\n\n## Steps\n\n1. List the files the proposal changes, against the branch it would join. The command below names `main`: where the proposal\n   joins another branch, as a pull request into `develop` does, name that one instead.\n\n   ```bash\n   git diff --name-only main...HEAD\n   ```\n\n   Where someone asks about one interface and no change, start from its record instead.\n\n2. For each changed file, find the interfaces that link it under `apis`, `events` or `data_models`. A link is a path from the\n   record's own folder, and may end with a place in the file, after `#`.\n3. For each interface found, read its `owner`, its `status`, and what it names under `replaced_by`.\n4. Find the consumers of each: those that name the interface, and those that link the changed file under `apis`, `events` or\n   `data_models`. Leave out those whose `status` is `stopped`. Read each one's `owner`: the team to tell.\n5. For each consumer, read the places it links in the changed file. Where the change touches lines of one of those places, say\n   so. Where you cannot tell from the change, say that instead.\n6. Read the waivers that name each interface, and keep those whose `status` is `in-force` and whose `expires_on` is today or\n   later. Ask for today's date where you do not have it.\n\n## What to say\n\nFor each interface the change touches: its name, its file, its owner and its status. Under it, each consumer with its owner, what\nit declared using, and whether the change touches that. Then the teams to tell, each once. Then the waivers still running.\n\nThen what you could not tell: a changed description no interface links, a consumer that names no owner, or a link that leads to\nno file. A consumer nobody declared is not in the catalogue: say that the list holds only what was declared.\n\nSay who declared using what. Never say that a change breaks nobody, or that it is safe to publish: the review of the proposal\nsays what the change means for those who use the interface, and a person decides.\n"
           }
         ]
+      },
+      "flows": {
+        "named": [
+          "interface-status-changes"
+        ],
+        "files": [
+          {
+            "path": "interface-status-changes.yaml",
+            "text": "# Off in every space until a person turns it on by a proposal.\ntitle: Tell the consumers’ channel when an interface moves on\ndescription: >-\n  Once an interface changes status, deprecated or retired above all, the channel of those who use it is told, with who answers\n  for it and a link to what was published. Nothing is proposed.\nwhen: { kind: interface, field: status, changes: true }\nthen:\n  - notify:\n      channel: consumers\n      say: 'The interface {name} is now {status}. {owner} answers for it.'\n"
+          }
+        ]
       }
     },
     {
@@ -825,7 +860,7 @@
         }
       },
       "area": "operations",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "kinds": [
         "application",
         "environment",
@@ -891,6 +926,60 @@
           {
             "path": "skills/what-stopping-it-reaches/SKILL.md",
             "text": "---\nname: what-stopping-it-reaches\ndescription: Lists what depends on one application, environment, server, cluster, domain, certificate or supplier of the inventory, the applications that need it, those that need them in turn, and the teams to tell, from the records the space holds. Use when someone asks what depends on something, what stops if it stops, what runs in an environment or on a server, who to tell before it is switched off or retired, or what a supplier's failure would reach.\n---\n\n# What stopping it reaches\n\nThe inventory says what depends on what: an application names the applications it depends on and the supplier it is bought\nfrom, and in each row of its `deployments`, an environment it is deployed to, with the servers and the clusters that host it\nthere; a cluster names its servers; and a domain and a certificate name the applications they lead to. Each is a record of a kind\nthat a file of `.demiur/kinds/` describes: `application.yaml`, `environment.yaml`, `server.yaml`, `cluster.yaml`, `domain.yaml`,\n`certificate.yaml`. Read those files first: their folders, their fields and their titles are what the space expects, and they win\nover this page. This skill reads; it changes nothing.\n\n## Steps\n\n1. Find the record the person names: an application, an environment, a server, a cluster, a domain, a certificate or a\n   supplier. Where several match, ask which. Where the person asks about one environment alone, as \"what stops in production\n   if this server stops\", keep only the rows of `deployments` that name it.\n2. Find the records that name it. A relation is a path from the record's own folder: read it from there.\n   - For an application: the applications that list it under `depends_on`, and the domains and the certificates that list it\n     under `applications`.\n   - For an environment: the applications with a row of `deployments` that names it under `environment`, and the servers and\n     the clusters that name it under `environment`.\n   - For a server: the applications with a row of `deployments` that lists it under `servers`, with the environment of that\n     row, and the clusters that list it under `control_plane` or `workers`.\n   - For a cluster: the applications with a row of `deployments` that lists it under `clusters`, with the environment of that\n     row.\n   - For a domain: the applications it lists under `applications`, and the certificates that name it under `domain`.\n   - For a certificate: the applications it lists under `applications`.\n   - For a supplier: the applications, the servers and the clusters that name it under `supplier`, and the domains that name it\n     under `registrar` or `zone_served_by`.\n3. From each cluster found, go on to the applications with a row of `deployments` that lists it under `clusters`, and keep the\n   environment of each row. For a cluster reached from a server, keep the server's role in it, control plane or worker node, and\n   how many other servers the cluster names in that role: a cluster may keep running without one of its servers, and a person\n   decides whether it does.\n4. From each application found, go on: the applications that list it under `depends_on`, and so on, until none is left. Count\n   each record once, and keep how it was reached: \"depends on it\", or \"depends on\" what was reached before.\n5. Leave out the applications, the servers, the clusters, the domains and the certificates whose `status` is `retired`, and go no\n   further from them. Say how many you left out.\n6. Read the other files of `.demiur/kinds/` for a field that relates to one of these kinds, as a contract that names a supplier,\n   and list the records that name what you found.\n\n## What to say\n\nFirst the record asked about: its name, its file and its owner. Then each record reached, nearest first, with its file, its\nstatus, its tier and its owner, the field that links it, and for a row of `deployments`, its environment. Then the teams to tell,\neach once, those that own a critical application first.\n\nThen what you could not tell: a relation that leads to no file, a record with no owner, an application that is live and depends on\none that is retiring or retired, runs on a server or a cluster that is, in a row of its `deployments`, is led to by a domain or\npresents a certificate that is, or is bought from a supplier that is leaving or former, and a cluster that is live with a server\nthat is retiring or retired. A dependency nobody recorded is not in the inventory: say that the list holds only what was recorded.\n\nSay what the records say depends on it. Never say that stopping it is safe, or that nothing else depends on it: a person decides.\n"
+          }
+        ]
+      },
+      "flows": {
+        "named": [
+          "application-added",
+          "environment-added",
+          "certificate-expiring",
+          "domain-expiring"
+        ],
+        "files": [
+          {
+            "path": "application-added.yaml",
+            "text": "# Off in every space until a person turns it on by a proposal.\ntitle: Place each new application in GitOps\ndescription: >-\n  Once an application is added to the inventory, its place in the GitOps space is proposed: its folder of values, its project, and\n  its entry in the application set. If that proposal is closed without being published, its owner is told which space closed it and\n  when, and an action is proposed.\nwhen: { kind: application, record: added }\nthen:\n  - propose:\n      in: gitops\n      title: Give {name} its place in GitOps\n      files:\n        - path: apps/{name}/values.yaml\n          from: starters/application.values.yaml\n          set: { application.name: name, application.owner: owner }\n        - path: projects/{name}.yaml\n          from: starters/application.project.yaml\n          set: { metadata.name: name, spec.description: summary }\n        - path: application-set/{name}.yaml\n          from: starters/application.entry.yaml\n          set: { name: name, project: name }\n      if-closed:\n        - notify:\n            channel: operations\n            say: '{owner} decides what follows for {name}: an action is proposed for it'\n        - propose:\n            title: Place {name} in GitOps\n            files:\n              - path: actions/place-{name}.yaml\n                from: starters/place-an-application.yaml\n                set: { title: name, owner: owner }\n"
+          },
+          {
+            "path": "certificate-expiring.yaml",
+            "text": "# Off in every space until a person turns it on by a proposal.\ntitle: Renew each certificate before it expires\ndescription: >-\n  Thirty days before a certificate expires, and once for each date it is given, its owner is told and an action to renew it is\n  proposed.\nwhen: { kind: certificate, date: expires_on, near: 30 }\nthen:\n  - notify:\n      channel: operations\n      say: 'The certificate {name} expires on {expires_on}: {owner} renews it'\n  - propose:\n      title: Renew the certificate {name}\n      files:\n        - path: actions/renew-{name}.yaml\n          from: starters/renew-a-certificate.yaml\n          set: { title: name, owner: owner, due_on: expires_on }\n"
+          },
+          {
+            "path": "domain-expiring.yaml",
+            "text": "# Off in every space until a person turns it on by a proposal.\ntitle: Renew each domain before it expires\ndescription: >-\n  Thirty days before a domain expires, and once for each date it is given, its owner is told and an action to renew it is proposed.\nwhen: { kind: domain, date: expires_on, near: 30 }\nthen:\n  - notify:\n      channel: operations\n      say: 'The domain {name} expires on {expires_on}: {owner} renews it'\n  - propose:\n      title: Renew the domain {name}\n      files:\n        - path: actions/renew-{name}.yaml\n          from: starters/renew-a-domain.yaml\n          set: { title: name, owner: owner, due_on: expires_on }\n"
+          },
+          {
+            "path": "environment-added.yaml",
+            "text": "# Off in every space until a person turns it on by a proposal.\ntitle: Place each new environment in GitOps\ndescription: >-\n  Once an environment is added to the inventory, its folder of values is proposed in the GitOps space. If that proposal is closed\n  without being published, its owner is told which space closed it and when, and an action is proposed.\nwhen: { kind: environment, record: added }\nthen:\n  - propose:\n      in: gitops\n      title: Give the environment {name} its place in GitOps\n      files:\n        - path: environments/{name}/values.yaml\n          from: starters/environment.values.yaml\n          set: { environment.name: name, environment.purpose: purpose }\n      if-closed:\n        - notify:\n            channel: operations\n            say: '{owner} decides what follows for the environment {name}: an action is proposed for it'\n        - propose:\n            title: Place the environment {name} in GitOps\n            files:\n              - path: actions/place-{name}.yaml\n                from: starters/place-an-application.yaml\n                set: { title: name, owner: owner }\n"
+          },
+          {
+            "path": "starters/application.entry.yaml",
+            "text": "# An application's entry in the application set, one file each, which a generator of files reads, when the flow application-added\n# proposes it. Fictional.\nname: ''\nproject: ''\n"
+          },
+          {
+            "path": "starters/application.project.yaml",
+            "text": "# The project an application is deployed under, when the flow application-added proposes it: its name and what it is for come\n# from the inventory. Fictional.\napiVersion: argoproj.io/v1alpha1\nkind: AppProject\nmetadata:\n  name: ''\nspec:\n  description: ''\n  sourceRepos: ['https://git.example.com/example-org/*']\n"
+          },
+          {
+            "path": "starters/application.values.yaml",
+            "text": "# What the values of an application start as in the GitOps space, when the flow application-added proposes them: its name and\n# owner come from the inventory, and nothing else crosses. Fictional.\napplication:\n  name: ''\n  owner: ''\nreplicas: 1\n"
+          },
+          {
+            "path": "starters/environment.values.yaml",
+            "text": "# What the values of an environment start as in the GitOps space, when the flow environment-added proposes them. Fictional.\nenvironment:\n  name: ''\n  purpose: ''\n"
+          },
+          {
+            "path": "starters/place-an-application.yaml",
+            "text": "# The action the flows of the inventory propose when the place they asked for in GitOps is closed without being published: its\n# title is the application's or the environment's name, and its owner theirs. Fictional.\ntitle: ''\nstatus: open\nowner: ''\ndetails: >-\n  Its place in the GitOps space was closed without being published. Decide where it is deployed, or say why it is not.\n"
+          },
+          {
+            "path": "starters/renew-a-certificate.yaml",
+            "text": "# The action the inventory's flow proposes thirty days before a certificate expires: its title is the certificate's name, its owner\n# the certificate's, and it is due the day the certificate expires. Fictional.\ntitle: ''\nstatus: open\nowner: ''\ndue_on: ''\ndetails: >-\n  The certificate expires soon. Renew it, or say why it is no longer needed and retire it.\n"
+          },
+          {
+            "path": "starters/renew-a-domain.yaml",
+            "text": "# The action the inventory's flow proposes thirty days before a domain expires: its title is the domain's name, its owner the\n# domain's, and it is due the day the domain expires. Fictional.\ntitle: ''\nstatus: open\nowner: ''\ndue_on: ''\ndetails: >-\n  The domain expires soon. Renew it with its registrar, or say why it is let go.\n"
           }
         ]
       }
@@ -1137,7 +1226,7 @@
         }
       },
       "area": "operations",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "kinds": [
         "incident",
         "postmortem",
@@ -1291,6 +1380,17 @@
             "text": "---\nname: write-a-post-mortem\ndescription: Drafts the post-mortem of one incident as a page in the space's post-mortems folder, with the status draft and its eight parts, from the incident's page and what people say of it, and proposes its actions as records. Use when someone asks to write, draft or start a post-mortem, an incident review or a retrospective of an incident.\n---\n\n# Write a post-mortem\n\nA post-mortem is one page in `postmortems/`, a record of the kind Post-mortem, which `.demiur/kinds/postmortem.yaml` describes.\nIt names an incident, a page of the kind Incident, and actions, records of the kind Action. Read those three kind files first,\nand the page `operations/how-a-post-mortem-is-held.md`: their folders, their fields, their titles and the rules that page keeps\nare what the space expects, and they win over this one.\n\n## What to read and ask for\n\n- The incident: its page, with its properties and what was written on it during the response. Where the person names an\n  incident the space does not hold, say so and stop: a person records it first.\n- The team that writes the post-mortem, as a record of the space's teams.\n- What the person adds: what it did and to whom, how it was found, what made it possible, what helped and what got in the way.\n- The things to do, each with the team that does it and the day it is due, where the person gives them.\n\nTake the timeline from the incident's page, and say for each line that it comes from there. Ask for what is missing. Do not\ninvent a time, an effect, a cause, a team or a day.\n\n## What to write\n\nOne new page, named after the incident in lowercase words joined by hyphens, as `postmortems/orders-not-sent-on-monday.md`:\n\n```markdown\n---\nkind: postmortem\ntitle: Orders not sent on Monday\nstatus: draft\nincidents:\n  - ../incidents/orders-not-sent-on-monday.md\nowner: ../teams/shop.yaml\nactions:\n  - ../actions/alert-when-the-queue-stops.yaml\n---\n\n# Orders not sent on Monday\n\n## Summary\n\nFor two hours, orders were taken but not sent to the warehouse. Nothing was lost. The team adds an alert on the queue.\n\n## Impact\n\nAbout forty orders left a day late.\n\n## Timeline\n\n- 09:10 The queue stops taking messages (from the incident's page).\n- 11:05 The warehouse asks why no order came in (from the incident's page).\n\n## How we found out\n\nThe warehouse asked, two hours after it started.\n\n## What made it possible\n\nNothing watched the queue, and it stops without an error when its disk is full.\n\n## What helped, what got in the way\n\n## Actions\n\n- Alert when the queue stops.\n\n## What we still do not know\n```\n\nThe example is made up: no such organisation, system or incident exists.\n\n- Keep the kind's parts, in their order, with their titles as headings: these eight, unless the space changed them. They are the\n  headings of level 2 of the template its `x-studio.template` names, or its `x-studio.parts` where it names none. Write no tip of\n  the template, nor any part's hint, into the page. Where a part was not given, leave its heading with nothing under it.\n- `status` is always `draft`: those who took part say when it is in review and when it is published.\n- `incidents`, `owner` and `actions` are the paths of their records, from the post-mortem's own folder. Read the space's kinds for\n  where their records are.\n- `held_on` and `due_on` are left out unless the person gives them. Say that the post-mortem is not ready without `held_on`,\n  and that without `due_on` it is under \"Not dated\" in Post-mortems to publish, where nothing says it is late.\n- Write each part in the person's words or your own, short, as facts. Keep what is known apart from what is guessed, and say\n  which is which.\n\nFor each thing to do, one new record in the folder of the kind Action, named after it, as\n`actions/alert-when-the-queue-stops.yaml`:\n\n```yaml\nkind: action\ntitle: Alert when the queue stops\nstatus: open\nowner: ../teams/shop.yaml\ndetails: >-\n  An alert reaches the shop's team when the queue has taken no message for ten minutes. Done once it has been seen to fire.\n```\n\n- `status` is always `open`. `owner` is the team the person gave; where they gave none, leave it out and say so.\n- `due_on` is left out unless the person gives a day.\n\n## What not to do\n\n- Do not name a person, nor say that someone made a mistake. Say what happened by role, and look for what made it possible in how\n  things work.\n- Do not change the incident, a runbook or an action that is already there in the same change: say which ones the post-mortem\n  bears on, and let a person change them.\n- Do not set the post-mortem in review or published, nor close the incident: a person decides each.\n- Do not write that a cause is the only one, that the actions are enough, or that the incident cannot happen again. Say what was\n  read and where, what was written, and what is missing.\n"
           }
         ]
+      },
+      "flows": {
+        "named": [
+          "incident-opened"
+        ],
+        "files": [
+          {
+            "path": "incident-opened.yaml",
+            "text": "# Off in every space until a person turns it on by a proposal.\ntitle: Tell the on-call channel once an incident is opened\ndescription: >-\n  Once an incident is recorded, the on-call channel is told what it is, how bad, and which team leads the response, with a link\n  to what was published. Nothing is proposed.\nwhen: { kind: incident, record: added }\nthen:\n  - notify:\n      channel: on-call\n      say: 'Incident opened: {title}, {severity}. {owner} leads the response.'\n"
+          }
+        ]
       }
     },
     {
@@ -1304,7 +1404,7 @@
         }
       },
       "area": "governance",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "kinds": [
         "policy",
         "exception"
@@ -1365,6 +1465,22 @@
           {
             "path": "skills/what-is-due-for-review/SKILL.md",
             "text": "---\nname: what-is-due-for-review\ndescription: Lists the policies of a space whose review is late or near, those in force that miss an owner or a date of review, and the exceptions in force whose date has passed, from the files the space holds. Use when someone asks what is due, what is late, or to read the policies before a review.\n---\n\n# What is due for review\n\nEach policy is one page in `policies/`, a record of the kind Policy, and each exception a record of the kind Exception. The files\n`policy.yaml` and `exception.yaml` of `.demiur/kinds/` describe them. Read those files first: their folders, their fields, their\ntitles and what each says under `x-studio.ready` are what the space expects, and they win over this page. This skill reads those\nfiles; it changes nothing.\n\n## Steps\n\n1. Read the policies: the pages directly in the kind's folder, and any other page that says `kind: policy`. The fields of a page\n   are the properties at its top. Read the exceptions the same way.\n2. Leave out the policies whose `status` is `retired`, and the exceptions whose `status` is `ended`, unless someone asks about\n   them.\n3. Hold what is left to the five questions below. Ask for today's date where you do not have it.\n   - **Review that is late.** A policy's `next_review` is before today.\n   - **Review that is near.** A policy's `next_review` is within the next thirty days, or within what the person asked.\n   - **In force, and not ready.** A policy whose `status` is `in-force` misses what its kind expects of a ready one: a field with\n     no value, or a part of its page, which `written` names, that holds nothing but its template's tip or its hint.\n   - **Exception past its date.** An exception in force whose `expires_on` is before today, with the policy it names.\n   - **Exception to a policy that is gone.** An exception in force that names a policy whose `status` is `retired`, or a path\n     that leads to no page.\n\n## What to say\n\nOne short list per question, each item a record's title, its file, and the date or what it misses, in the title its kind gives the\nfield: \"Next review\", not `next_review`. Give each policy's owner beside it, as the team to ask. Then what you could not tell: a\npage that does not read as its kind, or a date that does not read as one.\n\nSay what is listed, what is late and what is missing. Never say that a policy is followed, or that the organisation meets a law\nor a standard.\n"
+          }
+        ]
+      },
+      "flows": {
+        "named": [
+          "policy-review-due",
+          "policy-in-force"
+        ],
+        "files": [
+          {
+            "path": "policy-in-force.yaml",
+            "text": "# Off in every space until a person turns it on by a proposal.\ntitle: Tell who must follow a policy that comes into force\ndescription: >-\n  A week before a policy comes into force, and once for each date it is given, those it applies to are told the day they follow it\n  from.\nwhen: { kind: policy, date: in_force_since, near: 7 }\nthen:\n  - notify:\n      channel: governance\n      say: 'The policy {title} is in force from {in_force_since}: {applies_to} follow it from that day'\n"
+          },
+          {
+            "path": "policy-review-due.yaml",
+            "text": "# Off in every space until a person turns it on by a proposal.\ntitle: Tell the owner of a policy that its review is due\ndescription: >-\n  Thirty days before a policy's next review, and once for each date it is given, its owner is told, so that it is reviewed before\n  the day comes.\nwhen: { kind: policy, date: next_review, near: 30 }\nthen:\n  - notify:\n      channel: governance\n      say: 'The policy {title} is due for review on {next_review}: {owner} reviews it'\n"
           }
         ]
       }
@@ -1467,7 +1583,7 @@
         }
       },
       "area": "product",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "kinds": [
         "vision",
         "persona",
@@ -1580,6 +1696,26 @@
           {
             "path": "skills/write-up-a-retrospective/SKILL.md",
             "text": "---\nname: write-up-a-retrospective\ndescription: Writes up a retrospective as a page in the space's retrospectives folder, with its five parts, from the notes a person gives of what the team said, and proposes each thing the team tries next as an action. Use when someone asks to write up, record or prepare a retrospective, a retro or a look back on a release.\n---\n\n# Write up a retrospective\n\nA retrospective is one page in `product/retrospectives/`, a record of the kind Retrospective, which\n`.demiur/kinds/retrospective.yaml` describes. Each thing the team tries next is a record of the kind Action. Read those two kind\nfiles first, and the page `product/how-we-work/how-a-retrospective-is-held.md`: their folders, their fields, their titles and the\nrules that page keeps are what the space expects, and they win over this one.\n\n## What to read and ask for\n\n- The team, as a record of the space's teams, and the iteration or the release it looks back on, where there is one.\n- The retrospective before it, where the space holds one: read its actions, and what became of each.\n- The notes of what the team said, from the person. Where the team has not met yet, write the page to prepare it, with only what\n  became of the last actions.\n- The things the team tries next, each with the team that does it and a day, where the person gives them.\n\nAsk for what is missing. Do not invent what the team said, an action, a team or a day.\n\n## What to write\n\nOne new page, named after what it looks back on in lowercase words joined by hyphens, as\n`product/retrospectives/after-the-spring-release.md`:\n\n```markdown\n---\nkind: retrospective\ntitle: After the spring release\nstatus: held\nowner: ../../teams/shop.yaml\nheld_on: 2027-04-02\nrelease: ../releases/spring.yaml\nactions:\n  - ../../actions/review-a-story-before-it-is-built.yaml\n---\n\n# After the spring release\n\n## What became of what we tried\n\n- Pairing on the hardest story: done, and kept.\n\n## What we set out to do\n\nLet people reorder from their history.\n\n## What went well\n\n- The release went out on the day planned.\n\n## What got in the way\n\n- Two stories were built before anyone had read them, and built again.\n\n## What we try next\n\n- Review a story before it is built.\n```\n\nThe example is made up: no such organisation, product or team exists.\n\n- Keep the kind's parts, in their order, with their titles as headings: these five, unless the space changed them. They are the\n  headings of level 2 of the template its `x-studio.template` names, or its `x-studio.parts` where it names none. Write no tip of\n  the template, nor any part's hint, into the page. Where a part was not given, leave its heading with nothing under it.\n- `status` is `held` only where the person says the team met, with the day; else it is `planned`.\n- `owner`, the team that looks back, `iteration`, `release`, `previous` and `actions` are the paths of their records, from the\n  page's own folder. Read the space's kinds for where they are. Where one has no record, leave it out and say so.\n- Group what the team said under the parts. Write it as the team's, never as what one person said.\n\nFor each thing the team tries next, one new record in the folder of the kind Action, named after it, with the status `open`, the\nteam the person gave as `owner`, and `due_on` only where they gave a day.\n\n## What not to do\n\n- Do not write a person's name, nor who said what, nor anything about one person.\n- Do not change the retrospective before, its actions, an iteration, a release or a feature in the same change: say which ones\n  bear on it, and let a person change them.\n- Do not add more things to try than the team agreed on.\n- Do not write that the team works well or badly. Say what was given, what was written, and what is missing.\n"
+          }
+        ]
+      },
+      "flows": {
+        "named": [
+          "feature-planned",
+          "proposal-waiting"
+        ],
+        "files": [
+          {
+            "path": "feature-planned.yaml",
+            "text": "# Off in every space until a person turns it on by a proposal.\ntitle: Build each feature once it is planned\ndescription: >-\n  Once a feature becomes planned, a change to build it is proposed in the product's repository, naming the feature, and the team\n  is told. If that proposal is closed without being published, who planned it is told, so that they may propose it back as an idea.\nwhen: { kind: feature, field: status, becomes: planned }\nthen:\n  - propose:\n      in: build\n      title: Build {title}\n      files:\n        - path: docs/features/{title}.md\n          from: starters/feature-to-build.md\n          set: { feature: title, priority: priority }\n      if-closed:\n        - notify:\n            channel: product\n            say: 'The build of {title} was closed without being published: {owner} may propose it back as an idea'\n  - notify: { channel: team, say: '{title} is planned, and its build is proposed' }\n"
+          },
+          {
+            "path": "proposal-waiting.yaml",
+            "text": "# Off in every space until a person turns it on by a proposal.\ntitle: Tell the team of a proposal that waits for a review\ndescription: >-\n  Once a proposal has asked for a review and waited three days without one, the team is told, once for each version of it, so that\n  someone reads it.\nwhen: { review: asked, waited: 3 }\nthen:\n  - notify:\n      channel: product\n      say: 'A proposal has waited three days for a review: someone of the team reads it'\n"
+          },
+          {
+            "path": "starters/feature-to-build.md",
+            "text": "---\nfeature: ''\npriority: ''\n---\n\n# What is to be built\n\n<!-- The flow feature-planned proposes this page in the product's repository once a feature is planned: the feature's title and\npriority come from the product's space, and nothing else crosses. Fictional. -->\n\nSay here how the feature is built, then link the change that builds it.\n"
           }
         ]
       }

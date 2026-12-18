@@ -1,0 +1,6 @@
+# What the values of an application start as in the GitOps space, when the flow application-added proposes them: its name and
+# owner come from the inventory, and nothing else crosses. Fictional.
+application:
+  name: ''
+  owner: ''
+replicas: 1

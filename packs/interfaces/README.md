@@ -63,6 +63,15 @@ A record links the description it speaks of, or a place in it such as an operati
 that lead to it: the interface, and each consumer that declared using it. So before a change to an API is proposed, its page
 says who declared using it. The page of a proposal does not list them: the skill Who a change reaches does, for a coding agent.
 
+## Flows
+
+Off in every space until a person turns one on, from the space's automations in the Studio, by a proposal that writes it into
+the space's `.demiur/flows/`. Adding the pack turns none on.
+
+- **Tell the consumers’ channel when an interface moves on** (`flows/interface-status-changes.yaml`). Once an interface changes
+  status, deprecated or retired above all, the channel of those who use it is told, with who answers for it and a link to what was
+  published.
+
 ## Beside other packs
 
 - **Architecture:** a component says what a part of the system uses and the APIs it offers. An interface says who answers for

@@ -52,6 +52,8 @@ packs/<id>/
   scorecards/*.yaml  # what a team asks of the records of its kinds, each copied to the space's .demiur/scorecards/
   files/**           # what it starts a space with, at the same paths in the space: records, and pages of Markdown
   plugins/<name>/    # one agent plugin at most: its plugin.json, files at its top, and its skills
+  flows/*.yaml       # what publishing one of its records sets off, off in every space until a person turns one on
+  flows/**           # the files its flows start from, in folders of flows/
   agents.yaml        # what agents may change in a space, written as .demiur/agents.yaml where the space has none
 packs/<id>-example/  # a pack's made-up example: its pack.yaml, its README.md and its files/, records of the pack's kinds
 previews/<id>/       # screenshots of a pack's views, drawn with its example: shown in its README, never in a space
@@ -72,6 +74,14 @@ it needs. Its plugin may hold an `mcp.json` and a client's folder, named for the
 `https://studio.example.com`, and each Studio serves it with its own address in its place, from the copy of this library it pins. The
 Studio checks it as any plugin, and the check says it is served to AI clients and offered to no space. `demiur-studio` is the one the
 Studio serves.
+
+A pack may carry flows, in `flows/<id>.yaml`, which its `pack.yaml` lists under `flows:`, eight at most: what publishing one of
+its records sets off, such as a proposal in another space or a message to a team's channel. A flow is data in a closed vocabulary
+that the Studio reads and the forge's own automation runs with the organisation's account; it is never a script. Adding the pack
+turns none on: a person turns one on by a proposal, which writes it into the space's `.demiur/flows/` and names this library's
+commit. The files a flow starts from sit in folders of `flows/`, sixteen at most, at the path a space reads them at:
+`flows/starters/x.yaml` is `starters/x.yaml`. No path of a flow leads under `.github`, `.forgejo` or `.gitea`. The Studio checks
+them against the pack's kinds, and does not offer a pack whose flows have an error.
 
 A pack may say what agents may change in a space, in `agents.yaml`: kind by kind and folder by folder, `add`, `change` or `never`,
 and `elsewhere` for the rest. It names only kinds the pack adds, leans on, or that the packs it needs add, and never an account,
@@ -245,11 +255,11 @@ is what a kind serves, so a kind's change is judged by what it does to records:
 
 A pack is held to what its own folder holds, and not to the kinds of `kinds/` it names, which have versions of their own:
 
-- **Major**: a kind it names, a view, a scorecard, its plugin or a file of its plugin taken out, or a kind of its own taken out
-  or changed in a major way.
+- **Major**: a kind it names, a view, a scorecard, its plugin or a file of its plugin, a flow or a file its flows start from
+  taken out, or a kind of its own taken out or changed in a major way.
 - **Minor**: a kind added to it; a pack it needs added or taken out; a view or a scorecard added or changed; a file it starts a
-  space with added or taken out; its plugin added or changed; what it says agents may change, changed; a kind of its own added
-  or changed in a minor way.
+  space with added or taken out; its plugin added or changed; a flow or a file its flows start from added or changed; what it
+  says agents may change, changed; a kind of its own added or changed in a minor way.
 - **Patch**: its words, the order of its kinds, a file it starts a space with changed, as that file is the space's own once
   added, or a kind of its own whose words change.
 
@@ -265,9 +275,10 @@ no new version. A version below `1.0.0` is held to the same rules: a space would
   was read and its licence.
 - **Anything a forge or a machine runs.** A pack holds text files only, at paths the Studio writes: no workflow of a forge, no
   file marked to be run, no link, nothing under a hidden folder, no `mcp.json`. What a pack calls a workflow is a procedure
-  written as a page, a status drawn as a board, and skills, never a file a forge runs. A pack for AI clients, which comes to no
-  space, is the one exception: its plugin may hold an `mcp.json` and a client's folder with its hooks, which a person reads on
-  their Studio's page before they install it.
+  written as a page, a status drawn as a board, and skills, never a file a forge runs. A flow is data, not a workflow: the Studio
+  reads it, and it is off until a person turns it on. A pack for AI clients, which comes to no space, is the one exception: its
+  plugin may hold an `mcp.json` and a client's folder with its hooks, which a person reads on their Studio's page before they
+  install it.
 - **Anything real about a person or a system.** Example records are fictional, and say so. No personal data, no secret, even one
   made up to look real, and hosts in `example.com`.
 - **A promise.** No word of a pack says "conformant", "certified" or "compliant". A pack says what is filled, what is linked and
