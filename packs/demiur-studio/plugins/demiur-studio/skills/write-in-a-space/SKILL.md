@@ -49,3 +49,10 @@ Name yourself in a trailer of each commit you write, at the end of its message: 
 Where the Studio's MCP server `demiur-studio` is connected, `read_kinds_skill` gives each kind of a space's version as a skill,
 with its fields, their words and rules, and `check_file` says what the Studio finds of a file. Both read the published version
 unless you name a branch.
+
+## Through the Studio's command line
+
+Where the server is not connected, and the Studio's command line is on this machine, in a checkout of its repository run with
+Node, `node <that checkout>/actions/check/dist/check.mjs skill <a folder of the space>` prints the same skill, worked out from the
+space's files as they are on disk, with no network, and `--file references/<kind>.md` one kind's file. The same command without
+`skill` checks a folder. Keep the skill outside the space, and run it again once the space changes.

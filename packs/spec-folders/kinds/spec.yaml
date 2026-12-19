@@ -3,9 +3,10 @@ title: Spec
 description: >-
   One change to a product, written before it is built and kept as a folder of its own directly in specs: the folder's spec.md is
   the record, and the plan.md, tasks.md and any other file written beside it go with it. Use it where a coding agent's tool keeps
-  each spec at specs/<number>-<name>/. A spec is ready once its folder holds its plan and its tasks.
+  each spec at specs/<number>-<name>/. A spec is ready once its folder holds its plan and its tasks. Its page says how many of its
+  tasks are done, and what each interface in its contracts folder changes in the space's interface of the same name.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Specs
   icon: document
   folder: specs
@@ -15,6 +16,7 @@ x-studio:
   ready:
     - holds: plan.md
     - holds: tasks.md
+  asks: { tasks: tasks.md, contracts: contracts }
   views:
     - { type: board, group: status, since: true, card: [owner] }
   translations:
@@ -25,7 +27,8 @@ x-studio:
         Un changement d’un produit, écrit avant d’être construit et gardé dans un dossier à lui directement dans specs : le
         spec.md du dossier est la fiche, et le plan.md, le tasks.md et tout autre fichier écrit à côté l’accompagnent. À utiliser
         si l’outil d’un agent de code garde chaque spec dans specs/<numéro>-<nom>/. Une spec est prête une fois que son dossier
-        contient son plan et ses tâches.
+        contient son plan et ses tâches. Sa page dit combien de ses tâches sont faites, et ce que chaque interface de son dossier
+        contracts change dans l’interface de l’espace du même nom.
 type: object
 properties:
   status:
