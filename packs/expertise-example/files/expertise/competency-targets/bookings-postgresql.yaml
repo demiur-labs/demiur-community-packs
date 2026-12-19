@@ -1,0 +1,12 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Bookings, PostgreSQL
+owner: ../../teams/bookings-team.yaml
+competency: ../competencies/postgresql.yaml
+level: works-alone
+people: 2
+starts_on: 2026-10-01
+reach_by: 2027-03-31
+why: >-
+  The bookings move to the bookings team's own database in the spring. Today the team asks the data team for every new table and
+  every slow query.
+status: under-way

@@ -1,0 +1,14 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Answer the data team's questions on consumer lag
+asked_by: ../../teams/data-team.yaml
+competency: ../competencies/event-streaming.yaml
+serves: ../competency-targets/data-event-streaming.yaml
+expert: ../../people/eden.yaml
+help: questions
+effort: Half an hour a week, while the data team moves its reports to events.
+starts_on: 2026-09-01
+ends_on: 2026-11-30
+status: done
+outcome: >-
+  The data team watches consumer lag on its own dashboard now, and moved three of its five reports to events. The two left wait
+  for the stock's events, early next year.

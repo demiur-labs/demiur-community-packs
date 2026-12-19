@@ -1,0 +1,6 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: Python
+type: language
+ring: adopt
+owner: ../teams/platform-team.yaml
+why: What the data team and the platform team write their jobs and their tools in.

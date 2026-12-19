@@ -1,0 +1,14 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: E-bike repair
+also_called:
+  - electric bikes
+  - battery
+  - motor
+scope: >-
+  Finding and mending what fails on an electric bike: its battery, its motor and their wiring. Not the bicycle around them.
+owner: ../../teams/workshop-leads.yaml
+levels: |-
+  Learning: reads the bike's fault codes and changes a battery, with help.
+  Works alone: finds and mends a fault of the motor or of its wiring.
+  Expert: the other workshops send them the faults nobody else finds.
+  Teaches: trains the mechanics of each workshop on new models.

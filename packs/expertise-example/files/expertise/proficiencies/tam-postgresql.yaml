@@ -1,0 +1,7 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Tam, PostgreSQL
+person: ../../people/tam.yaml
+competency: ../competencies/postgresql.yaml
+level: teaches
+open_to: [questions, pairing, training]
+experience: Gives the database session to new developers twice a year, and set up how the databases are watched.

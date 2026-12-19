@@ -1,0 +1,5 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: Charlie
+role: Developer
+team: ../teams/bookings-team.yaml
+email: charlie@example.com

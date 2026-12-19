@@ -1,0 +1,5 @@
+title: Competencies not ready
+translations: { fr: { title: Compétences pas prêtes } }
+kind: competency
+view: { type: table }
+notReady: true

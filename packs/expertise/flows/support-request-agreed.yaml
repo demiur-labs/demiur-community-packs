@@ -1,0 +1,10 @@
+# Off in every space until a person turns it on by a proposal.
+title: Tell the channel when a support request is agreed
+description: >-
+  Once a support request is published, which is its expert's agreement, the channel is told who helps which team with which
+  competency, and until when. Nothing is proposed.
+when: { kind: support-request, record: added }
+then:
+  - notify:
+      channel: expertise
+      say: '{expert} agreed to help {asked_by} with {competency} until {ends_on}: “{title}”'

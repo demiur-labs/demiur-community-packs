@@ -1,0 +1,7 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Eden, Event streaming
+person: ../../people/eden.yaml
+competency: ../competencies/event-streaming.yaml
+level: expert
+open_to: [questions, pairing]
+experience: Set up the topics that tell the workshops of a new booking, and found why their readers fell behind last spring.

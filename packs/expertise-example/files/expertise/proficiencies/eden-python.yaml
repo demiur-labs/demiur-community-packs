@@ -1,0 +1,7 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Eden, Python
+person: ../../people/eden.yaml
+competency: ../competencies/python.yaml
+level: works-alone
+open_to: [questions]
+experience: Writes the platform's small tools.

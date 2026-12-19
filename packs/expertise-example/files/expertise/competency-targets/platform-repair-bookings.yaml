@@ -1,0 +1,12 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Platform, Repair bookings
+owner: ../../teams/platform-team.yaml
+competency: ../competencies/repair-bookings.yaml
+level: learning
+people: 2
+starts_on: 2027-03-01
+reach_by: 2027-06-30
+why: >-
+  The platform team answers the night calls when the bookings stop, and does not know how a booking moves through a workshop's
+  day. It starts once the bookings have moved to the bookings team's own servers.
+status: planned

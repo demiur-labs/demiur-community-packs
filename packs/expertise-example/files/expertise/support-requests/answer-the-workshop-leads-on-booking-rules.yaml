@@ -1,0 +1,10 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Answer the workshop leads' questions on the new booking rules
+asked_by: ../../teams/workshop-leads.yaml
+competency: ../competencies/repair-bookings.yaml
+expert: ../../people/dani.yaml
+help: questions
+effort: Half an hour a week, in the workshop leads' channel.
+starts_on: 2026-11-02
+ends_on: 2026-12-11
+status: agreed

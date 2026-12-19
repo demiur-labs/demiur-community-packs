@@ -1,0 +1,7 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: Event streaming
+type: data
+ring: trial
+owner: ../teams/platform-team.yaml
+why: Tried by the bookings, to tell a workshop of a new booking at once rather than each hour.
+decide_by: 2027-06-30

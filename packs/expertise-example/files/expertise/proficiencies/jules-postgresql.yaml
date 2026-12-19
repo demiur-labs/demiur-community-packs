@@ -1,0 +1,7 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Jules, PostgreSQL
+person: ../../people/jules.yaml
+competency: ../competencies/postgresql.yaml
+level: works-alone
+open_to: [questions]
+experience: Writes the queries behind the workshops' monthly figures.

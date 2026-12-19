@@ -1,0 +1,6 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Charlie, E-bike repair
+person: ../../people/charlie.yaml
+competency: ../competencies/e-bike-repair.yaml
+level: learning
+experience: Learning to read the bikes' fault codes, to tell from a booking what a rider's fault may be.

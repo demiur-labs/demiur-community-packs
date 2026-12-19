@@ -1,0 +1,12 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Platform, Python
+owner: ../../teams/platform-team.yaml
+competency: ../competencies/python.yaml
+level: works-alone
+people: 2
+starts_on: 2026-11-02
+reach_by: 2027-02-26
+why: >-
+  The platform team takes over the stock importer, written in Python, in the new year. One of the team works in Python alone
+  today.
+status: under-way

@@ -1,0 +1,14 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Train the platform team on how a booking moves through a workshop's day
+asked_by: ../../teams/platform-team.yaml
+competency: ../competencies/repair-bookings.yaml
+serves: ../competency-targets/platform-repair-bookings.yaml
+expert: ../../people/charlie.yaml
+help: training
+effort: Two sessions of an hour.
+starts_on: 2026-12-01
+ends_on: 2026-12-08
+status: cancelled
+outcome: >-
+  Cancelled by the platform team on 2026-11-20: the bookings move to the bookings team's own servers first, and the platform team
+  asks again once they have.

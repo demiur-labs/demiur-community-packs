@@ -1,0 +1,6 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: PostgreSQL
+type: data
+ring: adopt
+owner: ../teams/data-team.yaml
+why: The one database new work uses, for the bookings and the stock alike.

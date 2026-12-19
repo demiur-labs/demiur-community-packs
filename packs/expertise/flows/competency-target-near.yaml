@@ -1,0 +1,11 @@
+# Off in every space until a person turns it on by a proposal.
+title: Tell the team that a competency target's date is near
+description: >-
+  Thirty days before the day a competency target is to be met by, and once for each date it is given, the channel is told, so that
+  the team reads where it stands on the map of proficiencies and sets the target met, or says what is left. A flow cannot read its
+  status first: a target met or dropped before its date is told too. Nothing is proposed.
+when: { kind: competency-target, date: reach_by, near: 30 }
+then:
+  - notify:
+      channel: expertise
+      say: '“{title}” is to be met by {reach_by}: {owner} reads where it stands on Who knows what, and sets it met or not'

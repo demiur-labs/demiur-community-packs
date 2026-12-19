@@ -1,0 +1,10 @@
+# Off in every space until a person turns it on by a proposal.
+title: Remind those who learned to update their proficiencies once a request is done
+description: >-
+  Once a support request becomes done, the channel is told that those of the asking team who learned may change their own
+  proficiency of its competency. It writes no proficiency, and proposes nothing: only a person writes their own.
+when: { kind: support-request, field: status, becomes: done }
+then:
+  - notify:
+      channel: expertise
+      say: '“{title}” is done. Those of {asked_by} who learned change their own proficiency of {competency}, if they wish'

@@ -1,0 +1,7 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Mika, Parts stock
+person: ../../people/mika.yaml
+competency: ../competencies/parts-stock.yaml
+level: expert
+open_to: [questions]
+experience: Set up how the workshops count and order their parts, and answers the other leads' questions about it.

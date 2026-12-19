@@ -1,0 +1,12 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Pair on the stock importer in Python
+asked_by: ../../teams/platform-team.yaml
+competency: ../competencies/python.yaml
+serves: ../competency-targets/platform-python.yaml
+expert: ../../people/jules.yaml
+help: pairing
+effort: An hour a week for six weeks.
+starts_on: 2026-11-16
+ends_on: 2026-12-23
+learners: [../../people/tam.yaml]
+status: under-way

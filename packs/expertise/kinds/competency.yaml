@@ -1,0 +1,128 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Competency
+description: >-
+  Something people of the organisation know how to do, named once so that anyone can find who knows it: a technology, an
+  application, a field or a way of working. It says what it covers, the other words people use for it, the competency it is part
+  of, the technology or the application it is about, the team that answers for it, and what each of the four levels means for it,
+  so that two people who say expert mean one thing. Each person says their own level in a proficiency, which names it.
+x-studio:
+  version: 1.0.0
+  plural: Competencies
+  icon: tag
+  folder: expertise/competencies
+  title: name
+  columns: [owner, part_of, technology, application]
+  ready:
+    - filled: owner
+    - filled: levels
+  views:
+    - { type: tree, parent: part_of, card: [owner, technology, application] }
+    - type: table
+  translations:
+    fr:
+      title: Compétence
+      plural: Compétences
+      description: >-
+        Une chose que des gens de l’organisation savent faire, nommée une fois pour que chacun trouve qui la connaît : une
+        technologie, une application, un domaine ou une façon de travailler. Elle dit ce qu’elle couvre, les autres mots qu’on
+        emploie pour elle, la compétence dont elle fait partie, la technologie ou l’application qu’elle concerne, l’équipe qui en
+        répond, et ce que chacun des quatre niveaux veut dire pour elle, pour que deux personnes qui disent « fait référence »
+        parlent de la même chose. Chaque personne dit son propre niveau dans une maîtrise, qui la nomme.
+type: object
+required: [name]
+properties:
+  name:
+    type: string
+    title: Name
+    description: As people of the organisation say it, as "Event streaming".
+    x-studio:
+      translations:
+        fr:
+          title: Nom
+          description: Comme les gens de l’organisation la disent, comme « Event streaming ».
+  also_called:
+    type: array
+    title: Also called
+    description: >-
+      Other words people use for it, one a line: a product's name, a team's word, or a need as someone would say it, as "consumer
+      lag". Search finds the competency by them.
+    items:
+      type: string
+    x-studio:
+      translations:
+        fr:
+          title: Aussi appelée
+          description: >-
+            Les autres mots qu’on emploie pour elle, un par ligne : le nom d’un produit, le mot d’une équipe, ou un besoin tel que
+            quelqu’un le dirait, comme « retard des consommateurs ». La recherche trouve la compétence par eux.
+  scope:
+    type: string
+    title: What it covers
+    description: What it covers, and what it leaves to another competency, in a few lines.
+    x-studio:
+      long: true
+      translations:
+        fr:
+          title: Ce qu’elle couvre
+          description: Ce qu’elle couvre, et ce qu’elle laisse à une autre compétence, en quelques lignes.
+  part_of:
+    type: string
+    title: Part of
+    description: The broader competency it belongs to, as Data for PostgreSQL. Empty for a competency at the top.
+    x-kind: competency
+    x-studio:
+      translations:
+        fr:
+          title: Fait partie de
+          description: >-
+            La compétence plus large à laquelle elle appartient, comme Data pour PostgreSQL. Vide pour une compétence du haut.
+  technology:
+    type: string
+    title: Technology
+    description: The technology it is about, where it is about one.
+    x-kind: technology
+    x-studio:
+      translations:
+        fr:
+          title: Technologie
+          description: La technologie qu’elle concerne, s’il y en a une.
+  application:
+    type: string
+    title: Application
+    description: >-
+      The application it is about, where it is about one, as knowing how it works, how to run it or how to change it.
+    x-kind: application
+    x-studio:
+      translations:
+        fr:
+          title: Application
+          description: >-
+            L’application qu’elle concerne, s’il y en a une, comme savoir comment elle marche, comment la faire tourner ou
+            comment la changer.
+  owner:
+    type: string
+    title: Owner
+    description: >-
+      The team that answers for it: it keeps its words and what its levels mean, and is asked first, before any one person.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: >-
+            L’équipe qui en répond : elle garde ses mots et ce que veulent dire ses niveaux, et c’est à elle qu’on demande
+            d’abord, avant une seule personne.
+  levels:
+    type: string
+    title: What each level means here
+    description: >-
+      What learning, works alone, expert and teaches mean for this competency, a line for each, so that two people who say the
+      same level mean one thing.
+    x-studio:
+      long: true
+      translations:
+        fr:
+          title: Ce que veut dire chaque niveau ici
+          description: >-
+            Ce que veulent dire apprend, autonome, fait référence et transmet pour cette compétence, une ligne pour chacun, pour
+            que deux personnes qui disent le même niveau parlent de la même chose.

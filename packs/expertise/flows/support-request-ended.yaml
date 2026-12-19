@@ -1,0 +1,11 @@
+# Off in every space until a person turns it on by a proposal.
+title: Ask for the outcome of a support request once its end has passed
+description: >-
+  Once the day a support request ends has passed, the channel is told, once for each day it is given, so that the team and the
+  expert write what came of it and set it done or cancelled. A flow cannot read its status first: a request done before its end
+  is told too, and so is each request already past on the day the flow is turned on.
+when: { kind: support-request, date: ends_on, passed: true }
+then:
+  - notify:
+      channel: expertise
+      say: '“{title}” ended on {ends_on}. Unless it is done or cancelled, {asked_by} and {expert} write what came of it'

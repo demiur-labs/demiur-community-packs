@@ -1,0 +1,7 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+title: Ari, PostgreSQL
+person: ../../people/ari.yaml
+competency: ../competencies/postgresql.yaml
+level: expert
+open_to: [questions, review]
+experience: Moved the bookings' database to a new version without stopping it, and tries its backups each month.

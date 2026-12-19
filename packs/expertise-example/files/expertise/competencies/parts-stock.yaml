@@ -1,0 +1,10 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: Parts stock
+also_called:
+  - spare parts
+  - ordering parts
+scope: >-
+  The application each workshop keeps its parts in, and orders them from. What its levels mean is still to say.
+part_of: our-applications.yaml
+application: ../../inventory/applications/parts-stock.yaml
+owner: ../../teams/bookings-team.yaml

@@ -1,0 +1,6 @@
+# Made up for the expertise-example pack: no such organisation, team or person exists.
+name: Repair bookings
+summary: Where riders book a repair in a workshop, and where the workshop plans its day. Made up for the example.
+status: live
+tier: critical
+owner: ../../teams/bookings-team.yaml

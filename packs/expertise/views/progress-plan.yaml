@@ -1,0 +1,12 @@
+title: Progress plan
+translations: { fr: { title: Plan de progression } }
+kind: competency-target
+view:
+  type: timeline
+  start: starts_on
+  end: reach_by
+  card: [owner, level, people]
+  # Each support request is drawn under the target it serves; those that serve none are said apart, with how many.
+  under: { kind: support-request, field: serves }
+filter: { status: [planned, under-way, met] }
+rank: p
