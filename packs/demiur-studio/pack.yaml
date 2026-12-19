@@ -1,6 +1,6 @@
 title: Demiur Studio for your agents
 for: ai-clients
-version: 1.0.0
+version: 1.1.0
 description: >-
   The plugin a person installs in their own AI client, from their own Demiur Studio, never in a space: it tells an agent how a
   space is laid out, how a record is written to be valid, what agents may change and how to sign its work, has it check a change
