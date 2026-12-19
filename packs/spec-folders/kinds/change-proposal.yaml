@@ -4,9 +4,9 @@ description: >-
   A change to a product that is under way, kept as a folder of its own directly in openspec/changes: the folder's proposal.md is
   the record, and the tasks, the design and the changes to each capability's spec written beside it go with it. Once the change
   is done, a tool moves its folder to the archive, where it is an archived change. A change proposal is ready once its folder
-  holds its tasks.
+  holds its tasks, and its page says how many of them are done.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Change proposals
   icon: flag
   folder: openspec/changes
@@ -15,6 +15,7 @@ x-studio:
   columns: [owner]
   ready:
     - holds: tasks.md
+  asks: { tasks: tasks.md }
   translations:
     fr:
       title: Proposition de changement
@@ -23,7 +24,8 @@ x-studio:
         Un changement d’un produit qui est en cours, gardé dans un dossier à lui directement dans openspec/changes : le
         proposal.md du dossier est la fiche, et les tâches, la conception et les changements de la spec de chaque capacité écrits
         à côté l’accompagnent. Une fois le changement fait, un outil déplace son dossier dans l’archive, où il devient un
-        changement archivé. Une proposition de changement est prête une fois que son dossier contient ses tâches.
+        changement archivé. Une proposition de changement est prête une fois que son dossier contient ses tâches, et sa page
+        dit combien sont faites.
 type: object
 properties:
   owner:

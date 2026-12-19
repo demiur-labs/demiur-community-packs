@@ -225,7 +225,11 @@ and a first page that shows them. A kind that has a template lists no `parts:`: 
 
 A kind may say `file:`, one name of a file, as `spec.md`: its records are then the folders directly in its folder that hold a file
 of that name, and that file is each one's record, as a coding agent's tool keeps a spec. The rest of each folder goes with its
-record. Such a kind may ask, in its readiness, that a record's folder hold another file: `- holds: plan.md`.
+record. Such a kind may ask, in its readiness, that a record's folder hold another file: `- holds: plan.md`. It may say what its
+records ask, for a record's page to say it in plain words: `asks: { tasks: tasks.md, contracts: contracts }`, the file of its
+folder whose checklist are its tasks, and the folder of its folder that holds the interfaces it changes. A kind of pages may name
+under `asks` the part of its pages that holds its stories, `stories: Stories`, each a heading of level 3 with its acceptance
+criteria as a list.
 
 A kind's id is its file's name, and is one kind in the whole library, whichever folder holds it: a pack whose kind takes an id
 the library has already is not offered, and neither is the other pack that holds it. A kind of `kinds/` may be added alone, and
