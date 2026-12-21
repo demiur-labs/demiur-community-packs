@@ -82,7 +82,9 @@ that the Studio reads and the forge's own automation runs with the organisation'
 turns none on: a person turns one on by a proposal, which writes it into the space's `.demiur/flows/` and names this library's
 commit. The files a flow starts from sit in folders of `flows/`, sixteen at most, at the path a space reads them at:
 `flows/starters/x.yaml` is `starters/x.yaml`. No path of a flow leads under `.github`, `.forgejo` or `.gitea`. The Studio checks
-them against the pack's kinds, and does not offer a pack whose flows have an error.
+them against the pack's kinds, and does not offer a pack whose flows have an error. A step that starts an automation names one
+the team writes, which the pack never carries, and may give it where the record is, `record: <input>`, and the commit published,
+`commit: <input>`, never the record's words: [`packs/spec-folders/`](packs/spec-folders/) holds one.
 
 A pack may say what agents may change in a space, in `agents.yaml`: kind by kind and folder by folder, `add`, `change` or `never`,
 and `elsewhere` for the rest. It names only kinds the pack adds, leans on, or that the packs it needs add, and never an account,

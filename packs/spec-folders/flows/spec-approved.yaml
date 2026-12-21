@@ -1,0 +1,13 @@
+# Off in every space until a person turns it on by a proposal.
+title: Hand each approved spec to the team's coding agent
+description: >-
+  Once a spec becomes ready to build, which is a person's approval, the team's own automation build-a-spec is started with where
+  the spec is and the commit that approved it, and nothing of its words. That automation, which the team writes, starts the coding
+  agent the team chose with its own secret: the agent reads the spec as it was approved, and what it proposes is reviewed as any
+  proposal. Nothing is proposed by the flow itself.
+when: { kind: spec, field: status, becomes: ready }
+then:
+  - start:
+      automation: build-a-spec
+      record: spec
+      commit: commit

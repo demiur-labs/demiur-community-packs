@@ -22,6 +22,8 @@ the kinds of the other.
   - **Capability spec,** `openspec/specs/<name>/spec.md`, what one capability does today. Its page lists the change proposals and
     the archived changes that name it under "Capabilities".
 - **Kind it shares:** the Team that owns a record.
+- **A flow, off until a person turns it on:** Hand each approved spec to the team's coding agent. Once a spec becomes ready to
+  build, the team's own automation `build-a-spec` is started, as [Once a spec is approved](#once-a-spec-is-approved) says.
 - **Views:** on the space's home, the specs by status, and the change proposals; only as tabs of their kinds' pages, the
   capability specs and the archived changes.
 - **A page to start with:** Start with spec folders, at `start-here/spec-folders.md`: the steps of What to do first, below, as a
@@ -64,6 +66,18 @@ The archived changes, only as a tab of the Archived changes page:
 4. Where the team wants a status or an owner on its specs, write them in the properties at the top of one file first, and run the
    team's tool on that file before writing them on the others.
 
+## Once a spec is approved
+
+A person approves a spec by making it ready to build, in a proposal its owners review. Once that is published, the flow
+`spec-approved` starts the automation `build-a-spec` of the space, with two inputs: `spec`, where the spec's `spec.md` is, and
+`commit`, the commit that published the approval. It gives nothing of the spec's words: the agent reads the spec at that commit.
+
+The pack carries no automation. The team writes `build-a-spec` in its forge's folder of automations, run by hand with those two
+inputs, and has it start the coding agent the team chose, with the agent's own secret. The Studio holds no token of the agent's.
+What the agent proposes comes back as any proposal: its page says it is an agent's, for an account the space names in
+`.demiur/agents.yaml`, and what it changes against what the published version lets agents change. The spec's page says which of
+the agents' proposals were written from the version approved.
+
 ## How a folder is read
 
 Each folder directly in a kind's folder that holds the kind's file is one record. The rest of the folder goes with it: the
@@ -104,7 +118,8 @@ reads a file that gains properties at its top is the tool's to say: try it on on
 
 - It moves, renames and rewrites no file of a tool's. A spec added from the Studio by its name is a new folder holding a
   `spec.md` that starts with that name as its heading, and nothing else: the team's tool writes the rest.
-- It runs no tool, and brings no agent plugin: the tools bring their own commands.
+- It runs no tool, and brings no agent plugin: the tools bring their own commands. It brings no automation either, and starts no
+  agent: its flow starts the team's own automation, which the team writes.
 - It reads no line of a page's text as a field.
 - The space's health lists each plan and tasks file among the pages nothing links to: a record's page lists them, but that is not
   a link.
