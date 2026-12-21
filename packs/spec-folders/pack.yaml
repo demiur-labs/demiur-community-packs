@@ -1,6 +1,6 @@
 title: Spec folders
 area: product
-version: 1.1.0
+version: 1.2.0
 description: >-
   The specs a team's coding agents keep as folders beside the code, read where their tools write them: each spec in specs with
   its plan and tasks, each change under way in openspec/changes, the changes archived, and the spec of each capability. Nothing
@@ -15,3 +15,4 @@ translations:
       archivés, et la spec de chaque capacité. Rien n’est déplacé : le tableau des specs dit laquelle n’a pas encore de plan ou de
       tâches, et celui des propositions de changement lequel n’a pas de tâches.
 kinds: [spec, change-proposal, archived-change, capability-spec]
+flows: [spec-approved]
