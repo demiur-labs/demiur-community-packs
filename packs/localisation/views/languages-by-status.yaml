@@ -1,0 +1,6 @@
+title: Languages by status
+translations: { fr: { title: Langues par statut } }
+kind: language
+view: { type: board, group: status, since: true, card: [owner, falls_back_to] }
+home: true
+rank: g

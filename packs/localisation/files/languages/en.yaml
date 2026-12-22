@@ -1,0 +1,4 @@
+# The language the texts are first written in. Where it is another, rename this file to its tag, and change follows in the views.
+name: English
+status: preparing
+voice: voices/en.md

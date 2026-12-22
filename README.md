@@ -16,6 +16,7 @@ product, architecture, operations and governance, then by id, and last those of 
 
 | Pack                                            | What it gives a space                                                                                                                  |
 | ----------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| [`localisation`](packs/localisation/)           | A product in several languages: who answers for each, the markets it opens in, the word for each thing, and what each lacks            |
 | [`product`](packs/product/)                     | A product kept as files: a vision, personas, a story map, stories, releases, experiments, retrospectives, risks, decisions, questions  |
 | [`scoping`](packs/scoping/)                     | Nine workshops from a vision to the first stories, success criteria scored now and later, roles, rituals and a way of working          |
 | [`spec-driven`](packs/spec-driven/)             | What a product must do, for people and coding agents: requirements, what proves each, milestones, principles, designs, decisions       |
@@ -52,7 +53,7 @@ packs/<id>/
   kinds/*.md         # their templates
   views/*.yaml       # saved views, each copied to the space's .demiur/views/
   scorecards/*.yaml  # what a team asks of the records of its kinds, each copied to the space's .demiur/scorecards/
-  files/**           # what it starts a space with, at the same paths in the space: records, and pages of Markdown
+  files/**           # what it starts a space with, at the same paths: records, pages, and what its views across files read
   plugins/<name>/    # one agent plugin at most: its plugin.json, files at its top, and its skills
   flows/*.yaml       # what publishing one of its records sets off, off in every space until a person turns one on
   flows/**           # the files its flows start from, in folders of flows/
@@ -116,6 +117,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 
 | Pack                                            | Its example                                                     | Its previews                                                 |
 | ----------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------ |
+| [`localisation`](packs/localisation/)           | [`localisation-example`](packs/localisation-example/)           | None yet                                                     |
 | [`product`](packs/product/)                     | [`product-example`](packs/product-example/)                     | [`previews/product/`](previews/product/)                     |
 | [`scoping`](packs/scoping/)                     | [`scoping-example`](packs/scoping-example/)                     | [`previews/scoping/`](previews/scoping/)                     |
 | [`spec-driven`](packs/spec-driven/)             | [`spec-driven-example`](packs/spec-driven-example/)             | [`previews/spec-driven/`](previews/spec-driven/)             |
@@ -314,8 +316,8 @@ Anyone may propose one, by hand or through a coding agent. [`CONTRIBUTING.md`](C
    template beside it. Give it a `title`, a `description` that says when to use it, and a title for each field, in English and,
    under `translations`, in French.
 2. For a pack, add a folder to `packs/` with its `pack.yaml`, its `README.md`, the kinds that are its own, its views, and what it
-   starts a space with: each file under `files/` is a record of one of the pack's kinds, which reads with no problem, or a page
-   of Markdown. A pack names, or leans on, every kind it holds.
+   starts a space with: each file under `files/` is a record of one of the pack's kinds, which reads with no problem, a page of
+   Markdown, or a file that one of its views across files reads. A pack names, or leans on, every kind it holds.
 3. Open a pull request, and leave `library.json` as it is: it is written by the check.
 4. The pull request is merged once the check passes and the maintainer has read it, as [`CODEOWNERS`](CODEOWNERS) says. Until a
    pack has a second keeper, a proposal the maintainer writes is read by no one else.

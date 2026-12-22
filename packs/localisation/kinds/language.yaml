@@ -1,0 +1,99 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Language
+description: >-
+  A language people read the product in, kept in a file named by its tag, as languages/de.yaml or languages/pt-BR.yaml: the team
+  that answers for it, the language it falls back to, and how its readers are spoken to. The files of texts take the same tag, so
+  that a view of them side by side heads each column with this record.
+x-studio:
+  version: 1.0.0
+  plural: Languages
+  icon: tag
+  folder: languages
+  title: name
+  columns: [status, owner, falls_back_to, voice]
+  ready:
+    - filled: owner
+      when: { status: [preparing, live] }
+    - filled: voice
+      when: { status: [preparing, live] }
+  views:
+    - { type: board, group: status, since: true, card: [owner, falls_back_to] }
+    - { type: tree, parent: falls_back_to, card: [status, owner] }
+    - type: table
+  translations:
+    fr:
+      title: Langue
+      plural: Langues
+      description: >-
+        Une langue dans laquelle on lit le produit, gardée dans un fichier nommé par son étiquette, comme languages/de.yaml ou
+        languages/pt-BR.yaml : l’équipe qui en répond, la langue vers laquelle elle se replie, et la façon de s’adresser à ses
+        lecteurs. Les fichiers de textes prennent la même étiquette : une vue qui les met côte à côte donne alors cette fiche en
+        tête de chaque colonne.
+type: object
+required: [name, status]
+properties:
+  name:
+    type: string
+    title: Name
+    description: What the team calls it, such as German or Canadian French.
+    x-studio:
+      translations:
+        fr:
+          title: Nom
+          description: Comment l’équipe l’appelle, comme allemand ou français du Canada.
+  status:
+    type: string
+    title: Status
+    description: >-
+      Preparing until its texts are ready to be shown, live while people read the product in it, retired once the team no longer
+      keeps its texts.
+    oneOf:
+      - { const: preparing, title: Preparing }
+      - { const: live, title: Live }
+      - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            En préparation jusqu’à ce que ses textes soient prêts à être montrés, en service tant qu’on lit le produit dans cette
+            langue, retirée une fois que l’équipe ne tient plus ses textes.
+          choices: { preparing: En préparation, live: En service, retired: Retirée }
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for its texts, and that a proposal of them asks.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond de ses textes, et à qui une proposition qui les change est demandée.
+  falls_back_to:
+    type: string
+    title: Falls back to
+    description: >-
+      The language shown where a text is missing in this one, as the product does it. Leave it empty for the language the texts
+      are first written in.
+    x-kind: language
+    x-studio:
+      translations:
+        fr:
+          title: Se replie vers
+          description: >-
+            La langue montrée quand un texte manque dans celle-ci, comme le fait le produit. Laissez vide pour la langue dans
+            laquelle les textes sont d’abord écrits.
+  voice:
+    type: string
+    title: Voice
+    description: >-
+      The page that says how its readers are spoken to: formal or not, what is never said, and what a person or an automation that
+      writes its texts reads first.
+    x-link: document
+    x-studio:
+      translations:
+        fr:
+          title: Ton
+          description: >-
+            La page qui dit comment s’adresser à ses lecteurs : vouvoiement ou non, ce qui ne se dit jamais, et ce que lit d’abord
+            une personne ou une automatisation qui écrit ses textes.

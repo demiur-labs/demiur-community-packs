@@ -1,0 +1,10 @@
+# Off in every space until a person turns it on by a proposal, which asks for the folder the space keeps its texts in.
+title: Have the texts published written in the other languages
+description: >-
+  Once a file of texts is published under the folder the space keeps them in, the team's own automation translate is started, with
+  nothing of the texts. That automation, which the team writes, asks the Studio's command what is missing in each language and
+  whose source has changed, and opens a proposal a language, which the team that answers for the language reviews as any other.
+  Nothing is proposed by the flow itself.
+when: { under: app/messages, change: any }
+then:
+  - start: { automation: translate }

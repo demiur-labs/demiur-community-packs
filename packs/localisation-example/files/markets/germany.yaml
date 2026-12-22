@@ -1,0 +1,8 @@
+# Made up for the localisation-example pack: no such organisation, product or team exists.
+name: Germany
+status: open
+languages:
+  - ../languages/de.yaml
+  - ../languages/en.yaml
+owner: ../teams/central-europe.yaml
+opened_on: 2024-04-02

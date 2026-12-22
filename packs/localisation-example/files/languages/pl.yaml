@@ -1,0 +1,6 @@
+# Made up for the localisation-example pack: no such organisation, product or team exists.
+name: Polish
+status: preparing
+owner: ../teams/central-europe.yaml
+falls_back_to: en.yaml
+voice: voices/pl.md

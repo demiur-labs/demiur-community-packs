@@ -1,0 +1,7 @@
+title: Markets to open
+translations: { fr: { title: Marchés à ouvrir } }
+kind: market
+view: { type: timeline, start: launch_by, card: [owner] }
+filter: { status: [planned] }
+home: true
+rank: h

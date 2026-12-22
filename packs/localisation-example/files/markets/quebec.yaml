@@ -1,0 +1,8 @@
+# Made up for the localisation-example pack: no such organisation, product or team exists.
+name: Quebec
+status: planned
+languages:
+  - ../languages/fr-CA.yaml
+  - ../languages/en.yaml
+owner: ../teams/french-speaking.yaml
+launch_by: 2027-03-15

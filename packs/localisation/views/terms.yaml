@@ -1,0 +1,6 @@
+# The word for each thing, a language a column. Change follows to the tag of the language the texts are first written in: what it
+# says and another leaves out is missing, and what has changed there since another was written is marked.
+title: Terms, language by language
+translations: { fr: { title: 'Termes, langue par langue' } }
+across: 'terms/{language}.yaml'
+follows: en

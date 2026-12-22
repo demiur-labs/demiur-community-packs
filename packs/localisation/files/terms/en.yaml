@@ -1,0 +1,9 @@
+# The word for each thing, one a line: a name that never changes, then the word people read. Put the team's own words here, those
+# a reader meets on every page. Each other language has a file of its tag beside this one, with the same names.
+account: account
+sign-in: sign in
+sign-out: sign out
+save: save
+cancel: cancel
+settings: settings
+help: help
