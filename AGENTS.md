@@ -25,6 +25,7 @@ packs/<id>/flows/**          the files its flows start from
 packs/<id>-example/          a pack's made-up example, which needs it: its pack.yaml, its README.md and files/ alone
 previews/<id>/*.png          screenshots of a pack's views, drawn with its example: shown in its README, never in a space
 library.json                 written by the Studio's check: never edit it
+.demiur/                     this repository as a space of the Studio: a kind for its packs, what agents may change; in no pack
 ```
 
 [`packs/architecture/`](packs/architecture/) holds each of these, and is the example to follow.

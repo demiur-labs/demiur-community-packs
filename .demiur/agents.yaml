@@ -1,0 +1,9 @@
+# What agents may change in this repository, as Demiur Studio reads it. It says again, for whoever reviews a proposal, what
+# AGENTS.md asks: it grants nothing and blocks nothing, and AGENTS.md stays the rule.
+#
+# A rule names a kind or a folder. So it cannot say that library.json, a file of the top folder, is never edited by hand:
+# AGENTS.md does, and the Studio's check refuses a library.json that is not the one it writes.
+folders:
+  # The kind, the view and this file are what agents are read against.
+  .demiur: never
+elsewhere: change
