@@ -18,6 +18,9 @@ works, and delete it once it has served.
 - [ ] Have each language's proposals ask the team that answers for it: one line of `CODEOWNERS` a language, such as
       `/app/messages/de.json @example/central-europe`.
 - [ ] Rename [the first market](../markets/a-first-market.yaml), and give it its languages, its team and the day it is to open by.
+- [ ] Leave the next two steps until Demiur Studio opens its actions to other repositories:
+      [who can run it today](../localisation/translate-with-a-coding-agent.md#who-can-run-it-today). Until then, write the texts
+      in the view.
 - [ ] Where there are more texts than a person writes by hand, read
       [with a coding agent](../localisation/translate-with-a-coding-agent.md) or
       [with a translation service](../localisation/translate-with-a-service.md), and write the automation `translate` from one of

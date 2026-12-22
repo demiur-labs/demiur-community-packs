@@ -24,7 +24,8 @@ and may keep it where it reads and writes the same files.
 - **Views:** on the space's home, the languages by status, and the markets to open, on a timeline; and Terms, language by
   language, the files of `terms/` side by side. The page of a language lists the markets that read it.
 - **A flow, off until a person turns it on:** Have the texts published written in the other languages. It asks for the folder the
-  space keeps its texts in, and starts the team's own automation `translate`.
+  space keeps its texts in, and starts the team's own automation `translate`. No space but Demiur Studio's own can run it yet: see
+  Who can run the automation today, below.
 - **What agents may change:** the file `.demiur/agents.yaml`, written where the space has none. Agents may propose texts and
   terms, and change no language, no market and no page that says how readers are spoken to. It names no account.
 - **Records to change:** the language the texts are first written in, a first market, and seven words every product has.
@@ -41,8 +42,9 @@ and may keep it where it reads and writes the same files.
 3. Open one of the product's files of texts, put it side by side with the others, and save that view as `app-texts`, with the line
    `follows:` that names the language the others are written from. No pack can bring that view: its path is the space's own.
 4. Have each language's proposals ask the team that answers for it, in `CODEOWNERS`.
-5. Where there are more texts than a person writes by hand, write the automation `translate` from one of the two pages, run it by
-   hand once, and then turn on the flow, with the folder the texts are in.
+5. Once the space can run it, which none can yet, and where there are more texts than a person writes by hand, write the
+   automation `translate` from one of the two pages, run it by hand once, and then turn on the flow, with the folder the texts are
+   in.
 
 ## From a text changed to every language published
 
@@ -55,6 +57,14 @@ For a few texts, nobody needs an automation: a person writes them in the view.
 
 The flow watches a folder, and a language published changes a file of it: the automation starts again, finds nothing left to
 write, and ends.
+
+## Who can run the automation today
+
+In December 2026, no space but Demiur Studio's own. The automation asks its list of an action of the Studio's repository, which is
+private and has not opened its actions to others. What runs a space's flows comes from there too, so the flow waits on the same.
+
+Until Demiur Studio opens its actions, leave the flow off. The rest of the pack waits for nothing: the kinds, the records, the
+terms and the view of the texts, whose page shows the list the automation would be given. Each text is written there and proposed.
 
 ## Where the terms are
 

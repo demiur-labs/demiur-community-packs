@@ -20,6 +20,17 @@ own, and write each `<commit>` as the full commit of a release someone read.
 
 It publishes nothing. The team that answers for a language reads its proposal as any other, key by key.
 
+## Who can run it today
+
+In December 2026, no space but Demiur Studio's own. The automation asks its list of an action, `actions/view`, kept in the
+repository of Demiur Studio, which is private and has not opened its actions to others. At most, GitHub would let it share them
+with private repositories of the same owner. In any other repository the automation stops before its first step, as GitHub cannot
+find the action. The flow that starts it waits on the same: what runs a space's flows comes from that repository too.
+
+Until Demiur Studio opens its actions, leave the flow off and this automation unwritten. Nothing else of the pack waits for them.
+The page of the view shows the same list, language by language: what is missing, and what was written from a source that has
+changed since. Write each text there and propose it.
+
 ## The automation
 
 In `.github/workflows/translate.yml`:
@@ -100,7 +111,7 @@ jobs:
 
   propose:
     needs: [what, draft]
-    if: ${{ !cancelled() && needs.what.outputs.languages != '[]' }}
+    if: ${{ !cancelled() && needs.what.result == 'success' && needs.what.outputs.languages != '[]' }}
     strategy:
       fail-fast: false
       matrix:
@@ -142,8 +153,7 @@ jobs:
             --body "Written by the automation translate, for the team that answers for this language to read."
 ```
 
-The action `actions/view` comes from Demiur Studio's own repository, as the one that runs the space's flows does: where the flows
-run, it runs. It reads the checkout alone, and sends nothing anywhere.
+The action `actions/view` reads the checkout alone, and sends nothing anywhere.
 
 The two keys, `TRANSLATION_AGENT_KEY` and `TRANSLATION_APP_KEY`, are secrets of the repository, kept in the forge and named here
 alone. The App is the organisation's own, installed on this repository, and may write its contents and its pull requests. A
@@ -181,4 +191,5 @@ proposal's page, and may read as up to date once the proposal is published as on
 ## On another forge
 
 Forgejo runs the same three jobs with its own actions. `gh` is GitHub's: open the proposal there with the forge's own API, and the
-token of an account made for this.
+token of an account made for this. The Studio's action is no nearer there: the runner would fetch it from the same private
+repository.

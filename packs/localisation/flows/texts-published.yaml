@@ -4,7 +4,8 @@ description: >-
   Once a file of texts is published under the folder the space keeps them in, the team's own automation translate is started, with
   nothing of the texts. That automation, which the team writes, asks the Studio's command what is missing in each language and
   whose source has changed, and opens a proposal a language, which the team that answers for the language reviews as any other.
-  Nothing is proposed by the flow itself.
+  Nothing is proposed by the flow itself. It cannot run yet in a space other than Demiur Studio's own, whose repository
+  has not opened its actions to others: localisation/translate-with-a-coding-agent.md says what to do until then.
 when: { under: app/messages, change: any }
 then:
   - start: { automation: translate }

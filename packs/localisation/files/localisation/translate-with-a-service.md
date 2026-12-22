@@ -5,7 +5,8 @@ brings none, as what a forge runs with a key is the team's to write and to read.
 to it are the team's to decide. The texts leave the organisation: ask whoever answers for that first.
 
 It is the automation `translate` of [Translate with a coding agent](translate-with-a-coding-agent.md), with its three jobs. Only
-the step that writes differs: a script asks the service, in place of an agent.
+the step that writes differs: a script asks the service, in place of an agent. Read first, on that page, who can run it today: it
+asks its list of an action that Demiur Studio has not opened to other repositories yet.
 
 ## The step that writes
 
