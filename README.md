@@ -159,6 +159,8 @@ x-studio:
   views: # how its records may be drawn, beside its table
     - { type: board, group: environment, card: [owner] }
   # rank: place               # a field of one line of text that orders its records, as cards moved by hand
+  # related: { by: tier, from: last }  # the order of its records on the page of one they name: by a field of choices, from its
+  # first choice or its last
   # page: true                # its records are pages of Markdown, their fields the page's properties
   # template: ../../templates/server.md  # for a kind of pages: server.md beside this file, the page a new one starts as
   # file: spec.md             # its records are folders directly in its folder, each holding a file of this name
@@ -187,6 +189,15 @@ a record is pointed at. Agent's radar says each:
 
 ```yaml
 - { type: radar, sector: risk_class, ring: autonomy, recent: P3M, card: [owner, status] }
+```
+
+A map names a relation, `columns`, whose records are its columns, and one or two fields, `lanes`, whose values are its lanes. A map
+that says `shade`, a field of eight choices at most, shades each cell the stronger the further its cards' choice goes, and by the
+furthest where they say several. One that says `columnFilter` or `laneFilter` keeps the columns or the lanes whose records it
+keeps, as a saved view's `filter` keeps its own. The expertise pack's Who knows what is shaded by level:
+
+```yaml
+view: { type: map, columns: competency, lanes: [person, level], card: [level], shade: level }
 ```
 
 The files are written in English, and give their words in French beside them, under `translations`, then `fr`. The Studio shows a

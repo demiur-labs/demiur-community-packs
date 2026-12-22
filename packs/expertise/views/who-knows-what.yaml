@@ -1,6 +1,6 @@
 title: Who knows what
 translations: { fr: { title: Qui sait quoi } }
 kind: proficiency
-view: { type: map, columns: competency, lanes: [person, level], card: [level] }
+view: { type: map, columns: competency, lanes: [person, level], card: [level], shade: level }
 home: true
 rank: g
