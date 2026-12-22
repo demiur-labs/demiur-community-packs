@@ -12,10 +12,12 @@ Adding a kind or a pack to a space copies its files there, as one commit on a dr
 change there, and nothing here reaches them again. A pack is a starting point, not a subscription.
 
 The packs here are drafts: no team other than their author has used one yet. They are listed as the Studio shows them: by area,
-product, architecture, operations and governance, then by id.
+product, architecture, operations, governance and content, then by id, and last those of no area, which it shows under "More
+packs".
 
 | Pack                                            | What it gives a space                                                                                                                  |
 | ----------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| [`localisation`](packs/localisation/)           | A product in several languages: who answers for each, the markets it opens in, the word for each thing, and what each lacks            |
 | [`product`](packs/product/)                     | A product kept as files: a vision, personas, a story map, stories, releases, experiments, retrospectives, risks, decisions, questions  |
 | [`scoping`](packs/scoping/)                     | Nine workshops from a vision to the first stories, success criteria scored now and later, roles, rituals and a way of working          |
 | [`spec-driven`](packs/spec-driven/)             | What a product must do, for people and coding agents: requirements, what proves each, milestones, principles, designs, decisions       |
@@ -38,6 +40,7 @@ product, architecture, operations and governance, then by id.
 | [`portfolio`](packs/portfolio/)                 | The projects the organisation chooses among, by value and effort: who sponsors each, what it serves, its budget and its stage          |
 | [`risks`](packs/risks/)                         | The risks the organisation carries: how likely and how bad, who watches each, what is done, the decisions that accept one, by when     |
 | [`team-knowledge`](packs/team-knowledge/)       | What a team learned and decided, the words it agreed on, its runbooks and meeting notes, and what its agents may add or change         |
+| [`blog`](packs/blog/)                           | A blog from its topics to its articles: who keeps a topic, what it rests on, what is published, and when it is read again              |
 
 ## What the repository holds
 
@@ -51,7 +54,7 @@ packs/<id>/
   kinds/*.md         # their templates
   views/*.yaml       # saved views, each copied to the space's .demiur/views/
   scorecards/*.yaml  # what a team asks of the records of its kinds, each copied to the space's .demiur/scorecards/
-  files/**           # what it starts a space with, at the same paths in the space: records, and pages of Markdown
+  files/**           # what it starts a space with, at the same paths: records, pages, and what its views across files read
   plugins/<name>/    # one agent plugin at most: its plugin.json, files at its top, and its skills
   flows/*.yaml       # what publishing one of its records sets off, off in every space until a person turns one on
   flows/**           # the files its flows start from, in folders of flows/
@@ -98,8 +101,9 @@ that keeps it and sets nothing aside, both a space's own. Adding the pack writes
 where the space has no file there. The Studio offers the pack only where it reads each of its scorecards with nothing to say.
 [`packs/team-knowledge/`](packs/team-knowledge/) holds one. A made-up example holds none.
 
-A pack says, under `area:`, which area of work it is for: `product`, `architecture`, `operations` or `governance`. The Studio
-shows the packs of a library by area, in that order, and names each area in the languages it speaks. A pack with no area, or with
+A pack says, under `area:`, which area of work it is for: `product`, `architecture`, `operations`, `governance` or `content`,
+which is what an organisation writes for its readers, and how it is told. The Studio shows the packs of a library by area, in that
+order, and names each area in the languages it speaks: `content` is "Content and communication". A pack with no area, or with
 another word, is shown after them, under "More packs". A pack of two trades takes the area of the people it is for, as `scoping`
 takes `product`. A made-up example takes none: it is shown on the card of the pack it shows.
 
@@ -115,6 +119,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 
 | Pack                                            | Its example                                                     | Its previews                                                 |
 | ----------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------ |
+| [`localisation`](packs/localisation/)           | [`localisation-example`](packs/localisation-example/)           | None yet                                                     |
 | [`product`](packs/product/)                     | [`product-example`](packs/product-example/)                     | [`previews/product/`](previews/product/)                     |
 | [`scoping`](packs/scoping/)                     | [`scoping-example`](packs/scoping-example/)                     | [`previews/scoping/`](previews/scoping/)                     |
 | [`spec-driven`](packs/spec-driven/)             | [`spec-driven-example`](packs/spec-driven-example/)             | [`previews/spec-driven/`](previews/spec-driven/)             |
@@ -137,6 +142,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | [`portfolio`](packs/portfolio/)                 | [`portfolio-example`](packs/portfolio-example/)                 | [`previews/portfolio/`](previews/portfolio/)                 |
 | [`risks`](packs/risks/)                         | [`risks-example`](packs/risks-example/)                         | [`previews/risks/`](previews/risks/)                         |
 | [`team-knowledge`](packs/team-knowledge/)       | [`team-knowledge-example`](packs/team-knowledge-example/)       | [`previews/team-knowledge/`](previews/team-knowledge/)       |
+| [`blog`](packs/blog/)                           | [`blog-example`](packs/blog-example/)                           | [`previews/blog/`](previews/blog/)                           |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 
@@ -159,6 +165,8 @@ x-studio:
   views: # how its records may be drawn, beside its table
     - { type: board, group: environment, card: [owner] }
   # rank: place               # a field of one line of text that orders its records, as cards moved by hand
+  # related: { by: tier, from: last }  # the order of its records on the page of one they name: by a field of choices, from its
+  # first choice or its last
   # page: true                # its records are pages of Markdown, their fields the page's properties
   # template: ../../templates/server.md  # for a kind of pages: server.md beside this file, the page a new one starts as
   # file: spec.md             # its records are folders directly in its folder, each holding a file of this name
@@ -187,6 +195,15 @@ a record is pointed at. Agent's radar says each:
 
 ```yaml
 - { type: radar, sector: risk_class, ring: autonomy, recent: P3M, card: [owner, status] }
+```
+
+A map names a relation, `columns`, whose records are its columns, and one or two fields, `lanes`, whose values are its lanes. A map
+that says `shade`, a field of eight choices at most, shades each cell the stronger the further its cards' choice goes, and by the
+furthest where they say several. One that says `columnFilter` or `laneFilter` keeps the columns or the lanes whose records it
+keeps, as a saved view's `filter` keeps its own. The expertise pack's Who knows what is shaded by level:
+
+```yaml
+view: { type: map, columns: competency, lanes: [person, level], card: [level], shade: level }
 ```
 
 The files are written in English, and give their words in French beside them, under `translations`, then `fr`. The Studio shows a
@@ -301,8 +318,8 @@ Anyone may propose one, by hand or through a coding agent. [`CONTRIBUTING.md`](C
    template beside it. Give it a `title`, a `description` that says when to use it, and a title for each field, in English and,
    under `translations`, in French.
 2. For a pack, add a folder to `packs/` with its `pack.yaml`, its `README.md`, the kinds that are its own, its views, and what it
-   starts a space with: each file under `files/` is a record of one of the pack's kinds, which reads with no problem, or a page
-   of Markdown. A pack names, or leans on, every kind it holds.
+   starts a space with: each file under `files/` is a record of one of the pack's kinds, which reads with no problem, a page of
+   Markdown, or a file that one of its views across files reads. A pack names, or leans on, every kind it holds.
 3. Open a pull request, and leave `library.json` as it is: it is written by the check.
 4. The pull request is merged once the check passes and the maintainer has read it, as [`CODEOWNERS`](CODEOWNERS) says. Until a
    pack has a second keeper, a proposal the maintainer writes is read by no one else.

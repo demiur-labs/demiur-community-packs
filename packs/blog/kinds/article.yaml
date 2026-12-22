@@ -1,0 +1,226 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Article
+description: >-
+  An article of the blog, as a page: its text, the topic it was written from, its sources, and when it is next read again. It is a
+  draft until a person publishes it, and stays here once withdrawn. An agent may write a draft, and the page says so. Its status
+  says that the site may show it: the site itself shows it. Name nobody without their agreement, as Git keeps every version.
+x-studio:
+  version: 1.0.0
+  plural: Articles
+  icon: document
+  folder: blog/articles
+  title: title
+  columns: [status, theme, published_on, next_review]
+  page: true
+  ready:
+    - filled: theme
+    - filled: description
+    - filled: published_on
+      when: { status: [published] }
+    - filled: next_review
+      when: { status: [published] }
+    - due: next_review
+      when: { status: [published] }
+    - fresh: P30D
+      when: { status: [draft] }
+  views:
+    - { type: board, group: status, since: true, card: [theme, published_on] }
+    - { type: board, group: theme, card: [status, published_on] }
+    - { type: timeline, start: published_on, card: [theme] }
+    - type: table
+  translations:
+    fr:
+      title: Article
+      plural: Articles
+      description: >-
+        Un article du blog, sous forme de page : son texte, le sujet dont il est né, ses sources, et le jour où il sera relu.
+        C’est un brouillon jusqu’à ce qu’une personne le publie, et il reste ici une fois retiré. Un agent peut écrire un
+        brouillon, et la page le dit. Son statut dit que le site peut le montrer : c’est le site qui le montre. N’y nommez
+        personne sans son accord : Git garde chaque version.
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+    description: It asks the reader's question, or answers it. Search results cut one longer than about 65 characters.
+    x-studio:
+      translations:
+        fr:
+          title: Titre
+          description: >-
+            Il pose la question du lecteur, ou y répond. Les résultats de recherche coupent au-delà d’environ 65 caractères.
+  description:
+    type: string
+    title: Description
+    description: What the article gives its reader, in one or two sentences, shown under its title and in search results.
+    x-studio:
+      long: true
+      translations:
+        fr:
+          title: Description
+          description: >-
+            Ce que l’article apporte à son lecteur, en une ou deux phrases, sous son titre et dans les résultats de recherche.
+  status:
+    type: string
+    title: Status
+    description: >-
+      Draft until a person publishes it, published while the site may show it, withdrawn once it no longer may.
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: published, title: Published }
+      - { const: withdrawn, title: Withdrawn }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Brouillon jusqu’à ce qu’une personne le publie, publié tant que le site peut le montrer, retiré ensuite.
+          choices: { draft: Brouillon, published: Publié, withdrawn: Retiré }
+  theme:
+    type: string
+    title: Theme
+    description: >-
+      What it is about, which the boards group by. Change the choices to the blog's own, here and in the kind Topic.
+    oneOf:
+      - { const: how-to, title: How to }
+      - { const: news, title: News }
+      - { const: opinion, title: Opinion }
+      - { const: behind-the-scenes, title: Behind the scenes }
+    x-studio:
+      translations:
+        fr:
+          title: Thème
+          description: >-
+            De quoi il parle, ce qui regroupe les tableaux. Remplacez les choix par ceux du blog, ici et dans le type Sujet.
+          choices: { how-to: Mode d’emploi, news: Actualité, opinion: Point de vue, behind-the-scenes: Coulisses }
+  topic:
+    type: string
+    title: Topic
+    description: The topic it was written from, if any.
+    x-kind: topic
+    x-studio:
+      translations:
+        fr:
+          title: Sujet
+          description: Le sujet dont il est né, s’il y en a un.
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for it, and that reads it again.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui en répond, et qui le relit.
+  leads_to:
+    type: string
+    title: Page it leads to
+    description: The page of the site the article sends its reader to, as /visit.
+    x-studio:
+      translations:
+        fr:
+          title: Page où il mène
+          description: La page du site où l’article envoie son lecteur, comme /visite.
+  published_on:
+    type: string
+    format: date
+    title: Published on
+    x-studio: { translations: { fr: { title: Publié le } } }
+  updated_on:
+    type: string
+    format: date
+    title: Updated on
+    description: The day of the last change its readers should know of. A corrected typo leaves it as it is.
+    x-studio:
+      translations:
+        fr:
+          title: Mis à jour le
+          description: Le jour du dernier changement que ses lecteurs doivent connaître. Une coquille corrigée le laisse tel quel.
+  next_review:
+    type: string
+    format: date
+    title: Next review
+    description: The day someone reads it again with its sources, to say whether it still holds.
+    x-studio:
+      translations:
+        fr:
+          title: Prochaine relecture
+          description: Le jour où quelqu’un le relit avec ses sources, pour dire s’il tient toujours.
+  drafted_with_ai:
+    type: boolean
+    title: Drafted with an AI agent
+    description: Yes where an agent wrote its first draft, whoever edited it since, for the site to say so.
+    x-studio:
+      translations:
+        fr:
+          title: Préparé avec un agent d’IA
+          description: Oui si un agent en a écrit le premier brouillon, même corrigé depuis, pour que le site le dise.
+  sources:
+    type: array
+    title: Sources
+    description: The pages its facts come from, each with the day it was read.
+    x-studio:
+      translations:
+        fr:
+          title: Sources
+          description: Les pages d’où viennent ses faits, chacune avec le jour où elle a été lue.
+    items:
+      type: object
+      required: [title, link]
+      properties:
+        title:
+          type: string
+          title: Title
+          x-studio: { translations: { fr: { title: Titre } } }
+        link:
+          type: string
+          format: uri
+          title: Link
+          x-studio: { translations: { fr: { title: Lien } } }
+        read_on:
+          type: string
+          format: date
+          title: Read on
+          x-studio: { translations: { fr: { title: Consultée le } } }
+  photos:
+    type: array
+    title: Photos
+    description: >-
+      Each photo the article shows, kept beside it. Best to use none where someone can be recognised: their agreement can be
+      withdrawn, and Git keeps every version.
+    x-studio:
+      translations:
+        fr:
+          title: Photos
+          description: >-
+            Chaque photo que l’article montre, gardée à côté de lui. Mieux vaut n’en prendre aucune où l’on reconnaît quelqu’un :
+            son accord peut être retiré, et Git garde chaque version.
+    items:
+      type: object
+      required: [file, nobody_recognisable]
+      properties:
+        file:
+          type: string
+          title: File
+          x-link: image
+          x-studio: { translations: { fr: { title: Fichier } } }
+        nobody_recognisable:
+          type: boolean
+          title: Nobody can be recognised
+          x-studio: { translations: { fr: { title: Personne n’est reconnaissable } } }
+        credit:
+          type: string
+          title: Credit
+          x-studio: { translations: { fr: { title: Crédit } } }
+  cover:
+    type: string
+    title: Cover
+    description: The picture shown with its title, where the site shows one.
+    x-link: image
+    x-studio:
+      translations:
+        fr:
+          title: Couverture
+          description: L’image montrée avec son titre, là où le site en montre une.

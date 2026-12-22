@@ -1,0 +1,7 @@
+# Made up for the localisation-example pack: no such organisation, product or team exists.
+name: Poland
+status: planned
+languages:
+  - ../languages/pl.yaml
+owner: ../teams/central-europe.yaml
+launch_by: 2027-05-03

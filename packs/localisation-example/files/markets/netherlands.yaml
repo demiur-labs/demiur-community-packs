@@ -1,0 +1,6 @@
+# Made up for the localisation-example pack: no such organisation, product or team exists.
+name: Netherlands
+status: closed
+languages:
+  - ../languages/nl.yaml
+owner: ../teams/ticket-app.yaml

@@ -1,0 +1,7 @@
+title: Articles, from draft to published
+translations: { fr: { title: 'Articles, du brouillon à la publication' } }
+kind: article
+view: { type: board, group: status, card: [theme, published_on] }
+filter: { status: [draft, published] }
+home: true
+rank: g

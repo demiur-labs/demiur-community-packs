@@ -1,0 +1,7 @@
+# Made up for the localisation-example pack: no such organisation, product or team exists.
+name: France
+status: open
+languages:
+  - ../languages/fr.yaml
+owner: ../teams/french-speaking.yaml
+opened_on: 2025-05-12

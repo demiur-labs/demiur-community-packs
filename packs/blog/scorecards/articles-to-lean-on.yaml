@@ -1,0 +1,18 @@
+# What the team asks of the articles it published: a scorecard of the team. The blog pack wrote it here because the space had none
+# at this path; change it as the team decides, by a proposal a person approves.
+#
+# An article's kind asks for no source, as an article of news or of opinion may rest on none. This asks more of every article
+# published: that it names a page its facts come from, and that it says who answers for it. A failed rule never makes the article
+# not ready.
+#
+# Name the team that keeps it under `owner:`, by the path of its record, as `owner: ../../teams/<team>.yaml`. An article that rests
+# on no page is set aside here, under `set_aside:`, with a reason and a day it ends.
+title: Articles a reader can check
+description: Each published article names a page its facts come from, and the team that answers for it.
+kind: article
+filter: { status: [published] }
+rules:
+  - title: Names a source
+    atLeast: { field: sources, count: 1 }
+  - title: Says who answers for it
+    filled: owner

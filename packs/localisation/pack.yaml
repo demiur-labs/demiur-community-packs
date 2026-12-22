@@ -1,0 +1,20 @@
+title: Localisation
+area: product
+version: 1.0.0
+description: >-
+  A product in several languages, each with a team that answers for it: the languages people read it in, the markets it opens in
+  and by when, the word for each thing side by side, and how readers are spoken to. Its flow, off until a person turns it on,
+  starts the team's own automation once texts are published. Two pages show one to write: with a coding agent, or with a
+  translation service. No space but Demiur Studio's own can run it yet: it needs actions that Demiur Studio has not opened to
+  others.
+translations:
+  fr:
+    title: Localisation
+    description: >-
+      Un produit en plusieurs langues, chacune avec une équipe qui en répond : les langues dans lesquelles on le lit, les marchés
+      où il ouvre et pour quand, le mot de chaque chose côte à côte, et la façon de s’adresser aux lecteurs. Son flux, éteint tant
+      que personne ne l’active, démarre l’automatisation de l’équipe quand des textes sont publiés. Deux pages en montrent une à
+      écrire : avec un agent de code, ou avec un service de traduction. Aucun espace, hors celui de Demiur Studio,
+      ne peut encore la lancer : il lui faut des actions que Demiur Studio n’a pas ouvertes aux autres.
+kinds: [language, market]
+flows: [texts-published]

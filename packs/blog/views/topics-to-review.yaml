@@ -1,0 +1,7 @@
+title: Topics to review
+translations: { fr: { title: Sujets à revoir } }
+kind: topic
+view: { type: board, group: theme, card: [proposed_on] }
+filter: { status: [to-review] }
+home: true
+rank: n

@@ -1,0 +1,90 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Market
+description: >-
+  A country or a region the product is offered in, with the languages its people read it in, the team that answers for it, and the
+  day it is to open by. Use it to see, before a market opens, which languages it waits for.
+x-studio:
+  version: 1.0.0
+  plural: Markets
+  icon: place
+  folder: markets
+  title: name
+  columns: [status, languages, owner, launch_by]
+  ready:
+    - filled: owner
+    - filled: languages
+    - filled: launch_by
+      when: { status: [planned] }
+    - due: launch_by
+      when: { status: [planned] }
+    - filled: opened_on
+      when: { status: [open] }
+  views:
+    - { type: board, group: status, since: true, card: [owner, launch_by] }
+    - type: table
+  translations:
+    fr:
+      title: Marché
+      plural: Marchés
+      description: >-
+        Un pays ou une région où le produit est proposé, avec les langues dans lesquelles on l’y lit, l’équipe qui en répond, et
+        le jour avant lequel il doit ouvrir. À utiliser pour voir, avant l’ouverture d’un marché, quelles langues il attend.
+type: object
+required: [name, status]
+properties:
+  name:
+    type: string
+    title: Name
+    x-studio: { translations: { fr: { title: Nom } } }
+  status:
+    type: string
+    title: Status
+    description: Planned until the product is offered there, open while it is, closed once it no longer is.
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: open, title: Open }
+      - { const: closed, title: Closed }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévu jusqu’à ce que le produit y soit proposé, ouvert tant qu’il l’est, fermé une fois qu’il ne l’est plus.
+          choices: { planned: Prévu, open: Ouvert, closed: Fermé }
+  languages:
+    type: array
+    title: Languages
+    description: The languages its people read the product in, the most read first.
+    items:
+      type: string
+      x-kind: language
+    x-studio:
+      translations:
+        fr:
+          title: Langues
+          description: Les langues dans lesquelles on y lit le produit, la plus lue d’abord.
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for the market.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond du marché.
+  launch_by:
+    type: string
+    format: date
+    title: Launch by
+    description: The day by which it is to open, its languages ready.
+    x-studio:
+      translations:
+        fr:
+          title: Ouverture avant le
+          description: Le jour avant lequel il doit ouvrir, ses langues prêtes.
+  opened_on:
+    type: string
+    format: date
+    title: Opened on
+    x-studio: { translations: { fr: { title: Ouvert le } } }

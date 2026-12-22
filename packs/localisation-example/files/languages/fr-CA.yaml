@@ -1,0 +1,5 @@
+# Made up for the localisation-example pack: no such organisation, product or team exists.
+name: Canadian French
+status: preparing
+owner: ../teams/french-speaking.yaml
+falls_back_to: fr.yaml

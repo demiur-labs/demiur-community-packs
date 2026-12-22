@@ -1,0 +1,17 @@
+title: Blog
+area: content
+version: 1.0.1
+description: >-
+  A blog kept as files, from the topics someone could write about to the articles published. Anyone, or an agent, proposes a topic
+  with its angle and its sources; a person keeps it, saying what they want in it, or sets it aside. An article is a page: its
+  status, its sources, whether an agent drafted it, and the day it is next read again. It says what agents may write, and starts
+  with one topic to rename and two pages: the editorial line, and how an article is published.
+translations:
+  fr:
+    title: Blog
+    description: >-
+      Un blog tenu en fichiers, des sujets possibles aux articles publiés. Chacun, ou un agent, propose un sujet avec son angle et
+      ses sources ; une personne le retient, en disant ce qu’elle veut y lire, ou l’écarte. Un article est une page : son statut,
+      ses sources, s’il a été préparé par un agent, et le jour où il sera relu. Il dit ce que les agents peuvent écrire, et
+      commence par un sujet à renommer et deux pages : la ligne éditoriale, et la façon de publier un article.
+kinds: [article, topic]
