@@ -47,11 +47,11 @@ them by date with the support that serves them, and asks an expert of another te
   Technology and the Application a competency is about, which bring the kinds they lean on; the Team whose target it is; the
   Team that asks for support, and the Person it asks.
 - **Views:** on the space's home, Who knows what, a map of the proficiencies with the competencies across and the people down,
-  each card with its level, and Who to ask, by competency, the experts and those who teach on a board; only as a tab of the
-  Competencies page, the competencies not ready; only as tabs of the Competency targets page, Progress plan, a timeline of the
-  targets with the support requests that serve each drawn under it, and Targets by team, a map of the open targets with the
-  competencies across and the teams down. What a person is open to is a list, which no card shows: a competency's page and the
-  table of proficiencies show it.
+  each card with its level and each cell shaded by it, and Who to ask, by competency, the experts and those who teach on a board;
+  only as a tab of the Competencies page, the competencies not ready; only as tabs of the Competency targets page, Progress plan,
+  a timeline of the targets with the support requests that serve each drawn under it, and Targets by team, a map of the open
+  targets with the competencies across and the teams down. What a person is open to is a list, which no card shows: a competency's
+  page and the table of proficiencies show it.
 - **A page:** How this space keeps who knows what, which says what the space is for and what it is not, that each level is said
   by its person alone, who reads it, what being open to something means, and how to leave. Change it to the organisation's rule.
 - **A page to start with:** Start with expertise, at `start-here/expertise.md`: the steps of What to do first, below, as a
@@ -72,10 +72,10 @@ them by date with the support that serves them, and asks an expert of another te
 5. Have each team's manager read Who knows what with the team, and set the team's targets, if the team wishes: a competency, a
    level, how many people and by when, and why.
 
-A competency's page lists its proficiencies, and a person's page their own: each adds one with the competency or the person
-already chosen. A competency is ready once it names its owner and says what each level means for it; a proficiency once it says
-a level, and while it changed within a year; a target once it says its level, how many people, from and by when, and while its
-date has not passed, as long as it is planned or under way.
+A competency's page lists its proficiencies, whoever teaches it and its experts first, and a person's page their own: each adds
+one with the competency or the person already chosen. A competency is ready once it names its owner and says what each level means
+for it; a proficiency once it says a level, and while it changed within a year; a target once it says its level, how many people,
+from and by when, and while its date has not passed, as long as it is planned or under way.
 
 ## The levels
 
@@ -144,8 +144,8 @@ way reads overdue, and the space's agenda lists it.
 - **Targets by team,** the tab beside it, lays out the targets planned or under way with the competencies across and the teams
   down, each card with its level, how many people and by when.
 - **Who knows what** lays out the competencies across and the people down. It has a lane for each person of the space, whether
-  they said anything or not, and a column for each competency, forty at most; drawn by level instead, it says how many people
-  stand at each.
+  they said anything or not, and a column for each competency, forty at most, each cell the stronger the further its level goes,
+  so that where a team is strong or thin is seen at a glance; drawn by level instead, it says how many people stand at each.
 
 ### Against a past quarter
 
@@ -157,7 +157,22 @@ The Studio offers the published version, the drafts, and the six latest publishe
 the quarter's version is older than those, find in the space's history the last version published in that quarter, and add
 `against=` with its whole commit, forty characters, to the map's address.
 
-Each team reads its own people's lanes: the map has no filter by team yet, and draws every person of the space.
+### One team's people
+
+Who knows what draws every person of the space. A team that wants its own people alone keeps a view of its own, a file such as
+`.demiur/views/data-team-knows.yaml`, whose `laneFilter` names the team by its address from the folder of the people:
+
+```yaml
+title: What the data team knows
+kind: proficiency
+view:
+  type: map
+  columns: competency
+  lanes: [person, level]
+  card: [level]
+  shade: level
+  laneFilter: { team: ../teams/data-team.yaml }
+```
 
 ## Flows
 
