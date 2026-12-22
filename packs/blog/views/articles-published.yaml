@@ -1,0 +1,5 @@
+title: What we published
+translations: { fr: { title: Ce que nous avons publié } }
+kind: article
+view: { type: timeline, start: published_on, card: [theme] }
+filter: { status: [published] }

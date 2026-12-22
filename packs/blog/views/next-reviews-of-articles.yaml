@@ -1,0 +1,5 @@
+title: Next reviews of articles
+translations: { fr: { title: Prochaines relectures des articles } }
+kind: article
+view: { type: timeline, start: next_review, card: [owner] }
+filter: { status: [published] }
