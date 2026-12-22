@@ -1,0 +1,160 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Topic
+description: >-
+  Something an article of the blog could be about: the question a reader asks, the angle, why now, and the pages it would stand
+  on. Anyone may propose one, an agent too, as to review. A person keeps it, with what they want in the article, or sets it aside,
+  with why, so that it is not proposed again. Use it before anything is written; the article written from it names it.
+x-studio:
+  version: 1.0.0
+  plural: Topics
+  icon: flag
+  folder: blog/topics
+  title: title
+  columns: [status, theme, proposed_on]
+  ready:
+    - filled: theme
+    - filled: angle
+    - filled: note
+      when: { status: [kept, set-aside] }
+    - pointedBy: { kind: article, field: topic }
+      when: { status: [kept] }
+  views:
+    - { type: board, group: status, since: true, card: [theme, proposed_on] }
+    - { type: board, group: theme, card: [status, proposed_on] }
+    - { type: matrix, x: status, y: theme }
+    - type: table
+  translations:
+    fr:
+      title: Sujet
+      plural: Sujets
+      description: >-
+        Ce dont un article du blog pourrait parler : la question que se pose un lecteur, l’angle, la raison d’en parler maintenant
+        et les pages sur lesquelles il s’appuierait. Chacun peut en proposer un, un agent aussi, à revoir. Une personne le
+        retient, avec ce qu’elle veut lire dans l’article, ou l’écarte, en disant pourquoi, pour qu’il ne soit pas reproposé. À
+        utiliser avant d’écrire quoi que ce soit ; l’article qui en naît le nomme.
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+    description: The question a reader would ask, in the words they would use.
+    x-studio:
+      translations:
+        fr:
+          title: Titre
+          description: La question que se pose un lecteur, avec ses mots à lui.
+  status:
+    type: string
+    title: Status
+    description: >-
+      To review until a person has read it, kept once they want an article of it, set aside once they do not. Only a person
+      changes it.
+    oneOf:
+      - { const: to-review, title: To review }
+      - { const: kept, title: Kept }
+      - { const: set-aside, title: Set aside }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            À revoir tant que personne ne l’a lu, retenu quand on en veut un article, écarté sinon. Seule une personne le change.
+          choices: { to-review: À revoir, kept: Retenu, set-aside: Écarté }
+  note:
+    type: string
+    title: What we want in it
+    description: >-
+      Written by the person who keeps it: a view, a story, a case, with nobody named. Or, for one set aside, why.
+    x-studio:
+      long: true
+      translations:
+        fr:
+          title: Ce que nous voulons y lire
+          description: >-
+            Écrit par la personne qui le retient : un avis, une histoire, un cas, sans nommer personne. Ou, pour un sujet écarté,
+            pourquoi.
+  theme:
+    type: string
+    title: Theme
+    description: >-
+      What it is about, which the boards group by. Change the choices to the blog's own, here and in the kind Article.
+    oneOf:
+      - { const: how-to, title: How to }
+      - { const: news, title: News }
+      - { const: opinion, title: Opinion }
+      - { const: behind-the-scenes, title: Behind the scenes }
+    x-studio:
+      translations:
+        fr:
+          title: Thème
+          description: >-
+            De quoi il parle, ce qui regroupe les tableaux. Remplacez les choix par ceux du blog, ici et dans le type Article.
+          choices: { how-to: Mode d’emploi, news: Actualité, opinion: Point de vue, behind-the-scenes: Coulisses }
+  angle:
+    type: string
+    title: Angle
+    description: Who it is for, and what the article would tell them.
+    x-studio:
+      long: true
+      translations:
+        fr:
+          title: Angle
+          description: À qui il s’adresse, et ce que l’article leur dirait.
+  why_now:
+    type: string
+    title: Why now
+    x-studio:
+      long: true
+      translations: { fr: { title: Pourquoi maintenant } }
+  search:
+    type: string
+    title: Search aimed at
+    description: The words someone would type to find the article.
+    x-studio:
+      translations:
+        fr:
+          title: Recherche visée
+          description: Les mots que quelqu’un taperait pour trouver l’article.
+  leads_to:
+    type: string
+    title: Page it leads to
+    description: The page of the site the article would send its reader to, as /visit.
+    x-studio:
+      translations:
+        fr:
+          title: Page où il mène
+          description: La page du site où l’article enverrait son lecteur, comme /visite.
+  sources:
+    type: array
+    title: Sources
+    description: The pages it would stand on, the closest to the facts first, each with the day it was read.
+    x-studio:
+      translations:
+        fr:
+          title: Sources
+          description:
+            Les pages sur lesquelles il s’appuierait, la plus proche des faits d’abord, chacune avec le jour où elle a été lue.
+    items:
+      type: object
+      required: [title, link]
+      properties:
+        title:
+          type: string
+          title: Title
+          x-studio: { translations: { fr: { title: Titre } } }
+        link:
+          type: string
+          format: uri
+          title: Link
+          x-studio: { translations: { fr: { title: Lien } } }
+        read_on:
+          type: string
+          format: date
+          title: Read on
+          x-studio: { translations: { fr: { title: Consultée le } } }
+  proposed_on:
+    type: string
+    format: date
+    title: Proposed on
+    x-studio: { translations: { fr: { title: Proposé le } } }

@@ -1,0 +1,17 @@
+title: Blog, a made-up example
+version: 1.0.0
+description: >-
+  A made-up plant nursery that writes for its customers, drawn with the blog pack, for a demonstration or to see the pack filled
+  before a team writes its own: eleven topics, to review, kept and set aside, and nine articles, two of them drafts, one written
+  by an agent, and one withdrawn, with the two teams that answer for them. No such organisation, team or person exists. It needs
+  the blog pack, and comes with it.
+translations:
+  fr:
+    title: Blog, un exemple inventé
+    description: >-
+      Une pépinière inventée qui écrit pour ses clients, dessinée avec le pack Blog, pour une démonstration ou pour voir le pack
+      rempli avant d’écrire le sien : onze sujets, à revoir, retenus et écartés, et neuf articles, dont deux brouillons, l’un
+      écrit par un agent, et un article retiré, avec les deux équipes qui en répondent. Aucune organisation, équipe ou personne de
+      ce genre n’existe. Il a besoin du pack Blog, et vient avec lui.
+needs: [blog]
+kinds: [article, topic, team]

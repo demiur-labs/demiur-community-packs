@@ -1,0 +1,6 @@
+title: Topics kept, to write
+translations: { fr: { title: 'Sujets retenus, à écrire' } }
+kind: topic
+view: { type: table }
+filter: { status: [kept] }
+notReady: true
