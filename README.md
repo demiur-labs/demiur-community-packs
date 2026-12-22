@@ -12,7 +12,8 @@ Adding a kind or a pack to a space copies its files there, as one commit on a dr
 change there, and nothing here reaches them again. A pack is a starting point, not a subscription.
 
 The packs here are drafts: no team other than their author has used one yet. They are listed as the Studio shows them: by area,
-product, architecture, operations and governance, then by id, and last those of no area, which it shows under "More packs".
+product, architecture, operations, governance and content, then by id, and last those of no area, which it shows under "More
+packs".
 
 | Pack                                            | What it gives a space                                                                                                                  |
 | ----------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
@@ -100,8 +101,9 @@ that keeps it and sets nothing aside, both a space's own. Adding the pack writes
 where the space has no file there. The Studio offers the pack only where it reads each of its scorecards with nothing to say.
 [`packs/team-knowledge/`](packs/team-knowledge/) holds one. A made-up example holds none.
 
-A pack says, under `area:`, which area of work it is for: `product`, `architecture`, `operations` or `governance`. The Studio
-shows the packs of a library by area, in that order, and names each area in the languages it speaks. A pack with no area, or with
+A pack says, under `area:`, which area of work it is for: `product`, `architecture`, `operations`, `governance` or `content`,
+which is what an organisation writes for its readers, and how it is told. The Studio shows the packs of a library by area, in that
+order, and names each area in the languages it speaks: `content` is "Content and communication". A pack with no area, or with
 another word, is shown after them, under "More packs". A pack of two trades takes the area of the people it is for, as `scoping`
 takes `product`. A made-up example takes none: it is shown on the card of the pack it shows.
 

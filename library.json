@@ -625,7 +625,8 @@
           "description": "Un blog tenu en fichiers, des sujets possibles aux articles publiés. Chacun, ou un agent, propose un sujet avec son angle et ses sources ; une personne le retient, en disant ce qu’elle veut y lire, ou l’écarte. Un article est une page : son statut, ses sources, s’il a été préparé par un agent, et le jour où il sera relu. Il dit ce que les agents peuvent écrire, et commence par un sujet à renommer et deux pages : la ligne éditoriale, et la façon de publier un article."
         }
       },
-      "version": "1.0.0",
+      "area": "content",
+      "version": "1.0.1",
       "kinds": [
         "article",
         "topic"

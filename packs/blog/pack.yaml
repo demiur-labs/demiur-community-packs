@@ -1,5 +1,6 @@
 title: Blog
-version: 1.0.0
+area: content
+version: 1.0.1
 description: >-
   A blog kept as files, from the topics someone could write about to the articles published. Anyone, or an agent, proposes a topic
   with its angle and its sources; a person keeps it, saying what they want in it, or sets it aside. An article is a page: its
