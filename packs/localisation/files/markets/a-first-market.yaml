@@ -1,0 +1,5 @@
+# Rename this record to the market the team opens next, and say by when.
+name: A first market
+status: planned
+languages:
+  - ../languages/en.yaml

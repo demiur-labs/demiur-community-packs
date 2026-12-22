@@ -1,0 +1,17 @@
+title: Localisation, a made-up example
+version: 1.0.0
+description: >-
+  The made-up ticket app of a ferry line, drawn with the localisation pack, for a demonstration or to see the pack filled before a
+  team writes its own: five languages, two of them in preparation and one retired, five markets, two of them still to open, and
+  the words of three languages beside the English ones. No such organisation, product or team exists. It needs the localisation
+  pack, and comes with it.
+translations:
+  fr:
+    title: Localisation, un exemple inventé
+    description: >-
+      L’application de billets inventée d’une ligne de ferries, dessinée avec le pack Localisation, pour une démonstration ou pour
+      voir le pack rempli avant d’écrire le sien : cinq langues, dont deux en préparation et une retirée, cinq marchés, dont deux
+      encore à ouvrir, et les mots de trois langues à côté des mots anglais. Aucune organisation, aucun produit, aucune équipe de
+      ce genre n’existe. Il a besoin du pack Localisation, et vient avec lui.
+needs: [localisation]
+kinds: [language, market, team]

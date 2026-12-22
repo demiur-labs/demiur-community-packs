@@ -88,10 +88,11 @@ Add a folder to `packs/`, named after the pack:
   pack it needs adds, a `filter` read as a view's, and `rules`, each one of a kind's readiness expectations with a `title`. It
   names no `owner:` and sets nothing aside: both are a space's own. [`packs/team-knowledge/`](packs/team-knowledge/) holds one.
 - `files/`: what it starts a space with, at the same paths in the space. Each file is a record of one of the pack's kinds, which
-  reads with no problem, or a page of Markdown. Among them, `start-here/<id>.md`, named after the pack: the steps of its README's
-  What to do first, as a task list that links the records and pages they name, and how its main kind moves through its statuses,
-  as a Mermaid state diagram. A page that sits directly in the folder of a kind of pages is read as a record of that kind: keep
-  the pack's other pages in a folder of their own, such as `how-we-work/`.
+  reads with no problem, a page of Markdown, or a file that a view across files of the pack, or of a pack it needs, reads as one
+  of its columns: [`packs/localisation/`](packs/localisation/) has one. Among them, `start-here/<id>.md`, named after the pack:
+  the steps of its README's What to do first, as a task list that links the records and pages they name, and how its main kind
+  moves through its statuses, as a Mermaid state diagram. A page that sits directly in the folder of a kind of pages is read as a
+  record of that kind: keep the pack's other pages in a folder of their own, such as `how-we-work/`.
 - `plugins/<name>/`, one at most: an agent plugin, with its `plugin.json`, files at its top such as a README, and its skills.
 - `flows/<id>.yaml`, eight at most, listed in `pack.yaml` under `flows:` in the order the Studio shows them: what publishing a
   record of a kind the pack adds or leans on sets off, in the Studio's vocabulary of flows. The files a flow starts from go in a

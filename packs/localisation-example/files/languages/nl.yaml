@@ -1,0 +1,4 @@
+# Made up for the localisation-example pack: no such organisation, product or team exists.
+name: Dutch
+status: retired
+falls_back_to: en.yaml
