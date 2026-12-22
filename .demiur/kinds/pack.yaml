@@ -1,0 +1,83 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Pack
+description: >-
+  A pack of this library: a folder of packs/, whose pack.yaml is the record and whose README.md, kinds, views and files go with it. An
+  example is a pack of its own, which needs the one it draws. This kind reads what the library holds: it is offered to no space.
+x-studio:
+  version: 1.0.0
+  plural: Packs
+  icon: box
+  folder: packs
+  file: pack.yaml
+  title: title
+  columns: [area, version, kinds, needs]
+  ready:
+    - holds: README.md
+  views:
+    - { type: board, group: area, card: [version] }
+    - type: table
+  translations:
+    fr:
+      title: Pack
+      plural: Packs
+      description: >-
+        Un pack de cette bibliothèque : un dossier de packs/, dont le pack.yaml est la fiche et dont le README.md, les types, les vues
+        et les fichiers l’accompagnent. Un exemple est un pack à part, qui a besoin de celui qu’il dessine. Ce type lit ce que contient
+        la bibliothèque : il n’est proposé à aucun espace.
+type: object
+required: [title, version, description]
+properties:
+  title:
+    type: string
+    title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
+  area:
+    type: string
+    title: Area
+    description: Where the Studio lists it. An example says none.
+    oneOf:
+      - { const: product, title: Product }
+      - { const: architecture, title: Architecture }
+      - { const: operations, title: Operations }
+      - { const: governance, title: Governance }
+    x-studio:
+      translations:
+        fr:
+          title: Domaine
+          description: Où le Studio le range. Un exemple n’en dit aucun.
+          choices: { product: Produit, architecture: Architecture, operations: Exploitation, governance: Gouvernance }
+  version:
+    type: string
+    title: Version
+    description: Raised as far as its largest change asks.
+    x-studio:
+      translations: { fr: { title: Version, description: Relevée autant que le demande son plus grand changement. } }
+  description:
+    type: string
+    title: Description
+    x-studio: { long: true, translations: { fr: { title: Description } } }
+  kinds:
+    type: array
+    title: Kinds
+    description: The kinds it names, in the order a space lists them.
+    items: { type: string }
+    x-studio: { translations: { fr: { title: Types, description: 'Les types qu’il nomme, dans l’ordre où un espace les liste.' } } }
+  needs:
+    type: array
+    title: Needs
+    description: The packs that come with it.
+    items: { type: string }
+    x-studio: { translations: { fr: { title: A besoin de, description: Les packs qui viennent avec lui. } } }
+  flows:
+    type: array
+    title: Flows
+    description: What publishing its records sets off, once a person turns one on.
+    items: { type: string }
+    x-studio:
+      translations:
+        fr: { title: Flux, description: 'Ce que déclenche la publication de ses fiches, une fois qu’une personne en active un.' }
+  for:
+    type: string
+    title: For
+    description: Said only by a pack that comes to no space.
+    x-studio: { translations: { fr: { title: Pour, description: Dit seulement par un pack qui ne vient dans aucun espace. } } }
