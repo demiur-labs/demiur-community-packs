@@ -40,7 +40,8 @@ and may keep it where it reads and writes the same files.
    file named by the tag the files of texts use.
 2. Write how readers are spoken to in each language, and put the team's own words in the terms.
 3. Open one of the product's files of texts, put it side by side with the others, and save that view as `app-texts`, with the line
-   `follows:` that names the language the others are written from. No pack can bring that view: its path is the space's own.
+   `follows:` that names the language the others are written from, and `messages: icu` where the product reads its texts as ICU
+   messages. No pack can bring that view: its path is the space's own.
 4. Have each language's proposals ask the team that answers for it, in `CODEOWNERS`.
 5. Once the space can run it, which none can yet, and where there are more texts than a person writes by hand, write the
    automation `translate` from one of the two pages, run it by hand once, and then turn on the flow, with the folder the texts are
@@ -74,8 +75,10 @@ here how each language says it.
 
 ## Texts with plurals and choices
 
-A text the product reads as a message, as `{count, plural, one {# day} other {# days}}`, is read as any other text. The Studio of
-December 2026 does not check its braces or its forms in a view.
+Where the view of the texts says `messages: icu`, each text is read as an ICU message, as
+`{count, plural, one {# day} other {# days}}`. A name between braces the source does not have, as `{prozent}` for `{percent}`, is
+an error, and a form the language asks for and lacks is a warning, in the view and in the proposal. A plural is then written form
+by form, with no braces to type. Leave the line out where the product reads its texts otherwise.
 
 ## What it does not do
 

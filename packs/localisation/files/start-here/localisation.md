@@ -15,6 +15,9 @@ works, and delete it once it has served.
       line `follows: en` to the file the view is kept in, `.demiur/views/app-texts.yaml`: what is missing and what is behind is
       then marked. See that its `across` says `{language}`, as `app/messages/{language}.json`: a language that has a record and no
       file yet then has its column too.
+- [ ] Where the app reads its texts as ICU messages, such as `{count, plural, one {# ticket} other {# tickets}}`, add the line
+      `messages: icu` to the same file. A name between braces the source does not have, as `{prozent}` for `{percent}`, is then
+      said in the view and in the proposal, and a plural is written form by form. Where it reads them otherwise, leave it out.
 - [ ] Have each language's proposals ask the team that answers for it: one line of `CODEOWNERS` a language, such as
       `/app/messages/de.json @example/central-europe`.
 - [ ] Rename [the first market](../markets/a-first-market.yaml), and give it its languages, its team and the day it is to open by.

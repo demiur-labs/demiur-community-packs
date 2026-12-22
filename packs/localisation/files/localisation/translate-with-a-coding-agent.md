@@ -18,7 +18,10 @@ own, and write each `<commit>` as the full commit of a release someone read.
    the repository. The one file is all that leaves it.
 3. **`propose`,** a job a language: it takes that file and opens a proposal. This job may propose, and runs no agent.
 
-It publishes nothing. The team that answers for a language reads its proposal as any other, key by key.
+It publishes nothing. The team that answers for a language reads its proposal as any other, key by key. Where the view says
+`messages: icu`, the proposal's page says of each text what the app could not show: a name between braces that was translated, or
+a plural that does not read. The list has the same of the texts already there, under `wrong`. It starts nothing for them: the
+team that answers for the language mends them.
 
 ## Who can run it today
 
