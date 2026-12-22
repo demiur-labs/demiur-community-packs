@@ -40,12 +40,20 @@ properties:
       - { const: architecture, title: Architecture }
       - { const: operations, title: Operations }
       - { const: governance, title: Governance }
+      - { const: content, title: Content and communication }
     x-studio:
       translations:
         fr:
           title: Domaine
           description: Où le Studio le range. Un exemple n’en dit aucun.
-          choices: { product: Produit, architecture: Architecture, operations: Exploitation, governance: Gouvernance }
+          choices:
+            {
+              product: Produit,
+              architecture: Architecture,
+              operations: Exploitation,
+              governance: Gouvernance,
+              content: Contenu et communication,
+            }
   version:
     type: string
     title: Version

@@ -2,6 +2,6 @@ title: Packs by area
 translations: { fr: { title: Packs par domaine } }
 kind: pack
 view: { type: board, group: area, card: [version] }
-filter: { area: [product, architecture, operations, governance] }
+filter: { area: [product, architecture, operations, governance, content] }
 home: true
 rank: g
