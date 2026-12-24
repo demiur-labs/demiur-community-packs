@@ -4,7 +4,7 @@ description: >-
   Something others rely on, as an API, events or a data model, with who owns it, who it is for, where it is in its life and what
   replaces it. It links the descriptions the space holds of it.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Interfaces
   icon: link
   folder: interfaces/catalogue
@@ -19,10 +19,10 @@ x-studio:
     - due: retires_on
       when: { status: [deprecated] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [owner, audience] }
     - { type: graph, edges: [replaced_by], links: [apis, events] }
     - { type: timeline, start: deprecated_on, end: retires_on, card: [owner, replaced_by] }
+    - type: table
   translations:
     fr:
       title: Interface

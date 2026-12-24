@@ -4,7 +4,7 @@ description: >-
   A rule the team agreed not to hold one interface to, for a time: which rule, why, who asked, and until when. Who agreed is the
   one who accepted the proposal that added it. No check reads it: it says what was agreed.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Waivers
   icon: clock
   folder: interfaces/waivers
@@ -18,8 +18,8 @@ x-studio:
     - due: expires_on
       when: { status: [in-force] }
   views:
-    - type: table
     - { type: timeline, start: starts_on, end: expires_on, card: [interface, rule] }
+    - type: table
   translations:
     fr:
       title: Dérogation

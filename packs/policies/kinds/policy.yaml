@@ -4,7 +4,7 @@ description: >-
   A rule people follow, or how something is done here, as a page anyone may read: who answers for it, who must follow it,
   whether it is in force and when it is next reviewed. Its page is the policy itself.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Policies
   icon: book
   folder: policies
@@ -28,9 +28,9 @@ x-studio:
     - filled: in_force_since
       when: { status: [in-force] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [owner, next_review] }
     - { type: timeline, start: next_review, card: [owner] }
+    - type: table
   translations:
     fr:
       title: Politique

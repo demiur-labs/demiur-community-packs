@@ -5,7 +5,7 @@ description: >-
   result that would say the belief is wrong, and what the team does on each result. Its page holds the belief, why the team
   holds it and what happened. Use it before building what the team is not sure is worth it.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Experiments
   icon: chart
   folder: product/experiments
@@ -23,8 +23,8 @@ x-studio:
     - filled: outcome
       when: { status: [done] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [owner, outcome] }
+    - type: table
   translations:
     fr:
       title: Expérimentation

@@ -4,7 +4,7 @@ description: >-
   A part of the system, as an application, a service, a store or a system outside, with what it uses, the APIs it offers, the
   environments it runs in and whether it is there today or aimed at. Drawn as a graph.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Components
   icon: server
   folder: architecture
@@ -14,9 +14,9 @@ x-studio:
     - filled: type
     - filled: owner
   views:
-    - type: table
     - { type: graph, edges: [uses], links: [apis] }
     - { type: board, group: status, since: true, card: [type, owner] }
+    - type: table
   translations:
     fr:
       title: Composant

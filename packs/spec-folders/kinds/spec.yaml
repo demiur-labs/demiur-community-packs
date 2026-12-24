@@ -7,7 +7,7 @@ description: >-
   its plan and its tasks. Its page says how many of its tasks are done, and what each interface in its contracts folder changes in
   the space's interface of the same name.
 x-studio:
-  version: 1.3.0
+  version: 1.2.0
   plural: Specs
   icon: document
   folder: specs
@@ -19,7 +19,6 @@ x-studio:
     - holds: tasks.md
   asks: { tasks: tasks.md, contracts: contracts }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [owner] }
   translations:
     fr:

@@ -4,7 +4,7 @@ description: >-
   A rule that applies to an agent whatever its model says: what it stops, where it acts, whether it only reports or blocks, and
   when it is tested again. Asking the model not to do something is not one.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Guardrails
   icon: shield
   folder: agent-governance/guardrails
@@ -23,10 +23,10 @@ x-studio:
     - pointedBy: { kind: agent, field: guardrails }
       when: { status: [planned, in-use] }
   views:
-    - type: table
     - { type: board, title: By mode, translations: { fr: { title: Par mode } }, group: mode, card: [layer, owner] }
     - { type: board, title: By layer, translations: { fr: { title: Par couche } }, group: layer, card: [mode] }
     - { type: timeline, start: next_test, card: [owner, mode] }
+    - type: table
   translations:
     fr:
       title: Garde-fou

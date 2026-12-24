@@ -5,7 +5,7 @@ description: >-
   files that prove it. Its page says why it is asked. Use it for what a person or a coding agent checks a change against; a story
   says what one persona wants, in their words.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Requirements
   icon: check
   folder: spec/requirements
@@ -20,9 +20,9 @@ x-studio:
     - atLeast: { field: evidence, count: 1 }
       when: { status: [done] }
   views:
-    - type: table
     - { type: map, columns: milestone, lanes: [priority], card: [status] }
     - { type: board, group: status, since: true, card: [milestone, priority] }
+    - type: table
   translations:
     fr:
       title: Exigence

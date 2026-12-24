@@ -6,7 +6,7 @@ description: >-
   and its ring as rings, from adopt at the centre to hold at the edge, with the moves of the last three months. Use it for each
   technology the teams decide about together; a service of the catalogue names those it runs on.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Technologies
   icon: box
   folder: technologies
@@ -22,9 +22,9 @@ x-studio:
     - due: decide_by
       when: { ring: [trial, assess] }
   views:
-    - type: table
     - { type: radar, sector: type, ring: ring, recent: P3M, card: [owner, why] }
     - { type: board, group: ring, since: true, card: [type, owner] }
+    - type: table
   translations:
     fr:
       title: Technologie

@@ -6,7 +6,7 @@ description: >-
   group is a team of the space, and its meetings and decisions name that team. Use it where a group decides more than one of its
   teams may alone.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Mandates
   icon: book
   folder: authority/mandates
@@ -27,8 +27,8 @@ x-studio:
     - filled: in_force_since
       when: { status: [in-force] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [group, next_review] }
+    - type: table
   translations:
     fr:
       title: Mandat

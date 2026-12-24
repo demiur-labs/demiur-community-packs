@@ -5,7 +5,7 @@ description: >-
   was reached. Use it for each objective of a period: those of the whole organisation, and those of a team, each naming the
   objective it supports.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Objectives
   icon: flag
   folder: objectives
@@ -26,8 +26,8 @@ x-studio:
     - filled: outcome
       when: { status: [reached, missed] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [owner, reach_by] }
+    - type: table
   translations:
     fr:
       title: Objectif

@@ -4,7 +4,7 @@ description: >-
   A working session of a scoping: what it is about, its goal, who leads it and who is invited, what to bring and what it must
   leave. Its page holds its minutes. What it decides is written in the records it is about, as a draft its people propose.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Workshops
   icon: team
   folder: scoping/workshops
@@ -17,9 +17,9 @@ x-studio:
     - filled: held_on
     - filled: leader
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [goal, invited, leaves] }
     - { type: timeline, start: held_on, card: [status, leader] }
+    - type: table
   translations:
     fr:
       title: Atelier

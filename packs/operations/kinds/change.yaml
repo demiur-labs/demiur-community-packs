@@ -6,7 +6,7 @@ description: >-
   where a change is made by hand, or by a tool the team does not yet trust to undo it. Its page has the same parts every time,
   so that whoever makes it at night finds the way back.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Changes
   icon: gear
   folder: changes
@@ -25,8 +25,8 @@ x-studio:
     - filled: approved_on
       when: { status: [approved] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [risk, starts_on] }
+    - type: table
   translations:
     fr:
       title: Changement

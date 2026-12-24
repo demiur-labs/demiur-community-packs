@@ -5,7 +5,7 @@ description: >-
   with who it is filed with, the day it is due by, the team that sees to it and the day it was filed, and add the next one when
   it comes back each year.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Filings
   icon: calendar
   folder: legal-entities/filings
@@ -22,8 +22,8 @@ x-studio:
     - filled: filed_on
       when: { status: [filed] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [entity, due_by] }
+    - type: table
   translations:
     fr:
       title: Formalité
