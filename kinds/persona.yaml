@@ -5,7 +5,7 @@ description: >-
   the product and what gets in their way. Its sheet is one page to print or to show. Use it for each sort of people the product is
   made for, never for one real person: someone a record names is a person.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Personas
   icon: person
   folder: product/personas
@@ -17,13 +17,13 @@ x-studio:
     - atLeast: { field: goals, count: 1 }
     - pointedBy: { kind: story, field: persona }
   views:
-    - type: table
     - { type: gallery, summary: job, card: [segment] }
     - type: canvas
       title: Sheets
       translations: { fr: { title: Planches } }
       areas: [segment, job, context, uses, goals, frustrations, influences, quote]
       grid: 4
+    - type: table
   translations:
     fr:
       title: Persona

@@ -4,7 +4,7 @@ description: >-
   A country or a region the product is offered in, with the languages its people read it in, the team that answers for it, and the
   day it is to open by. Use it to see, before a market opens, which languages it waits for.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Markets
   icon: place
   folder: markets
@@ -20,8 +20,8 @@ x-studio:
     - filled: opened_on
       when: { status: [open] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [owner, launch_by] }
+    - type: table
   translations:
     fr:
       title: Marché

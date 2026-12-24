@@ -6,7 +6,7 @@ description: >-
   person's choice, said in their own proficiency. Read beside the map of proficiencies, it shows what is short; the support
   requests that serve it are drawn under it on the pack's timeline.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Competency targets
   icon: flag
   folder: expertise/competency-targets
@@ -22,8 +22,8 @@ x-studio:
     - filled: outcome
       when: { status: [met, dropped] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [owner, competency, reach_by] }
+    - type: table
   translations:
     fr:
       title: Cible de compétence

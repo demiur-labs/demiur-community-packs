@@ -5,7 +5,7 @@ description: >-
   registered and under which number, which entity of the group owns it and how much, when its year ends, and the team that keeps
   its records. Use it for each entity of the group, so that what each files is followed, and the group is drawn as a tree.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Legal entities
   icon: scales
   folder: legal-entities
@@ -26,8 +26,8 @@ x-studio:
     - filled: dissolved_on
       when: { status: [dissolved] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [registered_in, owner] }
+    - type: table
   translations:
     fr:
       title: Entité juridique

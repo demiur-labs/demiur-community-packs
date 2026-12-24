@@ -6,7 +6,7 @@ description: >-
   of, the technology or the application it is about, the team that answers for it, and what each of the four levels means for it,
   so that two people who say expert mean one thing. Each person says their own level in a proficiency, which names it.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Competencies
   icon: tag
   folder: expertise/competencies
@@ -16,8 +16,8 @@ x-studio:
     - filled: owner
     - filled: levels
   views:
-    - type: table
     - { type: tree, parent: part_of, card: [owner, technology, application] }
+    - type: table
   translations:
     fr:
       title: Compétence

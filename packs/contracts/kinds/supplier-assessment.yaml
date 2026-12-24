@@ -6,7 +6,7 @@ description: >-
   Use it for a supplier the organisation depends on, or that holds its information. Its page says what was found, in the team's
   own words.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Supplier assessments
   icon: check
   folder: suppliers/assessments
@@ -30,8 +30,8 @@ x-studio:
     - due: next_assessment
       when: { status: [concluded] }
   views:
-    - type: table
     - { type: board, group: outcome, card: [supplier, criticality] }
+    - type: table
   translations:
     fr:
       title: Évaluation de fournisseur

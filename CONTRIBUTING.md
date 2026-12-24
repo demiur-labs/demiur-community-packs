@@ -18,10 +18,6 @@ Give it a `title`, a `description` that says when to use it, and a `title` for e
 [in French](#in-french). Its id must be new to the whole library, the kinds of `packs/*/kinds/` included. It says
 `version: 1.0.0` under `x-studio`, as [Versions](README.md#versions) says.
 
-List `- type: table` first among its `views`, then the others, the most useful first: the kind's page opens on the first view its
-file lists, and everyone can read a table, however many records each status holds. A drawing people should meet first, as a map or
-a radar, is a saved view of the pack, which the space's home can show.
-
 A kind of pages whose documents all have the same headings has a template beside it, `kinds/<id>.md` for `kinds/<id>.yaml`,
 which it names as `template: ../../templates/<id>.md` under `x-studio`: the page each of its documents starts as, its fields as
 properties and its parts as headings of level 2, each with a `> [!TIP]` that says what the part holds.

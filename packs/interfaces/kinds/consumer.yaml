@@ -4,7 +4,7 @@ description: >-
   One use of an interface by an application, a team or a partner: what it uses of it, since when, and who to tell before the
   interface changes. Declared by a person: nothing is read from a running system.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Consumers
   icon: team
   folder: interfaces/consumers
@@ -14,8 +14,8 @@ x-studio:
     - filled: interface
     - filled: owner
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [interface, owner] }
+    - type: table
   translations:
     fr:
       title: Consommateur

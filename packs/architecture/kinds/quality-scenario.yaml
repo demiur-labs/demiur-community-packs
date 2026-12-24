@@ -4,7 +4,7 @@ description: >-
   A quality the system must keep, said as one situation, with what happens, what the system must then do and how that is
   measured. Drawn as a board by quality.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Quality scenarios
   icon: events
   folder: architecture/quality-scenarios
@@ -17,8 +17,8 @@ x-studio:
     - filled: measure
     - atLeast: { field: components, count: 1 }
   views:
-    - type: table
     - { type: board, group: quality, card: [measure] }
+    - type: table
   translations:
     fr:
       title: Scénario de qualité

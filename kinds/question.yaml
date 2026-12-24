@@ -4,7 +4,7 @@ description: >-
   Something the team does not know yet and needs to. Its page holds what is known; once answered, a decision may follow. Use it
   for what nobody can answer yet. A belief the team can test is an experiment, and an answer that settles something is a decision.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Questions
   icon: document
   folder: questions
@@ -19,8 +19,8 @@ x-studio:
     - filled: answer
       when: { status: [answered] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [owner, due] }
+    - type: table
   translations:
     fr:
       title: Question

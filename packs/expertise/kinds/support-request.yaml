@@ -5,7 +5,7 @@ description: >-
   asking team proposes it and asks the expert to review the proposal. Publishing it is the expert's agreement, and closing the
   proposal unpublished their refusal: a published request is an agreed one. It names those who learn only if they agreed to it.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Support requests
   icon: link
   folder: expertise/support-requests
@@ -19,8 +19,8 @@ x-studio:
     - filled: outcome
       when: { status: [done] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [expert, asked_by, ends_on] }
+    - type: table
   translations:
     fr:
       title: Demande d’aide

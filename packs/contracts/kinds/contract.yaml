@@ -5,7 +5,7 @@ description: >-
   to in a year, when it ends and the date by which to decide whether it goes on. Its page says what it covers, in the team's
   own words.
 x-studio:
-  version: 1.2.0
+  version: 1.1.0
   plural: Contracts
   icon: coin
   folder: contracts
@@ -27,9 +27,9 @@ x-studio:
     - due: ends_on
       when: { status: [ending] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [counterparty, decide_by] }
     - { type: timeline, start: starts_on, end: ends_on, card: [counterparty, renewal] }
+    - type: table
   translations:
     fr:
       title: Contrat

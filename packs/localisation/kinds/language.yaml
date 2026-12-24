@@ -5,7 +5,7 @@ description: >-
   that answers for it, the language it falls back to, and how its readers are spoken to. The files of texts take the same tag, so
   that a view of them side by side heads each column with this record.
 x-studio:
-  version: 1.1.0
+  version: 1.0.0
   plural: Languages
   icon: tag
   folder: languages
@@ -17,9 +17,9 @@ x-studio:
     - filled: voice
       when: { status: [preparing, live] }
   views:
-    - type: table
     - { type: board, group: status, since: true, card: [owner, falls_back_to] }
     - { type: tree, parent: falls_back_to, card: [status, owner] }
+    - type: table
   translations:
     fr:
       title: Langue
