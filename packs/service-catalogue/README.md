@@ -91,6 +91,10 @@ service withdrawn has no column, and the map says how many of its levels it leav
 - Where each service has plans of its own, rename the three tiers of the kind Service level to the words the plans share, as
   free, team and company, and give each plan its own name.
 
+Once a level's price has changed, its card draws a small line by it, on the catalogue and on the board by service, and its
+page a chart: each price, with its day and what the change said. Both are read from its history, and draw the number alone: where
+the period changed too, from a month to a year, the line rises though the price may not have.
+
 ## The technologies
 
 A technology is one record of the shared kind Technology: a language, a store of data, a platform or a tool the teams build or run

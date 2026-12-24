@@ -88,6 +88,12 @@ of us and How it ends are written, as well as who it is with, its owner and, whi
 is ending, the day it ends. A part that holds nothing but its tip is not written. A contract in force past its date to decide by,
 or ending past its last day, reads overdue on its page, its card and its row, and the space's agenda lists it.
 
+## What a contract costs, over time
+
+Once a contract's amount a year has changed, its card on the board of what contracts cost a year draws a small line by it, and its
+page a chart: each amount, with its day and what the change said. Both are read from the history of its page. A contract that
+takes the place of another is a page of its own, and its line starts with it.
+
 ## Assessing a supplier
 
 An assessment is a page of the same shape as a contract: four parts in every one, from what the supplier does for the

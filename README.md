@@ -183,8 +183,11 @@ a group of fields. A choice gives each of its values the words a person reads, a
 the `const`, and the Studio shows the `title` on records, tables, boards and forms. A kind may relate to, or nest, another kind of
 this library, which then comes with it. Its views are a table, a board, a gallery, a matrix, a timeline, a tree, a map, a canvas,
 a graph or a radar, each named by the fields it is drawn by. A board that says `since: true` has each card say how many days it
-has held its column, and each column its oldest card, from its record's history: the library's boards by status say it. A field
-may also link a file of the space, or a place in one such as an operation of an API, with `x-link`.
+has held its column, and each column its oldest card, from its record's history: the library's boards by status say it. A number
+that says `trend: true` under its `x-studio` keeps how it moved, from the same history: each change that set another number is a
+point, on a small line by the number on a card, and on a chart of the record's page. Contract's amount a year says it. Mark a
+number that is written again as things move, never one set once, as a target. A field may also link a file of the space, or a
+place in one such as an operation of an API, with `x-link`.
 
 A radar names two fields of choices: `sector`, whose choices cut the circle clockwise from the top, eight at most, and `ring`,
 whose choices are its rings, the first at the centre, six at most. Each record is a dot in its sector and its ring, and the list

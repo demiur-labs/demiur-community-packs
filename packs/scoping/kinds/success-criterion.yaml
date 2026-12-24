@@ -4,7 +4,7 @@ description: >-
   What tells the team the product succeeds: what is measured and how, with a score from 1 to 10 as things stand now, the score
   aimed at in a year and the one aimed at in two. Each belongs to the vision of its product.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Success criteria
   icon: chart
   folder: scoping/success-criteria
@@ -48,6 +48,7 @@ properties:
     minimum: 1
     maximum: 10
     x-studio:
+      trend: true
       translations:
         fr:
           title: Aujourd’hui

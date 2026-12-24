@@ -90,6 +90,12 @@ no key result and no health:
 The two months are the kind's, and an organisation that reviews more or less often changes them in its own copy of the kind, as
 How progress is read says.
 
+## How a key result moved
+
+Once a key result's current value has changed, its card on the board by status draws a small line by it, and its page a chart:
+each value, with its day and what the change said. Both are read from its history. The day is that of the change, which Measured
+on need not be, and a review that finds the same value adds no point.
+
 ## Beside other packs
 
 - **Risks:** a risk may stand in the way of an objective. Its description says which, as the risk is a shared kind and names no

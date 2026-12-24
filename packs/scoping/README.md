@@ -60,6 +60,11 @@ open. The kind's [template](kinds/workshop.md) holds them, and a workshop added 
 its heading with a tip that says what it holds, for a person to replace. What a workshop decides is written in the records it is
 about: its minutes say which.
 
+## Scoring a success criterion again
+
+A success criterion is scored again by changing its Now, and the scores aimed at stay as they were set. Once its Now has changed,
+the criterion's page draws a chart of it, from its history: each score, with its day and what the change said.
+
 ## Beside other packs
 
 - **Product and Architecture:** it needs both, and adds them where the space does not hold them yet. What a workshop decides is
