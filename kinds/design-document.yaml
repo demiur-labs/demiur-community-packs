@@ -6,7 +6,7 @@ description: >-
   document has the same parts, so that a reviewer compares the options instead of looking for them. What it settles is then
   recorded as a decision. Use it for a change others must agree to before it is built; a choice already made is a decision.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Design documents
   icon: document
   folder: designs
@@ -26,8 +26,8 @@ x-studio:
     - filled: decided_on
       when: { status: [accepted, declined] }
   views:
-    - { type: board, group: status, since: true, card: [owner, decide_by] }
     - type: table
+    - { type: board, group: status, since: true, card: [owner, decide_by] }
   translations:
     fr:
       title: Document de conception

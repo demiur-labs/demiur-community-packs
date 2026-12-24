@@ -5,7 +5,7 @@ description: >-
   brings data back from a copy, or a walk through a made-up incident, around a table. Its page says what was tried, what
   happened and what the runbooks missed.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Exercises
   icon: calendar
   folder: exercises
@@ -24,9 +24,9 @@ x-studio:
     - filled: outcome
       when: { status: [held] }
   views:
+    - type: table
     - { type: timeline, start: held_on, card: [type, outcome] }
     - { type: board, group: outcome, card: [type, held_on] }
-    - type: table
   translations:
     fr:
       title: Exercice

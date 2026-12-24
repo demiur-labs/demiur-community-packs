@@ -5,7 +5,7 @@ description: >-
   was avoided is recorded too. Its page tells what happened, as facts. Use it for what an agent did; where a system stopped or did
   less, whatever the cause, that is an incident too.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Agent incidents
   icon: alert
   folder: agent-governance/incidents
@@ -22,9 +22,9 @@ x-studio:
     - filled: closed_on
       when: { status: [closed] }
   views:
+    - type: table
     - { type: board, group: status, since: true, card: [agent, severity] }
     - { type: timeline, start: detected_on, end: closed_on, card: [agent, severity] }
-    - type: table
   translations:
     fr:
       title: Incident d’agent

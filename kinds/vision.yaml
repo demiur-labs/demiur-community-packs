@@ -4,7 +4,7 @@ description: >-
   What a product is for, for whom, and what it is not, with its manifesto as one sentence in four parts. One per product, drawn as
   a canvas on its home. Use it before the personas and the story map, which follow from it.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Visions
   icon: image
   folder: product
@@ -15,10 +15,10 @@ x-studio:
     - atLeast: { field: needs, count: 1 }
     - atLeast: { field: value, count: 1 }
   views:
+    - type: table
     - type: canvas
       areas: [for_whom, their_need, we_offer, how_far, users, needs, stakes, value, success, is, is_not]
       grid: 4
-    - type: table
   translations:
     fr:
       title: Vision

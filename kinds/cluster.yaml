@@ -5,7 +5,7 @@ description: >-
   where another does, and its servers, in its control plane or among its worker nodes, as its type has them. Use it where several
   servers run one system together. A machine the cluster starts and stops by itself needs no record.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Clusters
   icon: diagram
   folder: inventory/clusters
@@ -15,9 +15,9 @@ x-studio:
     - filled: type
     - filled: owner
   views:
+    - type: table
     - { type: board, group: status, since: true, card: [type, owner] }
     - { type: graph, edges: [control_plane, workers] }
-    - type: table
   translations:
     fr:
       title: Cluster

@@ -4,7 +4,7 @@ description: >-
   A part someone plays in the team: what it is for, what it does, what it may decide on its own, what it owes the others, and
   the people who hold it. One person may hold several roles, and a role several people.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Roles
   icon: person
   folder: scoping/roles
@@ -14,9 +14,9 @@ x-studio:
   ready:
     - atLeast: { field: people, count: 1 }
   views:
+    - type: table
     - { type: gallery, summary: purpose }
     - { type: canvas, areas: [purpose, does, decides, owes, people], grid: 3 }
-    - type: table
   translations:
     fr:
       title: Rôle
