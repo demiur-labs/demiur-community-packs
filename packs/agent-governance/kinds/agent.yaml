@@ -4,7 +4,7 @@ description: >-
   An AI agent the organisation runs, or a use of AI that matters, as one line of its register: what it does, who answers for it,
   what data and tools it has, how far it acts alone and when it is next reviewed. Its page says what it does, action by action.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Agents
   icon: box
   folder: agent-governance/agents
@@ -24,6 +24,7 @@ x-studio:
     - filled: live_since
       when: { status: [live, suspended] }
   views:
+    - type: table
     - { type: matrix, x: autonomy, y: risk_class, levels: [10, 15], card: [owner] }
     - { type: radar, sector: risk_class, ring: autonomy, recent: P3M, card: [owner, status] }
     - type: board
@@ -44,7 +45,6 @@ x-studio:
       since: true
       sum: monthly_cost
       card: [owner]
-    - type: table
   translations:
     fr:
       title: Agent

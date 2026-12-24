@@ -6,7 +6,7 @@ description: >-
   action. Its page has the same parts every time, so that the next one starts from what the last one decided to try. Use it to
   change how the team works; one thing that went wrong with what the organisation runs is an incident.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Retrospectives
   icon: record
   folder: product/retrospectives
@@ -24,8 +24,8 @@ x-studio:
     - written: What we try next
       when: { status: [held] }
   views:
-    - { type: timeline, start: held_on, card: [owner, iteration, release] }
     - type: table
+    - { type: timeline, start: held_on, card: [owner, iteration, release] }
   translations:
     fr:
       title: Rétrospective

@@ -5,7 +5,7 @@ description: >-
   worst moment: when to use it, what to have first, each step with how to check it, how to undo it, and when to stop and call for
   help. Its page holds the steps. Its properties say when it was last tried and when it is tried next.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Runbooks
   icon: book
   folder: runbooks
@@ -29,8 +29,8 @@ x-studio:
     - fresh: P12M
       when: { status: [in-use] }
   views:
-    - { type: board, group: status, since: true, card: [owner, next_try] }
     - type: table
+    - { type: board, group: status, since: true, card: [owner, next_try] }
   translations:
     fr:
       title: Procédure

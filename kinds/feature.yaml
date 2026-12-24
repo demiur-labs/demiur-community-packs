@@ -4,7 +4,7 @@ description: >-
   Something the product does for its people, under an activity of the story map and in a release. Its page says what and why. Use
   it for what a person would say the product does; the stories under it are the pieces the team builds it in.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Features
   icon: box
   folder: product/features
@@ -17,9 +17,9 @@ x-studio:
     - filled: size
     - filled: release
   views:
+    - type: table
     - { type: map, columns: activity, lanes: [release, priority], card: [size, status] }
     - { type: board, group: status, since: true, card: [release, size] }
-    - type: table
   translations:
     fr:
       title: Fonctionnalité

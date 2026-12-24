@@ -7,7 +7,7 @@ description: >-
   environments it runs in; an application, each one it is deployed to, with the servers and the clusters that host it there; a
   server or a cluster, the one it serves. Use it for each environment the organisation keeps, once for all its systems.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Environments
   icon: place
   folder: environments
@@ -19,9 +19,9 @@ x-studio:
     - filled: tests
     - filled: data
   views:
+    - type: table
     - { type: gallery, summary: purpose, card: [tests, data, updated] }
     - { type: board, group: updated, card: [purpose, data] }
-    - type: table
   translations:
     fr:
       title: Environnement

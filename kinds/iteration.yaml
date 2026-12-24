@@ -5,7 +5,7 @@ description: >-
   stories of each are a column of a board. Use it where the team plans its work in stretches of days; what the product's people
   get at a date is a release.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Iterations
   icon: calendar
   folder: product/iterations
@@ -18,8 +18,8 @@ x-studio:
     - filled: goal
     - pointedBy: { kind: story, field: iteration }
   views:
-    - { type: timeline, start: starts, end: ends, card: [goal, capacity] }
     - type: table
+    - { type: timeline, start: starts, end: ends, card: [goal, capacity] }
   translations:
     fr:
       title: Itération

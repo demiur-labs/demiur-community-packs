@@ -7,7 +7,7 @@ description: >-
   piece of software a team answers for, a server for each machine it runs on, and an environment for each place it is deployed
   to.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Applications
   icon: box
   folder: inventory/applications
@@ -21,9 +21,9 @@ x-studio:
     - due: retires_on
       when: { status: [retiring] }
   views:
+    - type: table
     - { type: board, group: status, since: true, card: [owner, tier] }
     - { type: graph, edges: [depends_on] }
-    - type: table
   translations:
     fr:
       title: Application
