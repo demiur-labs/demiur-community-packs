@@ -4,6 +4,9 @@ What a team knows, kept as pages and records anyone who reads the space may read
 agreed on, its runbooks and the notes of its meetings. Its people and its agents write them, each change a proposal a person
 approves, and the space says what its agents may add, change or never touch.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/team-knowledge): in its public demo,
+signed in with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 A team whose people and agents write down what it knows, in a Git repository it already keeps; whoever reviews what they propose,

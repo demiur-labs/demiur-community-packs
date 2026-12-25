@@ -1,0 +1,34 @@
+# What agents may change in this space, kind by kind and folder by folder: a rule of the team. The interfaces pack wrote it here
+# because the space had none; change it as the team decides, by a proposal a person approves.
+#
+# - add: agents may add records or files there, and change none already there.
+# - change: agents may propose any change there.
+# - never: agents add, change, move and take away nothing there.
+#
+# Where a file's kind and its folder say two things, the stricter holds. Taking a file away is a change, and a move is a change
+# where it was and an addition where it goes. The rule is read from the published version: a proposal that changes this file
+# counts only once a person publishes it.
+#
+# It grants nothing and blocks nothing. A proposal an agent opens says on its page what it does past this file, and so does the
+# check of the forge where the team turns it on; a person reviews each proposal, and the forge's permissions stay the only ones.
+#
+# It names no account. Where the forge does not mark an agent's account as a bot, list it under `accounts:`, one login a line, so
+# that its proposals are said to be an agent's.
+kinds:
+  # An agent may record an interface from its description. Its owner, whom it is for and when it ends are a person's to say, as
+  # others rely on it.
+  interface: add
+  # An agent may declare a use of an interface it sees. The team that uses it says when it moves and stops.
+  consumer: add
+  # A waiver sets aside a rule the team holds an interface to: people ask for one, agree to it and end it.
+  waiver: never
+  # Who the teams are, and what each answers for, is the people's to say.
+  team: never
+folders:
+  # The space's kinds, its views and this file are the rules agents are read against: people change them.
+  .demiur: never
+  # What the team asks of an interface, and how one changes, are pages of this folder: an agent may add to it, and changes none of
+  # what it holds.
+  interfaces: add
+# Elsewhere, agents may propose any change, which a person reviews.
+elsewhere: change

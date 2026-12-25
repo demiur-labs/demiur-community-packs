@@ -5,6 +5,9 @@ own, by customers, by outside bodies and by authorities, and of its suppliers; e
 that answers for it, why it happened, the actions it asks and the day it is closed by; and the certificates and labels outside
 bodies gave it, with the day each ends and the day the body comes back.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/audits): in its public demo, signed in
+with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 Whoever keeps the audit programme of an organisation, the teams that are audited and answer for what an audit found, and whoever
@@ -19,6 +22,10 @@ auditor, a customer or a board, reads the same files.
   the Supplier an audit looks at, with the Person to call there, and the Risk a finding bears on.
 - **A kind of its own:** Attestation, a certificate or a label an outside body gave the organisation, drawn as a board by status
   and as a timeline of the days they expire.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a finding, an action, a decision or a risk, and change none already there. They
+  touch no audit, attestation, supplier, person or team, and no page of `audits/how-we-work/`. It names no account and blocks
+  nothing: whoever reviews an agent's proposal reads what it does past the rule.
 - **Views:** on the space's home, the audit programme, and the findings by status, whose cards say how long each has held its
   column; only as tabs of the Findings and Attestations pages, when findings are due and when attestations expire, on
   timelines, and the findings not ready, as a table.

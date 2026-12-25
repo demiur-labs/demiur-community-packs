@@ -4,6 +4,9 @@ Who may decide what for the organisation, kept as files anyone allowed may read:
 board, a committee or a steering group, and each authority given to a team or a role, to decide, sign or spend up to an amount,
 by which group or team, until when, with the decision that gave it.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/authority): in its public demo, signed in
+with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 Whoever keeps the rules of the groups that decide, such as the secretary of a board, the members of those groups, and the teams
@@ -17,6 +20,10 @@ matter, and who gave them the right, such as a new member, an auditor or a bank,
   added by its name starts as a draft.
 - **Kinds it shares:** the Decision that adopts a mandate or gives a delegation, which starts as proposed, and the Team each group
   is, and that holds or gives each delegation.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a delegation, as a draft, or a decision, and change none already there. They touch
+  no mandate, no team and no page of `authority/how-we-work/`. It names no account and blocks nothing: whoever reviews an agent's
+  proposal reads what it does past the rule.
 - **Views:** on the space's home, who answers to whom, as a tree of the mandates, and what may be decided, signed or spent, as a
   board of the delegations in force by type; only as tabs of the Delegations page, when delegations end, on a timeline, and
   the delegations not ready, as a table.

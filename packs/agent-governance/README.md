@@ -4,6 +4,9 @@ The register of the AI agents an organisation runs, kept as files: what each age
 it has, how far it acts alone and when it is next reviewed, with the guardrails that apply to it, its incidents and the decisions
 taken.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/agent-governance): in its public demo,
+signed in with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 Whoever answers for the use of AI in a small or mid-size organisation, the person who keeps its register, and whoever reads it:
@@ -16,6 +19,10 @@ a manager, a customer, an insurer or an auditor who asks what the agents do and 
   Guardrail, drawn as a board by mode; and Agent incident, a page drawn as a board by status. A guardrail added by its name
   starts as planned, and an agent incident as open, unless another status is chosen with the name.
 - **Kinds it shares:** Decision, with the Person who owns a record and the Team they belong to.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a line of the register, an agent incident or a decision, and change none already
+  there, nor a page of `agent-governance/`. They touch no guardrail, person or team. It names no account and blocks nothing:
+  whoever reviews an agent's proposal reads what it does past the rule.
 - **Views:** on the space's home, the agents by autonomy and risk and their next reviews on a timeline; only as a tab of the
   Agent incidents page, the agent incidents still open.
 - **Pages, each to fill in:** Charter of use, Levels and classes, The life of an agent, and When an agent goes wrong.

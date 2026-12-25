@@ -4,6 +4,9 @@ A catalogue of what others rely on, kept as files beside the descriptions themse
 model with who owns it, who it is for, where it is in its life and what replaces it, those who use it, and the rules the team
 agreed not to hold it to for a time.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/interfaces): in its public demo, signed
+in with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 A team that offers APIs, events or data models to others, the teams that use them, and whoever reviews a change to one and asks
@@ -16,6 +19,11 @@ who it reaches.
   the day it expires it reads overdue, and the space's agenda lists it, until a person sets it to ended. A deprecated interface
   has the day it retires, and reads overdue past it in the same way.
 - **A kind it shares:** the Team that owns an interface, or a use of one, and that is told before one changes.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add an interface or a consumer, and change none already there, nor a page of
+  `interfaces/`. They touch no waiver and no team. The descriptions an interface links are named nowhere in it: agents may propose
+  any change to them. It names no account and blocks nothing: whoever reviews an agent's proposal reads what it does past the
+  rule.
 - **Views:** on the space's home, the interfaces by status and who uses what; only as a tab of the Interfaces page, the
   interfaces on their way out.
 - **Pages:** How an interface changes, a checklist to follow or to change, and What we ask of an interface, the team's own rules,

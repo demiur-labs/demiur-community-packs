@@ -12,14 +12,14 @@ The repository is a library of kinds and packs for Demiur Studio, held as YAML a
 kinds/<id>.yaml              a kind any pack may name, or a space may add alone, its version under x-studio
 kinds/<id>.md                its template, for a kind of pages: the page each of its documents starts as
 packs/<id>/pack.yaml         a pack: its title, its area, its version, its description, its kinds in order, the packs it needs
-packs/<id>/README.md         who the pack is for, what to do first, what it does not do
+packs/<id>/README.md         who the pack is for, what to do first, what it does not do, and the line that opens it in the demo
 packs/<id>/kinds/*.yaml      kinds that come with this pack alone
 packs/<id>/kinds/*.md        their templates
 packs/<id>/views/*.yaml      the views it saves
 packs/<id>/scorecards/*.yaml what it asks of the records of one kind, rule by rule: no owner, nothing set aside
 packs/<id>/files/**          what it starts a space with: records, pages of Markdown, and what its views across files read
 packs/<id>/plugins/<name>/   one agent plugin at most: its plugin.json, its skills/<skill>/SKILL.md, and any file at its top
-packs/<id>/agents.yaml       what agents may change in a space, by kind and by folder: it names no account
+packs/<id>/agents.yaml       what agents may change in a space, by kind and by folder, with why: it names no account
 packs/<id>/flows/*.yaml      what publishing its records sets off, listed in pack.yaml, off until a person turns one on
 packs/<id>/flows/**          the files its flows start from
 packs/<id>-example/          a pack's made-up example, which needs it: its pack.yaml, its README.md and files/ alone

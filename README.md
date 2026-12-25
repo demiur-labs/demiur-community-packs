@@ -92,8 +92,11 @@ the team writes, which the pack never carries, and may give it where the record 
 A pack may say what agents may change in a space, in `agents.yaml`: kind by kind and folder by folder, `add`, `change` or `never`,
 and `elsewhere` for the rest. It names only kinds the pack adds, leans on, or that the packs it needs add, and never an account,
 which is a space's own. Adding the pack writes it as `.demiur/agents.yaml` only where the space has none. The Studio reads it as a
-rule of the team, which tells whoever reviews an agent's proposal what it does past the rule: it grants and blocks nothing.
-[`packs/team-knowledge/`](packs/team-knowledge/) holds one. A made-up example holds none.
+rule of the team, which tells whoever reviews an agent's proposal what it does past the rule: it grants and blocks nothing. It may
+say too, under `approved-first`, what waits until a person approves a record, as [`packs/spec-folders/`](packs/spec-folders/) says
+of a spec's plan and tasks. Every pack holds one, but a made-up example and a pack for AI clients. A pack that needs others says
+the rules of their records with its own, as its file alone is written. A space that has its rules keeps them when it adds another
+pack: the team takes that pack's rules from its `agents.yaml` by hand.
 
 A pack may carry scorecards, four at most, in `scorecards/*.yaml`: what a team asks of the records of one kind, rule by rule, as a
 scorecard of a space says it. Each asks only of a kind the pack adds or leans on, or that the packs it needs add, names no team
@@ -356,7 +359,8 @@ A deployment of the Studio names one library, and reads the `library.json` of it
 a kind or a pack is offered there within minutes of being merged with its `library.json`, and a space that has added it keeps its
 own copy, which nothing merged here changes.
 The Studio's own repository keeps a copy of this one, pinned at a commit, as the sample its demonstration and its tests read: a
-change here reaches them when that pin moves.
+change here reaches them when that pin moves. Each pack's README opens the pack in that demonstration, at `demo.demiur.ai`: it shows
+the pack as that copy has it, and a pack new here has no page there until the pin moves.
 
 ## Conduct and security
 

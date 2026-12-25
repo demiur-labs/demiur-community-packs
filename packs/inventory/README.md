@@ -5,6 +5,9 @@ is in its life, what it depends on, each environment it is deployed to with the 
 components of its code and links to what is written about it elsewhere; the environments themselves, in order; the suppliers
 behind them, the domains the organisation holds and its certificates. Some teams call such a register a CMDB.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/inventory): in its public demo, signed in
+with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 Whoever answers for the systems of a small or mid-size organisation and must say what it runs, who owns each part, and what stops
@@ -23,6 +26,11 @@ when one part stops; the teams that own those parts; and whoever asks for that l
 - **Kinds it shares:** Environment, one record for each environment the organisation keeps, in the order a change goes through
   them, drawn as cards and as a board by how often it is updated, which the architecture pack names too; the Supplier behind an
   application, a server or a domain, with the Person to call there; and the Team that owns each record.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may change an application, whose deployments change often. They may add an environment, a
+  server, a cluster, a domain or a certificate, and change none already there. They touch no supplier, person or team, and no page
+  of `inventory/how-we-work/`. It names no account and blocks nothing: whoever reviews an agent's proposal reads what it does past
+  the rule.
 - **Views:** on the space's home, what depends on what, as a graph of the applications that are not retired, and the
   applications by status; only as a tab of the Certificates page, the certificates renewed by hand that are live or retiring, on
   a timeline of the days they expire.

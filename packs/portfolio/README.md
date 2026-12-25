@@ -4,6 +4,9 @@ The projects the organisation chooses among, kept as pages anyone allowed may re
 brings and what it takes, the team that sponsors it and the team that runs it, the objectives it serves, how much it would bring
 and take, its budget and how it goes, and the decisions taken at each stage, from the proposal to its end.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/portfolio): in its public demo, signed in
+with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 Whoever chooses which projects the organisation runs, such as its management or a portfolio board, the teams that propose,
@@ -18,6 +21,11 @@ project names the objectives it serves.
 - **Kinds it shares:** the Decision taken at each stage, which starts as proposed, and the Team that sponsors and runs each
   project. The objectives pack brings the Objective a project serves, with its key results.
 - **The objectives pack,** which it needs, where the space does not hold it yet, with its views, its pages and its plugin.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a project or an objective, as proposed, or a key result, and change none already
+  there. They touch no decision, as whoever chooses among projects writes it, no team, and no page of `projects/how-we-work/` or
+  `objectives/how-we-work/`. It names no account and blocks nothing: whoever reviews an agent's proposal reads what it does past
+  the rule.
 - **Views:**
   - On the space's home: the projects by value and effort, named first, and the projects by stage, whose cards say how long each
     has held its column.

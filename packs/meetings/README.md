@@ -4,6 +4,9 @@ The minutes of the groups that decide for the organisation, such as a board, a c
 anyone allowed may read: when each group met, whether enough of its members took part, what it decided and what it asked of
 whom.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/meetings): in its public demo, signed in
+with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 Whoever keeps the minutes of a group that decides, the members of that group, and whoever asks later what was decided and
@@ -17,6 +20,10 @@ without reading every meeting.
   it. Its owner is the team that keeps the minutes: the group itself, or a team that serves it.
 - **Kinds it shares:** the Decision a meeting takes, which starts as proposed, and the Action it asks of a team, which starts as
   open, with the Team each group is.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may change a meeting, as its minutes are written on the page that planned it. They may add
+  a decision or an action, and change none already there. They touch no team and no page of `meetings/how-we-work/`. It names no
+  account and blocks nothing: whoever reviews an agent's proposal reads what it does past the rule.
 - **Views, each on the space's home:** the meetings by date, on a timeline, and the minutes still to approve, by group.
 - **A record to rename:** a first meeting, with the six parts every set of minutes has.
 - **A page:** How a meeting is minuted, with a table of the groups that decide here, the rules minutes keep to, and a checklist

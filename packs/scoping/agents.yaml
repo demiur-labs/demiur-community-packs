@@ -1,0 +1,78 @@
+# What agents may change in this space, kind by kind and folder by folder: a rule of the team. The scoping pack wrote it here
+# because the space had none; change it as the team decides, by a proposal a person approves.
+#
+# - add: agents may add records or files there, and change none already there.
+# - change: agents may propose any change there.
+# - never: agents add, change, move and take away nothing there.
+#
+# Where a file's kind and its folder say two things, the stricter holds. Taking a file away is a change, and a move is a change
+# where it was and an addition where it goes. The rule is read from the published version: a proposal that changes this file
+# counts only once a person publishes it.
+#
+# It grants nothing and blocks nothing. A proposal an agent opens says on its page what it does past this file, and so does the
+# check of the forge where the team turns it on; a person reviews each proposal, and the forge's permissions stay the only ones.
+#
+# It names no account. Where the forge does not mark an agent's account as a bot, list it under `accounts:`, one login a line, so
+# that its proposals are said to be an agent's.
+kinds:
+  # An agent may add a workshop. The page of one already there holds what its people decided: they write it.
+  workshop: add
+  # An agent may propose what the product is measured by. The scores, now and aimed at, are the team's to change.
+  success-criterion: add
+  # Who does what in the team, and what each may decide alone, is agreed by the people who do it.
+  role: never
+  # When the team meets, and what for, is the team's to say.
+  ritual: never
+  # How the team works, and what done means, is the team's to say.
+  way-of-working: never
+  # What the product is for, for whom, and what it is not, is the people's to say.
+  vision: never
+  # An agent may propose a persona. One the team knows its people by is the team's to change.
+  persona: add
+  # An agent may propose a step of the story map. The order people take them in is the team's to say.
+  activity: add
+  # An agent may write down an idea. Planning a feature can set off its build, so a person changes one already there.
+  feature: add
+  # An agent may draft a story. A person says it is ready, and changes one the team plans with.
+  story: add
+  # What people get at a date is a promise the team makes to them.
+  release: never
+  # What the team takes on in its days, and which days, is agreed by the team.
+  iteration: never
+  # An agent may write an experiment as planned. Its bounds are settled before it runs, and a person writes its result.
+  experiment: add
+  # An agent may write up a retrospective from its notes. One already there is the team's to change.
+  retrospective: add
+  # An agent may record what could go wrong. How bad it is, and what is done about it, is its owner's to change.
+  risk: add
+  # An agent may propose a decision for people to take. One taken is replaced by a later decision, never rewritten.
+  decision: add
+  # An agent may record what it finds nobody knows. A person answers a question, or drops it.
+  question: add
+  # An agent may record a thing to do. The team that does it says how it went.
+  action: add
+  # An agent may record a part of the system the space misses. Planning one can set off its deployment, so the team that owns a
+  # component changes its record.
+  component: add
+  # An agent may record an environment the space misses. What one is for is its team's to change.
+  environment: add
+  # An agent may propose a quality to keep. How far one already agreed must hold is the people's to change.
+  quality-scenario: add
+  # An agent may draft a design for people to agree to. One in review or accepted is changed by whoever wrote it.
+  design-document: add
+  # A record of a person is about that person: agents leave it to people.
+  person: never
+  # Who the teams are, and what each answers for, is the people's to say.
+  team: never
+folders:
+  # The space's kinds, its views and this file are the rules agents are read against: people change them.
+  .demiur: never
+  # How a scoping runs is the team's to say.
+  scoping/how-we-work: never
+  # How the team takes an idea to a release, and looks back on it, is the team's to say.
+  product/how-we-work: never
+  # The constraints, the context and how a decision is taken are pages of this folder, beside the components: an agent may add to
+  # it, and changes none of what it holds.
+  architecture: add
+# Elsewhere, agents may propose any change, which a person reviews.
+elsewhere: change

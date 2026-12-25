@@ -4,6 +4,9 @@ A blog kept as files, from the topics someone could write about to the articles 
 with its angle and its sources; a person keeps it, saying what they want in it, or sets it aside. An article is a page: its
 status, its sources, whether an agent drafted it, and the day it is next read again.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/blog): in its public demo, signed in with
+the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 Whoever writes a blog, an advice column or the news of an organisation, alone or as a team; whoever agrees to what goes out; and

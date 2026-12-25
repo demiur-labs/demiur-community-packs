@@ -4,6 +4,9 @@ A product kept as files: what it is for and for whom, a story map of what people
 releases that carry them, the experiments that test what the team believes, the retrospectives that look back on its work, and
 what the team risks, decides and does not know yet.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/product): in its public demo, signed in
+with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 A team that decides what a product does next, and whoever needs to read why: the people who build it, and those who ask for it.
@@ -14,6 +17,11 @@ A team that decides what a product does next, and whoever needs to read why: the
 - **Kinds it shares:** Risk, Decision and Question, the Action a retrospective gives, and the Team that owns a record. A feature
   added by its name starts as an idea, a story as a draft, an experiment and a retrospective as planned, and a question and an
   action as open, unless another status is chosen with the name.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a persona, an activity, a feature, a story, an experiment, a retrospective, a risk,
+  a decision, a question or an action, and change none already there. They touch no vision, release, iteration or team, and no
+  page of `product/how-we-work/`. It names no account and blocks nothing: whoever reviews an agent's proposal reads what it does
+  past the rule.
 - **Views:** on the space's home, the story map of features by activity and release, and the vision as a canvas; in the library
   alone, the releases on a roadmap with their features under them and the iterations behind, the matrix of risks, the experiments
   planned or running on a timeline, and the questions still open.

@@ -1,6 +1,6 @@
 title: Interfaces
 area: architecture
-version: 1.1.0
+version: 1.2.0
 description: >-
   A catalogue of the interfaces a space describes, its APIs, its events and its data models: who owns each, who it is for,
   where it is in its life and what replaces it, with those who use it and what they use of it, and the rules the team agreed
