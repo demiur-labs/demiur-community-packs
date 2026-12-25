@@ -5,6 +5,9 @@ team that leads it, the post-mortem that follows with the actions it gives, the 
 exercises that try them before they are needed, the changes made by hand, each with its way back, and the plans that keep the
 organisation going if it loses something it cannot do without.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/operations): in its public demo, signed
+in with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 The teams that run an organisation's systems and are called when one stops; whoever leads the response to an incident; and
@@ -25,6 +28,11 @@ as every other of its kind, so that a reader who did not write it finds what the
   Environment it is deployed to, the Server and the Cluster that host it there, with the Location of a server, and the Supplier
   it is bought from, with the Person to call there; and the Team that owns each record. A space that has the inventory has them
   already.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add an incident, a post-mortem, a runbook, an exercise, a change, a continuity plan or
+  an action, and what they act on, an application, an environment, a server or a cluster. They change none already there, and
+  touch no supplier, person or team, and no page of `operations/`. It names no account and blocks nothing: whoever reviews an
+  agent's proposal reads what it does past the rule.
 - **A scorecard, Changes approved:** the file `.demiur/scorecards/changes-approved.yaml`, written where the space has none, which
   asks each change of high risk that is approved, done or rolled back to name the team that approved it, and the day. It names no
   team that keeps it: the team adds its own.

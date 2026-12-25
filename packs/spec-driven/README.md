@@ -4,6 +4,9 @@ What a product must do, kept as files beside the code: each requirement with wha
 milestones they belong to, the principles every change keeps, the design documents written before a build, and the decisions and
 questions behind them. A person writes and reads them as pages; a coding agent reads the same files before it builds.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/spec-driven): in its public demo, signed
+in with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 A team that builds with coding agents, and wants what was asked, what was decided and what proves it kept together: whoever asks
@@ -17,6 +20,11 @@ for the work, whoever builds it, and whoever reviews it.
   with the name.
 - **Kinds it shares:** Design document, a page with seven parts, which a requirement names under "Design" where its build needs
   a choice others must agree to first; Decision and Question; and the Team that owns a record.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may change a requirement, as one that builds it says there where the work stands and what
+  proves it. They may add a principle, a design document, a decision or a question, and change none already there. They touch no
+  milestone, no team and no page of `spec/how-we-work/`. It names no account and blocks nothing: whoever reviews an agent's
+  proposal reads what it does past the rule.
 - **Views:** on the space's home, the requirements by milestone and the requirements by status; only as tabs of their kinds'
   pages, those still proposed, and the principles in force.
 - **Records to rename:** two milestones, and a first principle, with the four parts every principle has.

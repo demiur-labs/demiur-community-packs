@@ -73,7 +73,10 @@ Add a folder to `packs/`, named after the pack:
   `product`, `architecture`, `operations`, `governance` and `content`, which the Studio groups the library's packs by;
   `version: 1.0.0`; the kinds it adds in the order the library shows them; and, under `needs:`, the packs it leans on. A pack with
   no area, or with another word, is shown under "More packs".
-- `README.md`: who it is for, what to do first, and what it does not do. It stays here: it is not copied to a space.
+- `README.md`: who it is for, what to do first, and what it does not do. It stays here: it is not copied to a space. Under what
+  the pack is, one line opens it in the public demo of the Studio, at
+  `https://demo.demiur.ai/add/demo/customer-platform/pack/<id>`, which answers once the Studio's own copy of this library holds
+  the pack.
 - `kinds/`: the kinds that are its own.
 - `views/`: the views it saves, each copied to the space's `.demiur/views/`. A view that says `home: true` is on the space's home,
   which names every such view, by their `rank` and then their title, and draws one at a time: the first, until another is chosen.
@@ -99,11 +102,15 @@ Add a folder to `packs/`, named after the pack:
   folder of `flows/`, such as `flows/starters/`, sixteen at most. Name a team's channel by a word a space maps to its own, such as
   `platform`, and never an address. Each is off until a person turns it on. [`packs/architecture/`](packs/architecture/) holds
   two.
-- `agents.yaml`, where the pack says what agents may change: under `kinds:` and `folders:`, one word each, `add`, `change` or
-  `never`, and `elsewhere:` for every other file. Name only the kinds the pack adds or leans on, or that the packs it needs add,
-  and give each rule a comment that says why, in words a team would accept. It never names `accounts:`, which are a space's own.
-  It is written as `.demiur/agents.yaml` only where the space has none. [`packs/team-knowledge/`](packs/team-knowledge/) holds
-  one.
+- `agents.yaml`, what agents may change: under `kinds:` and `folders:`, one word each, `add`, `change` or `never`, and under
+  `elsewhere:` one for every other file. It never names `accounts:`, which are a space's own, and is written as
+  `.demiur/agents.yaml` only where the space has none. [`packs/team-knowledge/`](packs/team-knowledge/) holds one.
+  - Name each kind the pack adds, those it leans on too, and no other but those of the packs it needs. A kind only nested in
+    others, such as Location, has no record of its own and takes no rule.
+  - Name a folder only where the pack writes a file in it: a space's health names each folder that is not there. Where a file's
+    kind and its folder say two things the stricter holds, so a folder's word must not undo that of the kinds kept in it.
+  - Give each rule a comment that says why, in words a team would accept.
+  - Let agents do what the pack's skills do, and no more where you cannot tell: take the stricter word.
 
 A pack names, or leans on, every kind it holds. [`packs/architecture/`](packs/architecture/) holds each of these.
 
@@ -202,8 +209,9 @@ git ls-files 'kinds/*.yaml' 'packs/*/kinds/*.yaml' | xargs -n1 basename | sort |
 # Every kind and every pack says a version
 git grep -L '^  version: ' -- 'kinds/*.yaml' 'packs/*/kinds/*.yaml'; git grep -L '^version: ' -- 'packs/*/pack.yaml'
 
-# Hosts are in example.com
-git grep -nIoE 'https?://[^/ )"]+' -- kinds packs | grep -vE 'example\.com|json-schema\.org|agent-plugins\.org'
+# Hosts are in example.com, but for the line of a pack's README that opens it in the public demo
+git grep -nIoE 'https?://[^/ )"]+' -- kinds packs | grep -vE 'example\.com|json-schema\.org|agent-plugins\.org' |
+  grep -vE '^packs/[^/]+/README\.md:[0-9]+:https://demo\.demiur\.ai$'
 
 # Every YAML file reads, with Python and PyYAML
 python3 -c 'import sys, yaml; [yaml.safe_load(open(f)) for f in sys.argv[1:]]' $(git ls-files '*.yaml')

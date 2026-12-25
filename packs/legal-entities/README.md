@@ -4,6 +4,9 @@ The companies and other bodies of the organisation's own, kept as files anyone a
 where it is registered and under which number, which entity of the group owns it and how much, when its year ends and the team
 that keeps its records; and what each must file, with whom and by when, from the day it is due to the day it was filed.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/legal-entities): in its public demo,
+signed in with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 Whoever keeps the records of a group's entities, such as its legal team, its company secretary or its finance team, and whoever
@@ -16,6 +19,10 @@ use it too, for its filings alone.
   - Legal entity, drawn as a tree of the group, each entity under the one that owns it, as a board by status and as a table.
   - Filing, drawn as a timeline of the days filings are due by, as a board by status and as a table.
   - They come with the Team that keeps each entity and sees to each filing.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a filing, as to file, and change none already there. They touch no entity, no team
+  and no page of `legal-entities/how-we-work/`. It names no account and blocks nothing: whoever reviews an agent's proposal reads
+  what it does past the rule.
 - **Views:**
   - On the space's home: how the group is held, and when filings are due.
   - Only as tabs of the Filings and Legal entities pages: the filings due within sixty days, and the entities not ready, as

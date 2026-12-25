@@ -5,6 +5,9 @@ what it amounts to in a year, when it ends and the date by which to decide wheth
 and the assessments of the suppliers it depends on: what each was asked, what it showed, and whether the organisation buys from
 it.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/contracts): in its public demo, signed in
+with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 Whoever signs for an organisation or answers for what it buys, the teams that use what is bought, and whoever asks what the
@@ -20,6 +23,10 @@ organisation is bound by: a manager, an accountant, an auditor, a buyer. None of
     its name starts as under way.
 - **Kinds it shares:** the Supplier the organisation buys from, with the Person to call there, and the Team that answers for a
   contract.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a contract, as a draft, and change none already there. They touch no assessment,
+  supplier, person or team, and no page of `contracts/how-we-work/`. It names no account and blocks nothing: whoever reviews an
+  agent's proposal reads what it does past the rule.
 - **Views:** on the space's home, the contracts by status, and the dates to decide by of those in force, on a timeline; in the
   library alone, a board by team that adds up what the contracts the organisation pays for cost a year, a table of the
   contracts in force to decide on within sixty days, and the days suppliers are assessed again, on a timeline.

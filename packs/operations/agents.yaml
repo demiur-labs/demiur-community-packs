@@ -1,0 +1,52 @@
+# What agents may change in this space, kind by kind and folder by folder: a rule of the team. The operations pack wrote it here
+# because the space had none; change it as the team decides, by a proposal a person approves.
+#
+# - add: agents may add records or files there, and change none already there.
+# - change: agents may propose any change there.
+# - never: agents add, change, move and take away nothing there.
+#
+# Where a file's kind and its folder say two things, the stricter holds. Taking a file away is a change, and a move is a change
+# where it was and an addition where it goes. The rule is read from the published version: a proposal that changes this file
+# counts only once a person publishes it.
+#
+# It grants nothing and blocks nothing. A proposal an agent opens says on its page what it does past this file, and so does the
+# check of the forge where the team turns it on; a person reviews each proposal, and the forge's permissions stay the only ones.
+#
+# It names no account. Where the forge does not mark an agent's account as a bot, list it under `accounts:`, one login a line, so
+# that its proposals are said to be an agent's.
+kinds:
+  # Whoever sees something says so, an agent too. The team that leads the response keeps its page from then on.
+  incident: add
+  # An agent may draft a post-mortem from the incident's page. Those who took part change it, and publish it.
+  postmortem: add
+  # An agent may draft a runbook. One in use is followed step by step at the worst moment: the team that tries it changes it.
+  runbook: add
+  # An agent may write up an exercise from what people say of it. One already there is changed by the team that held it.
+  exercise: add
+  # An agent may plan a change. People approve it, make it and say how it went.
+  change: add
+  # An agent may draft a continuity plan. Those who answer for the organisation put it in force, and change it.
+  continuity-plan: add
+  # An agent may record a thing to do. The team that does it says how it went.
+  action: add
+  # An agent may record an application the space misses. The team that owns one changes its record.
+  application: add
+  # An agent may record an environment the space misses. What one is for is its team's to change.
+  environment: add
+  # An agent may record a server the space misses. The team that answers for one changes its record.
+  server: add
+  # An agent may record a cluster the space misses. The team that answers for one changes its record.
+  cluster: add
+  # Whom the organisation buys from, and who to call there, is recorded by a person.
+  supplier: never
+  # A record of a person is about that person: agents leave it to people.
+  person: never
+  # Who the teams are, and what each answers for, is the people's to say.
+  team: never
+folders:
+  # The space's kinds, its views and this file are the rules agents are read against: people change them.
+  .demiur: never
+  # How an incident is run, how a change is made and what a runbook holds are the team's to say.
+  operations: never
+# Elsewhere, agents may propose any change, which a person reviews.
+elsewhere: change

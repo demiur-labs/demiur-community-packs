@@ -4,6 +4,9 @@ The risks the organisation carries, kept as files anyone allowed may read: each 
 watches it, what is done about it and the day it is due, with the decisions that accept a risk or choose its response, and the
 actions that response asks of a team.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/risks): in its public demo, signed in
+with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 Whoever keeps the register of risks of an organisation, the teams that watch each risk, and whoever decides to accept one: a
@@ -15,6 +18,10 @@ insurer, reads the same files.
 - **Kinds it shares:** Risk, drawn as a matrix of impact and likelihood, as a board by ROAM and as a timeline of the days risks
   are due; the Decision that accepts a risk or chooses its response, which starts as proposed; the Action a response asks of a
   team, which starts as open; and the Team that watches each risk.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a risk, a decision or an action, and change none already there. They touch no team
+  and no page of `risks/how-we-work/`. It names no account and blocks nothing: whoever reviews an agent's proposal reads what it
+  does past the rule.
 - **Views:** on the space's home, the risks by impact and likelihood, and the risks by ROAM, each card saying how long it has
   held its column; only as tabs of the Risks page, when risks are due, on a timeline, and the risks not ready, as a table.
 - **A record to rename:** a first risk, with nothing scored.

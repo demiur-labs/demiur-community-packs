@@ -4,6 +4,9 @@ The answers the organisation gives again and again, to security reviews, auditor
 once as a page: who answers for it, who may receive it, whether it is approved and when it is next read again; and the
 questionnaires answered from them, each with who asked, by when, and the questions no answer covered.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/approved-answers): in its public demo,
+signed in with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 Whoever fills in the questionnaires customers, auditors and buyers send, the teams that know the answers, and whoever approves
@@ -15,6 +18,10 @@ what the organisation says outside. None of them needs to know what a pull reque
   Questionnaire, a page drawn as a board by status and on a timeline from the day it came to the day it is due. An answer added
   by its name starts as a draft, and a questionnaire as received, unless another status is chosen with the name.
 - **A kind it shares:** the Team that answers for an answer or a questionnaire.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a questionnaire, and change none already there. They touch no answer, no team and
+  no page of `answers/how-we-work/`: people write an answer, and approve it. It names no account and blocks nothing: whoever
+  reviews an agent's proposal reads what it does past the rule.
 - **Views:** on the space's home, the answers by topic, and the questionnaires to answer; only as tabs of the Answers page, the
   next reviews of the answers approved, on a timeline, and a table of those to review within thirty days.
 - **A record to rename:** a first answer, with the four parts of an answer to fill in.

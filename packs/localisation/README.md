@@ -7,6 +7,9 @@ own automation, which proposes what each language lacks.
 The texts stay where the product keeps them. The Studio reads them side by side, a language a column, and says which are missing
 and which were written from a source that has changed since.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/localisation): in its public demo, signed
+in with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 A team that publishes a product in more than one language and keeps its texts as files, one a language: whoever writes them first,

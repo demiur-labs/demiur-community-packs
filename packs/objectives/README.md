@@ -5,6 +5,9 @@ organisation, and those of its teams that support them, each with the team that 
 and how it goes; and the key results that show how far each has gone, from a baseline to a target, changed at each review so
 that their history is the record of the period.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/objectives): in its public demo, signed
+in with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 Whoever sets the objectives of an organisation, such as its founders, its management or its board, the teams that set their own
@@ -18,6 +21,10 @@ organisation aimed for and how far it went reads the same files.
     periods.
   - Key result, a number with its unit, its baseline, its target and its last value, drawn as a table and as a board by status.
   - They come with the Team that answers for each.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add an objective, as proposed, or a key result, and change none already there. They
+  touch no team and no page of `objectives/how-we-work/`. It names no account and blocks nothing: whoever reviews an agent's
+  proposal reads what it does past the rule.
 - **Views:**
   - On the space's home: how objectives fit together, and the objectives by health, whose cards say how long each has held its
     column.

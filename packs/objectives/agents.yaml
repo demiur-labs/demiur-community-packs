@@ -1,0 +1,30 @@
+# What agents may change in this space, kind by kind and folder by folder: a rule of the team. The objectives pack wrote it here
+# because the space had none; change it as the team decides, by a proposal a person approves.
+#
+# - add: agents may add records or files there, and change none already there.
+# - change: agents may propose any change there.
+# - never: agents add, change, move and take away nothing there.
+#
+# Where a file's kind and its folder say two things, the stricter holds. Taking a file away is a change, and a move is a change
+# where it was and an addition where it goes. The rule is read from the published version: a proposal that changes this file
+# counts only once a person publishes it.
+#
+# It grants nothing and blocks nothing. A proposal an agent opens says on its page what it does past this file, and so does the
+# check of the forge where the team turns it on; a person reviews each proposal, and the forge's permissions stay the only ones.
+#
+# It names no account. Where the forge does not mark an agent's account as a bot, list it under `accounts:`, one login a line, so
+# that its proposals are said to be an agent's.
+kinds:
+  # An agent may write an objective down as proposed. Whoever answers for it agrees to it, and says how it goes.
+  objective: add
+  # An agent may propose what an objective is measured by. Its values are read, and written, by the team that measures.
+  key-result: add
+  # Who the teams are, and what each answers for, is the people's to say.
+  team: never
+folders:
+  # The space's kinds, its views and this file are the rules agents are read against: people change them.
+  .demiur: never
+  # How objectives are set, and how their progress is read, is the organisation's to say.
+  objectives/how-we-work: never
+# Elsewhere, agents may propose any change, which a person reviews.
+elsewhere: change

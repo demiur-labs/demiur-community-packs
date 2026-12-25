@@ -4,6 +4,9 @@ The parts of a system kept as files: what each component is, what it uses and th
 aimed at, the environments the system runs in, the qualities it must keep, the design documents written before a change is
 built, and the decisions behind it.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/architecture): in its public demo, signed
+in with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 A team that builds or integrates a system, and whoever reviews what a change to it touches.
@@ -15,6 +18,10 @@ A team that builds or integrates a system, and whoever reviews what a change to 
 - **Kinds it shares:** Environment, drawn as cards and as a board by how often it is updated, in the order a change goes through
   them; Design document, a page drawn as a board by status; and Decision, with the Team that owns each record. A design document
   added by its name starts as a draft; a decision, as proposed.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a component, an environment, a quality scenario, a design document or a decision,
+  and change none already there, nor a page of `architecture/`. They touch no team. It names no account and blocks nothing:
+  whoever reviews an agent's proposal reads what it does past the rule.
 - **Views:** on the space's home, the graph of components, and the design documents still to decide on, on a timeline of the
   days to decide by; only as tabs of their kinds' pages, the board of quality scenarios, and the graph of components as it is
   Today, those live or retiring, and as it is aimed at, the Target, those live or planned.

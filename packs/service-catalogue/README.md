@@ -5,6 +5,9 @@ for it, where it is in its life, the applications that deliver it and the techno
 tiers or plans, with what each promises and costs; who holds which level, until when; and the technologies on a radar, from adopt
 to hold.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/service-catalogue): in its public demo,
+signed in with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 A team that offers services to the rest of the organisation, as an IT team, a platform team or a team of shared services; the
@@ -17,6 +20,11 @@ teams that hold its levels; and whoever asks what was promised to whom: a manage
 - **Kinds it shares:** the Team that owns a service or holds a level; the Technology a service runs on, drawn on a radar by type
   and ring and as a board by ring; and the Application that delivers a service, which brings the Environment it is deployed to,
   the Server and the Cluster that host it there and its Supplier, with the Person to call there and the Location of a server.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a service or a level, as planned, or an application, an environment, a server or a
+  cluster, and change none already there, nor a page of `catalogue/`. They touch no service agreement, technology, supplier,
+  person or team, and no page of `catalogue/how-we-work/`. It names no account and blocks nothing: whoever reviews an agent's
+  proposal reads what it does past the rule.
 - **Views:** on the space's home, the catalogue, a map of the levels with the services across and the tiers down, and the services
   by status; only as tabs of the Service agreements page, who holds which level, and the agreements to review, on a timeline.
 - **Pages:** What each tier promises, to fill in, and How a service is offered, changed and withdrawn, a checklist to follow or to

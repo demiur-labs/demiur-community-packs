@@ -3,6 +3,9 @@
 The rules people follow, kept as pages anyone may read and propose a change to: each policy with who answers for it, who must
 follow it, whether it is in force and when it is next reviewed, and the exceptions agreed to one, each until a date.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/policies): in its public demo, signed in
+with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 Whoever writes the rules of an organisation, those who must follow them, and whoever approves a change to one. None of them
@@ -14,6 +17,10 @@ needs to know what a pull request is.
   timeline. A policy added by its name starts as a draft, unless another status is chosen with the name. An exception starts in
   force; past the day it expires it reads overdue, and the space's agenda lists it, until a person sets it to ended.
 - **A kind it shares:** the Team that answers for a policy.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a policy, as a draft, and change none already there. They touch no exception, no
+  team and no page of `policies/how-we-work/`. It names no account and blocks nothing: whoever reviews an agent's proposal reads
+  what it does past the rule.
 - **Views:** on the space's home, the policies by status, and the next reviews of those in force; only as a tab of the
   Policies page, a table of the reviews within thirty days.
 - **A record to rename:** a first policy, with the five parts of a policy to fill in.

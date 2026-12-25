@@ -4,6 +4,9 @@ The specs a team's coding agents keep as folders beside the code, read where the
 its plan and its tasks, each change under way in `openspec/changes/`, the changes archived, and the spec of each capability. No
 file moves. A board says which spec has no plan or tasks yet, and a table which change has no tasks.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/spec-folders): in its public demo, signed
+in with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 A team whose coding agents already write specs as folders of files with fixed names, and that wants to see them all at once:
@@ -22,6 +25,12 @@ the kinds of the other.
   - **Capability spec,** `openspec/specs/<name>/spec.md`, what one capability does today. Its page lists the change proposals and
     the archived changes that name it under "Capabilities".
 - **Kind it shares:** the Team that owns a record.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a spec, and change none already published: its status is how a person approves it,
+  and agents write its plan and its tasks only once it is ready to build, building or shipped. They may change a change proposal
+  and a capability spec, as the tool that archives a change does, and add an archived change. They touch no team. A team whose
+  tool writes no status in its specs takes the rule `approved-first` out of the file, or its agents' plans all read as written too
+  early. It names no account and blocks nothing: whoever reviews an agent's proposal reads what it does past the rule.
 - **A flow, off until a person turns it on:** Hand each approved spec to the team's coding agent. Once a spec becomes ready to
   build, the team's own automation `build-a-spec` is started, as [Once a spec is approved](#once-a-spec-is-approved) says.
 - **Views:** on the space's home, the specs by status, and the change proposals; only as tabs of their kinds' pages, the

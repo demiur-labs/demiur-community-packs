@@ -6,6 +6,9 @@ it; each person's own proficiencies, their level, what they have done and what t
 itself on a competency, by a day; and the support a team asks of an expert of another team, which the expert agrees to by
 approving it.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/expertise): in its public demo, signed in
+with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Before you add this pack
 
 This pack keeps what people say of their own work. Settle these five points before anyone writes a level, and write them in the
@@ -46,6 +49,11 @@ them by date with the support that serves them, and asks an expert of another te
 - **Kinds it shares:** the Person who says a proficiency, and the Team they belong to; the Team that answers for a competency; the
   Technology and the Application a competency is about, which bring the kinds they lean on; the Team whose target it is; the
   Team that asks for support, and the Person it asks.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents touch no proficiency: a level is said by its person alone. Nor do they touch a target, a
+  support request, a technology, a supplier, a person, a team or a page of `expertise/how-we-work/`. They may add a competency, or
+  an application, an environment, a server or a cluster, and change none already there. It names no account and blocks nothing:
+  whoever reviews an agent's proposal reads what it does past the rule.
 - **Views:** on the space's home, Who knows what, a map of the proficiencies with the competencies across and the people down,
   each card with its level and each cell shaded by it, and Who to ask, by competency, the experts and those who teach on a board;
   only as a tab of the Competencies page, the competencies not ready; only as tabs of the Competency targets page, Progress plan,

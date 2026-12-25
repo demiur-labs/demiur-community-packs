@@ -4,6 +4,9 @@ A scoping kept as files, beside the product and the architecture it shapes: nine
 first stories, each with its goal, who to invite and what it must leave; the success criteria, scored now and later; the roles
 and the rituals of the team; and the way it works.
 
+[Open this pack in Demiur Studio](https://demo.demiur.ai/add/demo/customer-platform/pack/scoping): in its public demo, signed in
+with the made-up account it offers, the page lists all that the pack adds, and adds it to a sample space.
+
 ## Who it is for
 
 A team about to build a product, with whoever leads its scoping and whoever pays for it. The workshops may be held in a room;
@@ -16,6 +19,11 @@ what each decides is written here afterwards, as a draft those it concerns revie
   decided and what is still open; Success criterion, scored from 1 to 10 now, in a year and in two; Role and Ritual; and Way of
   working, one record drawn as a canvas.
 - **Kinds it shares:** Person, who leads a workshop and holds a role, and Team, which a person belongs to.
+- **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
+  with the reason of each rule. Agents may add a workshop or a success criterion, and change none already there. They touch no
+  role, ritual, way of working, person or team, and no page of `scoping/how-we-work/`. Of the records of the product and
+  architecture packs, it says what those packs say. It names no account and blocks nothing: whoever reviews an agent's proposal
+  reads what it does past the rule.
 - **Views:** on the space's home, the workshops by status and the success criteria; only as a tab of the Ways of working page,
   the way of working.
 - **Records to fill in:** nine workshops in order, Vision, Roles, Personas, Story map, Architecture, Risks, Roadmap, Way of

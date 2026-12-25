@@ -1,0 +1,38 @@
+# What agents may change in this space, kind by kind and folder by folder: a rule of the team. The spec folders pack wrote it here
+# because the space had none; change it as the team decides, by a proposal a person approves.
+#
+# - add: agents may add records or files there, and change none already there.
+# - change: agents may propose any change there.
+# - never: agents add, change, move and take away nothing there.
+# - approved-first: agents write what a kind says comes after a record, as a spec's plan and tasks, only once the published record
+#   has one of these values.
+#
+# Where a file's kind and its folder say two things, the stricter holds. Taking a file away is a change, and a move is a change
+# where it was and an addition where it goes. The rule is read from the published version: a proposal that changes this file
+# counts only once a person publishes it.
+#
+# It grants nothing and blocks nothing. A proposal an agent opens says on its page what it does past this file, and so does the
+# check of the forge where the team turns it on; a person reviews each proposal, and the forge's permissions stay the only ones.
+#
+# It names no account. Where the forge does not mark an agent's account as a bot, list it under `accounts:`, one login a line, so
+# that its proposals are said to be an agent's.
+kinds:
+  # An agent may write a new spec. Once it is published, a person changes it: its status is how they approve it.
+  spec: add
+  # The tool that writes a change moves its folder to the archive once the change is done, and an agent may run it.
+  change-proposal: change
+  # A change done is added to the archive. What it says was done is never rewritten.
+  archived-change: add
+  # The same tool writes what a capability does once a change is archived, and an agent may run it.
+  capability-spec: change
+  # Who the teams are, and what each answers for, is the people's to say.
+  team: never
+folders:
+  # The space's kinds, its views and this file are the rules agents are read against: people change them.
+  .demiur: never
+approved-first:
+  # A spec's plan and tasks wait until a person approves it, by making it ready to build. A team whose tool writes no status in
+  # its specs takes this rule out, or writes the status by hand.
+  spec: { status: [ready, building, shipped] }
+# Elsewhere, agents may propose any change, which a person reviews.
+elsewhere: change
