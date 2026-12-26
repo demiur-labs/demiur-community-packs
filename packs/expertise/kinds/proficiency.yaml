@@ -6,7 +6,7 @@ description: >-
   never for assessing a person. Unchanged for a year, it reads overdue, so that what nobody confirms fades. Keep one for each
   person and competency, so that the competency's page lists everyone who says they know it.
 x-studio:
-  version: 1.1.0
+  version: 1.2.0
   plural: Proficiencies
   icon: chart
   folder: expertise/proficiencies
@@ -17,8 +17,8 @@ x-studio:
     - filled: level
     - fresh: P12M
   views:
-    - { type: board, group: competency, card: [person, level] }
     - type: table
+    - { type: board, group: competency, card: [person, level] }
   translations:
     fr:
       title: Maîtrise

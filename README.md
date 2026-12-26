@@ -165,7 +165,8 @@ x-studio:
   folder: inventory/servers # where its records are kept
   title: name # the field that names a record
   columns: [environment, owner]
-  views: # how its records may be drawn, beside its table
+  views: # how its records may be drawn: its page opens on the first, and lists the others in this order
+    - type: table
     - { type: board, group: environment, card: [owner] }
   # rank: place               # a field of one line of text that orders its records, as cards moved by hand
   # related: { by: tier, from: last }  # the order of its records on the page of one they name: by a field of choices, from its
@@ -185,12 +186,14 @@ A field is text, a number, a yes or no, a date, a choice among a few, a relation
 a group of fields. A choice gives each of its values the words a person reads, as `oneOf` of `const` and `title`: a record keeps
 the `const`, and the Studio shows the `title` on records, tables, boards and forms. A kind may relate to, or nest, another kind of
 this library, which then comes with it. Its views are a table, a board, a gallery, a matrix, a timeline, a tree, a map, a canvas,
-a graph or a radar, each named by the fields it is drawn by. A board that says `since: true` has each card say how many days it
-has held its column, and each column its oldest card, from its record's history: the library's boards by status say it. A number
-that says `trend: true` under its `x-studio` keeps how it moved, from the same history: each change that set another number is a
-point, on a small line by the number on a card, and on a chart of the record's page. Contract's amount a year says it. Mark a
-number that is written again as things move, never one set once, as a target. A field may also link a file of the space, or a
-place in one such as an operation of an API, with `x-link`.
+a graph or a radar, each named by the fields it is drawn by. A kind's page opens on the first view its file lists. No kind here
+opens on a board, whose uneven columns are hard to read: it lists its table before it. A kind made to be read as another drawing, as
+a risk on its matrix or a technology on its radar, lists that one first. A kind that lists views and leaves out its table has it
+last. A board that says `since: true` has each card say how many days it has held its column, and each column its oldest card, from
+its record's history: the library's boards by status say it. A number that says `trend: true` under its `x-studio` keeps how it
+moved, from the same history: each change that set another number is a point, on a small line by the number on a card, and on a
+chart of the record's page. Contract's amount a year says it. Mark a number that is written again as things move, never one set
+once, as a target. A field may also link a file of the space, or a place in one such as an operation of an API, with `x-link`.
 
 A radar names two fields of choices: `sector`, whose choices cut the circle clockwise from the top, eight at most, and `ring`,
 whose choices are its rings, the first at the centre, six at most. Each record is a dot in its sector and its ring, and the list
@@ -219,6 +222,7 @@ person the words of the language they read it in, and the file's own wherever it
 title: Server
 x-studio:
   views:
+    - type: table
     - { type: board, title: By site, translations: { fr: { title: Par site } }, group: site }
   translations: # the kind's own words
     fr: { title: Serveur, plural: Serveurs, description: Une machine que nous faisons tourner. }

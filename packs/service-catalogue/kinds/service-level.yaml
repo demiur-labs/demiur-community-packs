@@ -4,7 +4,7 @@ description: >-
   One level of one offering, as a tier or a plan: what it promises, as targets a person can read against what happened, what it
   costs, and whether it may still be chosen. Who holds it is said by a service agreement.
 x-studio:
-  version: 1.1.0
+  version: 1.2.0
   plural: Service levels
   icon: coin
   folder: catalogue/levels
@@ -17,8 +17,8 @@ x-studio:
     - filled: support_hours
     - filled: first_response_hours
   views:
-    - { type: board, group: service, card: [tier, availability, price] }
     - type: table
+    - { type: board, group: service, card: [tier, availability, price] }
   translations:
     fr:
       title: Niveau de service

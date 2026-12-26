@@ -5,7 +5,7 @@ description: >-
   is done. Use it wherever a page ends with things to do, so that they are followed in one place. The page it comes from names
   it.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Actions
   icon: check
   folder: actions
@@ -19,9 +19,9 @@ x-studio:
     - filled: done_on
       when: { status: [done] }
   views:
+    - type: table
     - { type: board, group: status, since: true, card: [owner, due_on] }
     - { type: timeline, start: due_on, card: [owner, status] }
-    - type: table
   translations:
     fr:
       title: Action

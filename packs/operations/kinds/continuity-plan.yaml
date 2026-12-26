@@ -6,7 +6,7 @@ description: >-
   meanwhile and how it gets back. Its page has the same parts in every plan. Its properties say when it was last tried, in an
   exercise, and when it is tried next.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Continuity plans
   icon: shield
   folder: continuity
@@ -25,8 +25,8 @@ x-studio:
     - due: next_try
       when: { status: [in-force] }
   views:
-    - { type: board, group: status, since: true, card: [owner, longest_wait] }
     - type: table
+    - { type: board, group: status, since: true, card: [owner, longest_wait] }
   translations:
     fr:
       title: Plan de continuité

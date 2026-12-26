@@ -5,7 +5,7 @@ description: >-
   one change must do; a principle holds for all of them. A person and a coding agent read the principles in force before they
   build.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Principles
   icon: scales
   folder: spec/principles
@@ -26,6 +26,7 @@ x-studio:
     - fresh: P12M
       when: { status: [in-force] }
   views:
+    - type: table
     - { type: board, group: status, since: true, card: [owner] }
   translations:
     fr:

@@ -18,6 +18,9 @@ Give it a `title`, a `description` that says when to use it, and a `title` for e
 [in French](#in-french). Its id must be new to the whole library, the kinds of `packs/*/kinds/` included. It says
 `version: 1.0.0` under `x-studio`, as [Versions](README.md#versions) says.
 
+List first, among its `views`, the one its page opens on. Never a board: put `- type: table` before it, as a board whose columns are
+uneven is hard to read. A drawing the kind is made for, as a matrix, a map or a radar, may come first.
+
 A kind of pages whose documents all have the same headings has a template beside it, `kinds/<id>.md` for `kinds/<id>.yaml`,
 which it names as `template: ../../templates/<id>.md` under `x-studio`: the page each of its documents starts as, its fields as
 properties and its parts as headings of level 2, each with a `> [!TIP]` that says what the part holds.

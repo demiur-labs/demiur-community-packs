@@ -4,7 +4,7 @@ description: >-
   Who holds a level of an offering, a team of the organisation or an organisation outside it, since when, and the day to read it
   again. Who agreed to it is whoever approved the proposal that added it. Nothing measures it: it says what was agreed.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Service agreements
   icon: document
   folder: catalogue/agreements
@@ -21,8 +21,8 @@ x-studio:
     - due: ends_on
       when: { status: [ending] }
   views:
-    - { type: board, group: status, since: true, card: [level, review_by] }
     - type: table
+    - { type: board, group: status, since: true, card: [level, review_by] }
   translations:
     fr:
       title: Accord de service
