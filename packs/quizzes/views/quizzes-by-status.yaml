@@ -1,0 +1,6 @@
+title: Quizzes by status
+translations: { fr: { title: Quiz par statut } }
+kind: quiz
+view: { type: board, group: status, card: [topic, owner] }
+home: true
+rank: g

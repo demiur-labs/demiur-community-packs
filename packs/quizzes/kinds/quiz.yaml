@@ -1,0 +1,227 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Quiz
+description: >-
+  A few questions played with a group, to wake it up or to see what was understood, with what is said after each. Use it for a
+  quiz that is played more than once, or that someone other than its author reads before it is. It keeps no player, no reply and
+  no score.
+x-studio:
+  version: 1.0.0
+  plural: Quizzes
+  icon: flag
+  folder: quizzes
+  title: title
+  columns: [topic, status, owner, next_review]
+  ready:
+    - filled: topic
+    - filled: owner
+    - filled: questions
+    - filled: rests_on
+    - follows: rests_on
+      when: { status: [in-use] }
+    - filled: reviewed_on
+      when: { status: [in-use] }
+    - filled: next_review
+      when: { status: [in-use] }
+    - due: next_review
+      when: { status: [in-use] }
+  views:
+    - type: table
+    - { type: board, group: status, since: true, card: [topic, owner] }
+    - { type: timeline, start: next_review, card: [owner] }
+  translations:
+    fr:
+      title: Quiz
+      plural: Quiz
+      description: >-
+        Quelques questions jouées avec un groupe, pour le réveiller ou voir ce qui a été compris, avec ce qu’on dit après
+        chacune. À utiliser pour un quiz joué plus d’une fois, ou que quelqu’un d’autre que son auteur relit avant. Il ne garde
+        ni joueur, ni réponse donnée, ni score.
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+    maxLength: 120
+    x-studio: { translations: { fr: { title: Titre } } }
+  status:
+    type: string
+    title: Status
+    description: Draft until someone has read its answers, in use while it may be played, retired once it may no longer be.
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: in-use, title: In use }
+      - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Brouillon tant que personne n’a relu ses réponses, en service tant qu’on peut le jouer, retiré une fois qu’on ne le
+            peut plus.
+          choices: { draft: Brouillon, in-use: En service, retired: Retiré }
+  topic:
+    type: string
+    title: Topic
+    description: What it is about, or the course it goes with, in a word or two.
+    x-studio:
+      translations:
+        fr:
+          title: Sujet
+          description: Sur quoi il porte, ou la formation qu’il accompagne, en un mot ou deux.
+  moment:
+    type: string
+    title: When to play it
+    description: The moment it is made for, such as after a demonstration or before a workshop.
+    x-studio:
+      translations:
+        fr:
+          title: Quand le jouer
+          description: Le moment pour lequel il est fait, comme après une démonstration ou avant un atelier.
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for what it says, and that reads it again.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond de ce qu’il dit, et qui le relit.
+  rests_on:
+    type: array
+    title: Rests on
+    description: >-
+      The pages of the space that make its answers true. Once one of them changes after the quiz last did, the quiz is no longer
+      ready, until someone reads it again.
+    items:
+      type: string
+      x-link: document
+    x-studio:
+      translations:
+        fr:
+          title: Repose sur
+          description: >-
+            Les pages de l’espace qui rendent ses réponses justes. Dès que l’une d’elles change après lui, le quiz n’est plus
+            prêt, jusqu’à ce que quelqu’un le relise.
+  ranked:
+    type: boolean
+    title: Ranked
+    description: Whether the players are shown a ranking. Say so to them before the first question.
+    x-studio:
+      translations:
+        fr:
+          title: Classement
+          description: Si un classement est montré aux joueurs. Dites-le-leur avant la première question.
+  questions:
+    type: array
+    title: Questions
+    description: In the order they are played.
+    maxItems: 50
+    x-studio:
+      translations:
+        fr:
+          title: Questions
+          description: Dans l’ordre où elles sont jouées.
+    items:
+      type: object
+      required: [text, form, answers]
+      properties:
+        text:
+          type: string
+          title: Question
+          minLength: 1
+          maxLength: 300
+          x-studio: { translations: { fr: { title: Question } } }
+        form:
+          type: string
+          title: Form
+          description: A choice among answers, true or false, or a poll, where no answer is right.
+          oneOf:
+            - { const: choice, title: Choice }
+            - { const: true-or-false, title: True or false }
+            - { const: poll, title: Poll }
+          x-studio:
+            translations:
+              fr:
+                title: Forme
+                description: Un choix entre des réponses, vrai ou faux, ou un sondage, où aucune réponse n’est juste.
+                choices: { choice: Choix, true-or-false: Vrai ou faux, poll: Sondage }
+        answers:
+          type: array
+          title: Answers
+          description: >-
+            Two to four, in the order shown. Mark each that is right, one at least, but in a poll, where none is.
+          minItems: 2
+          maxItems: 4
+          x-studio:
+            translations:
+              fr:
+                title: Réponses
+                description: >-
+                  De deux à quatre, dans l’ordre où elles sont montrées. Marquez chacune qui est juste, une au moins, sauf dans un
+                  sondage, où aucune ne l’est.
+          items:
+            type: object
+            required: [text]
+            properties:
+              text:
+                type: string
+                title: Answer
+                minLength: 1
+                maxLength: 140
+                x-studio: { translations: { fr: { title: Réponse } } }
+              right:
+                type: boolean
+                title: Right
+                x-studio: { translations: { fr: { title: Juste } } }
+        explanation:
+          type: string
+          title: Explanation
+          description: What is said once the answer is shown, and why it is so. In a poll, what to ask the group next.
+          maxLength: 400
+          x-studio:
+            translations:
+              fr:
+                title: Explication
+                description: >-
+                  Ce qu’on dit une fois la réponse montrée, et pourquoi. Dans un sondage, ce qu’on demande ensuite au groupe.
+        seconds:
+          type: integer
+          title: Seconds
+          description: The time to answer, in seconds. 0 is no limit.
+          minimum: 0
+          maximum: 600
+          x-studio:
+            translations:
+              fr:
+                title: Secondes
+                description: Le temps pour répondre, en secondes. 0 veut dire sans limite.
+        points:
+          type: integer
+          title: Points
+          description: 0 for none, 1 as usual, 2 for a question that counts twice.
+          minimum: 0
+          maximum: 2
+          x-studio:
+            translations:
+              fr:
+                title: Points
+                description: 0 pour aucun, 1 d’ordinaire, 2 pour une question qui compte double.
+  reviewed_on:
+    type: string
+    format: date
+    title: Last reviewed on
+    description: The last day someone read each question, its right answers and its explanation, beside the pages it rests on.
+    x-studio:
+      translations:
+        fr:
+          title: Dernière revue le
+          description: >-
+            Le dernier jour où quelqu’un a lu chaque question, ses réponses justes et son explication, à côté des pages sur
+            lesquelles il repose.
+  next_review:
+    type: string
+    format: date
+    title: Next review
+    x-studio: { translations: { fr: { title: Prochaine revue } } }

@@ -1,0 +1,16 @@
+title: Quizzes, a made-up example
+version: 1.0.0
+description: >-
+  A made-up workshop that lends tools to its members, drawn with the quizzes pack, for a demonstration or to see the pack filled
+  before a team writes its own: four quizzes, two in use, one draft and one retired, the three pages they rest on, and the two
+  teams that answer for them. No such organisation, team or person exists. It needs the quizzes pack, and comes with it.
+translations:
+  fr:
+    title: Quiz, un exemple inventé
+    description: >-
+      Un atelier inventé qui prête des outils à ses membres, dessiné avec le pack Quiz, pour une démonstration ou pour voir le
+      pack rempli avant d’écrire le sien : quatre quiz, deux en service, un brouillon et un retiré, les trois pages sur lesquelles
+      ils reposent, et les deux équipes qui en répondent. Aucune organisation, équipe ou personne de ce genre n’existe. Il a
+      besoin du pack Quiz, et vient avec lui.
+needs: [quizzes]
+kinds: [quiz, team]

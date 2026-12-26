@@ -1,0 +1,26 @@
+# Made up for the quizzes-example pack: no such organisation, team or person exists.
+title: Is it from us?
+status: draft
+topic: Messages
+moment: During the members' evening, after the news
+owner: ../teams/lending-desk.yaml
+rests_on: [../training/messages.md]
+ranked: true
+questions:
+  - text: A message signed by the workshop asks for your password, to keep your membership. What is it?
+    form: choice
+    answers:
+      - { text: 'Ours, if the logo is right', right: false }
+      - { text: 'Ours, if it uses your name', right: false }
+      - { text: Not ours, right: true }
+    explanation: We never ask for a password. A logo and a name are easily copied.
+    seconds: 30
+    points: 1
+  - text: You opened the link before you had a doubt. Is it too late to tell the desk?
+    form: true-or-false
+    answers:
+      - { text: 'True', right: false }
+      - { text: 'False', right: true }
+    explanation: The sooner the desk knows, the sooner it can warn the others. Nobody is blamed for it.
+    seconds: 20
+    points: 1

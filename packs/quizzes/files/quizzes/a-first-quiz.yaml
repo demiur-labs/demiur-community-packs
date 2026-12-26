@@ -1,0 +1,28 @@
+title: A first quiz
+status: draft
+questions:
+  - text: Write here a question the group can answer from what it has just seen.
+    form: choice
+    answers:
+      - { text: An answer someone could believe, right: false }
+      - { text: The right answer, right: true }
+      - { text: Another answer someone could believe, right: false }
+    explanation: Say why the right answer is right, in the words you would use aloud.
+    seconds: 30
+    points: 1
+  - text: Write here something people often believe, right or wrong.
+    form: true-or-false
+    answers:
+      - { text: 'True', right: false }
+      - { text: 'False', right: true }
+    explanation: Say what is true instead, and where it is written.
+    seconds: 20
+    points: 1
+  - text: Ask here how the group works today.
+    form: poll
+    answers:
+      - { text: One way }
+      - { text: Another way }
+    explanation: Ask one person of each answer to say more.
+    seconds: 0
+    points: 0

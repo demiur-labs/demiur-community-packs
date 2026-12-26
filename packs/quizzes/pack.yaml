@@ -1,0 +1,17 @@
+title: Quizzes
+area: content
+version: 1.0.0
+description: >-
+  The quizzes a team plays in a course, a meeting or an induction, each kept as one file: its questions, the answers to choose
+  from, which are right, and what is said once they are shown. Each names the pages it rests on, the team that answers for it and
+  the day it is next read again, and says when a page it rests on has changed since. It starts with one quiz to rename and a page
+  on how a quiz is written and read again.
+translations:
+  fr:
+    title: Quiz
+    description: >-
+      Les quiz qu’une équipe joue dans une formation, une réunion ou un accueil, chacun tenu dans un fichier : ses questions, les
+      réponses proposées, celles qui sont justes, et ce qu’on dit à la correction. Chacun nomme les pages sur lesquelles il
+      repose, l’équipe qui en répond et le jour où il sera relu, et dit quand une de ces pages a changé depuis. Il commence par un
+      quiz à renommer et une page sur la façon d’écrire et de relire un quiz.
+kinds: [quiz, team]

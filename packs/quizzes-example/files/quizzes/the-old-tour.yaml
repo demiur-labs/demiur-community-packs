@@ -1,0 +1,17 @@
+# Made up for the quizzes-example pack: no such organisation, team or person exists.
+title: The old tour
+status: retired
+topic: Welcome
+moment: At the end of the tour, until the desk moved to the entrance
+owner: ../teams/workshop.yaml
+rests_on: [../training/the-workshop.md]
+questions:
+  - text: Where does a first visit start?
+    form: choice
+    answers:
+      - { text: At the benches, right: false }
+      - { text: At the desk, right: true }
+    explanation: The desk gives the tour, which takes twenty minutes.
+    seconds: 20
+    points: 1
+reviewed_on: 2026-03-02
