@@ -20,8 +20,8 @@ and read again once what they rest on changes. None of them needs to know what a
 - **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
   with the reason of each rule. Agents may add a quiz, and change none already there. It names no account and blocks nothing:
   whoever reviews an agent's proposal reads what it does past the rule.
-- **Views:** on the space's home, the quizzes by status; only as a tab of the Quizzes page, the next reviews of the quizzes in
-  use, on a timeline.
+- **Views:** on the space's home, under Views, the quizzes by status; only as a tab of the Quizzes page, the next reviews of the
+  quizzes in use, on a timeline. A space that has a README opens on it: its settings can open it on the quizzes by status instead.
 - **A record to rename:** a first quiz, with one question of each form.
 - **A page:** How a quiz is written and read again, checklists to follow or to change.
 - **A page to start with:** Start with the quizzes, at `start-here/quizzes.md`: the steps of What to do first, below, as a
@@ -39,12 +39,17 @@ adds this pack with it, for a demonstration.
 
 ## What a question holds
 
-A question is a choice, a true or false, or a poll, which has no right answer. It has two to four answers, each marked right or
-not, what is said once the answer is shown, the time to answer and its points.
+A question is a choice, a true or false, or a poll, which has no right answer. It has two to four answers, in two lists: the
+right ones, which a poll leaves empty, and the others. It also holds what is said once the answer is shown, the time to answer and
+its points.
 
-The kind holds a question to its form, its number of answers and the length of its texts. It cannot say that a choice needs a
-right answer, nor that a poll has none: the Studio reads each field alone. The page How a quiz is written asks a person to check
-it, and a tool that plays a quiz should refuse one that lacks it.
+The kind holds a question to its form, to one other answer at least and to the length of its texts. It cannot say that a choice
+needs a right answer, that a poll has none, or that the two lists hold two to four answers in all: the Studio reads each field
+alone. The page How a quiz is written and read again asks a person to check it, and a tool that plays a quiz should refuse one
+that lacks it.
+
+The two lists do not say in which order the answers are shown. A tool that plays the quiz mixes them, so that the right one is
+not always first.
 
 ## When a page it rests on changes
 

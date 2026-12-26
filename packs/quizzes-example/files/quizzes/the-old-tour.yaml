@@ -8,9 +8,10 @@ rests_on: [../training/the-workshop.md]
 questions:
   - text: Where does a first visit start?
     form: choice
-    answers:
-      - { text: At the benches, right: false }
-      - { text: At the desk, right: true }
+    right_answers:
+      - At the desk
+    other_answers:
+      - At the benches
     explanation: The desk gives the tour, which takes twenty minutes.
     seconds: 20
     points: 1

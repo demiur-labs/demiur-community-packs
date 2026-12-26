@@ -9,37 +9,40 @@ ranked: false
 questions:
   - text: You bring back a drill on a busy Saturday. Where does it go?
     form: choice
-    answers:
-      - { text: 'On its shelf, so that the next member finds it', right: false }
-      - { text: 'To the desk, even if there is a queue', right: true }
-      - { text: On the nearest bench, right: false }
+    right_answers:
+      - To the desk, even if there is a queue
+    other_answers:
+      - On its shelf, so that the next member finds it
+      - On the nearest bench
     explanation: The desk looks at each tool before anyone else borrows it. A tool on its shelf looks checked, and is not.
     seconds: 30
     points: 1
   - text: You pay for a saw blade that wore out while you had it.
     form: true-or-false
-    answers:
-      - { text: 'True', right: false }
-      - { text: 'False', right: true }
+    right_answers:
+      - 'False'
+    other_answers:
+      - 'True'
     explanation: Nobody pays for wear. Bring it back as it is, and say what happened, so that it is changed.
     seconds: 20
     points: 1
   - text: You need the sander for two more days. What do you do?
     form: choice
-    answers:
-      - { text: 'Keep it, and explain when you bring it back', right: false }
-      - { text: Tell the desk before the last day of the loan, right: true }
-      - { text: 'Bring it back, and borrow it again under another name', right: false }
+    right_answers:
+      - Tell the desk before the last day of the loan
+    other_answers:
+      - Keep it, and explain when you bring it back
+      - Bring it back, and borrow it again under another name
     explanation: The desk makes the loan longer if you say so before its last day, and if nobody waits for the tool.
     seconds: 30
     points: 1
   - text: What would you borrow first?
     form: poll
-    answers:
-      - { text: Something to drill }
-      - { text: Something to cut }
-      - { text: Something to sand }
-      - { text: I came to see }
+    other_answers:
+      - Something to drill
+      - Something to cut
+      - Something to sand
+      - I came to see
     explanation: Ask one or two people what they are making.
     seconds: 0
     points: 0

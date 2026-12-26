@@ -125,7 +125,7 @@ properties:
           description: Dans l’ordre où elles sont jouées.
     items:
       type: object
-      required: [text, form, answers]
+      required: [text, form, other_answers]
       properties:
         text:
           type: string
@@ -147,34 +147,29 @@ properties:
                 title: Forme
                 description: Un choix entre des réponses, vrai ou faux, ou un sondage, où aucune réponse n’est juste.
                 choices: { choice: Choix, true-or-false: Vrai ou faux, poll: Sondage }
-        answers:
+        right_answers:
           type: array
-          title: Answers
-          description: >-
-            Two to four, in the order shown. Mark each that is right, one at least, but in a poll, where none is.
-          minItems: 2
-          maxItems: 4
+          title: Right answers
+          description: One at least in a choice, one in a true or false, none in a poll.
+          maxItems: 3
+          items: { type: string, minLength: 1, maxLength: 140 }
           x-studio:
             translations:
               fr:
-                title: Réponses
-                description: >-
-                  De deux à quatre, dans l’ordre où elles sont montrées. Marquez chacune qui est juste, une au moins, sauf dans un
-                  sondage, où aucune ne l’est.
-          items:
-            type: object
-            required: [text]
-            properties:
-              text:
-                type: string
-                title: Answer
-                minLength: 1
-                maxLength: 140
-                x-studio: { translations: { fr: { title: Réponse } } }
-              right:
-                type: boolean
-                title: Right
-                x-studio: { translations: { fr: { title: Juste } } }
+                title: Réponses justes
+                description: Une au moins dans un choix, une dans un vrai ou faux, aucune dans un sondage.
+        other_answers:
+          type: array
+          title: Other answers
+          description: The wrong ones. In a poll, every answer. With the right ones, two to four in all.
+          minItems: 1
+          maxItems: 4
+          items: { type: string, minLength: 1, maxLength: 140 }
+          x-studio:
+            translations:
+              fr:
+                title: Autres réponses
+                description: Les fausses. Dans un sondage, toutes les réponses. Avec les justes, de deux à quatre en tout.
         explanation:
           type: string
           title: Explanation

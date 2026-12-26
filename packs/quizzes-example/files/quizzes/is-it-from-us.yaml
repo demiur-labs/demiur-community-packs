@@ -9,18 +9,20 @@ ranked: true
 questions:
   - text: A message signed by the workshop asks for your password, to keep your membership. What is it?
     form: choice
-    answers:
-      - { text: 'Ours, if the logo is right', right: false }
-      - { text: 'Ours, if it uses your name', right: false }
-      - { text: Not ours, right: true }
+    right_answers:
+      - Not ours
+    other_answers:
+      - Ours, if the logo is right
+      - Ours, if it uses your name
     explanation: We never ask for a password. A logo and a name are easily copied.
     seconds: 30
     points: 1
   - text: You opened the link before you had a doubt. Is it too late to tell the desk?
     form: true-or-false
-    answers:
-      - { text: 'True', right: false }
-      - { text: 'False', right: true }
+    right_answers:
+      - 'False'
+    other_answers:
+      - 'True'
     explanation: The sooner the desk knows, the sooner it can warn the others. Nobody is blamed for it.
     seconds: 20
     points: 1
