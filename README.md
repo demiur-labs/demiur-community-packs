@@ -58,7 +58,7 @@ packs/<id>/
   plugins/<name>/    # one agent plugin at most: its plugin.json, files at its top, and its skills
   flows/*.yaml       # what publishing one of its records sets off, off in every space until a person turns one on
   flows/**           # the files its flows start from, in folders of flows/
-  agents.yaml        # what agents may change in a space, written as .demiur/agents.yaml where the space has none
+  agents.yaml        # what agents may change in a space: its .demiur/agents.yaml, or lines offered to the one it has
 packs/<id>-example/  # a pack's made-up example: its pack.yaml, its README.md and its files/, records of the pack's kinds
 previews/<id>/       # screenshots of a pack's views, drawn with its example: shown in its README, never in a space
 library.json         # generated from the files above: the one file the Studio reads of a library
@@ -91,12 +91,17 @@ the team writes, which the pack never carries, and may give it where the record 
 
 A pack may say what agents may change in a space, in `agents.yaml`: kind by kind and folder by folder, `add`, `change` or `never`,
 and `elsewhere` for the rest. It names only kinds the pack adds, leans on, or that the packs it needs add, and never an account,
-which is a space's own. Adding the pack writes it as `.demiur/agents.yaml` only where the space has none. The Studio reads it as a
-rule of the team, which tells whoever reviews an agent's proposal what it does past the rule: it grants and blocks nothing. It may
-say too, under `approved-first`, what waits until a person approves a record, as [`packs/spec-folders/`](packs/spec-folders/) says
-of a spec's plan and tasks. Every pack holds one, but a made-up example and a pack for AI clients. A pack that needs others says
-the rules of their records with its own, as its file alone is written. A space that has its rules keeps them when it adds another
-pack: the team takes that pack's rules from its `agents.yaml` by hand.
+which is a space's own. The Studio reads it as a rule of the team, which tells whoever reviews an agent's proposal what it does
+past the rule: it grants and blocks nothing. It may say too, under `approved-first`, what waits until a person approves a record,
+as [`packs/spec-folders/`](packs/spec-folders/) says of a spec's plan and tasks. Every pack holds one, but a made-up example and a
+pack for AI clients. A pack that needs others says the rules of their records with its own, as its file alone is read.
+
+Where a space has no rules, adding the pack writes its `agents.yaml` whole, as `.demiur/agents.yaml`. A space that has rules of
+its own keeps every line of them. The panel that adds the pack, and the page that upgrades it, offer each line the space's file
+lacks, ticked, with its reason: the comment above that line in the pack's `agents.yaml`. The lines a person leaves ticked are
+added to the space's file, each under its reason. Where both files name the same kind or folder, the space's word stays. A line
+that would let agents do more than the space's file does now is not offered, and neither is `elsewhere`, which speaks for the
+whole space. A line that cannot be added without changing one of the space's is shown for a person to write.
 
 A pack may carry scorecards, four at most, in `scorecards/*.yaml`: what a team asks of the records of one kind, rule by rule, as a
 scorecard of a space says it. Each asks only of a kind the pack adds or leans on, or that the packs it needs add, names no team
