@@ -6,7 +6,7 @@ description: >-
   that its reader finds the meaning where the word is. Use it for a word people of the organisation read differently, or that a
   newcomer would not know.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Terms
   icon: book
   folder: glossary
@@ -22,9 +22,9 @@ x-studio:
     - fresh: P12M
       when: { status: [agreed] }
   views:
+    - type: table
     - { type: board, group: status, since: true, card: [owner] }
     - { type: graph, edges: [related] }
-    - type: table
   translations:
     fr:
       title: Terme

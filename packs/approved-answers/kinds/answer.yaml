@@ -5,7 +5,7 @@ description: >-
   auditor's list, a call for tenders or support. Its page holds the question and the answer, written once, owned by a team,
   approved through a proposal and read again on a date. Use it for an answer sent outside more than once.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Answers
   icon: check
   folder: answers
@@ -31,11 +31,11 @@ x-studio:
     - filled: approved_on
       when: { status: [approved] }
   views:
+    - type: table
     - { type: board, group: topic, card: [audience, owner] }
     - { type: board, group: status, since: true, card: [topic, next_review] }
     - { type: board, group: audience, card: [topic, owner] }
     - { type: timeline, start: next_review, card: [owner] }
-    - type: table
   translations:
     fr:
       title: Réponse

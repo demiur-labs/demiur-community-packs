@@ -6,7 +6,7 @@ description: >-
   was done, with the time of each, as facts. Use it as soon as something goes wrong, or nearly does; what could go wrong and has
   not yet is a risk.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Incidents
   icon: alert
   folder: incidents
@@ -21,9 +21,9 @@ x-studio:
     - filled: resolved_on
       when: { status: [resolved, closed] }
   views:
+    - type: table
     - { type: board, group: status, since: true, card: [severity, owner] }
     - { type: timeline, start: started_on, end: resolved_on, card: [severity, owner] }
-    - type: table
   translations:
     fr:
       title: Incident

@@ -5,7 +5,7 @@ description: >-
   concluded. Use it for an audit of the organisation's own, one by a customer or an outside body, one of a supplier, and a visit
   of an authority. What it found are findings, each a record that names it.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Audits
   icon: document
   folder: audits
@@ -20,8 +20,8 @@ x-studio:
     - filled: conclusion
       when: { status: [reported, closed] }
   views:
-    - { type: board, group: status, since: true, card: [type, starts_on] }
     - type: table
+    - { type: board, group: status, since: true, card: [type, starts_on] }
   translations:
     fr:
       title: Audit

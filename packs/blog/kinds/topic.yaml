@@ -5,7 +5,7 @@ description: >-
   on. Anyone may propose one, an agent too, as to review. A person keeps it, with what they want in the article, or sets it aside,
   with why, so that it is not proposed again. Use it before anything is written; the article written from it names it.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Topics
   icon: flag
   folder: blog/topics
@@ -19,10 +19,10 @@ x-studio:
     - pointedBy: { kind: article, field: topic }
       when: { status: [kept] }
   views:
+    - type: table
     - { type: board, group: status, since: true, card: [theme, proposed_on] }
     - { type: board, group: theme, card: [status, proposed_on] }
     - { type: matrix, x: status, y: theme }
-    - type: table
   translations:
     fr:
       title: Sujet

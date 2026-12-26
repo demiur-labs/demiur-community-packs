@@ -5,7 +5,7 @@ description: >-
   day, and where it stands now. Use it for each measure of an objective, two to four each, and change its value at each review,
   so that its history is the record of its progress.
 x-studio:
-  version: 1.1.0
+  version: 1.2.0
   plural: Key results
   icon: chart
   folder: objectives/key-results
@@ -22,8 +22,8 @@ x-studio:
     - fresh: P2M
       when: { status: [measuring] }
   views:
-    - { type: board, group: status, since: true, card: [objective, current, target] }
     - type: table
+    - { type: board, group: status, since: true, card: [objective, current, target] }
   translations:
     fr:
       title: Résultat clé

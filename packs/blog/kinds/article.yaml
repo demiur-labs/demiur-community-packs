@@ -5,7 +5,7 @@ description: >-
   draft until a person publishes it, and stays here once withdrawn. An agent may write a draft, and the page says so. Its status
   says that the site may show it: the site itself shows it. Name nobody without their agreement, as Git keeps every version.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Articles
   icon: document
   folder: blog/articles
@@ -24,10 +24,10 @@ x-studio:
     - fresh: P30D
       when: { status: [draft] }
   views:
+    - type: table
     - { type: board, group: status, since: true, card: [theme, published_on] }
     - { type: board, group: theme, card: [status, published_on] }
     - { type: timeline, start: published_on, card: [theme] }
-    - type: table
   translations:
     fr:
       title: Article
