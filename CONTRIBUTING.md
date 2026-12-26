@@ -106,13 +106,17 @@ Add a folder to `packs/`, named after the pack:
   `platform`, and never an address. Each is off until a person turns it on. [`packs/architecture/`](packs/architecture/) holds
   two.
 - `agents.yaml`, what agents may change: under `kinds:` and `folders:`, one word each, `add`, `change` or `never`, and under
-  `elsewhere:` one for every other file. It never names `accounts:`, which are a space's own, and is written as
-  `.demiur/agents.yaml` only where the space has none. [`packs/team-knowledge/`](packs/team-knowledge/) holds one.
+  `elsewhere:` one for every other file. It never names `accounts:`, which are a space's own. It is written whole, as
+  `.demiur/agents.yaml`, where the space has none. A space that has its own is offered the lines its file lacks, each with its
+  reason, as [What the repository holds](README.md#what-the-repository-holds) says.
+  [`packs/team-knowledge/`](packs/team-knowledge/) holds one.
   - Name each kind the pack adds, those it leans on too, and no other but those of the packs it needs. A kind only nested in
     others, such as Location, has no record of its own and takes no rule.
   - Name a folder only where the pack writes a file in it: a space's health names each folder that is not there. Where a file's
     kind and its folder say two things the stricter holds, so a folder's word must not undo that of the kinds kept in it.
-  - Give each rule a comment that says why, in words a team would accept.
+  - Give each rule a comment that says why, right above it, in words a team would accept. The person who decides whether their
+    space takes the rule reads it beside that rule, away from the rest of the file, and it goes into the space's file with it:
+    write one or two plain sentences that stand on their own.
   - Let agents do what the pack's skills do, and no more where you cannot tell: take the stricter word.
 
 A pack names, or leans on, every kind it holds. [`packs/architecture/`](packs/architecture/) holds each of these.
