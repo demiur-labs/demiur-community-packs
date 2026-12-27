@@ -32,7 +32,8 @@ the kinds of the other.
   tool writes no status in its specs takes the rule `approved-first` out of the file, or its agents' plans all read as written too
   early. It names no account and blocks nothing: whoever reviews an agent's proposal reads what it does past the rule.
 - **A flow, off until a person turns it on:** Hand each approved spec to the team's coding agent. Once a spec becomes ready to
-  build, the team's own automation `build-a-spec` is started, as [Once a spec is approved](#once-a-spec-is-approved) says.
+  build, the team's own automation `build-a-spec` is started, as [Once a spec is approved](#once-a-spec-is-approved) says. No
+  space but Demiur Studio's own can run it yet.
 - **Views:** on the space's home, the specs by status, and the change proposals; only as tabs of their kinds' pages, the
   capability specs and the archived changes.
 - **A page to start with:** Start with spec folders, at `start-here/spec-folders.md`: the steps of What to do first, below, as a
@@ -86,6 +87,9 @@ inputs, and has it start the coding agent the team chose, with the agent's own s
 What the agent proposes comes back as any proposal: its page says it is an agent's, for an account the space names in
 `.demiur/agents.yaml`, and what it changes against what the published version lets agents change. The spec's page says which of
 the agents' proposals were written from the version approved.
+
+In December 2026, no space but Demiur Studio's own can run a flow: what runs them is in the Studio's repository, which is private
+and has not opened its actions to others. Until it does, leave it off.
 
 ## How a folder is read
 

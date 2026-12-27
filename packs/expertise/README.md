@@ -188,6 +188,9 @@ Off in every space until a person turns one on, from the space's automations in 
 the space's `.demiur/flows/`. Adding the pack turns none on. Each tells the channel the person who turns it on chooses, and
 proposes nothing.
 
+In December 2026, no space but Demiur Studio's own can run a flow: what runs them is in the Studio's repository, which is private
+and has not opened its actions to others. Until it does, leave them off.
+
 - **Tell the channel when a support request is agreed** (`flows/support-request-agreed.yaml`). Once a request is published, and
   so agreed, the channel is told who helps which team, with which competency, until when.
 - **Tell the team that a competency target's date is near** (`flows/competency-target-near.yaml`). Thirty days before the day a

@@ -27,8 +27,8 @@ reads what a person approved.
   folder by folder what the team lets its agents add, change or never touch, and why. It names no account.
 - **A scorecard, Decisions read again:** the file `.demiur/scorecards/decisions-read-again.yaml`, written where the space has
   none, which asks that each accepted decision be read again within a year. It names no team that keeps it: the team adds its own.
-- **Views:** on the space's home, what the team learned, on a timeline, and the learnings to agree, by team; in the library
-  alone, tables of the decisions to take, the terms to agree, and the learnings and the terms not ready.
+- **Views:** on the space's home, what the team learned, on a timeline, and the learnings to agree, by team; only as
+  tabs of their kinds' pages, tables of the decisions to take, the terms to agree, and the learnings and the terms not ready.
 - **Records to rename:** a first learning and a first term, each with the parts every page of its kind has, to fill in.
 - **Pages:** How the team keeps its knowledge, with a table of what goes where and who agrees to it, and checklists for a new
   record and for reading one again; and What agents may write, which says why the rules for agents are what they are, and how a

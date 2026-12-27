@@ -27,9 +27,9 @@ organisation is bound by: a manager, an accountant, an auditor, a buyer. None of
   with the reason of each rule. Agents may add a contract, as a draft, and change none already there. They touch no assessment,
   supplier, person or team, and no page of `contracts/how-we-work/`. It names no account and blocks nothing: whoever reviews an
   agent's proposal reads what it does past the rule.
-- **Views:** on the space's home, the contracts by status, and the dates to decide by of those in force, on a timeline; in the
-  library alone, a board by team that adds up what the contracts the organisation pays for cost a year, a table of the
-  contracts in force to decide on within sixty days, and the days suppliers are assessed again, on a timeline.
+- **Views:** on the space's home, the contracts by status, and the dates to decide by of those in force, on a timeline; only as
+  tabs of their kinds' pages, a board by team that adds up what the contracts the organisation pays for cost a year, a table of
+  the contracts in force to decide on within sixty days, and the days suppliers are assessed again, on a timeline.
 - **Records to rename:** a first contract and a first assessment, each with four parts to fill in.
 - **Two pages:** How a contract is followed, a checklist to follow or to change; and How a supplier is assessed, with what is
   asked of a supplier by how much rides on it, who decides, and how often it is assessed again, to fill in.

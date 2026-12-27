@@ -119,7 +119,8 @@ Add a folder to `packs/`, named after the pack:
     write one or two plain sentences that stand on their own.
   - Let agents do what the pack's skills do, and no more where you cannot tell: take the stricter word.
 
-A pack names, or leans on, every kind it holds. [`packs/architecture/`](packs/architecture/) holds each of these.
+A pack names, or leans on, every kind it holds. [`packs/architecture/`](packs/architecture/) holds each of these but a
+scorecard, which [`packs/team-knowledge/`](packs/team-knowledge/) holds.
 
 ## Proposing an example
 

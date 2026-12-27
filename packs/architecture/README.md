@@ -89,6 +89,9 @@ written.
 Off in every space until a person turns one on, from the space's automations in the Studio, by a proposal that writes it into
 the space's `.demiur/flows/`. Adding the pack turns none on.
 
+In December 2026, no space but Demiur Studio's own can run a flow: what runs them is in the Studio's repository, which is private
+and has not opened its actions to others. Until it does, leave both off.
+
 - **Deploy each component once it is planned** (`flows/component-planned.yaml`). Once a component becomes planned, its service and
   the values it starts with are proposed in the space of deployments, and the platform's channel is told.
 - **Tell the architects once a decision is accepted** (`flows/decision-accepted.yaml`). Once a decision becomes accepted, the

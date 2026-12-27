@@ -19,7 +19,7 @@ an agent that helps them look for topics and write first drafts. None of them ne
   and an article as a draft, unless another status is chosen with the name.
 - **A kind it shares:** the Team that answers for an article.
 - **What agents may change:** the file `.demiur/agents.yaml`, written where the space has none. Agents may add a topic and add a
-  draft, and change none already there. It names no account.
+  draft, and change none already there. They touch no team, and no page of `blog/how-we-work/`. It names no account.
 - **A scorecard, Articles a reader can check:** the file `.demiur/scorecards/articles-to-lean-on.yaml`, written where the space
   has none, which asks that each published article name a source and the team that answers for it. It names no team that keeps it:
   the team adds its own.

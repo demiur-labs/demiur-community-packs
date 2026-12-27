@@ -18,8 +18,9 @@ and read again once what they rest on changes. None of them needs to know what a
   name starts as a draft, unless another status is chosen with the name.
 - **A kind it shares:** the Team that answers for a quiz.
 - **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
-  with the reason of each rule. Agents may add a quiz, and change none already there. It names no account and blocks nothing:
-  whoever reviews an agent's proposal reads what it does past the rule.
+  with the reason of each rule. Agents may add a quiz, and change none already there. They touch no team, and no page of
+  `quizzes/how-we-work/`. It names no account and blocks nothing: whoever reviews an agent's proposal reads what it does past the
+  rule.
 - **Views:** on the space's home, under Views, the quizzes by status; only as a tab of the Quizzes page, the next reviews of the
   quizzes in use, on a timeline. A space that has a README opens on it: its settings can open it on the quizzes by status instead.
 - **A record to rename:** a first quiz, with one question of each form.
