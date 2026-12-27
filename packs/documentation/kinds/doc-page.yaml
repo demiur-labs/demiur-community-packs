@@ -1,0 +1,179 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Documentation page
+description: >-
+  A page a reader opens for one need: to learn, to do, to look up, to understand or to fix. It names the APIs, the events and the
+  pages it was written from: once one of them changes, a published page is no longer ready, until someone reads it again. It sits
+  in the folder of its chapter. Its status says that a site may show it: the site itself shows it.
+x-studio:
+  version: 1.0.0
+  plural: Documentation pages
+  icon: document
+  folder: docs/en
+  subfolders: true
+  title: title
+  rank: rank
+  columns: [chapter, purpose, status, owner]
+  page: true
+  ready:
+    - filled: description
+    - filled: chapter
+    - filled: owner
+    - filled: tried_on
+      when: { purpose: [learn, do, fix] }
+    - follows: interfaces
+      when: { status: [published] }
+    - follows: events
+      when: { status: [published] }
+    - follows: written_from
+      when: { status: [published] }
+    - fresh: P30D
+      when: { status: [draft] }
+    - fresh: P12M
+      when: { status: [published] }
+  views:
+    - { type: map, columns: chapter, lanes: [purpose, status], card: [status, owner] }
+    - type: table
+    - { type: board, group: status, since: true, card: [chapter, owner] }
+  translations:
+    fr:
+      title: Page de documentation
+      plural: Pages de documentation
+      description: >-
+        Une page qu’un lecteur ouvre pour un seul besoin : apprendre, faire, retrouver, comprendre ou dépanner. Elle nomme les
+        API, les événements et les pages d’après lesquels elle a été écrite : dès que l’un d’eux change, une page publiée n’est
+        plus prête, jusqu’à ce que quelqu’un la relise. Elle est dans le dossier de son chapitre. Son statut dit qu’un site peut
+        la montrer : c’est le site qui la montre.
+type: object
+required: [title, purpose, status]
+properties:
+  title:
+    type: string
+    title: Title
+    description: What the reader wants, in their words, as they would type it in a search.
+    x-studio:
+      translations:
+        fr:
+          title: Titre
+          description: Ce que veut le lecteur, avec ses mots, comme il le taperait dans une recherche.
+  description:
+    type: string
+    title: Description
+    description: What the reader has once they have read it, in one sentence, shown under its title and in search results.
+    x-studio:
+      translations:
+        fr:
+          title: Description
+          description: Ce qu’a le lecteur une fois la page lue, en une phrase, sous son titre et dans les résultats de recherche.
+  chapter:
+    type: string
+    title: Chapter
+    description: The chapter it is part of, the index.md of its folder.
+    x-kind: doc-chapter
+    x-studio:
+      translations:
+        fr:
+          title: Chapitre
+          description: Le chapitre dont elle fait partie, l’index.md de son dossier.
+  rank:
+    type: string
+    title: Place
+    description: Where it stands in its chapter, as a, b, c. Pages with none come last, by their titles.
+    x-studio:
+      translations:
+        fr:
+          title: Rang
+          description: Sa place dans son chapitre, comme a, b, c. Les pages sans rang viennent en dernier, par titre.
+  purpose:
+    type: string
+    title: Reader's need
+    description: What its reader comes for, the one need the page answers. A page that answers two is two pages.
+    oneOf:
+      - { const: learn, title: Learn }
+      - { const: do, title: Do }
+      - { const: look-up, title: Look up }
+      - { const: understand, title: Understand }
+      - { const: fix, title: Fix }
+    x-studio:
+      translations:
+        fr:
+          title: Besoin du lecteur
+          description: Ce que son lecteur vient chercher, un seul besoin par page. Une page qui répond à deux est deux pages.
+          choices: { learn: Apprendre, do: Faire, look-up: Retrouver, understand: Comprendre, fix: Dépanner }
+  status:
+    type: string
+    title: Status
+    description: >-
+      Draft until a person publishes it, published while readers may rely on it, retired once they no longer may. A page being
+      read over is a proposal, not a status.
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: published, title: Published }
+      - { const: retired, title: Retired }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Brouillon jusqu’à ce qu’une personne la publie, publiée tant que ses lecteurs peuvent s’y fier, retirée ensuite. Une
+            page en relecture est une proposition, pas un statut.
+          choices: { draft: Brouillon, published: Publiée, retired: Retirée }
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for what it says, and that reads it again.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond de ce qu’elle dit, et qui la relit.
+  interfaces:
+    type: array
+    title: Written from these APIs
+    description: The descriptions of APIs it tells its reader to use. A change to one asks for the page to be read again.
+    items:
+      type: string
+      x-link: api
+    x-studio:
+      translations:
+        fr:
+          title: Écrite d’après ces API
+          description: Les descriptions d’API dont elle montre l’usage. Quand l’une change, la page est à relire.
+  events:
+    type: array
+    title: Written from these events
+    description: The descriptions of events it tells its reader to use. A change to one asks for the page to be read again.
+    items:
+      type: string
+      x-link: events
+    x-studio:
+      translations:
+        fr:
+          title: Écrite d’après ces événements
+          description: Les descriptions d’événements dont elle montre l’usage. Quand l’une change, la page est à relire.
+  written_from:
+    type: array
+    title: Written from these pages
+    description: >-
+      The pages of this space its facts come from, as a feature, a decision or a runbook. A change to one asks for the page to be
+      read again.
+    items:
+      type: string
+      x-link: document
+    x-studio:
+      translations:
+        fr:
+          title: Écrite d’après ces pages
+          description: >-
+            Les pages de cet espace d’où viennent ses faits, comme une fonctionnalité, une décision ou une procédure. Quand l’une
+            change, la page est à relire.
+  tried_on:
+    type: string
+    format: date
+    title: Tried on
+    description: The day someone who did not write it followed it from its first step to its last.
+    x-studio:
+      translations:
+        fr:
+          title: Essayée le
+          description: Le jour où quelqu’un qui ne l’a pas écrite l’a suivie de la première étape à la dernière.

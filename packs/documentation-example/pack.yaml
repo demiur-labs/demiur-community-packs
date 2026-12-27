@@ -1,0 +1,18 @@
+title: Documentation, a made-up example
+version: 1.0.0
+description: >-
+  The user guide of a made-up booking tool for boat clubs, drawn with the documentation pack, for a demonstration or to see the
+  pack filled before a team writes its own: four chapters, eight pages, two of them drafts and one retired, eight questions of
+  readers in each status, four pages in French, a term, and the two teams that answer for them. No such product, club, team or
+  person exists. It needs the documentation pack, and comes with it.
+translations:
+  fr:
+    title: Documentation, un exemple inventé
+    description: >-
+      Le guide d’un outil de réservation inventé pour des clubs de voile, dessiné avec le pack Documentation, pour une
+      démonstration ou pour voir le pack rempli avant d’écrire le sien : quatre chapitres, huit pages, dont deux brouillons et une
+      retirée, huit questions de lecteurs dans chaque statut, quatre pages en français, un terme, et les deux équipes qui en
+      répondent. Aucun produit, club, équipe ou personne de ce genre n’existe. Il a besoin du pack Documentation, et vient avec
+      lui.
+needs: [documentation]
+kinds: [doc-page, doc-chapter, reader-question, term, team]

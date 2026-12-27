@@ -1,0 +1,16 @@
+# What the team asks of the pages it published: a scorecard of the team. The documentation pack wrote it here because the space
+# had none at this path; change it as the team decides, by a proposal a person approves.
+#
+# A page's kind asks that it be read again once what it names has changed. It cannot ask that of a page that names nothing, which
+# goes out of date and says nothing. This asks each page published to name a page it was written from. A failed rule never makes
+# the page not ready.
+#
+# Name the team that keeps it under `owner:`, by the path of its record, as `owner: ../../teams/<team>.yaml`. A page written from
+# an API alone, or from nothing the space holds, is set aside here, under `set_aside:`, with a reason and a day it ends.
+title: Pages that name their source
+description: Each published page names a page of the space it was written from, so that a change there asks for a new reading.
+kind: doc-page
+filter: { status: [published] }
+rules:
+  - title: Names a page it was written from
+    atLeast: { field: written_from, count: 1 }

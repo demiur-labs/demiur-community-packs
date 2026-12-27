@@ -1,0 +1,112 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Reader question
+description: >-
+  Something a reader asked and the documentation did not answer, in their words: where it was heard, how many times, and the page
+  that answers it since. Together they say what to write next. Use it for what a page should answer. What the team itself does not
+  know yet is another sort of question. Name nobody who asked.
+x-studio:
+  version: 1.0.0
+  plural: Reader questions
+  icon: flag
+  folder: reader-questions
+  title: title
+  columns: [status, times, heard_from, answered_by]
+  ready:
+    - filled: heard_from
+    - filled: answered_by
+      when: { status: [answered] }
+    - filled: reason
+      when: { status: [set-aside] }
+    - fresh: P30D
+      when: { status: [asked] }
+  views:
+    - type: table
+    - { type: board, group: status, since: true, sum: times, card: [heard_from, times] }
+  translations:
+    fr:
+      title: Question de lecteur
+      plural: Questions de lecteurs
+      description: >-
+        Une chose qu’un lecteur a demandée et à laquelle la documentation ne répondait pas, avec ses mots : où elle a été
+        entendue, combien de fois, et la page qui y répond depuis. Ensemble, elles disent quoi écrire ensuite. À utiliser pour ce
+        à quoi une page devrait répondre. Ce que l’équipe elle-même ne sait pas encore est une autre sorte de question. N’y nommez
+        personne.
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Question
+    description: As the reader asked it, not as the team would.
+    x-studio:
+      translations:
+        fr:
+          title: Question
+          description: Telle que le lecteur l’a posée, et non telle que l’équipe la poserait.
+  status:
+    type: string
+    title: Status
+    description: >-
+      Asked until someone decides, to write once a page is wanted, answered once a published page answers it, set aside where none
+      will, and says why.
+    oneOf:
+      - { const: asked, title: Asked }
+      - { const: to-write, title: To write }
+      - { const: answered, title: Answered }
+      - { const: set-aside, title: Set aside }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Posée tant que personne n’a décidé, à écrire une fois qu’on veut une page, répondue une fois qu’une page publiée y
+            répond, écartée si aucune ne le fera, en disant pourquoi.
+          choices: { asked: Posée, to-write: À écrire, answered: Répondue, set-aside: Écartée }
+  times:
+    type: integer
+    minimum: 1
+    title: Times asked
+    description: How many times it was heard. Add one each time, rather than a second question.
+    x-studio:
+      trend: true
+      translations:
+        fr:
+          title: Fois posée
+          description: Combien de fois elle a été entendue. Ajoutez-en une à chaque fois, plutôt qu’une seconde question.
+  heard_from:
+    type: string
+    title: Heard from
+    oneOf:
+      - { const: reader, title: A reader of the page }
+      - { const: support, title: Support }
+      - { const: sales, title: Sales }
+      - { const: search, title: A search that found nothing }
+      - { const: assistant, title: An assistant that could not answer }
+      - { const: colleague, title: A colleague }
+    x-studio:
+      translations:
+        fr:
+          title: Entendue par
+          choices:
+            reader: Un lecteur de la page
+            support: Le support
+            sales: Les ventes
+            search: Une recherche sans résultat
+            assistant: Un assistant qui n’a pas su répondre
+            colleague: Un collègue
+  answered_by:
+    type: array
+    title: Answered by
+    description: The pages that answer it.
+    items:
+      type: string
+      x-kind: doc-page
+    x-studio:
+      translations:
+        fr:
+          title: Répondue par
+          description: Les pages qui y répondent.
+  reason:
+    type: string
+    title: Why it was set aside
+    x-studio: { translations: { fr: { title: Pourquoi elle est écartée } } }
