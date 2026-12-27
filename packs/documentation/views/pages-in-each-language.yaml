@@ -1,0 +1,7 @@
+# The same page in each language, a language a column, for pages kept as docs/<language>/<chapter>/<page>.md. Change follows to
+# the tag of the language they are first written in: what it has and another lacks is missing, and what has changed there since
+# another was written is marked.
+title: Pages, in each language
+translations: { fr: { title: 'Pages, dans chaque langue' } }
+across: 'docs/{language}/*/*.md'
+follows: en

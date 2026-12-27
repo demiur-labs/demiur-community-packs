@@ -1,0 +1,9 @@
+# Off in every space until a person turns it on by a proposal, which asks for the folder the space keeps its pages in.
+title: Build the site again once pages are published
+description: >-
+  Once a file is published under the folder of the documentation, the team's own automation publish-docs is started, with nothing
+  of the pages. That automation, which the team writes, builds the site from the published version. This pack brings none, and no
+  site. It cannot run yet in a space other than Demiur Studio's own, whose repository has not opened its actions to others.
+when: { under: docs, change: any }
+then:
+  - start: { automation: publish-docs }

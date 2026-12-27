@@ -42,6 +42,7 @@ packs".
 | [`team-knowledge`](packs/team-knowledge/)       | What a team learned and decided, the words it agreed on, its runbooks and meeting notes, and what its agents may add or change         |
 | [`blog`](packs/blog/)                           | A blog from its topics to its articles: who keeps a topic, what it rests on, what is published, and when it is read again              |
 | [`quizzes`](packs/quizzes/)                     | The quizzes a team plays: their questions and right answers, the pages each rests on, who answers for it and when it is read again     |
+| [`documentation`](packs/documentation/)         | A product's documentation: chapters, a page for each need, what each is written from, and the questions no page answers yet            |
 
 ## What the repository holds
 
@@ -153,6 +154,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | [`team-knowledge`](packs/team-knowledge/)       | [`team-knowledge-example`](packs/team-knowledge-example/)       | [`previews/team-knowledge/`](previews/team-knowledge/)       |
 | [`blog`](packs/blog/)                           | [`blog-example`](packs/blog-example/)                           | [`previews/blog/`](previews/blog/)                           |
 | [`quizzes`](packs/quizzes/)                     | [`quizzes-example`](packs/quizzes-example/)                     | None yet                                                     |
+| [`documentation`](packs/documentation/)         | [`documentation-example`](packs/documentation-example/)         | [`previews/documentation/`](previews/documentation/)         |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 
@@ -170,6 +172,7 @@ x-studio:
   icon: server # one of the Studio's 27: record, server, box, team, person, place, tag, document, folder, gear, model, api,
   # events, diagram, image, calendar, flag, shield, scales, alert, check, clock, book, coin, link, chart or key
   folder: inventory/servers # where its records are kept
+  # subfolders: true          # the files in the folders inside that one are its records too, as pages kept in chapters
   title: name # the field that names a record
   columns: [environment, owner]
   views: # how its records may be drawn: its page opens on the first, and lists the others in this order
@@ -268,6 +271,12 @@ records ask, for a record's page to say it in plain words: `asks: { tasks: tasks
 folder whose checklist are its tasks, and the folder of its folder that holds the interfaces it changes. A kind of pages may name
 under `asks` the part of its pages that holds its stories, `stories: Stories`, each a heading of level 3 with its acceptance
 criteria as a list.
+
+A kind may say `subfolders: true` beside its `folder`: the files in the folders inside that one, at any depth, are its records too,
+as the pages of a documentation kept in a folder a chapter. The nearest folder a kind names decides, so that another kind may name
+one inside it. The kind Documentation page says it, and the kind Chapter names the same folder with `file: index.md`: a chapter is
+the folder, and its pages are the files beside its `index.md`. A Studio older than the line reads nothing in it, and takes a
+page there for a record only where it says `kind:`.
 
 A kind's id is its file's name, and is one kind in the whole library, whichever folder holds it: a pack whose kind takes an id
 the library has already is not offered, and neither is the other pack that holds it. A kind of `kinds/` may be added alone, and
