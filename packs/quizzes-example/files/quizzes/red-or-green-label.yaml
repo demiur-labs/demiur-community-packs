@@ -1,0 +1,40 @@
+# Made up for the quizzes-example pack: no such organisation, team or person exists.
+title: Red or green label
+status: in-use
+topic: Safety
+moment: Before the first machine is switched on
+owner: ../teams/workshop.yaml
+rests_on: [../training/the-workshop.md]
+ranked: true
+questions:
+  - text: The band saw has a red label. Who may use it?
+    form: choice
+    right_answers:
+      - A member who took its course here
+    other_answers:
+      - Any member who has used one elsewhere
+      - Anyone, if a second person watches
+    explanation: A red label asks for the course of that machine, here. What was learned elsewhere was learned on another one.
+    seconds: 30
+    points: 1
+  - text: A sander starts to rattle. What comes first?
+    form: choice
+    right_answers:
+      - Stop it
+    other_answers:
+      - Finish the piece, then tell the desk
+      - Look for what is loose
+    explanation: 'Stop it, hang the "do not use" card on it, then tell the desk. The card warns whoever comes next.'
+    seconds: 20
+    points: 2
+  - text: A machine with a green label asks for no course.
+    form: true-or-false
+    right_answers:
+      - 'True'
+    other_answers:
+      - 'False'
+    explanation: That is what green says. Ask at the desk all the same if you have never used one.
+    seconds: 20
+    points: 1
+reviewed_on: 2026-11-20
+next_review: 2027-02-20

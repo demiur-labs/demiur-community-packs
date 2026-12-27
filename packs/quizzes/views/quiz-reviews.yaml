@@ -1,0 +1,5 @@
+title: Next reviews of quizzes
+translations: { fr: { title: Prochaines revues des quiz } }
+kind: quiz
+view: { type: timeline, start: next_review, card: [owner] }
+filter: { status: [in-use] }

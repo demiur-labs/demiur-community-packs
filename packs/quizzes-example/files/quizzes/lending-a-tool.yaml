@@ -1,0 +1,50 @@
+# Made up for the quizzes-example pack: no such organisation, team or person exists.
+title: Lending a tool
+status: in-use
+topic: Lending
+moment: At the end of the tour of a new member, at the desk
+owner: ../teams/lending-desk.yaml
+rests_on: [../training/lending-a-tool.md]
+ranked: false
+questions:
+  - text: You bring back a drill on a busy Saturday. Where does it go?
+    form: choice
+    right_answers:
+      - To the desk, even if there is a queue
+    other_answers:
+      - On its shelf, so that the next member finds it
+      - On the nearest bench
+    explanation: The desk looks at each tool before anyone else borrows it. A tool on its shelf looks checked, and is not.
+    seconds: 30
+    points: 1
+  - text: You pay for a saw blade that wore out while you had it.
+    form: true-or-false
+    right_answers:
+      - 'False'
+    other_answers:
+      - 'True'
+    explanation: Nobody pays for wear. Bring it back as it is, and say what happened, so that it is changed.
+    seconds: 20
+    points: 1
+  - text: You need the sander for two more days. What do you do?
+    form: choice
+    right_answers:
+      - Tell the desk before the last day of the loan
+    other_answers:
+      - Keep it, and explain when you bring it back
+      - Bring it back, and borrow it again under another name
+    explanation: The desk makes the loan longer if you say so before its last day, and if nobody waits for the tool.
+    seconds: 30
+    points: 1
+  - text: What would you borrow first?
+    form: poll
+    other_answers:
+      - Something to drill
+      - Something to cut
+      - Something to sand
+      - I came to see
+    explanation: Ask one or two people what they are making.
+    seconds: 0
+    points: 0
+reviewed_on: 2026-12-10
+next_review: 2027-06-10

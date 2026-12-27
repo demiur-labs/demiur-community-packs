@@ -41,6 +41,7 @@ packs".
 | [`risks`](packs/risks/)                         | The risks the organisation carries: how likely and how bad, who watches each, what is done, the decisions that accept one, by when     |
 | [`team-knowledge`](packs/team-knowledge/)       | What a team learned and decided, the words it agreed on, its runbooks and meeting notes, and what its agents may add or change         |
 | [`blog`](packs/blog/)                           | A blog from its topics to its articles: who keeps a topic, what it rests on, what is published, and when it is read again              |
+| [`quizzes`](packs/quizzes/)                     | The quizzes a team plays: their questions and right answers, the pages each rests on, who answers for it and when it is read again     |
 
 ## What the repository holds
 
@@ -151,6 +152,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | [`risks`](packs/risks/)                         | [`risks-example`](packs/risks-example/)                         | [`previews/risks/`](previews/risks/)                         |
 | [`team-knowledge`](packs/team-knowledge/)       | [`team-knowledge-example`](packs/team-knowledge-example/)       | [`previews/team-knowledge/`](previews/team-knowledge/)       |
 | [`blog`](packs/blog/)                           | [`blog-example`](packs/blog-example/)                           | [`previews/blog/`](previews/blog/)                           |
+| [`quizzes`](packs/quizzes/)                     | [`quizzes-example`](packs/quizzes-example/)                     | None yet                                                     |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 
