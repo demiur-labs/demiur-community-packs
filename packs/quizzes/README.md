@@ -27,8 +27,22 @@ and read again once what they rest on changes. None of them needs to know what a
 - **A page to start with:** Start with the quizzes, at `start-here/quizzes.md`: the steps of What to do first, below, as a
   checklist with links, and how a quiz lives, drawn as a diagram.
 
-[Its made-up example](../quizzes-example/), a workshop that lends tools, fills each of its views. Adding that example to a space
-adds this pack with it, for a demonstration.
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../quizzes-example/), a workshop that lends tools and that no
+organisation runs. Adding that example to a space adds this pack with it, for a demonstration.
+
+The space's home, with the quizzes by status:
+
+![The space's home, with the quizzes by status](../../previews/quizzes/home.png)
+
+The quizzes by status, each with its topic and the team that answers for it. The first quiz, still to rename, is the pack's own:
+
+![The quizzes, as a board by status](../../previews/quizzes/quizzes-by-status.png)
+
+The next reviews of the quizzes in use:
+
+![The next reviews of quizzes, on a timeline](../../previews/quizzes/quiz-reviews.png)
 
 ## What to do first
 
