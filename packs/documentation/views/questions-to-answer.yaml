@@ -1,0 +1,7 @@
+title: Questions to answer
+translations: { fr: { title: Questions sans réponse } }
+kind: reader-question
+view: { type: board, group: status, sum: times, card: [heard_from, times] }
+filter: { status: [asked, to-write] }
+home: true
+rank: n

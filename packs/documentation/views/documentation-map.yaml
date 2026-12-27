@@ -1,0 +1,8 @@
+# The chapters across, what a reader comes to down: a cell with nothing in it is a need no page of that chapter answers.
+title: Documentation map
+translations: { fr: { title: Carte de la documentation } }
+kind: doc-page
+view: { type: map, columns: chapter, lanes: [purpose, status], card: [status, owner] }
+filter: { status: [draft, published] }
+home: true
+rank: g

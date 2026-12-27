@@ -1,0 +1,9 @@
+# The published pages that are not ready: one of what they were written from has changed, a year has passed, or something is
+# missing.
+title: Pages to read again
+translations: { fr: { title: Pages à relire } }
+kind: doc-page
+view: { type: table }
+filter: { status: [published] }
+notReady: true
+rank: p

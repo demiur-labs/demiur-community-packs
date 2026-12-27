@@ -1,0 +1,13 @@
+# Off in every space until a person turns it on by a proposal, which asks for the folder the space keeps its interfaces in and for
+# the channel to tell.
+title: Tell the writers when an interface breaks
+description: >-
+  Once a change that breaks those who use an interface is published under the folder the space keeps them in, the documentation's
+  channel is told. The pages written from that interface read not ready from then on: the message says that there are some, and
+  the view Pages to read again lists them. It cannot run yet in a space other than Demiur Studio's own, whose repository has not
+  opened its actions to others.
+when: { under: api, change: breaking }
+then:
+  - notify:
+      channel: documentation
+      say: 'An interface changed in a way that breaks those who use it: read again the pages written from it'

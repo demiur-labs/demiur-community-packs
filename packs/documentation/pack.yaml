@@ -1,0 +1,18 @@
+title: Documentation
+area: content
+version: 1.0.0
+description: >-
+  The documentation of a product, kept with what it is written from: chapters that are its table of contents, pages that each
+  answer one need, and the questions of readers that no page answers yet. A page names the APIs and the pages it was written from,
+  and is to be read again once one changes. It says what agents may write, and starts with a chapter and a page to rename, and two
+  pages: how a page is written, and how it stays true.
+translations:
+  fr:
+    title: Documentation
+    description: >-
+      La documentation d’un produit, gardée avec ce dont elle est tirée : des chapitres qui sont sa table des matières, des pages
+      qui répondent chacune à un seul besoin, et les questions de lecteurs sans réponse. Une page nomme les API et les pages
+      d’après lesquelles elle est écrite, et se relit quand l’une change. Il dit ce que les agents peuvent écrire, et commence par
+      un chapitre et une page à renommer, et deux pages : comment une page s’écrit, et comment elle reste vraie.
+kinds: [doc-page, doc-chapter, reader-question, term, team]
+flows: [an-interface-breaks, publish-the-site]

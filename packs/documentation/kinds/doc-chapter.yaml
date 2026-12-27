@@ -1,0 +1,83 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Chapter
+description: >-
+  A folder of the documentation, opened by its index.md, for one sort of reader at one moment. The pages beside that file are the
+  pages of the chapter, and the chapters, in their order, are the table of contents: nobody keeps another. Use it for each folder
+  a reader would open as a whole.
+x-studio:
+  version: 1.0.0
+  plural: Chapters
+  icon: folder
+  folder: docs/en
+  file: index.md
+  title: title
+  rank: rank
+  columns: [readers, owner]
+  page: true
+  ready:
+    - filled: description
+    - filled: owner
+    - pointedBy: { kind: doc-page, field: chapter }
+  views:
+    - type: table
+    - { type: board, group: readers, card: [owner] }
+  translations:
+    fr:
+      title: Chapitre
+      plural: Chapitres
+      description: >-
+        Un dossier de la documentation, ouvert par son index.md, pour une sorte de lecteur à un moment donné. Les pages posées à
+        côté de ce fichier sont celles du chapitre, et les chapitres, dans leur ordre, sont la table des matières : personne n’en
+        tient une autre. À utiliser pour chaque dossier qu’un lecteur ouvrirait en entier.
+type: object
+required: [title]
+properties:
+  title:
+    type: string
+    title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
+  description:
+    type: string
+    title: Description
+    description: Who it is for and what they find in it, in one sentence, shown under its title.
+    x-studio:
+      translations:
+        fr:
+          title: Description
+          description: Pour qui il est et ce qu’on y trouve, en une phrase, montrée sous son titre.
+  rank:
+    type: string
+    title: Place
+    description: Where it stands among the chapters, as a, b, c.
+    x-studio:
+      translations:
+        fr:
+          title: Rang
+          description: Sa place parmi les chapitres, comme a, b, c.
+  readers:
+    type: string
+    title: Readers
+    description: Who it is written for, which its board groups by. Change the choices to the readers you have.
+    oneOf:
+      - { const: users, title: People who use it }
+      - { const: administrators, title: People who run it }
+      - { const: developers, title: People who build on it }
+    x-studio:
+      translations:
+        fr:
+          title: Lecteurs
+          description: Pour qui il est écrit, ce qui regroupe son tableau. Remplacez les choix par les lecteurs que vous avez.
+          choices:
+            users: Ceux qui s’en servent
+            administrators: Ceux qui le font tourner
+            developers: Ceux qui construisent dessus
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for the chapter, and for what it lacks.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond du chapitre, et de ce qui lui manque.
