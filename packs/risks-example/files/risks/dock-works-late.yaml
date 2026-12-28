@@ -12,4 +12,4 @@ description: >-
 response: >-
   Accepted: the ferries sail from the old dock until the new one is ready, with one crossing fewer each morning.
 decisions:
-  - ../decisions/old-dock-until-may.yaml
+  - ../decisions/old-dock-until-may.md

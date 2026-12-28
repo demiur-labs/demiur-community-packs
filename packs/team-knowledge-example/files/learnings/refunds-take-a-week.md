@@ -6,7 +6,7 @@ owner: ../teams/gym-bookings.yaml
 learned_on: 2026-11-17
 meeting: ../meetings/bookings-2026-11-18.md
 decisions:
-  - ../decisions/refund-date-in-the-email.yaml
+  - ../decisions/refund-date-in-the-email.md
 ---
 
 # Refunds take a week

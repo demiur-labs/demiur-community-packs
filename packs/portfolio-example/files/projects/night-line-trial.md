@@ -12,7 +12,7 @@ budget: 120000
 starts_on: 2027-01-10
 finish_by: 2027-06-30
 decisions:
-  - ../decisions/night-line-go.yaml
+  - ../decisions/night-line-go.md
 ---
 
 # Night line trial

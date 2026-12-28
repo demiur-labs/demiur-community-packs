@@ -10,7 +10,7 @@ effect: data-exposed
 cause: missing-rule
 informed: The head of support and the register keeper, on 27 November
 decisions:
-  - ../../decisions/short-chat-logs.yaml
+  - ../../decisions/short-chat-logs.md
 ---
 
 # Card in chat log

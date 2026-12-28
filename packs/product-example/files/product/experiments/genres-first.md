@@ -13,7 +13,7 @@ outcome: kept
 features:
   - ../features/pick-genres.md
 decisions:
-  - ../../decisions/genres-at-sign-up.yaml
+  - ../../decisions/genres-at-sign-up.md
 ---
 
 # Genres first
@@ -50,4 +50,4 @@ Made up for the product-example pack: no such organisation, product or team exis
 
 ## What we decided
 
-- Every reader is asked for genres on the first start: [Genres at sign-up](../../decisions/genres-at-sign-up.yaml).
+- Every reader is asked for genres on the first start: [Genres at sign-up](../../decisions/genres-at-sign-up.md).

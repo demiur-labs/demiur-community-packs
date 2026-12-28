@@ -10,7 +10,7 @@ design: ../../designs/several-cards-on-one-order.md
 acceptance:
   - A person types two codes or more for one order, and each pays its part.
 decisions:
-  - ../../decisions/one-code-per-order.yaml
+  - ../../decisions/one-code-per-order.md
 ---
 
 # Several cards

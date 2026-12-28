@@ -7,7 +7,7 @@ owner: ../teams/executive.yaml
 value: 2
 effort: 4
 decisions:
-  - ../decisions/no-new-office.yaml
+  - ../decisions/no-new-office.md
 ---
 
 # New head office

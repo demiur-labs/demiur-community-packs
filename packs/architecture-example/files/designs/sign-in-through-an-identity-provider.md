@@ -9,7 +9,7 @@ reviewers:
 decide_by: 2026-09-25
 decided_on: 2026-09-30
 decisions:
-  - ../decisions/sign-in-goes-to-an-identity-provider.yaml
+  - ../decisions/sign-in-goes-to-an-identity-provider.md
 ---
 
 # Sign in through an identity provider

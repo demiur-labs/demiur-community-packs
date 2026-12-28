@@ -1,20 +1,22 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Decision
 description: >-
-  Something decided, by whom and why, so that nobody decides it again without knowing. Use it once something is settled. What
-  nobody knows yet is a question, and a change to a system still to be agreed is a design document: once settled, each leads to a
-  decision.
+  Something decided, by whom and why, so that nobody decides it again without knowing: a page that says why a decision was
+  needed, the options weighed, what was decided and what follows from it. Use it once something is settled. What nobody knows yet
+  is a question, and a change to a system still to be agreed is a design document: once settled, each leads to a decision.
 x-studio:
-  version: 1.0.0
+  version: 2.0.0
   plural: Decisions
   icon: scales
   folder: decisions
   title: title
   columns: [status, decided_on, owner]
+  page: true
+  template: ../../templates/decision.md
   ready:
     - filled: owner
-    - filled: context
-    - filled: decision
+    - written: Context
+    - written: Decision
     - filled: decided_on
       when: { status: [accepted, rejected] }
   views:
@@ -26,16 +28,22 @@ x-studio:
       title: Décision
       plural: Décisions
       description: >-
-        Une chose décidée, par qui et pourquoi, pour que personne ne la redécide sans le savoir. À utiliser une fois qu’une chose
-        est tranchée. Ce que personne ne sait encore est une question, et un changement de système dont il faut encore convenir
-        est un document de conception : une fois tranchés, l’un et l’autre mènent à une décision.
+        Une chose décidée, par qui et pourquoi, pour que personne ne la redécide sans le savoir : une page qui dit pourquoi il
+        fallait décider, les options pesées, ce qui est décidé et ce qui en découle. À utiliser une fois qu’une chose est
+        tranchée. Ce que personne ne sait encore est une question, et un changement de système dont il faut encore convenir est
+        un document de conception : une fois tranchés, l’un et l’autre mènent à une décision.
 type: object
-required: [title, status]
+required: [status]
 properties:
   title:
     type: string
     title: Title
-    x-studio: { translations: { fr: { title: Titre } } }
+    description: What it is called. A page that leaves it out is called by its first heading.
+    x-studio:
+      translations:
+        fr:
+          title: Titre
+          description: Son nom. Une page qui ne le donne pas prend celui de son premier titre.
   status:
     type: string
     title: Status
@@ -53,6 +61,16 @@ properties:
             Proposée jusqu’à ce qu’elle soit prise, acceptée ou rejetée ensuite, remplacée une fois qu’une décision plus récente
             prend sa place.
           choices: { proposed: Proposée, accepted: Acceptée, rejected: Rejetée, replaced: Remplacée }
+  written_on:
+    type: string
+    format: date
+    title: Written on
+    description: The day it was first written, so that a decision still proposed has a day too.
+    x-studio:
+      translations:
+        fr:
+          title: Écrite le
+          description: Le jour où elle a été écrite, pour qu’une décision encore proposée ait un jour elle aussi.
   decided_on:
     type: string
     format: date
@@ -73,28 +91,6 @@ properties:
         fr:
           title: Responsable
           description: L’équipe qui l’a prise, et qui la reprendrait.
-  context:
-    type: string
-    title: Context
-    description: >-
-      Why a decision was needed: the problem, what limited the choice, and the options that were weighed.
-    x-studio:
-      long: true
-      translations:
-        fr:
-          title: Contexte
-          description: >-
-            Pourquoi il fallait décider : le problème, ce qui limitait le choix et les options pesées.
-  decision:
-    type: string
-    title: What was decided
-    description: What was decided, in a sentence or two, and what follows from it.
-    x-studio:
-      long: true
-      translations:
-        fr:
-          title: Ce qui est décidé
-          description: Ce qui est décidé, en une phrase ou deux, et ce qui en découle.
   replaces:
     type: array
     title: Replaces

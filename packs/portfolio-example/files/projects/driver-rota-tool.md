@@ -10,7 +10,7 @@ budget: 80000
 starts_on: 2027-02-01
 finish_by: 2027-05-31
 decisions:
-  - ../decisions/rota-tool-go.yaml
+  - ../decisions/rota-tool-go.md
 ---
 
 # Driver rota tool

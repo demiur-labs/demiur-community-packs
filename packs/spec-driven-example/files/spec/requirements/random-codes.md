@@ -13,12 +13,12 @@ acceptance:
 evidence:
   - tests/gift-cards/codes.test.ts
 decisions:
-  - ../../decisions/codes-of-sixteen-signs.yaml
+  - ../../decisions/codes-of-sixteen-signs.md
 ---
 
 # Random codes
 
 Made up for the spec-driven-example pack: no such organisation, product or team exists.
 
-A code that can be guessed is money anyone can spend. [Codes of sixteen signs](../../decisions/codes-of-sixteen-signs.yaml) says
+A code that can be guessed is money anyone can spend. [Codes of sixteen signs](../../decisions/codes-of-sixteen-signs.md) says
 how long, and why.

@@ -16,8 +16,9 @@ A team that builds or integrates a system, and whoever reviews what a change to 
 - **Kinds of its own:** Component, with the team that owns it and the environments it runs in, drawn as a graph and as a board
   by status; and Quality scenario, drawn as a board by quality.
 - **Kinds it shares:** Environment, drawn as cards and as a board by how often it is updated, in the order a change goes through
-  them; Design document, a page drawn as a board by status; and Decision, with the Team that owns each record. A design document
-  added by its name starts as a draft; a decision, as proposed.
+  them; Design document, a page drawn as a board by status; and Decision, a page of its context, its options, what was decided and
+  what follows, with the Team that owns each record. A design document added by its name starts as a draft; a decision, as
+  proposed.
 - **What agents may change:** the file [`agents.yaml`](agents.yaml), written as `.demiur/agents.yaml` where the space has none,
   with the reason of each rule. Agents may add a component, an environment, a quality scenario, a design document or a decision,
   and change none already there, nor a page of `architecture/`. They touch no team. It names no account and blocks nothing:

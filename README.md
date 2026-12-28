@@ -256,8 +256,8 @@ names under `x-studio` as `template: ../../templates/<id>.md`, the place adding 
 as a document of its kind will, and Obsidian's Templates plugin can take it as it is.
 
 - Its properties are the kind's fields, in their order, after `kind:` and the kind's id. The field that names a document holds
-  `'{{title}}'`, a required status its first choice, where a page added by its name starts, a list `[]`, and every other field
-  nothing, for a person to fill.
+  `'{{title}}'`, a required status its first choice, where a page added by its name starts, the day a document is written
+  `'{{date:YYYY-MM-DD}}'`, as Decision's `written_on` does, a list `[]`, and every other field nothing, for a person to fill.
 - Its headings of level 2 are the kind's parts, twelve at most, in order, each of at most 80 characters. Under each, a `> [!TIP]`
   callout says what the part holds, for a person to replace: GitHub and Obsidian both draw it.
 - Its only variables are Obsidian's `{{title}}`, `{{date}}` and `{{time}}`, a date or a time always with a format of numbers, as

@@ -23,7 +23,8 @@ team keeps: its records would sit among the team's own.
 - **Seven stories,** one or more for each persona, planned in two iterations or still drafts.
 - **Four experiments:** one done, whose result is a decision, one running and two planned.
 - **Two retrospectives,** one held with its two actions and one planned, and **two teams,** Mobile and Marketing.
-- **Five risks** on the matrix, **three decisions,** two accepted and one proposed, and **four questions,** three of them open.
+- **Five risks** on the matrix, **three decisions,** two accepted and one proposed, and **four questions:** two open, one waiting
+  for the old phone tests rather than a day, and one answered.
 
 Each record says that it is made up: a YAML record on its first line, a page under its title. The records and pages of the product
 pack stay as that pack writes them: its empty vision, its three activities and its two releases, with no feature, are drawn beside

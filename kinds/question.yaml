@@ -1,34 +1,40 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Question
 description: >-
-  Something the team does not know yet and needs to. Its page holds what is known; once answered, a decision may follow. Use it
-  for what nobody can answer yet. A belief the team can test is an experiment, and an answer that settles something is a decision.
+  Something the team does not know yet and needs to, by a day or before an event. Its page holds what is known; once answered, a
+  decision may follow. Use it for what nobody can answer yet. A belief the team can test is an experiment, and an answer that
+  settles something is a decision.
 x-studio:
-  version: 1.1.0
+  version: 1.2.0
   plural: Questions
   icon: document
   folder: questions
+  subfolders: true
   title: title
-  columns: [status, owner, due]
+  columns: [status, owner, due, waits_for]
   page: true
   ready:
     - filled: owner
     - filled: due
-    - due: due
       when: { status: [open] }
+    - filled: waits_for
+      when: { status: [waiting] }
+    - due: due
+      when: { status: [open, waiting] }
     - filled: answer
       when: { status: [answered] }
   views:
     - type: table
-    - { type: board, group: status, since: true, card: [owner, due] }
+    - { type: board, group: status, since: true, card: [owner, due, waits_for] }
   translations:
     fr:
       title: Question
       plural: Questions
       description: >-
-        Une chose que l’équipe ne sait pas encore et a besoin de savoir. Sa page contient ce qui est connu ; une fois la réponse
-        trouvée, une décision peut suivre. À utiliser pour ce à quoi personne ne peut encore répondre. Une croyance que l’équipe
-        peut tester est une expérimentation, et une réponse qui tranche une chose est une décision.
+        Une chose que l’équipe ne sait pas encore et a besoin de savoir, pour un jour ou avant un événement. Sa page contient ce
+        qui est connu ; une fois la réponse trouvée, une décision peut suivre. À utiliser pour ce à quoi personne ne peut encore
+        répondre. Une croyance que l’équipe peut tester est une expérimentation, et une réponse qui tranche une chose est une
+        décision.
 type: object
 required: [title, status]
 properties:
@@ -39,9 +45,12 @@ properties:
   status:
     type: string
     title: Status
-    description: Open until it is answered, answered once the team knows, dropped once it no longer needs an answer.
+    description: >-
+      Open until it is answered, by the day it is due; waiting where it waits for an event rather than a day, as Waits for says;
+      answered once the team knows, dropped once it no longer needs an answer.
     oneOf:
       - { const: open, title: Open }
+      - { const: waiting, title: Waiting }
       - { const: answered, title: Answered }
       - { const: dropped, title: Dropped }
     x-studio:
@@ -49,9 +58,10 @@ properties:
         fr:
           title: Statut
           description: >-
-            Ouverte jusqu’à ce qu’on y réponde, répondue une fois que l’équipe sait, abandonnée une fois qu’elle n’a plus besoin
-            de réponse.
-          choices: { open: Ouverte, answered: Répondue, dropped: Abandonnée }
+            Ouverte jusqu’à ce qu’on y réponde, pour le jour de son échéance ; en attente quand elle attend un événement plutôt
+            qu’un jour, comme le dit Attend ; répondue une fois que l’équipe sait, abandonnée une fois qu’elle n’a plus besoin de
+            réponse.
+          choices: { open: Ouverte, waiting: En attente, answered: Répondue, dropped: Abandonnée }
   owner:
     type: string
     title: Owner
@@ -66,12 +76,27 @@ properties:
     type: string
     format: date
     title: Due
-    description: The day by which the team needs to know.
+    description: The day by which the team needs to know. A question that waits for an event rather than a day may have none.
     x-studio:
       translations:
         fr:
           title: Échéance
-          description: Le jour pour lequel l’équipe a besoin de savoir.
+          description: >-
+            Le jour pour lequel l’équipe a besoin de savoir. Une question qui attend un événement plutôt qu’un jour peut ne pas en
+            avoir.
+  waits_for:
+    type: string
+    title: Waits for
+    description: >-
+      The event before which the team needs to know, where that is no day: a release, a milestone, a team that asks, a tool that
+      is to come. Set the status to waiting.
+    x-studio:
+      translations:
+        fr:
+          title: Attend
+          description: >-
+            L’événement avant lequel l’équipe a besoin de savoir, quand ce n’est pas un jour : une livraison, un jalon, une équipe
+            qui la demande, un outil à venir. Passez le statut à en attente.
   answer:
     type: string
     title: Answer

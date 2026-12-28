@@ -12,4 +12,4 @@ description: >-
 response: >-
   Accepted until the fares are set again in the spring, from the price of fuel then.
 decisions:
-  - ../decisions/no-fuel-contract.yaml
+  - ../decisions/no-fuel-contract.md

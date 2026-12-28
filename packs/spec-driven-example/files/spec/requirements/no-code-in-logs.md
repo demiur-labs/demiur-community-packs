@@ -10,7 +10,7 @@ owner: ../../teams/gift-cards.yaml
 acceptance:
   - No log, report or email to the bookshop's staff holds more of a card's code than its last four signs.
 decisions:
-  - ../../decisions/the-shop-keeps-balances.yaml
+  - ../../decisions/the-shop-keeps-balances.md
 ---
 
 # No code in logs

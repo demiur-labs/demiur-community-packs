@@ -1,10 +1,10 @@
 # How a decision is taken
 
-A decision that changes what a component is, what it uses, or a quality the system must keep, is written down before it is
-built. It is one record of the kind Decision, proposed in a draft like any other change, so that who agreed, and when, is the
-history of its file. [Context and scope](context-and-scope.md) says which components are the team's own. Where the change is
-large enough, a design document comes first, and the decision records what it settled:
-[How a design is reviewed](how-a-design-is-reviewed.md) says when.
+A decision that changes what a component is, what it uses, or a quality the system must keep, is written down before it is built.
+It is one page of the kind Decision, whose parts say its context, its options, what was decided and what follows, proposed in a
+draft like any other change, so that who agreed, and when, is the history of its file. [Context and scope](context-and-scope.md)
+says which components are the team's own. Where the change is large enough, a design document comes first, and the decision
+records what it settled: [How a design is reviewed](how-a-design-is-reviewed.md) says when.
 
 - [ ] Write the question, and why it comes up now.
 - [ ] Say who decides, and who must be heard first.

@@ -5,7 +5,7 @@ status: agreed
 owner: ../teams/gym-bookings.yaml
 learned_on: 2026-11-07
 decisions:
-  - ../decisions/two-servers-on-saturdays.yaml
+  - ../decisions/two-servers-on-saturdays.md
 replaces:
   - quiet-weekends.md
 ---

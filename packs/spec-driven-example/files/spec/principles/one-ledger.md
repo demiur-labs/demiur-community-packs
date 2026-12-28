@@ -9,7 +9,7 @@ checks:
   - tests/ledger/balances-change-in-the-ledger-alone.test.ts
   - Does the change keep a card's balance anywhere but the ledger, even for a moment?
 decisions:
-  - ../../decisions/the-shop-keeps-balances.yaml
+  - ../../decisions/the-shop-keeps-balances.md
 ---
 
 # One ledger

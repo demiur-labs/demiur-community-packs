@@ -25,7 +25,7 @@ Work on one requirement at a time, and leave the project as its own checks found
    - Its status is `proposed` or `dropped`: nobody has agreed to build it.
    - Its status is `done`: a person has set it so. Where it must change, a person sets it back, or writes a new requirement.
    - It has no line under `acceptance`, or a line nobody could check.
-   - A question it names has the status `open`.
+   - A question it names has the status `open` or `waiting`.
    - The design document it names has a status other than `accepted`.
 5. Run the project's own checks before you change anything. Where they fail, say so before going on.
 
@@ -41,8 +41,9 @@ Work on one requirement at a time, and leave the project as its own checks found
    checks, and answer each question it asks. Where the change cannot keep a principle, stop, and say which and why: a person
    decides whether to set it aside, and writes so on the requirement's page.
 6. Where the work meets a choice that is hard to undo, or that the next person would ask about, record it as a decision in
-   `decisions/`, as `.demiur/kinds/decision.yaml` says, with the status `proposed`. Name it under `decisions` of the requirement,
-   by its path from the requirement's own folder.
+   `decisions/`, a page as `.demiur/kinds/decision.yaml` and the template it names say, with the status `proposed`: why under
+   Context, the options weighed under Options, and the choice under Decision. Name it under `decisions` of the requirement, by
+   its path from the requirement's own folder.
 7. List under `evidence` each file that proves a line, by its path from the root of the space:
 
    ```yaml

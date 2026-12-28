@@ -5,7 +5,7 @@ status: in-force
 group: ../../teams/executive-team.yaml
 owner: ../../teams/executive-team.yaml
 answers_to: trustees.md
-decision: ../../decisions/committee-rules.yaml
+decision: ../../decisions/committee-rules.md
 in_force_since: 2025-03-18
 next_review: 2027-03-18
 ---

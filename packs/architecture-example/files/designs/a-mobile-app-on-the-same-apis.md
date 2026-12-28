@@ -24,7 +24,7 @@ APIs each month.
 
 An app that finds a book, fills a basket, follows an order and pays, for everyone, from the launch. Paying keeps to the payment
 provider: the app never sees a card's number, as
-[Card numbers stay with the payment provider](../decisions/card-numbers-stay-with-the-payment-provider.yaml) says.
+[Card numbers stay with the payment provider](../decisions/card-numbers-stay-with-the-payment-provider.md) says.
 
 ## Options
 

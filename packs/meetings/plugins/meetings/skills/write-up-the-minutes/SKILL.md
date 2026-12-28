@@ -40,7 +40,7 @@ held_on: 2027-03-04
 quorum: reached
 previous: steering-group-2027-02-04.md
 decisions:
-  - ../decisions/move-the-launch-to-may.yaml
+  - ../decisions/move-the-launch-to-may.md
 actions:
   - ../actions/tell-customers-of-the-new-date.yaml
 ---
@@ -82,18 +82,32 @@ The example is made up: no such organisation, group or meeting exists.
   meeting of the group before this one.
 - Write who took part by their role in the group, unless the person says the group's rules ask for names.
 
-For each decision, one new record in the folder of the kind Decision, named after it, with the status `proposed`: a person sets
-it to accepted once the group approves the minutes.
+For each decision, one new page in the folder of the kind Decision, named after it, with the status `proposed`: a person sets
+it to accepted once the group approves the minutes. Its headings of level 2 are those of the template the kind names: write why
+the group had to decide under Context, and what it decided under Decision, and leave the others with nothing under them where the
+notes say nothing of them.
 
-```yaml
+```markdown
+---
 kind: decision
 title: Move the launch to May
 status: proposed
 owner: ../teams/steering-group.yaml
-context: >-
-  The launch was set for April. Two partners asked for more time to test.
-decision: >-
-  The launch moves to May.
+---
+
+# Move the launch to May
+
+## Context
+
+The launch was set for April. Two partners asked for more time to test.
+
+## Options
+
+## Decision
+
+The launch moves to May.
+
+## Consequences
 ```
 
 For each thing asked of a team, one new record in the folder of the kind Action, named after it, with the status `open`, the
