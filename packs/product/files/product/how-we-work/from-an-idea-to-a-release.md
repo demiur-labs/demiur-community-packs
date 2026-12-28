@@ -9,8 +9,8 @@ its file, saved in a draft and proposed like any other change, so that who moved
       [How an experiment is run](how-an-experiment-is-run.md) says how.
 - [ ] Give the feature a priority, a size and a release. Its status may then be "planned".
 - [ ] Record what could go wrong as risks, and list them on the release that carries them.
-- [ ] Record what the team does not know yet as questions, each with an owner and a date. Once one is answered, a decision may
-      follow: record it.
+- [ ] Record what the team does not know yet as questions, each with an owner, and the day it is needed by or the event it waits
+      for. Once one is answered, a decision may follow: record it.
 - [ ] Before the release starts, read what is not ready: a story with no points, a release with no goal, a risk nobody owns.
 - [ ] Set the feature's status to "building" when work starts, and to "shipped" once people can use it.
 - [ ] Once it has been in use, write on its page what was measured, or name the experiment that measured it, and set its status

@@ -19,8 +19,8 @@ expects, and they win over this page. This skill reads those files; it changes n
    - **Proof that is not there.** A path under `evidence` leads to no file of the space.
    - **Not ready to build.** Its `status` is `planned` or `doing`, and it misses what its kind expects of a ready one: a field
      with no value, or a list with too few items.
-   - **Waiting on someone.** Its `status` is `doing` or `done`, and it names a question whose status is `open`, or a decision
-     whose status is `proposed`. Each is written as a path from the requirement's own folder.
+   - **Waiting on someone.** Its `status` is `doing` or `done`, and it names a question whose status is `open` or `waiting`, or a
+     decision whose status is `proposed`. Each is written as a path from the requirement's own folder.
    - **Waiting on a design.** Its `status` is `planned` or `doing`, and it names under `design` a design document whose status
      is not `accepted`.
 4. Read the principles: the pages directly in `spec/principles/`, and any other page that says `kind: principle`, as

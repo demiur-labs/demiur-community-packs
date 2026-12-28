@@ -1,9 +1,9 @@
 ---
 kind: question
 title: Which phones first?
-status: open
+status: waiting
 owner: ../teams/mobile.yaml
-due: 2026-12-18
+waits_for: The old phone tests
 ---
 
 # Which phones first?

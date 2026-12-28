@@ -25,7 +25,7 @@ Work on one requirement at a time, and leave the project as its own checks found
    - Its status is `proposed` or `dropped`: nobody has agreed to build it.
    - Its status is `done`: a person has set it so. Where it must change, a person sets it back, or writes a new requirement.
    - It has no line under `acceptance`, or a line nobody could check.
-   - A question it names has the status `open`.
+   - A question it names has the status `open` or `waiting`.
    - The design document it names has a status other than `accepted`.
 5. Run the project's own checks before you change anything. Where they fail, say so before going on.
 

@@ -8,8 +8,8 @@ page, saved in a draft and proposed like any other change, so that who asked, wh
 - [ ] Write what makes it done: at least one line under "Done when", each a thing someone can check by reading or by running a
       test.
 - [ ] Give it a priority and a milestone. Once the team agrees to build it, set its status to "planned".
-- [ ] Record what is not known yet as a question, with an owner and a date, and name it on the requirement. Answer it before the
-      work starts.
+- [ ] Record what is not known yet as a question, with an owner, and the day it is needed by or the event it waits for, and name
+      it on the requirement. Answer it before the work starts.
 - [ ] Where the build needs a choice that others must agree to first, write a design document and name it under "Design". Plan
       the requirement once the design is accepted.
 - [ ] Start the work in a change of its own: one requirement, one proposal. Read the principles in force where the change goes.
