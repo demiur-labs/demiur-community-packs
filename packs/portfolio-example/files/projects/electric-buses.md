@@ -15,7 +15,7 @@ starts_on: 2026-03-01
 finish_by: 2027-09-30
 next_review: 2026-12-18
 decisions:
-  - ../decisions/electric-buses-go.yaml
+  - ../decisions/electric-buses-go.md
 ---
 
 # Electric buses

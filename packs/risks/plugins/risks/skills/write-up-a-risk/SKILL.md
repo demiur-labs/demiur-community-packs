@@ -44,10 +44,11 @@ The example is made up: no such organisation, team or risk exists.
 
 ## Where the person asks to accept it
 
-Write a second new file, a decision with the status `proposed`, in the folder the space's kind Decision names, with the risk and
-its score as its context and what is accepted, until when, as what was decided. Name it under the risk's `decisions`, set the
-risk's `roam` to `accepted` and its `due` to the day it is read again, which the person gives. Read
-`risks/how-we-work/how-much-risk-we-take.md`, and say who it names to decide for this type and score, or that it names no one.
+Write a second new file, a decision with the status `proposed`, in the folder the space's kind Decision names, as a page whose
+headings are those of the template the kind names: the risk and its score under Context, and what is accepted, until when, under
+Decision. Name it under the risk's `decisions`, set the risk's `roam` to `accepted` and its `due` to the day it is read again,
+which the person gives. Read `risks/how-we-work/how-much-risk-we-take.md`, and say who it names to decide for this type and score,
+or that it names no one.
 
 ## What not to do
 

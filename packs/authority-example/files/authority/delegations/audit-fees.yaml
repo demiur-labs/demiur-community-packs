@@ -8,7 +8,7 @@ holder_team: ../../teams/audit-committee.yaml
 holder_role: Chair of the audit committee
 given_by: ../../teams/trustees.yaml
 owner: ../../teams/trustees.yaml
-decision: ../../decisions/delegations-2026.yaml
+decision: ../../decisions/delegations-2026.md
 starts_on: 2026-01-21
 ends_on: 2027-03-31
 next_review: 2027-03-31

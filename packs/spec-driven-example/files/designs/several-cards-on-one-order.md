@@ -34,7 +34,7 @@ The person merges two cards into one, then pays with it. Simple on the payment p
 
 ### Doing nothing
 
-One code an order, as the proposed decision [One code per order](../decisions/one-code-per-order.yaml) says.
+One code an order, as the proposed decision [One code per order](../decisions/one-code-per-order.md) says.
 
 ## What we would do
 

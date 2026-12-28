@@ -8,4 +8,4 @@ closed_on: 2026-11-20
 description: >-
   Signs with pictures at the hand basins might be read faster than the written ones.
 decisions:
-  - ../../decisions/keep-the-signs.yaml
+  - ../../decisions/keep-the-signs.md

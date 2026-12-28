@@ -5,7 +5,7 @@ status: agreed
 owner: ../teams/gym-front-desks.yaml
 learned_on: 2026-11-12
 decisions:
-  - ../decisions/update-scanners-by-day.yaml
+  - ../decisions/update-scanners-by-day.md
 ---
 
 # Scanners at night

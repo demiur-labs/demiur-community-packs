@@ -13,4 +13,4 @@ response: >-
   Lived with while management decides. The proposal: a crossing cancelled for a storm is refunded in full, and the budget of the
   season holds twelve such days.
 decisions:
-  - ../decisions/storm-refunds.yaml
+  - ../decisions/storm-refunds.md

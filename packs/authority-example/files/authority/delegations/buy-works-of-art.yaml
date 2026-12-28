@@ -7,7 +7,7 @@ up_to: 120000
 holder_team: ../../teams/acquisitions.yaml
 given_by: ../../teams/trustees.yaml
 owner: ../../teams/trustees.yaml
-decision: ../../decisions/acquisitions-limit.yaml
+decision: ../../decisions/acquisitions-limit.md
 starts_on: 2025-07-01
 next_review: 2027-06-30
 conditions: >-

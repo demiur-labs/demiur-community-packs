@@ -11,7 +11,7 @@ spent: 70000
 starts_on: 2026-01-12
 finish_by: 2026-12-18
 decisions:
-  - ../decisions/tram-study-stops.yaml
+  - ../decisions/tram-study-stops.md
 outcome: >-
   Stopped half done, for 70,000 of its 150,000, once the town said it pays for no tram before 2032. The routes it drew are kept
   with this page.

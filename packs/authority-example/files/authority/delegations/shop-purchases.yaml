@@ -8,7 +8,7 @@ holder_team: ../../teams/visitor-services.yaml
 holder_role: Head of visitor services
 given_by: ../../teams/executive-team.yaml
 owner: ../../teams/executive-team.yaml
-decision: ../../decisions/passing-on-2026.yaml
+decision: ../../decisions/passing-on-2026.md
 passed_on_from: spend-the-budget.yaml
 starts_on: 2026-02-04
 ends_on: 2026-10-14

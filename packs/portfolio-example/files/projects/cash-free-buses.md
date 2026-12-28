@@ -13,7 +13,7 @@ spent: 84000
 starts_on: 2025-09-01
 finish_by: 2026-03-31
 decisions:
-  - ../decisions/cash-free-go.yaml
+  - ../decisions/cash-free-go.md
 outcome: >-
   No bus has taken cash since 31 March 2026. It cost 84,000 of its 90,000. Stops take half a minute less on average. Read again
   in March 2027, to see whether the riders who paid cash came back.

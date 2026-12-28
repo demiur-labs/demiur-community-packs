@@ -34,7 +34,7 @@ status: proposed
 owner: ../teams/bookings.yaml
 learned_on: 2027-03-04
 decisions:
-  - ../decisions/two-servers-on-saturdays.yaml
+  - ../decisions/two-servers-on-saturdays.md
 ---
 
 # Bookings peak on rainy Saturdays

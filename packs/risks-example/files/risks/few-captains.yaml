@@ -13,6 +13,6 @@ description: >-
 response: >-
   Two mates train for the licence this winter. Until they pass, the small ferry takes the first crossing of each day.
 decisions:
-  - ../decisions/hire-a-captain.yaml
+  - ../decisions/hire-a-captain.md
 actions:
   - ../actions/train-two-mates.yaml

@@ -15,7 +15,7 @@ starts_on: 2026-06-01
 finish_by: 2027-02-28
 next_review: 2026-12-10
 decisions:
-  - ../decisions/solar-roof-go.yaml
+  - ../decisions/solar-roof-go.md
 ---
 
 # Depot solar roof

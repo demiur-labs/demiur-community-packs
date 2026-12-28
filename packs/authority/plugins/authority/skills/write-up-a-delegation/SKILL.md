@@ -71,10 +71,10 @@ The example is made up: no such organisation, team or delegation exists.
 
 ## Where the person asks to propose the decision
 
-Write a second new file, a decision with the status `proposed`, in the folder the space's kind Decision names, with the group or
-team that gives the delegation as its owner, what is asked and why as its context, and what is given, to whom, up to how much and
-until when as what was decided. Name it under the delegation's `decision`. Say that both go to the group or team that gives it, in
-one change.
+Write a second new file, a decision with the status `proposed`, in the folder the space's kind Decision names, as a page whose
+headings are those of the template the kind names. Its owner is the group or team that gives the delegation; what is asked and
+why goes under Context, and what is given, to whom, up to how much and until when, under Decision. Name it under the delegation's
+`decision`. Say that both go to the group or team that gives it, in one change.
 
 ## What not to do
 
