@@ -41,8 +41,8 @@ packs".
 | [`risks`](packs/risks/)                         | The risks the organisation carries: how likely and how bad, who watches each, what is done, the decisions that accept one, by when     |
 | [`team-knowledge`](packs/team-knowledge/)       | What a team learned and decided, the words it agreed on, its runbooks and meeting notes, and what its agents may add or change         |
 | [`blog`](packs/blog/)                           | A blog from its topics to its articles: who keeps a topic, what it rests on, what is published, and when it is read again              |
-| [`quizzes`](packs/quizzes/)                     | The quizzes a team plays: their questions and right answers, the pages each rests on, who answers for it and when it is read again     |
 | [`documentation`](packs/documentation/)         | A product's documentation: chapters, a page for each need, what each is written from, and the questions no page answers yet            |
+| [`quizzes`](packs/quizzes/)                     | The quizzes a team plays: their questions and right answers, the pages each rests on, who answers for it and when it is read again     |
 
 ## What the repository holds
 
@@ -89,7 +89,9 @@ commit. The files a flow starts from sit in folders of `flows/`, sixteen at most
 `flows/starters/x.yaml` is `starters/x.yaml`. No path of a flow leads under `.github`, `.forgejo` or `.gitea`. The Studio checks
 them against the pack's kinds, and does not offer a pack whose flows have an error. A step that starts an automation names one
 the team writes, which the pack never carries, and may give it where the record is, `record: <input>`, and the commit published,
-`commit: <input>`, never the record's words: [`packs/spec-folders/`](packs/spec-folders/) holds one.
+`commit: <input>`, never the record's words: [`packs/spec-folders/`](packs/spec-folders/) holds one. In December 2026, no space
+but Demiur Studio's own can run a flow: what runs them is in the Studio's repository, which is private and has not opened its
+actions to others.
 
 A pack may say what agents may change in a space, in `agents.yaml`: kind by kind and folder by folder, `add`, `change` or `never`,
 and `elsewhere` for the rest. It names only kinds the pack adds, leans on, or that the packs it needs add, and never an account,
@@ -153,8 +155,8 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | [`risks`](packs/risks/)                         | [`risks-example`](packs/risks-example/)                         | [`previews/risks/`](previews/risks/)                         |
 | [`team-knowledge`](packs/team-knowledge/)       | [`team-knowledge-example`](packs/team-knowledge-example/)       | [`previews/team-knowledge/`](previews/team-knowledge/)       |
 | [`blog`](packs/blog/)                           | [`blog-example`](packs/blog-example/)                           | [`previews/blog/`](previews/blog/)                           |
-| [`quizzes`](packs/quizzes/)                     | [`quizzes-example`](packs/quizzes-example/)                     | [`previews/quizzes/`](previews/quizzes/)                     |
 | [`documentation`](packs/documentation/)         | [`documentation-example`](packs/documentation-example/)         | [`previews/documentation/`](previews/documentation/)         |
+| [`quizzes`](packs/quizzes/)                     | [`quizzes-example`](packs/quizzes-example/)                     | [`previews/quizzes/`](previews/quizzes/)                     |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 

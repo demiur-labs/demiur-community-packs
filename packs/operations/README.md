@@ -138,6 +138,9 @@ risks, in `.demiur/scorecards/changes-approved.yaml`.
 Off in every space until a person turns one on, from the space's automations in the Studio, by a proposal that writes it into
 the space's `.demiur/flows/`. Adding the pack turns none on.
 
+In December 2026, no space but Demiur Studio's own can run a flow: what runs them is in the Studio's repository, which is private
+and has not opened its actions to others. Until it does, leave it off.
+
 - **Tell the on-call channel once an incident is opened** (`flows/incident-opened.yaml`). Once an incident is recorded, the
   on-call channel is told what it is, how bad, and which team leads the response, with a link to what was published.
 

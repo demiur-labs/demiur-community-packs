@@ -76,6 +76,9 @@ says who declared using it. The page of a proposal does not list them: the skill
 Off in every space until a person turns one on, from the space's automations in the Studio, by a proposal that writes it into
 the space's `.demiur/flows/`. Adding the pack turns none on.
 
+In December 2026, no space but Demiur Studio's own can run a flow: what runs them is in the Studio's repository, which is private
+and has not opened its actions to others. Until it does, leave it off.
+
 - **Tell the consumers’ channel when an interface moves on** (`flows/interface-status-changes.yaml`). Once an interface changes
   status, deprecated or retired above all, the channel of those who use it is told, with who answers for it and a link to what was
   published.

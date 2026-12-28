@@ -85,6 +85,9 @@ its parts are what makes it ready: the page of the policy lists those it still l
 Off in every space until a person turns one on, from the space's automations in the Studio, by a proposal that writes it into
 the space's `.demiur/flows/`. Adding the pack turns none on.
 
+In December 2026, no space but Demiur Studio's own can run a flow: what runs them is in the Studio's repository, which is private
+and has not opened its actions to others. Until it does, leave both off.
+
 - **Tell the owner of a policy that its review is due** (`flows/policy-review-due.yaml`). Thirty days before a policy's next
   review, and once for each date it is given, its owner is told, so that it is reviewed before the day comes.
 - **Tell who must follow a policy that comes into force** (`flows/policy-in-force.yaml`). A week before a policy comes into force,

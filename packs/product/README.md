@@ -22,9 +22,9 @@ A team that decides what a product does next, and whoever needs to read why: the
   a decision, a question or an action, and change none already there. They touch no vision, release, iteration or team, and no
   page of `product/how-we-work/`. It names no account and blocks nothing: whoever reviews an agent's proposal reads what it does
   past the rule.
-- **Views:** on the space's home, the story map of features by activity and release, and the vision as a canvas; in the library
-  alone, the releases on a roadmap with their features under them and the iterations behind, the matrix of risks, the experiments
-  planned or running on a timeline, and the questions still open.
+- **Views:** on the space's home, the story map of features by activity and release, and the vision as a canvas; only as tabs of
+  their kinds' pages, the releases on a roadmap with their features under them and the iterations behind, the matrix of risks, the
+  experiments planned or running on a timeline, and the questions still open.
 - **Records to rename:** an empty vision, three activities, two releases, a first experiment with the six parts every
   experiment has, and a first retrospective with the five parts every retrospective has.
 - **Pages:** From an idea to a release, How an experiment is run and How a retrospective is held, each a checklist to follow or
@@ -96,6 +96,9 @@ that holds nothing but its tip is not written.
 
 Off in every space until a person turns one on, from the space's automations in the Studio, by a proposal that writes it into
 the space's `.demiur/flows/`. Adding the pack turns none on.
+
+In December 2026, no space but Demiur Studio's own can run a flow: what runs them is in the Studio's repository, which is private
+and has not opened its actions to others. Until it does, leave both off.
 
 - **Build each feature once it is planned** (`flows/feature-planned.yaml`). Once a feature becomes planned, a change to build it
   is proposed in the product's repository, naming the feature, and the team is told.

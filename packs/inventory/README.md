@@ -161,6 +161,9 @@ expires, whoever renewed it until then, reads overdue past that day, and is set 
 Off in every space until a person turns one on, from the space's automations in the Studio, by a proposal that writes it into
 the space's `.demiur/flows/`. Adding the pack turns none on.
 
+In December 2026, no space but Demiur Studio's own can run a flow: what runs them is in the Studio's repository, which is private
+and has not opened its actions to others. Until it does, leave them off.
+
 - **Place each new application in GitOps** (`flows/application-added.yaml`). Once an application is added to the inventory, its
   place in the GitOps space is proposed: its folder of values, its project, and its entry in the application set.
 - **Place each new environment in GitOps** (`flows/environment-added.yaml`). Once an environment is added to the inventory, its

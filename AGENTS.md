@@ -28,7 +28,8 @@ library.json                 written by the Studio's check: never edit it
 .demiur/                     this repository as a space of the Studio: a kind for its packs, what agents may change; in no pack
 ```
 
-[`packs/architecture/`](packs/architecture/) holds each of these, and is the example to follow.
+[`packs/architecture/`](packs/architecture/) holds each of these but a scorecard and a template, which
+[`packs/team-knowledge/`](packs/team-knowledge/) holds: they are the examples to follow.
 [`packs/architecture-example/`](packs/architecture-example/) is the one to follow for an example. Previews are taken with the
 Studio, as [Previews](CONTRIBUTING.md#previews) says: without it, leave them as they are, and say so in the pull request.
 
