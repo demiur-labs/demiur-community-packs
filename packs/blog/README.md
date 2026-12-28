@@ -69,6 +69,9 @@ The next reviews of the articles published. One is past:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/` and `plugins/blog/`.
+
 1. Write the editorial line: who the blog is for, its themes, what it never says and the sites it cites.
 2. Change the themes to the blog's own, in the kinds Topic and Article: the boards group by them.
 3. Rename the first topic to a question your readers ask, and give it its theme, its angle and its sources.

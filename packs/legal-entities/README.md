@@ -69,6 +69,9 @@ The entities not ready: the first entity, one with no year end, and one active e
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/` and `plugins/legal-entities/`.
+
 1. Rename the first entity to the entity at the top of the group, and give it its status, its legal form, where it is
    registered, its number, its year end and the team that keeps its records: its page lists what it still lacks to be ready.
 2. Add each other entity of the group, each naming the entity that owns it.

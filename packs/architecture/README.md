@@ -66,6 +66,9 @@ The design documents to decide on, on a timeline of the days to decide by. One w
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/architecture/`.
+
 1. Fill in Context and scope: it says which components are yours and which are outside.
 2. Record three components, the team that owns each and what each uses. Link the APIs each offers to their descriptions, where
    the space holds them.

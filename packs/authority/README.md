@@ -68,6 +68,9 @@ The delegations not ready: the first delegation, one past its end, and one that 
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/authority/`.
+
 1. Record each group that decides as a team of the space, where it is not one yet: the board, each committee, each steering
    group.
 2. Rename the first mandate to the group at the top, such as the board, name that group under Group and the team that keeps its

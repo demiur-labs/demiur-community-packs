@@ -56,6 +56,9 @@ or without minutes to approve:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/meetings/`.
+
 1. Record each group that decides as a team of the space, and fill in the table of How a meeting is minuted: what each decides,
    who sits on it by role, how often it meets, how it decides and its quorum.
 2. Rename the first meeting to the next meeting of the group that decides the most, and write its agenda.

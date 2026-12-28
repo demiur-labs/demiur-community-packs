@@ -74,6 +74,9 @@ The experiments planned or running, on a timeline of the days each runs, and the
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/product/`.
+
 1. Rename the product, and fill in its vision with the team, a few words a note.
 2. Rename the three activities to what people do with the product, from left to right, and the two releases.
 3. Record one persona, then three features under the activities, each with a priority, a size and a release.

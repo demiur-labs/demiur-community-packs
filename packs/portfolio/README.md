@@ -79,6 +79,9 @@ and one past its day:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/`, `plugins/portfolio/` and `plugins/objectives/`.
+
 1. Fill in How a project is chosen: what each level of value and of effort means, and who decides at each stage.
 2. Set the objectives of the organisation, as the objectives pack's own start page says, so that each project can name those it
    serves.

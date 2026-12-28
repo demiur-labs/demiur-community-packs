@@ -320,6 +320,35 @@ A kind of a pack's own folder raises its own version, and its pack's as far. A v
 less; it never goes back and is never taken out. A change of a comment, or of how YAML is written, holds the same data and needs
 no new version. A version below `1.0.0` is held to the same rules: a space would have no other way to know what a change does.
 
+## A formatter in a space
+
+A space that adds a kind or a pack keeps what each file it wrote held, so that the page that upgrades it can tell a file the space
+changed from one it left as it came. A file of YAML or of JSON is held as its data, whatever its spelling, its comments and the
+order of its keys: a formatter that writes it again in its own style leaves it as it came. A page of Markdown is held as its text:
+a formatter that pads a table, moves an indent or changes a quote makes it the space's own. A release that changes that page then
+leaves it as the space has it, unless a person takes the library's, file by file.
+
+A formatter rewrites the YAML all the same, and a check that runs it on each change fails again after each upgrade, which writes
+the library's spelling back. No spelling suits every formatter: a word in quotes takes `'` under one setting and `"` under
+another, and a long line is broken at a width of 80 and left whole at 130. In December 2026, Prettier 3 at its own settings
+rewrites 118 of the 1,231 files the library's kinds and packs write, 29 of them pages and 23 of those templates.
+
+So a team whose formatter runs over the whole repository, in a check or in an editor that formats on save, keeps what a pack
+writes out of it before it adds the first one. With Prettier, in the space's `.prettierignore`:
+
+```gitignore
+# What Demiur Studio reads of the space: its kinds, views and scorecards, its rules for agents, and what each pack took
+.demiur/
+# The templates of its kinds of pages
+templates/
+# A pack's agent plugin, one line each: the pack's README names its folder
+plugins/architecture/
+```
+
+Another formatter keeps a list of its own of what it leaves alone, which takes the same folders. The files a pack starts a space
+with are not on it: they are the team's to change from the day they come, and a formatter that rewrites one changes it as a
+person would.
+
 ## What a pack may never hold
 
 - **Someone else's text.** A pack carries structure: kinds, views and starter records its author wrote. It never carries the text

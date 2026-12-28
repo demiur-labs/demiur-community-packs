@@ -69,6 +69,9 @@ among them:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/spec-driven/`.
+
 1. Rename the two milestones, and say for the first what it brings and how the team knows it is reached.
 2. Rename the first principle to a rule every change keeps, write its parts and how a change is checked against it, and set it in
    force once the team agrees.

@@ -69,6 +69,9 @@ them by date with the support that serves them, and asks an expert of another te
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`.
+
 1. Read How this space keeps who knows what with whoever keeps the space and those who answer for the data, change it where the
    organisation's rule differs, and fill in what [Before you add this pack](#before-you-add-this-pack) settles before anyone
    writes a proficiency.

@@ -100,6 +100,9 @@ The actions to do, by team:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/operations/`.
+
 1. Fill in the table of How an incident is run with whoever leads incidents: what each severity means here, who is told, and
    which get a post-mortem.
 2. Rename the first runbook to the operation the team would least like to get wrong at night, and write its six parts.

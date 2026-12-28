@@ -76,6 +76,9 @@ outcome. The van hire firm's is past. The till maker, refused, has no next day, 
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/contracts/`.
+
 1. Rename the first contract to one the organisation already has, the one whose end is nearest, and write its four parts.
 2. Give it who it is with, the team that answers for it and the date to decide by: its page lists what it still lacks to be
    ready. Set its status to where the contract is today.

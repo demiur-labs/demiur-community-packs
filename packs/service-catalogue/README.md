@@ -65,6 +65,9 @@ The agreements to review, active or ending, on a timeline of the days to review 
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/service-catalogue/`.
+
 1. Fill in What each tier promises: the words the organisation gives its tiers or its plans, and what each target means.
 2. Record the service most teams use, and its levels, each with its tier and its targets.
 3. Record who holds each of its levels, as service agreements, each with the team that owns the service as its owner and the day

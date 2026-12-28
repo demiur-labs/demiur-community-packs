@@ -57,6 +57,9 @@ before the one this pack writes, still empty:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/`, `plugins/product/` and `plugins/architecture/`.
+
 1. Give each workshop a day, a length and who leads it, in its own properties, and set it to planned, as How a scoping runs says.
 2. Hold the first, on the vision, and write what it decided into the vision and its success criteria, as a draft.
 3. Propose the draft, and set the workshop's status to published once it is merged.
