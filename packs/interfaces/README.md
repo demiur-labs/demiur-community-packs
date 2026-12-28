@@ -69,7 +69,8 @@ The interfaces on their way out, from the day each was deprecated to the day it 
 
 A record links the description it speaks of, or a place in it such as an operation. The page of a description lists the records
 that lead to it: the interface, and each consumer that declared using it. So before a change to an API is proposed, its page
-says who declared using it. The page of a proposal does not list them: the skill Who a change reaches does, for a coding agent.
+says who declared using it. The page of its proposal says it again, under What publishing sets off. For a coding agent, the skill
+Who a change reaches lists them, with the team to tell.
 
 ## Flows
 
