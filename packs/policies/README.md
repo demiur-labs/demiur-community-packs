@@ -55,6 +55,9 @@ it holds moves with the day: drawn on 2026-12-05, it held two, and the review th
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/policies/`.
+
 1. Rename the first policy to a rule the organisation already follows, and write it in its five parts.
 2. Give it the team that answers for it, who must follow it, and the date of its next review: its page lists what it still
    lacks to be ready.

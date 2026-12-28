@@ -47,6 +47,9 @@ The next reviews of the quizzes in use:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`.
+
 1. Read How a quiz is written and read again with whoever plays quizzes, and change it to how the team works.
 2. Rename the first quiz, and write its questions, the right answers and what is said after each.
 3. Give it its topic, the team that answers for it and the pages it rests on: its page lists what it still lacks to be ready.

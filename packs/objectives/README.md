@@ -77,6 +77,9 @@ no key result and no health:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/` and `plugins/objectives/`.
+
 1. Fill in How objectives are set: for which periods the organisation sets objectives, who proposes them and who agrees.
 2. Rename the first objective to an objective of the organisation for the coming period, and give it its owner, its days and why
    it matters: its page lists what it still lacks to be ready.

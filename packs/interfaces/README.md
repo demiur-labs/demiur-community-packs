@@ -61,6 +61,9 @@ The interfaces on their way out, from the day each was deprecated to the day it 
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/` and `plugins/interfaces/`.
+
 1. Record one interface for each description the space holds, with its owner, who it is for and its status.
 2. For the interface that matters most, record each consumer the team knows of, with what it uses and the team to tell.
 3. Fill in What we ask of an interface with the two or three rules the team already holds to.

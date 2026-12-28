@@ -78,6 +78,9 @@ The terms not ready, as a table:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/team-knowledge/`.
+
 1. Read How the team keeps its knowledge with the team, and fill in who agrees to each kind of record, by role.
 2. Read What agents may write and the file it explains, `.demiur/agents.yaml`. Change the rule where the team's differs, and list
    the accounts its agents write with where the forge does not mark them as bots.

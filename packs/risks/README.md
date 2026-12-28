@@ -64,6 +64,9 @@ The risks not ready: the first risk and one not scored, one nobody has taken in 
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/risks/`.
+
 1. Fill in How a risk is scored: what each level of likelihood and of impact means here, and what each band of the matrix asks.
 2. Fill in How much risk we take with whoever answers for the organisation, and propose it to them.
 3. Rename the first risk to something that could go wrong for the organisation, score it, and give it the team that watches it:

@@ -73,6 +73,9 @@ The findings not ready: one past its day, one with no team and no day, and one a
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/audits/`.
+
 1. Fill in How the audits are planned: what the organisation audits, how often, who may audit what, and who audits it from
    outside.
 2. Rename the first audit to the next audit the organisation holds or receives, and give it its type, its owner, its auditor, its

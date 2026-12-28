@@ -61,6 +61,9 @@ The answers to review within thirty days, as a table:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/approved-answers/`.
+
 1. Rename the first answer to a question the organisation is asked often, and write it in its four parts.
 2. Give it its topic, the team that answers for it, who may receive it and the date of its next review: its page lists what it
    still lacks to be ready.

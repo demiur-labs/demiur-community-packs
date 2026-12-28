@@ -39,6 +39,9 @@ and may keep it where it reads and writes the same files.
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`.
+
 1. Give the language the texts are first written in the team that answers for it, and add a record for each other language, its
    file named by the tag the files of texts use.
 2. Write how readers are spoken to in each language, and put the team's own words in the terms.

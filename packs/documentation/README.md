@@ -71,6 +71,9 @@ The pages in each language, and those that French lacks:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/documentation/`.
+
 1. Rename the first chapter to what your newest readers need, and add one for each other sort of reader. Change the readers a
    chapter may have to your own, in the kind Chapter.
 2. Read How a page is written with whoever writes, and put your own words and rules in it.

@@ -69,6 +69,9 @@ The archived changes, only as a tab of the Archived changes page:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`.
+
 1. Check that the team's tool writes where the kinds look, as the start page lists. Where it writes elsewhere, change the kind's
    `folder` in its file under `.demiur/kinds/`.
 2. Delete the kinds of a layout the team does not keep, and the saved views that draw them.

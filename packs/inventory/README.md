@@ -67,6 +67,9 @@ on it, nor one planned or retired:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/` and `plugins/inventory/`.
+
 1. Fill in What the inventory keeps: what is recorded here, what is left to other tools, and what each tier means.
 2. Record the environments the organisation keeps, each with its place in the order a change goes through them: as Development,
    Qualification and Production, and a hotfix, a training or a demonstration environment where it keeps one. Where the space

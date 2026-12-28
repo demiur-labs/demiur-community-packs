@@ -56,6 +56,9 @@ The agent incidents still open, contained or corrected, by status:
 
 ## What to do first
 
+Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a
+space](../../README.md#a-formatter-in-a-space) says: `.demiur/`, `templates/` and `plugins/agent-governance/`.
+
 1. Fill in Levels and classes with whoever answers for the organisation: how a class is told, and what each class asks.
 2. Record the people who will own an agent, then one line of the register for each agent in use, starting with the one that
    could do the most harm.
