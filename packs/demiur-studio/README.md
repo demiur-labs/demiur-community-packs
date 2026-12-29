@@ -7,7 +7,8 @@ A plugin a person installs in their own AI client, such as Claude Code, from the
 
 Once an agent has pushed a branch or opened a pull request in a space, it ends its answer to its person with "Review in Demiur
 Studio" and the address of the proposal's page in the Studio, and writes the same line in the pull request's description. For a
-branch alone, it opens the pull request first, as a draft. Before it proposes, it checks each file it changed as the Studio will.
+branch alone, it opens the pull request first: as a draft, unless the repository's own rules say how an agent opens one. Before it
+proposes, it checks each file it changed as the Studio will.
 
 | Part                                                                                     | What it is                                                                       |
 | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
