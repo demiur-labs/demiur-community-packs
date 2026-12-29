@@ -1,0 +1,193 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Message template
+description: >-
+  A message the team sends again and again to people it wants to sell to, as a page: its words, the blanks to fill in, what it
+  must not say and when to stop writing. It is approved through a proposal, and no longer ready once a page it rests on changes.
+  Use it for a message a campaign sends, never for one that was sent to someone.
+x-studio:
+  version: 1.0.0
+  plural: Message templates
+  icon: document
+  folder: sales/messages
+  title: title
+  columns: [moment, channel, offer, status, next_review]
+  page: true
+  template: ../../templates/message-template.md
+  ready:
+    - filled: channel
+    - filled: moment
+    - filled: offer
+    - filled: owner
+    - filled: rests_on
+    - written: The message
+    - written: What it must not say
+    - written: When to stop
+    - follows: rests_on
+      when: { status: [approved] }
+    - filled: approved_on
+      when: { status: [approved] }
+    - filled: next_review
+      when: { status: [approved] }
+    - due: next_review
+      when: { status: [approved] }
+  views:
+    - type: table
+    - { type: board, group: moment, card: [channel, offer] }
+    - { type: board, group: status, since: true, card: [moment, offer] }
+    - { type: timeline, start: next_review, card: [owner] }
+  translations:
+    fr:
+      title: Modèle de message
+      plural: Modèles de message
+      description: >-
+        Un message que l’équipe envoie sans cesse à des gens à qui elle veut vendre, sous la forme d’une page : ses mots, les
+        blancs à remplir, ce qu’il ne doit pas dire et quand cesser d’écrire. Il est approuvé par une proposition, et n’est plus
+        prêt dès qu’une page sur laquelle il repose change. À utiliser pour un message qu’une campagne envoie, jamais pour celui
+        qui a été envoyé à quelqu’un.
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+    description: What the team calls it, which is not the subject of the email.
+    x-studio:
+      translations:
+        fr:
+          title: Titre
+          description: Comment l’équipe l’appelle, ce qui n’est pas l’objet de l’e-mail.
+  status:
+    type: string
+    title: Status
+    description: Draft until it is approved, approved while it may be sent, withdrawn once it may no longer be.
+    oneOf:
+      - { const: draft, title: Draft }
+      - { const: approved, title: Approved }
+      - { const: withdrawn, title: Withdrawn }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Brouillon jusqu’à ce qu’il soit approuvé, approuvé tant qu’on peut l’envoyer, retiré une fois qu’on ne le peut plus.
+          choices: { draft: Brouillon, approved: Approuvé, withdrawn: Retiré }
+  moment:
+    type: string
+    title: When it is sent
+    description: >-
+      Where it comes in the exchange, which the board of messages groups them by: the first one, a reminder where nobody answered,
+      a reply to an answer, or what follows a meeting. Change the choices to the team's own.
+    oneOf:
+      - { const: first-message, title: First message }
+      - { const: reminder, title: Reminder }
+      - { const: reply, title: Reply }
+      - { const: after-meeting, title: After a meeting }
+    x-studio:
+      translations:
+        fr:
+          title: Quand l’envoyer
+          description: >-
+            Sa place dans l’échange, ce qui regroupe les messages dans leur tableau : le premier, un rappel si personne n’a
+            répondu, une réponse, ou ce qui suit un rendez-vous. Remplacez les choix par ceux de l’équipe.
+          choices:
+            first-message: Premier message
+            reminder: Rappel
+            reply: Réponse
+            after-meeting: Après un rendez-vous
+  channel:
+    type: string
+    title: Channel
+    description: How it reaches them. What is said on the telephone or at a door is written here as it is said.
+    oneOf:
+      - { const: email, title: Email }
+      - { const: telephone, title: Telephone }
+      - { const: letter, title: Letter }
+      - { const: social-network, title: Social network }
+      - { const: visit, title: Visit }
+    x-studio:
+      translations:
+        fr:
+          title: Canal
+          description: Par où il leur arrive. Ce qui se dit au téléphone ou sur place est écrit ici comme on le dit.
+          choices:
+            email: E-mail
+            telephone: Téléphone
+            letter: Courrier
+            social-network: Réseau social
+            visit: Visite
+  offer:
+    type: string
+    title: Offer
+    description: The offer it speaks of.
+    x-kind: sales-offer
+    x-studio:
+      translations:
+        fr:
+          title: Offre
+          description: L’offre dont il parle.
+  segment:
+    type: string
+    title: Segment
+    description: The segment it is written for. Empty where it suits any of those the offer is made for.
+    x-kind: segment
+    x-studio:
+      translations:
+        fr:
+          title: Segment
+          description: Le segment pour qui il est écrit. Vide s’il convient à tous ceux pour qui l’offre est faite.
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for its words, and that reads it again.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond de ses mots, et qui le relit.
+  rests_on:
+    type: array
+    title: Rests on
+    description: >-
+      The pages of the space that make what it says true, the offer's own first. Once one of them changes after the message last
+      did, an approved message is no longer ready, until someone reads it again.
+    items:
+      type: string
+      x-link: document
+    x-studio:
+      translations:
+        fr:
+          title: Repose sur
+          description: >-
+            Les pages de l’espace qui rendent vrai ce qu’il dit, celle de l’offre d’abord. Dès que l’une d’elles change après lui,
+            un message approuvé n’est plus prêt, jusqu’à ce que quelqu’un le relise.
+  approved_on:
+    type: string
+    format: date
+    title: Approved on
+    description: The day its present words were approved. A review that changes no word leaves it as it is.
+    x-studio:
+      translations:
+        fr:
+          title: Approuvé le
+          description: Le jour où ses mots actuels ont été approuvés. Une revue qui ne change aucun mot le laisse tel quel.
+  reviewed_on:
+    type: string
+    format: date
+    title: Last reviewed on
+    x-studio: { translations: { fr: { title: Dernière revue le } } }
+  next_review:
+    type: string
+    format: date
+    title: Next review
+    x-studio: { translations: { fr: { title: Prochaine revue } } }
+  replaces:
+    type: string
+    title: Replaces
+    description: The message this one takes the place of, which is then withdrawn.
+    x-kind: message-template
+    x-studio:
+      translations:
+        fr:
+          title: Remplace
+          description: Le message dont celui-ci prend la place, qui est alors retiré.

@@ -1,0 +1,130 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Sales offer
+description: >-
+  Something the team sells, told the same way by whoever sells it, as a page: for which segments, what it changes for them, what
+  they get, at what price, what it does not promise and what proves it. Use it for what is on sale, never for a quote made to one
+  customer.
+x-studio:
+  version: 1.0.0
+  plural: Sales offers
+  icon: tag
+  folder: sales/offers
+  title: title
+  columns: [status, segments, price, owner]
+  page: true
+  template: ../../templates/sales-offer.md
+  ready:
+    - filled: owner
+    - filled: segments
+    - filled: promise
+    - filled: price
+      when: { status: [on-sale] }
+    - written: What it changes
+    - written: What they get
+    - written: What it does not promise
+    - written: What proves it
+      when: { status: [on-sale] }
+    - filled: next_review
+      when: { status: [on-sale] }
+    - due: next_review
+      when: { status: [on-sale] }
+  views:
+    - type: table
+    - { type: board, group: status, since: true, card: [price, owner] }
+    - { type: timeline, start: next_review, card: [owner] }
+  translations:
+    fr:
+      title: Offre commerciale
+      plural: Offres commerciales
+      description: >-
+        Une chose que l’équipe vend, dite de la même façon par tous ceux qui la vendent, sous la forme d’une page : pour quels
+        segments, ce qu’elle change pour eux, ce qu’ils reçoivent, à quel prix, ce qu’elle ne promet pas et ce qui la prouve. À
+        utiliser pour ce qui est en vente, jamais pour un devis fait à un client.
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
+  status:
+    type: string
+    title: Status
+    description: Planned until it may be sold, on sale while it may, withdrawn once it may no longer be.
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: on-sale, title: On sale }
+      - { const: withdrawn, title: Withdrawn }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévue jusqu’à ce qu’on puisse la vendre, en vente tant qu’on le peut, retirée une fois qu’on ne le peut plus.
+          choices: { planned: Prévue, on-sale: En vente, withdrawn: Retirée }
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for what it promises and for its price.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond de ce qu’elle promet et de son prix.
+  segments:
+    type: array
+    title: Made for
+    description: The segments it is made for. A segment no offer names is one the team has nothing to sell to.
+    items:
+      type: string
+      x-kind: segment
+    x-studio:
+      translations:
+        fr:
+          title: Faite pour
+          description: >-
+            Les segments pour qui elle est faite. Un segment qu’aucune offre ne nomme est un segment à qui l’équipe n’a rien à
+            vendre.
+  promise:
+    type: string
+    title: Promise
+    description: What it changes for a customer, in one sentence they would understand, and that the team can keep.
+    x-studio:
+      translations:
+        fr:
+          title: Promesse
+          description: Ce qu’elle change pour un client, en une phrase qu’il comprendrait, et que l’équipe peut tenir.
+  price:
+    type: string
+    title: Price
+    description: >-
+      What it costs, as it is told to a customer, with what it is counted by and whether tax is in it; or where its price is kept,
+      where the organisation writes it once elsewhere, as in a price list.
+    x-studio:
+      translations:
+        fr:
+          title: Prix
+          description: >-
+            Ce qu’elle coûte, comme on le dit à un client, avec ce qui est compté et si les taxes y sont ; ou bien où son prix est
+            tenu, si l’organisation l’écrit une seule fois ailleurs, comme dans une liste de prix.
+  reviewed_on:
+    type: string
+    format: date
+    title: Last reviewed on
+    x-studio: { translations: { fr: { title: Dernière revue le } } }
+  next_review:
+    type: string
+    format: date
+    title: Next review
+    x-studio: { translations: { fr: { title: Prochaine revue } } }
+  replaces:
+    type: string
+    title: Replaces
+    description: The offer this one takes the place of, which is then withdrawn.
+    x-kind: sales-offer
+    x-studio:
+      translations:
+        fr:
+          title: Remplace
+          description: L’offre dont celle-ci prend la place, qui est alors retirée.

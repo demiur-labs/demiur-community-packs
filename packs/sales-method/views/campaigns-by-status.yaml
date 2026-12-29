@@ -1,0 +1,6 @@
+title: Campaigns by status
+translations: { fr: { title: Campagnes par statut } }
+kind: campaign
+view: { type: board, group: status, since: true, card: [segment, offer, ends_on] }
+home: true
+rank: g

@@ -1,0 +1,5 @@
+title: Messages by moment
+translations: { fr: { title: Messages par moment } }
+kind: message-template
+view: { type: board, group: moment, card: [channel, offer, status] }
+filter: { status: [draft, approved] }

@@ -1,0 +1,7 @@
+title: Campaigns planned and running
+translations: { fr: { title: Campagnes prévues et en cours } }
+kind: campaign
+view: { type: timeline, start: starts_on, end: ends_on, card: [segment, zone] }
+filter: { status: [planned, running] }
+home: true
+rank: n

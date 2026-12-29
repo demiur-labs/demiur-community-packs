@@ -1,0 +1,4 @@
+title: What was tried, by segment and offer
+translations: { fr: { title: 'Ce qui a été essayé, par segment et par offre' } }
+kind: campaign
+view: { type: map, columns: segment, lanes: [offer], card: [zone, status, outcome] }

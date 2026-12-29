@@ -1,0 +1,5 @@
+title: What campaigns gave, by segment
+translations: { fr: { title: 'Ce que les campagnes ont donné, par segment' } }
+kind: campaign
+view: { type: board, group: segment, sum: meetings, card: [offer, approached, meetings, sales] }
+filter: { status: [done] }

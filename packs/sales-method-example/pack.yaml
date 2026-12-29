@@ -1,0 +1,18 @@
+title: Sales method, a made-up example
+version: 1.0.0
+description: >-
+  A made-up firm that rents plants to workplaces and looks after them, drawn with the sales method pack, for a demonstration or to
+  see the pack filled before a team writes its own: five segments, four offers, seven messages, and seven campaigns, planned,
+  running, done and stopped, with what they gave as numbers, and the two teams that answer for them. No such organisation, team or
+  person exists. It needs the sales-method pack, and comes with it.
+translations:
+  fr:
+    title: Méthode de vente, un exemple inventé
+    description: >-
+      Une société inventée qui loue des plantes aux lieux de travail et s’en occupe, dessinée avec le pack Méthode de vente, pour
+      une démonstration ou pour voir le pack rempli avant d’écrire le sien : cinq segments, quatre offres, sept messages et sept
+      campagnes, prévues, en cours, terminées et arrêtées, avec ce qu’elles ont donné en nombres, et les deux équipes qui en
+      répondent. Aucune organisation, équipe ou personne de ce genre n’existe. Il a besoin du pack Méthode de vente, et vient
+      avec lui.
+needs: [sales-method]
+kinds: [campaign, segment, sales-offer, message-template, team]
