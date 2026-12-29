@@ -158,7 +158,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | [`blog`](packs/blog/)                           | [`blog-example`](packs/blog-example/)                           | [`previews/blog/`](previews/blog/)                           |
 | [`documentation`](packs/documentation/)         | [`documentation-example`](packs/documentation-example/)         | [`previews/documentation/`](previews/documentation/)         |
 | [`quizzes`](packs/quizzes/)                     | [`quizzes-example`](packs/quizzes-example/)                     | [`previews/quizzes/`](previews/quizzes/)                     |
-| [`sales-method`](packs/sales-method/)           | [`sales-method-example`](packs/sales-method-example/)           | None yet                                                     |
+| [`sales-method`](packs/sales-method/)           | [`sales-method-example`](packs/sales-method-example/)           | [`previews/sales-method/`](previews/sales-method/)           |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 
