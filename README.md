@@ -43,6 +43,7 @@ packs".
 | [`blog`](packs/blog/)                           | A blog from its topics to its articles: who keeps a topic, what it rests on, what is published, and when it is read again              |
 | [`documentation`](packs/documentation/)         | A product's documentation: chapters, a page for each need, what each is written from, and the questions no page answers yet            |
 | [`quizzes`](packs/quizzes/)                     | The quizzes a team plays: their questions and right answers, the pages each rests on, who answers for it and when it is read again     |
+| [`sales-method`](packs/sales-method/)           | How a team sells: its segments, offers and messages, and the campaigns that try them, with results as numbers and nobody named         |
 
 ## What the repository holds
 
@@ -157,6 +158,7 @@ shows them. Nothing of `previews/` comes to a space, and the Studio neither read
 | [`blog`](packs/blog/)                           | [`blog-example`](packs/blog-example/)                           | [`previews/blog/`](previews/blog/)                           |
 | [`documentation`](packs/documentation/)         | [`documentation-example`](packs/documentation-example/)         | [`previews/documentation/`](previews/documentation/)         |
 | [`quizzes`](packs/quizzes/)                     | [`quizzes-example`](packs/quizzes-example/)                     | [`previews/quizzes/`](previews/quizzes/)                     |
+| [`sales-method`](packs/sales-method/)           | [`sales-method-example`](packs/sales-method-example/)           | None yet                                                     |
 
 A kind of `kinds/` has no example of its own: the example of a pack that names it shows it.
 

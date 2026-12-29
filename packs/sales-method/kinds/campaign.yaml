@@ -1,0 +1,257 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Campaign
+description: >-
+  A try at selling one offer to one segment in one zone, with chosen messages, over some weeks, as a page: what the team expects,
+  the result that would say it is wrong, written before it starts, and what came of it as numbers. Use it for each round of
+  messages, calls or visits. It names nobody: whoever is approached is kept outside the space.
+x-studio:
+  version: 1.0.0
+  plural: Campaigns
+  icon: flag
+  folder: sales/campaigns
+  title: title
+  columns: [status, segment, zone, offer, ends_on, outcome]
+  page: true
+  template: ../../templates/campaign.md
+  ready:
+    - filled: segment
+    - filled: zone
+    - filled: offer
+    - filled: messages
+    - filled: owner
+    - filled: hypothesis
+    - filled: wrong_if
+    - filled: ends_on
+    - filled: kept_at
+      when: { status: [running, done, stopped] }
+    - due: ends_on
+      when: { status: [running] }
+    - filled: approached
+      when: { status: [done] }
+    - filled: meetings
+      when: { status: [done] }
+    - filled: sales
+      when: { status: [done] }
+    - filled: outcome
+      when: { status: [done] }
+    - written: What happened
+      when: { status: [done, stopped] }
+    - written: What we do next
+      when: { status: [done, stopped] }
+  views:
+    - type: table
+    - { type: board, group: status, since: true, card: [segment, offer, ends_on] }
+    - { type: timeline, start: starts_on, end: ends_on, card: [segment, zone] }
+    - { type: map, columns: segment, lanes: [offer], card: [zone, status, outcome] }
+  translations:
+    fr:
+      title: Campagne
+      plural: Campagnes
+      description: >-
+        Un essai pour vendre une offre à un segment dans une zone, avec des messages choisis, pendant quelques semaines, sous la
+        forme d’une page : ce que l’équipe attend, le résultat qui lui donnerait tort, écrit avant de commencer, et ce qu’elle a
+        donné, en nombres. À utiliser pour chaque série de messages, d’appels ou de visites. Elle ne nomme personne : ceux que
+        l’équipe approche sont gardés hors de l’espace.
+type: object
+required: [title, status]
+properties:
+  title:
+    type: string
+    title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
+  status:
+    type: string
+    title: Status
+    description: >-
+      Planned until the first message goes, running while messages go, done once its result is read, stopped where it ends before
+      its day and the page says why.
+    oneOf:
+      - { const: planned, title: Planned }
+      - { const: running, title: Running }
+      - { const: done, title: Done }
+      - { const: stopped, title: Stopped }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            Prévue jusqu’à ce que le premier message parte, en cours tant que des messages partent, terminée une fois son résultat
+            lu, arrêtée si elle finit avant son jour, et la page dit pourquoi.
+          choices: { planned: Prévue, running: En cours, done: Terminée, stopped: Arrêtée }
+  segment:
+    type: string
+    title: Segment
+    description: The one segment it is for. Two segments are two campaigns, or nobody can tell which one answered.
+    x-kind: segment
+    x-studio:
+      translations:
+        fr:
+          title: Segment
+          description: Le seul segment qu’elle vise. Deux segments font deux campagnes, sinon nul ne sait lequel a répondu.
+  zone:
+    type: string
+    title: Zone
+    description: Where they are, such as a town, a region or a country, wide enough to hold more than a few of them.
+    x-studio:
+      translations:
+        fr:
+          title: Zone
+          description: Où ils sont, comme une ville, une région ou un pays, assez large pour en compter plus que quelques-uns.
+  offer:
+    type: string
+    title: Offer
+    description: The one offer it speaks of.
+    x-kind: sales-offer
+    x-studio:
+      translations:
+        fr:
+          title: Offre
+          description: La seule offre dont elle parle.
+  messages:
+    type: array
+    title: Messages
+    description: The messages it sends, in the order they go.
+    items:
+      type: string
+      x-kind: message-template
+    x-studio:
+      translations:
+        fr:
+          title: Messages
+          description: Les messages qu’elle envoie, dans l’ordre où ils partent.
+  owner:
+    type: string
+    title: Owner
+    description: The team that runs it and reads its result.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui la mène et lit son résultat.
+  hypothesis:
+    type: string
+    title: Hypothesis
+    description: What the team expects of this segment, this offer and these messages, in one sentence.
+    x-studio:
+      long: true
+      translations:
+        fr:
+          title: Hypothèse
+          description: Ce que l’équipe attend de ce segment, de cette offre et de ces messages, en une phrase.
+  wrong_if:
+    type: string
+    title: Wrong if
+    description: >-
+      The result that would say the hypothesis is wrong, as a number out of how many, written before it starts and not changed
+      while it runs.
+    x-studio:
+      translations:
+        fr:
+          title: Fausse si
+          description: >-
+            Le résultat qui dirait que l’hypothèse est fausse, comme un nombre sur combien, écrit avant de commencer et inchangé
+            pendant qu’elle tourne.
+  kept_at:
+    type: string
+    title: List kept at
+    description: >-
+      Where the list of whoever is approached is kept, outside the space, such as the customer database and the list's name there.
+      Never the list itself.
+    x-studio:
+      translations:
+        fr:
+          title: Liste gardée à
+          description: >-
+            Où est gardée la liste de ceux que l’équipe approche, hors de l’espace, comme le logiciel de suivi des clients et le
+            nom de la liste là-bas. Jamais la liste elle-même.
+  starts_on:
+    type: string
+    format: date
+    title: Starts on
+    description: The day the first message goes.
+    x-studio:
+      translations:
+        fr:
+          title: Commence le
+          description: Le jour où part le premier message.
+  ends_on:
+    type: string
+    format: date
+    title: Ends on
+    description: The day its result is read, set before it starts.
+    x-studio:
+      translations:
+        fr:
+          title: Finit le
+          description: Le jour où son résultat est lu, fixé avant de commencer.
+  approached:
+    type: integer
+    title: Approached
+    description: How many were sent the first message, called or visited, counted once it is over where they are kept.
+    minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Approchés
+          description: >-
+            Combien ont reçu le premier message, un appel ou une visite, compté une fois qu’elle est finie, là où ils sont gardés.
+  replies:
+    type: integer
+    title: Replies
+    description: How many answered, whatever they said.
+    minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Réponses
+          description: Combien ont répondu, quoi qu’ils aient dit.
+  meetings:
+    type: integer
+    title: Meetings
+    description: How many agreed to talk, and did.
+    minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Rendez-vous
+          description: Combien ont accepté d’en parler, et l’ont fait.
+  sales:
+    type: integer
+    title: Sales
+    description: How many had bought by the day its result was read.
+    minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Ventes
+          description: Combien avaient acheté le jour où son résultat a été lu.
+  opt_outs:
+    type: integer
+    title: Asked for no more
+    description: >-
+      How many asked not to be written to again. The number alone: who they are is kept, and heeded, where people are kept.
+    minimum: 0
+    x-studio:
+      translations:
+        fr:
+          title: Refus d’être recontactés
+          description: >-
+            Combien ont demandé qu’on ne leur écrive plus. Le nombre seul : qui ils sont est gardé, et respecté, là où sont les
+            personnes.
+  outcome:
+    type: string
+    title: Outcome
+    description: Whether the result kept the hypothesis, said it was wrong, or said neither. Empty until it is done.
+    oneOf:
+      - { const: kept, title: Kept }
+      - { const: wrong, title: Wrong }
+      - { const: inconclusive, title: Inconclusive }
+    x-studio:
+      translations:
+        fr:
+          title: Issue
+          description: >-
+            Si le résultat a confirmé l’hypothèse, l’a démentie, ou ne dit ni l’un ni l’autre. Vide tant qu’elle n’est pas
+            terminée.
+          choices: { kept: Confirmée, wrong: Démentie, inconclusive: Non concluante }

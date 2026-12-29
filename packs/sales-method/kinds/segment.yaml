@@ -1,0 +1,137 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Segment
+description: >-
+  A group of organisations or of people alike enough to be sold to in the same way, as a page the team shares: who they are, what
+  gets in their way, what makes them buy, what holds them back and who is left out. Use it for each group the team sells to, or
+  thinks of selling to, never for one organisation or one person.
+x-studio:
+  version: 1.0.0
+  plural: Segments
+  icon: place
+  folder: sales/segments
+  title: name
+  columns: [status, trade, size, owner]
+  page: true
+  template: ../../templates/segment.md
+  ready:
+    - filled: owner
+    - filled: who_decides
+    - atLeast: { field: signs, count: 1 }
+    - written: Who they are
+    - written: What gets in their way
+    - written: Who is left out
+    - pointedBy: { kind: sales-offer, field: segments }
+      when: { status: [pursued] }
+    - filled: next_review
+      when: { status: [pursued] }
+    - due: next_review
+      when: { status: [pursued] }
+  views:
+    - type: table
+    - { type: board, group: status, since: true, card: [trade, size] }
+    - { type: timeline, start: next_review, card: [owner] }
+  translations:
+    fr:
+      title: Segment
+      plural: Segments
+      description: >-
+        Une cible : un groupe d’organisations ou de gens assez semblables pour qu’on leur vende de la même façon, sous la forme
+        d’une page que l’équipe partage. Elle dit qui ils sont, ce qui les gêne, ce qui les fait acheter, ce qui les retient et
+        qui est laissé de côté. À utiliser pour chaque groupe à qui l’équipe vend, ou pense vendre, jamais pour une seule
+        organisation ni une seule personne.
+type: object
+required: [name, status]
+properties:
+  name:
+    type: string
+    title: Name
+    description: What the team calls the group, in the plural.
+    x-studio:
+      translations:
+        fr:
+          title: Nom
+          description: Comment l’équipe appelle ce groupe, au pluriel.
+  status:
+    type: string
+    title: Status
+    description: >-
+      Considered until the team decides to sell to it, pursued while it does, set aside once it has decided not to, and its page
+      says why.
+    oneOf:
+      - { const: considered, title: Considered }
+      - { const: pursued, title: Pursued }
+      - { const: set-aside, title: Set aside }
+    x-studio:
+      translations:
+        fr:
+          title: Statut
+          description: >-
+            À l’étude jusqu’à ce que l’équipe décide de lui vendre, visé tant qu’elle le fait, écarté une fois qu’elle a décidé
+            que non, et sa page dit pourquoi.
+          choices: { considered: À l’étude, pursued: Visé, set-aside: Écarté }
+  owner:
+    type: string
+    title: Owner
+    description: The team that answers for what this page says, and that reads it again.
+    x-kind: team
+    x-studio:
+      translations:
+        fr:
+          title: Responsable
+          description: L’équipe qui répond de ce que dit cette page, et qui la relit.
+  trade:
+    type: string
+    title: Trade
+    description: What they do, as they would say it themselves.
+    x-studio:
+      translations:
+        fr:
+          title: Métier
+          description: Ce qu’ils font, comme ils le diraient eux-mêmes.
+  size:
+    type: string
+    title: Size
+    description: How big they are, in the measure that counts for the team, such as 10 to 50 people.
+    x-studio:
+      translations:
+        fr:
+          title: Taille
+          description: Leur taille, dans la mesure qui compte pour l’équipe, comme 10 à 50 personnes.
+  who_decides:
+    type: string
+    title: Who decides
+    description: The role of whoever says yes, and of whoever pays where that is someone else. A role, never a name.
+    x-studio:
+      translations:
+        fr:
+          title: Qui décide
+          description: Le rôle de qui dit oui, et de qui paie si c’est quelqu’un d’autre. Un rôle, jamais un nom.
+  signs:
+    type: array
+    title: Signs
+    description: >-
+      What shows from outside that one of them may need an offer now, one sign a line: a hiring, a move, a new rule of their
+      trade.
+    items: { type: string }
+    x-studio:
+      translations:
+        fr:
+          title: Signes
+          description: >-
+            Ce qui montre, vu de l’extérieur, que l’un d’eux peut avoir besoin d’une offre maintenant, un signe par ligne : une
+            embauche, un déménagement, une nouvelle règle de leur métier.
+  reviewed_on:
+    type: string
+    format: date
+    title: Last reviewed on
+    x-studio: { translations: { fr: { title: Dernière revue le } } }
+  next_review:
+    type: string
+    format: date
+    title: Next review
+    description: The day to read this page again, beside what the campaigns said since.
+    x-studio:
+      translations:
+        fr:
+          title: Prochaine revue
+          description: Le jour où relire cette page, à côté de ce que les campagnes ont dit depuis.

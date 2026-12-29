@@ -1,0 +1,17 @@
+title: Sales method
+area: content
+version: 1.0.0
+description: >-
+  How a team sells, as pages it proposes, reads and changes: the segments it sells to, its offers, the messages it sends and the
+  campaigns that try them, each with what it expects, the result that would say it is wrong, and what came of it as numbers. It
+  names nobody the team writes to: the history of a space keeps what was once written, and a record of a person must be able to
+  go. It starts with one page of each kind to rename.
+translations:
+  fr:
+    title: Méthode de vente
+    description: >-
+      Comment une équipe vend, en pages qu’elle propose, relit et change : les segments visés, les offres, les messages envoyés et
+      les campagnes qui les essaient, chacune avec ce qu’elle attend, le résultat qui lui donnerait tort et ce qu’elle a donné, en
+      nombres. Il ne nomme personne à qui l’équipe écrit : l’historique d’un espace garde ce qui y fut écrit, et la fiche d’une
+      personne doit pouvoir s’effacer. Il commence par une page de chaque type à renommer.
+kinds: [campaign, segment, sales-offer, message-template, team]
