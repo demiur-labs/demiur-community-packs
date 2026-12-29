@@ -23,11 +23,23 @@ case $input in
   *) exit 0 ;;
 esac
 
-# Only a command that opened a pull request with GitHub's command line, as the command itself says.
-case $asked in
-  *'gh pr create'*) ;;
-  *) exit 0 ;;
-esac
+# The command, as JSON writes it: a newline is \n there, a tab \t, a quote \" and a backslash \\.
+cmd=$(printf '%s' "$asked" | grep -oE '"command"[[:space:]]*:[[:space:]]*"([^"\\]|\\.)*"' | head -n 1)
+cmd=${cmd#*:}
+cmd=${cmd#*'"'}
+cmd=${cmd%'"'}
+
+# What it quotes runs nothing: each word in single quotes, or in double quotes, \" in JSON, is read as one word, _.
+quoted='\\"(\\\\(\\.|[^\\])|\\[^"\\]|[^\\])*\\"'
+cmd=$(printf '%s' "$cmd" | sed -E "s/'[^']*'|$quoted/_/g")
+
+# Only a command that opened a pull request with GitHub's command line: `gh pr create` where a command starts, at the start or
+# after `;`, `&`, `|`, `(`, `{` or a newline, behind the variables it is given and the commands that run the next, such as `rtk`,
+# which a person's own hook may put in front. A command that only quotes those words, as `gh pr edit` may in a body, is not one.
+space='([[:space:]]|\\t)'
+wrapper='([A-Za-z_][A-Za-z0-9_]*=[^[:space:];&|]*|rtk|rtk'$space'+proxy|env|command|nohup|time)'
+runs='(^|[;&|({]|\\n)'$space'*('$wrapper$space'+)*([^[:space:];&|]*/)?gh'$space'+pr'$space'+create([[:space:];&|)}]|\\|$)'
+printf '%s' "$cmd" | grep -qE "$runs" || exit 0
 
 # The pull request's address, as the command printed it: the last one in what it answered, never one in the command itself.
 address=$(printf '%s' "$answered" |

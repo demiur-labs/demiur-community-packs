@@ -14,10 +14,15 @@ cannot open a repository.
 
 ## A branch alone
 
-An approval counts only on a pull request. Once you have pushed a branch, open one for it, as a draft where the forge has drafts,
-so that nobody takes it for finished before your person has seen it:
+An approval counts only on a pull request. Once you have pushed a branch, open one for it, with a title and a description in plain
+words.
 
-- On GitHub, `gh pr create --draft`, with a title and a description in plain words.
+Whether it is a draft, the repository's own rules say first: its `AGENTS.md`, its `CONTRIBUTING.md`, or a page they lead to. Where
+they say how an agent opens its pull request, as a draft or ready for review, do as they say: they know how their pull requests
+are merged. Where they say nothing of it, open it as a draft, where the forge has drafts, so that nobody takes it for finished
+before your person has seen it:
+
+- On GitHub, `gh pr create --draft`.
 - On Forgejo, a pull request whose title starts with `WIP:`, which Forgejo reads as a draft.
 
 The Studio's page that proposes a draft takes only your person's own drafts, never your branch: never send them there.
