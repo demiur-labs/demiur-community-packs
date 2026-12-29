@@ -1,6 +1,12 @@
 title: Requirements by milestone
 translations: { fr: { title: Exigences par jalon } }
 kind: requirement
-view: { type: map, columns: milestone, lanes: [priority], card: [status] }
+view:
+  type: map
+  columns: milestone
+  lanes: [priority]
+  card: [status]
+  # A closed milestone has no column: its requirements are not drawn, and the map says how many. The table lists them all.
+  columnFilter: { status: [planned, current] }
 home: true
 rank: g

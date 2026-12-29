@@ -25,8 +25,8 @@ for the work, whoever builds it, and whoever reviews it.
   proves it. They may add a principle, a design document, a decision or a question, and change none already there. They touch no
   milestone, no team and no page of `spec/how-we-work/`. It names no account and blocks nothing: whoever reviews an agent's
   proposal reads what it does past the rule.
-- **Views:** on the space's home, the requirements by milestone and the requirements by status; only as tabs of their kinds'
-  pages, those still proposed, and the principles in force.
+- **Views:** on the space's home, the requirements by milestone, of the milestones current and planned, and the requirements by
+  status; only as tabs of their kinds' pages, those still proposed, and the principles in force.
 - **Records to rename:** two milestones, and a first principle, with the four parts every principle has.
 - **Pages:** From a requirement to the published version, a checklist to follow or to change, and What done means, the team's
   own list.
@@ -46,9 +46,10 @@ for the work, whoever builds it, and whoever reviews it.
 Drawn by the Studio with the records of [its made-up example](../spec-driven-example/), the gift cards of a bookshop that no
 organisation runs. Adding that example to a space adds this pack with it, for a demonstration.
 
-The space's home, with the requirements by milestone across and by priority down. The example's three milestones come first;
-the two this pack writes follow, with no requirement, until a team renames them. A last column, No value, holds the requirements
-that name no milestone:
+The space's home, with the requirements by milestone across and by priority down. Only a milestone current or planned has a
+column: the example's two come first, and the two this pack writes follow, with no requirement, until a team renames them. A last
+column, No value, holds the requirements that name no milestone. The example's closed milestone, Buy a card, has none: the map
+says how many requirements it does not draw, and the table of requirements lists them all:
 
 ![The space's home, with the requirements by milestone](../../previews/spec-driven/home.png)
 
