@@ -24,6 +24,7 @@ Made up for the sales-method-example pack: no such organisation, team or person 
 
 - A visit to choose the plants, with a drawing of where each one goes, within ten days.
 - Plants and pots brought and set up in half a day, then a visit every two weeks.
+- The rental stops at a month's notice.
 - The customer gives a tap to fill a can at, and someone to open the door.
 
 ## What it does not promise
