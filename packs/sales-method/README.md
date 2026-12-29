@@ -38,6 +38,40 @@ proposes a campaign, and someone reads it before the first message goes. None of
 - **A page to start with:** Start with the sales method, at `start-here/sales-method.md`: the steps of What to do first, below, as
   a checklist with links, and how a campaign lives, drawn as a diagram.
 
+## What it looks like
+
+Drawn by the Studio with the records of [its made-up example](../sales-method-example/), a firm that rents plants to workplaces
+and that no organisation runs. Adding that example to a space adds this pack with it, for a demonstration.
+
+The space's home, with the campaigns by status:
+
+![The space's home, with the campaigns by status](../../previews/sales-method/home.png)
+
+The campaigns by status, each with its segment, its offer and the day it ends. One that runs is past that day, and reads overdue.
+The first campaign, still to rename, is the pack's own:
+
+![The campaigns, as a board by status](../../previews/sales-method/campaigns-by-status.png)
+
+The campaigns planned and running, on a timeline from the day each starts to the day it ends. The first campaign has no such day,
+and is listed apart under the timeline:
+
+![The campaigns planned and running, on a timeline](../../previews/sales-method/campaigns-planned-and-running.png)
+
+What was tried, by segment and offer: an empty square is an offer that no campaign took to that segment. The map is cut at the
+right and at the bottom:
+
+![What was tried, as a map of segments and offers](../../previews/sales-method/what-was-tried.png)
+
+What the campaigns done gave, by segment, with the meetings of each segment added up. The board is scrolled past its first column,
+the pack's own first segment, which is empty:
+
+![What campaigns gave, as a board by segment with its sums](../../previews/sales-method/what-campaigns-gave.png)
+
+The messages by moment, drafts and approved. A last column, cut at the right, holds the pack's own first message, which has no
+moment yet:
+
+![The messages, as a board by moment](../../previews/sales-method/messages-by-moment.png)
+
 ## What to do first
 
 Before adding it, where a formatter runs over the whole space, keep what the pack writes out of it, as [A formatter in a

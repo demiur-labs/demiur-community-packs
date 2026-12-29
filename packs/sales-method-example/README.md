@@ -3,6 +3,10 @@
 The [sales method pack](../sales-method/), filled with a made-up firm that rents plants to workplaces and looks after them, so
 that its views have something to draw. No such organisation, team or person exists.
 
+![The firm's home, with its campaigns by status](../../previews/sales-method/home.png)
+
+The sales method pack's README shows [each of its views](../sales-method/README.md#what-it-looks-like) with these records.
+
 ## Who it is for
 
 Whoever shows the Studio, and a team that wants to see the sales method pack filled before it writes its own. It is not for a
