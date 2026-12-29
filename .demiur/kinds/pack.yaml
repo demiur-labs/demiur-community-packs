@@ -5,13 +5,14 @@ description: >-
   it. An example is a pack of its own, which needs the one it draws. This kind reads what the library holds: it is offered to no
   space.
 x-studio:
-  version: 1.0.0
+  version: 1.1.0
   plural: Packs
   icon: box
   folder: packs
   file: pack.yaml
   title: title
   columns: [area, version, kinds, needs]
+  group: area
   ready:
     - holds: README.md
   views:
