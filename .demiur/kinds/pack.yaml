@@ -70,7 +70,7 @@ properties:
     type: array
     title: Kinds
     description: The kinds it names, in the order a space lists them.
-    items: { type: string }
+    items: { type: string, x-kind: kind, x-by: name }
     x-studio:
       translations:
         fr: { title: Types, description: 'Les types qu’il nomme, dans l’ordre où un espace les liste.' }
@@ -78,7 +78,7 @@ properties:
     type: array
     title: Needs
     description: The packs that come with it.
-    items: { type: string }
+    items: { type: string, x-kind: pack, x-by: name }
     x-studio: { translations: { fr: { title: A besoin de, description: Les packs qui viennent avec lui. } } }
   flows:
     type: array
