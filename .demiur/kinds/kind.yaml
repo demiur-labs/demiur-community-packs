@@ -1,0 +1,50 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Kind
+description: >-
+  A kind of this library: a file of kinds/ or of a pack's kinds/, which a space adds to keep records of it, and whose template,
+  for a kind of pages, is the page of the same name beside it. This kind reads what the library holds: it is offered to no space.
+x-studio:
+  version: 1.0.0
+  plural: Kinds
+  icon: model
+  records: kinds
+  title: title
+  columns: [x-studio.version, x-studio.folder]
+  translations:
+    fr:
+      title: Type
+      plural: Types
+      description: >-
+        Un type de cette bibliothèque : un fichier de kinds/ ou du kinds/ d’un pack, qu’un espace ajoute pour en tenir des fiches,
+        et dont le modèle, pour un type de pages, est la page du même nom à côté de lui. Ce type lit ce que contient la
+        bibliothèque : il n’est proposé à aucun espace.
+type: object
+required: [title, description, x-studio]
+properties:
+  title:
+    type: string
+    title: Title
+    x-studio: { translations: { fr: { title: Titre } } }
+  description:
+    type: string
+    title: Description
+    description: When to use it.
+    x-studio: { long: true, translations: { fr: { title: Description, description: Quand s’en servir. } } }
+  x-studio:
+    type: object
+    title: Studio
+    description: What the Studio reads of it besides its fields.
+    required: [version]
+    properties:
+      version:
+        type: string
+        title: Version
+        description: Raised as far as its largest change asks.
+        x-studio:
+          translations: { fr: { title: Version, description: Relevée autant que le demande son plus grand changement. } }
+      folder:
+        type: string
+        title: Folder
+        description: Where a space keeps its records.
+        x-studio: { translations: { fr: { title: Dossier, description: Où un espace range ses fiches. } } }
+    x-studio: { translations: { fr: { title: Studio, description: Ce que le Studio en lit en plus de ses champs. } } }
