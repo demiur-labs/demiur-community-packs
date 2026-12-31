@@ -13,8 +13,8 @@ its table of what each risk means are what the space expects, and they win over 
 
 - What changes, on which applications of the space, and why now.
 - The team that makes it, as a record of the space's teams.
-- The day it starts, and the day it ends where it runs over more than one, the hours it is made in with their time zone, and
-  the latest time it is done or taken back.
+- The day it starts and the day it ends, which are the same for a change of one day, the hours it is made in with their time zone,
+  and the latest time it is done or taken back.
 - The steps, each with how to check it worked.
 - How it goes back: what makes the team take that way, and its steps. Or that it cannot be undone, and why it is made anyway.
 - Who it may reach.
@@ -40,6 +40,7 @@ applications:
   - ../inventory/applications/order-queue.yaml
 owner: ../teams/shop.yaml
 starts_on: 2027-03-06
+ends_on: 2027-03-06
 window: 21:00 to 23:00 UTC, taken back by 22:30 at the latest
 runbooks:
   - ../runbooks/restart-the-order-queue.md
@@ -77,7 +78,8 @@ The example is made up: no such organisation, system or team exists.
   headings of level 2 of the template its `x-studio.template` names, or its `x-studio.parts` where it names none. Write no tip of
   the template, nor any part's hint, into the page. Leave "What happened" with nothing under it.
 - `status` is always `planned`: a person approves it, makes it, and says how it went.
-- `ends_on` is left out where the change starts and ends the same day.
+- `ends_on` is the day of `starts_on` where the change starts and ends the same day. Leave it out only where the person does not
+  know it yet, and say that the change has no end set.
 - `risk` and `approved_by` are left out: a person chooses the risk, and the table says who approves. Say that the change is not
   ready until its risk is chosen.
 - `applications`, `owner` and `runbooks` are the paths of their records, from the page's own folder. Read the space's kinds for

@@ -7,6 +7,7 @@ applications:
   - ../inventory/applications/orders-database.yaml
 owner: ../teams/hosting.yaml
 starts_on: 2026-11-26
+ends_on: 2026-11-26
 window: 17:00-18:00 Paris
 approved_on: 2026-11-26
 runbooks:

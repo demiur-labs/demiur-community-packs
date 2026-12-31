@@ -6,7 +6,7 @@ description: >-
   where a change is made by hand, or by a tool the team does not yet trust to undo it. Its page has the same parts every time,
   so that whoever makes it at night finds the way back.
 x-studio:
-  version: 1.1.0
+  version: 1.1.1
   plural: Changes
   icon: gear
   folder: changes
@@ -111,12 +111,14 @@ properties:
     type: string
     format: date
     title: Ends on
-    description: The last day of its window, where it lasts more than a day.
+    description: The last day of its window. For a change of one day, the day it starts. Empty until someone has set it.
     x-studio:
       translations:
         fr:
           title: Finit le
-          description: Le dernier jour de son créneau, s’il dure plus d’un jour.
+          description: >-
+            Le dernier jour de son créneau. Pour un changement d’un jour, le jour où il commence. Vide tant que personne ne l’a
+            fixé.
   window:
     type: string
     title: Window

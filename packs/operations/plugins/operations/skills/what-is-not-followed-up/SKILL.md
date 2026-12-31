@@ -38,8 +38,9 @@ the space expects, and they win over this page. This skill reads those files; it
      the next thirty days, or within what the person asked.
    - **Line with no plan.** A line of the table "What we could lose" of `operations/how-continuity-is-planned.md` that names
      no plan, or a plan that leads to no page.
-   - **Change not closed.** A change that is `planned` or `approved` and whose `ends_on`, or else `starts_on`, is before today: it
-     was made, taken back or not made, and its page is late. A person says which.
+   - **Change not closed.** A change that is `planned` or `approved` and whose `ends_on` is before today: it was made, taken back
+     or not made, and its page is late. A person says which. List too one whose `starts_on` is before today and that has no
+     `ends_on`, and say that nobody has set its end.
    - **Change made without approval.** A change whose `status` is `done` or `rolled-back`, with no `approved_by`, where the table
      "What each risk means here" of `operations/how-a-change-is-made.md` names who approves its risk.
    - **Link that leads nowhere.** A record that names an incident, a runbook, an action or a team by a path that leads to no

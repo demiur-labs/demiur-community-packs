@@ -12,5 +12,6 @@ teams:
   - ../teams/cellar.yaml
   - ../teams/packing.yaml
 starts_on: 2026-11-12
+ends_on: 2026-11-12
 conclusion: >-
   Nothing to stop. The seal of the cold room door is to be replaced, and a letter sent to the inspectors by 15 January to say so.

@@ -10,3 +10,4 @@ criteria: The contract for raw milk, its part on quality
 suppliers:
   - ../suppliers/upper-farm.yaml
 starts_on: 2027-01-20
+ends_on: 2027-01-20
