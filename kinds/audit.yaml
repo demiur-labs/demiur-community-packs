@@ -5,7 +5,7 @@ description: >-
   concluded. Use it for an audit of the organisation's own, one by a customer or an outside body, one of a supplier, and a visit
   of an authority. What it found are findings, each a record that names it.
 x-studio:
-  version: 1.1.0
+  version: 1.1.1
   plural: Audits
   icon: document
   folder: audits
@@ -175,12 +175,14 @@ properties:
     type: string
     format: date
     title: Ends on
-    description: The last day the auditor looks. Empty for a visit of one day.
+    description: The last day the auditor looks. For an audit of one day, the day it starts. Empty until someone has set it.
     x-studio:
       translations:
         fr:
           title: Finit le
-          description: Le dernier jour où l’auditeur regarde. Vide pour une visite d’un jour.
+          description: >-
+            Le dernier jour où l’auditeur regarde. Pour un audit d’un jour, le jour où il commence. Vide tant que personne ne l’a
+            fixé.
   conclusion:
     type: string
     title: Conclusion

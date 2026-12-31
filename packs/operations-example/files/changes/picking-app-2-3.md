@@ -7,6 +7,7 @@ applications:
   - ../inventory/applications/picking-app.yaml
 owner: ../teams/picking.yaml
 starts_on: 2027-01-07
+ends_on: 2027-01-07
 window: 05:00-06:00 Paris
 approved_on: 2026-11-28
 ---

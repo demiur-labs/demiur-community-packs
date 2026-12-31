@@ -10,6 +10,7 @@ criteria: The chain's terms for its suppliers, in the contract of 2026
 teams:
   - ../teams/packing.yaml
 starts_on: 2026-11-26
+ends_on: 2026-11-26
 conclusion: >-
   The chain keeps buying. The labels of its pallets are to be fixed within a week, and it asks that a recall be tried once this
   winter.

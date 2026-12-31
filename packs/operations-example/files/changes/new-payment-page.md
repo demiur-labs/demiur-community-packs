@@ -8,6 +8,7 @@ applications:
   - ../inventory/applications/shop-website.yaml
 owner: ../teams/shop.yaml
 starts_on: 2026-12-09
+ends_on: 2026-12-09
 window: 21:00-23:00 Paris
 ---
 

@@ -8,6 +8,7 @@ applications:
   - ../inventory/applications/order-service.yaml
 owner: ../teams/hosting.yaml
 starts_on: 2026-12-06
+ends_on: 2026-12-06
 window: 02:00-05:00 Paris
 approved_by: ../teams/shop.yaml
 approved_on: 2026-11-24
